@@ -3,7 +3,7 @@ import os
 import time
 from typing import Tuple
 
-from game_engine_software.common import get_url
+from game_engine_software.common import get_url_as_json
 
 
 def get_publication_summary(pmid: str, pm_key: str | None):
@@ -23,7 +23,7 @@ def get_publication_summary(pmid: str, pm_key: str | None):
 
     human_url = "https://pubmed.ncbi.nlm.nih.gov/" + pmid
 
-    body = get_url(url)
+    body = get_url_as_json(url)
 
     result = body.get("result", None)
     if result is None:

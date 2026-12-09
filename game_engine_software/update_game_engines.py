@@ -3,7 +3,7 @@ import json
 import time
 import os
 
-from game_engine_software.common import get_url
+from game_engine_software.common import get_url, get_url_as_json
 
 
 def update_game_engine_list_from_wikipedia(
@@ -20,11 +20,11 @@ def update_game_engine_list_from_wikipedia(
     game_engines = _use_cache(wiki_cache_file)
 
     if not game_engines:
-        body = get_url(
+        body = get_url_as_json(
             "https://www.wikitable2json.com/api/List_of_game_engines?table=0&keyRows=1"
         )
         game_engines = body[0]
-        with open("data/wikipedia_cache.json", "w") as f:
+        with open(wiki_cache_file, "w") as f:
             json.dump(body, f)
 
     try:
@@ -90,11 +90,10 @@ def update_game_engine_list_from_ged(filename: str, name_key="Name(Alternate nam
     game_engines = _use_cache(ged_cache_file)
 
     if not game_engines:
-        body = get_url(
-            "https://www.wikitable2json.com/api/List_of_game_engines?table=0&keyRows=1"
-        )
+        body = get_url("https://enginesdatabase.com/status/")
         game_engines = body[0]
-        with open("data/wikipedia_cache.json", "w") as f:
+        return
+        with open(ged_cache_file, "w") as f:
             json.dump(body, f)
 
     try:
@@ -102,6 +101,7 @@ def update_game_engine_list_from_ged(filename: str, name_key="Name(Alternate nam
     except ValueError:
         games_df = pd.DataFrame()
 
+    return
     for i, engine in enumerate(game_engines):
         engine_name = engine.get(name_key)
         if games_df.empty or len(games_df[games_df["Name"] == engine_name]) == 0:
