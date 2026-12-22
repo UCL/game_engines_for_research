@@ -32,4 +32,5 @@ if __name__ == "__main__":
             relevancy_string.append("-")
 
     game_engines_df["Relevancy and read papers."] = relevancy_string
-    game_engines_df.to_json("data/game_engine.db", indent=2, orient="records")
+    with open("data/game_engine.db", "w", encoding="utf-8") as fileout:
+        fileout.write(game_engines_df.to_json(None, indent=2, orient="records") + "\n")
