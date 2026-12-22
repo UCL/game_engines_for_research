@@ -7,22 +7,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.compind.2023.103961"
   },
   {
-    "Title":"Supplementary material from \"Cooperation in public goods games over uniform random hypergraphs with game transitions\"",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.c.8439809"
-  },
-  {
     "Title":"Dialogue Design for a Robot-Based Face-Mirroring Game to Engage Autistic Children with Emotional Expressions",
     "Citations":29,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-70022-9_54"
-  },
-  {
-    "Title":"Deeply Infiltrating Endometriosis (DIE) No More: Dienogest as a Game Changer in Rectovaginal Endometriosis",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7759\/cureus.85165"
   },
   {
     "Title":"Innovative Pedagogy in Engineering Ethics: Validating a Digital Role-Playing Game for Malaysian Pre-university Students",
@@ -35,12 +23,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-34644-7_2"
-  },
-  {
-    "Title":"Strong reciprocity, social structure, and the evolution of fair allocations in a simulated ultimatum game",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10588-008-9053-z"
   },
   {
     "Title":"Innovative Pedagogy in Engineering Ethics: A Digital Game-based Approach for Malaysian Pre-university Students",
@@ -63,14 +45,8 @@ const papers = {
   {
     "Title":"Game based learning and metacognition: working with quantitative metacognitive feed-back based on subjective probability without loosing the game play",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W849736933"
-  },
-  {
-    "Title":"Informe sobre la pel\u00edcula \u201cDescifrando Enigma\u201d",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2905180392"
   },
   {
     "Title":"Modelling Suspicion as a Game Mechanism for Designing a Computer-Played Investigation Character.",
@@ -79,34 +55,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2399221930"
   },
   {
-    "Title":"STRATEGIC ANALYSIS FOR V7 ENIGMA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W162204272"
-  },
-  {
     "Title":"In Pursuit of the Enigma: a Project in Computer Assisted Teaching in Aid of Harmonious Social Relations",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1080\/0952398950320211"
-  },
-  {
-    "Title":"CURTIS A. GRUENLER. Piers Plowman and the Poetics of Enigma",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/res\/hgy001"
-  },
-  {
-    "Title":"Online Game: Editors' Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.1881"
-  },
-  {
-    "Title":"The Exquisite Corpse: A Game of Objective Chance",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1163\/9781848883277_008"
   },
   {
     "Title":"El enigma de la poes\u00eda desarrollo de un videojuego para motivar la lectura de poes\u00eda en adolescentes",
@@ -127,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1152\/advan.00194.2025"
   },
   {
-    "Title":"Ultimatum Game: an Enigma for Mathematics, Psychology and Neurological Sciences",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217912394"
-  },
-  {
     "Title":"CHRISTOPHER, THE GAME: O LEGADO DE ALAN TURING",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -149,12 +95,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-33509-8_31"
-  },
-  {
-    "Title":"Defection as Homeostatic Resistance: An Evolutionary, Game-Theoretic, and Dynamical-Systems Architecture of Script Homeostasis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25450558"
   },
   {
     "Title":"\u00ab Pi\u00e8ges \u00e0 l\u2019h\u00f4pital : gare au MHR \u00bb : cr\u00e9ation d\u2019un escape-game \u00e0 destination des soignants",

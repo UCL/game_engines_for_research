@@ -13,9 +13,21 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
+    "Title":"Surgical embodied intelligence for generalized task autonomy in laparoscopic robot-assisted surgery.",
+    "Citations":"",
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1126\/scirobotics.adt3093"
+  },
+  {
+    "Title":"Combined assessment of auditory distance perception and externalization.",
+    "Citations":"",
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1121\/10.0036888"
+  },
+  {
     "Title":"Delta3D: A Complete Open Source Game and Simulation Engine for Building Military Training Systems",
     "Citations":72,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.1177\/154851290600300302"
   },
   {
@@ -27,14 +39,8 @@ const papers = {
   {
     "Title":"FIRE FIGHTING SIMULATION USING GAME MACHINE OPEN SOURCE",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/openalex.org\/W253177"
-  },
-  {
-    "Title":"Flougo Game 2026 v2.5: Official Open-Source Game & 2D Assets (Godot 3)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19474174"
   },
   {
     "Title":"Analyzing maintainability factors in open-source game engines: implications for game developers",
@@ -55,18 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2508.13009"
   },
   {
-    "Title":"Physical Layer Security Game: Interaction between Source, Eavesdropper, and Friendly Jammer",
-    "Citations":115,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1155\/2009\/452907"
-  },
-  {
-    "Title":"When AI Hides the Source: A Game-Theoretical Analysis of Open-Source Disclosure",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.7131064"
-  },
-  {
     "Title":"Information visualisation utilising 3D computer game engines case study: a source code comprehension tool",
     "Citations":61,
     "Game Engine - Actual":"Quake 3 engine",
@@ -75,7 +69,7 @@ const papers = {
   {
     "Title":"Open Source 3D Game Engines for Serious Games Modeling",
     "Citations":37,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5772\/29744"
   },
   {
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"A low-Cost, Open-Source, BCI- VR Game Control Development Environment Prototype for Game Based Neurorehabilitation",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/gem.2018.8516468"
   },
   {
@@ -99,14 +93,8 @@ const papers = {
   {
     "Title":"Open-Source Game Development with the Multi-user Publishing Environment (MUPE) Application Platform",
     "Citations":37,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-28643-1_39"
-  },
-  {
-    "Title":"An Open Source Tool for Game Theoretic Health Data De-Identification.",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2785799112"
   },
   {
     "Title":"Open source computer game application: An empirical analysis of quality concerns",
@@ -119,12 +107,6 @@ const papers = {
     "Citations":18,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/jossp.2011070103"
-  },
-  {
-    "Title":"African game animals as a source of protein.",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2226306438"
   },
   {
     "Title":"Open-Source Game Engine & Framework for 2D Game Development",
@@ -151,28 +133,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/msr52588.2021.00083"
   },
   {
-    "Title":"The source coding game with a cheating switcher",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/isit.2007.4557509"
-  },
-  {
     "Title":"Towards an Open Source Game Engine for Teaching and Research",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-23456-9_42"
-  },
-  {
-    "Title":"Modeling Multi-source Information Diffusion: A Graphical Evolutionary Game Approach",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/apsipaasc47483.2019.9023248"
-  },
-  {
-    "Title":"THE POOR MAN'S SEISMIC SOURCE: A COMPUTER GAME",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1365-2478.1974.tb00084.x"
   },
   {
     "Title":"Game Edukasi Interaktif Kisah Nabi Berbasis Open Source",
@@ -193,15 +157,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1552104585"
   },
   {
-    "Title":"Game Developer's Open Source Handbook",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2525890189"
-  },
-  {
     "Title":"Open Source Library based Emotional Game Engine and Emotion Sharing Game Contents",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3030868368"
   },
   {
@@ -209,12 +167,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W3033994722"
-  },
-  {
-    "Title":"On approximate Nash equilibria of the two-source connection game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55730\/1300-0632.3934"
   },
   {
     "Title":"Contrasting Proprietary and Free\/Open Source Game Development",
@@ -229,45 +181,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2276418935"
   },
   {
-    "Title":"Game Analysis of Carbon Emission Reduction of China's Industrial Source",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2391411111"
-  },
-  {
-    "Title":"The everchanging game of receiving hungarian-source income",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2890396301"
-  },
-  {
-    "Title":"Open-Source Oriental Game and Endgame Database",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3319921.3319948"
-  },
-  {
     "Title":"PERANCANGAN GAME \u201cENERGY SOURCE CHANGE\u201d DENGAN ANIMASI",
     "Citations":0,
     "Game Engine - Actual":"Adobe Animate",
     "Link":"https:\/\/doi.org\/10.30873\/ji.v22i1.3171"
   },
   {
-    "Title":"Game vocabulary as a source of national sports",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33184\/byavop-2022-02-25.6"
-  },
-  {
-    "Title":"Open-Source-Software - Game Changer in der Fahrzeugentwicklung?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s35658-024-1974-x"
-  },
-  {
     "Title":"Two-Dimensional Game: Source Code",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7110690760"
   },
   {
@@ -285,13 +207,13 @@ const papers = {
   {
     "Title":"Assessing the Build Accessibility of Open-Source Game Engines for Independent Game Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icgsp70553.2026.11682733"
   },
   {
     "Title":"Replication package: contents of open-source game repositories",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24356103"
   },
   {

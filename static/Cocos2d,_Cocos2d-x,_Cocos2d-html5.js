@@ -3,13 +3,13 @@ const papers = {
   {
     "Title":"Game Development Project with Cocos2D-X",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/openalex.org\/W2461729951"
   },
   {
     "Title":"\uba54\ub974\uc13c \ud2b8\uc704\uc2a4\ud130 \uc720\uc0ac\ub09c\uc218 \ubc1c\uc0dd\uae30\ub97c \uc774\uc6a9\ud55c Cocos2d-x \uae30\ubc18 \ubaa8\ubc14\uc77c \uac8c\uc784",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/doi.org\/10.22819\/kscg.2015.28.3.005"
   },
   {
@@ -21,20 +21,8 @@ const papers = {
   {
     "Title":"Development of Mobile Games Based on Cocos2d-x",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/doi.org\/10.2991\/icmmcce-17.2017.143"
-  },
-  {
-    "Title":"Design and Development of Mobile Games By Cocos2d-X Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18502\/kss.v3i10.3504"
-  },
-  {
-    "Title":"Cocos2D game development essentials",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2986151398"
   },
   {
     "Title":"A Case Study on One-Source Multi-Platform Mobile Game Development Using Cocos2d-x",
@@ -63,7 +51,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN APLIKASI BELAJAR MENULIS ALFABET DAN ANGKA UNTUK PERANGKAT MOBILE BERBASIS ANDROID DAN IOS MENGGUNAKAN FRAMEWORK COCOS2",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/openalex.org\/W1488423656"
   },
   {
@@ -109,15 +97,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2663806.2663865"
   },
   {
-    "Title":"Learn SpriteBuilder for iOS Game Development",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0262-3"
-  },
-  {
     "Title":"An Investigation into Game Based Learning Using High Level Programming Languages",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/openalex.org\/W1953598422"
   },
   {
@@ -125,12 +107,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Cocos2d",
     "Link":"https:\/\/openalex.org\/W1595394620"
-  },
-  {
-    "Title":"Out of the Ordinary",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4417-2_17"
   },
   {
     "Title":"Virtual Orienteering Game For Smartphones",
@@ -141,14 +117,8 @@ const papers = {
   {
     "Title":"PEMBUATAN TILEMAP DAN PATHFINDING BERTIPE STAGGERED MAP PADA GAME ENGINE COCOS2D-XUNTUK GAME BERFORMAT REAL TIME STRATEGY",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/openalex.org\/W2286715280"
-  },
-  {
-    "Title":"Design and Implementation of Interactive Maze Game Based on Cocos2D Framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2356195301"
   },
   {
     "Title":"Untraceable: A Videogame Designed to Teach Programming Terms and Concepts",
@@ -169,28 +139,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2020.0690"
   },
   {
-    "Title":"Your First Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3304-6_4"
-  },
-  {
-    "Title":"Kobold2D Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4417-2_16"
-  },
-  {
     "Title":"Optimisation of Rendering Performance of Adobe After Effects Film Effects Based on GPU Acceleration and Task Scheduling Algorithm",
     "Citations":0,
     "Game Engine - Actual":"Cocos2d-js",
     "Link":"https:\/\/doi.org\/10.61091\/jcmcc127a-015"
-  },
-  {
-    "Title":"Cocos2d for iPhone and iPad; It Is Easier than You Think",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-2923-0_8"
   },
   {
     "Title":"RANCANG BANGUN GAME PEMBELAJARAN PENGENALAN WARNA, BENTUK DAN HURUF MENGGUNAKAN COCOS2DX FRAMEWORK",

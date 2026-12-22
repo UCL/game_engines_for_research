@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"The great Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19386867"
-  },
-  {
-    "Title":"Using the Castle Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1135410014"
-  },
-  {
     "Title":"Our Princess Is in Another Castle: A Review of Trends in Serious Gaming for Education",
     "Citations":1113,
     "Game Engine - Actual":"Not stated",
@@ -45,13 +33,13 @@ const papers = {
   {
     "Title":"Wu's castle: teaching arrays and loops in a game",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1597849.1384337"
   },
   {
     "Title":"Recreating Sheffield\u2019s Medieval Castle In Situ using Outdoor Augmented Reality",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-01790-3_13"
   },
   {
@@ -83,18 +71,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icce-taiwan66881.2025.11207756"
-  },
-  {
-    "Title":"Exploding the castle : rethinking how video games and game mechanics can shape the future of education",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3163129147"
-  },
-  {
-    "Title":"Pengembangan Game Castle Defense \u201cJagaraga\u201d pada Platform Android",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2238407734"
   },
   {
     "Title":"From Classroom to Castle",
@@ -139,40 +115,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icgi60907.2023.10452716"
   },
   {
-    "Title":"Visits of Crown Prince Rudolf and Renovations of Vla\u0161im Castle and Game Preserve",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.56112\/psc.2022.1.06"
-  },
-  {
     "Title":"Castle game engine: game engine using X3D as a scene graph",
     "Citations":0,
     "Game Engine - Actual":"Castle Game Engine",
     "Link":"https:\/\/doi.org\/10.1145\/2775292.2778296"
   },
   {
-    "Title":"Review of Exploding the castle: Rethinking how video games & game mechanics can shape the future of education",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14507\/er.v25.2372"
-  },
-  {
     "Title":"CASTLE : a video game for lateral thinking training",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3036699327"
-  },
-  {
-    "Title":"A real 'Game of Thrones' castle just sold and it was pretty cheap",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3193584433"
-  },
-  {
-    "Title":"Medieval castle.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10340900"
   },
   {
     "Title":"The Use Of Android-Based Digital Game \u201cClimbing Castle\u201d To Enhance Grammar Mastery In Junior High School Students At JAYABAYA Learning Center Nganjuk",
@@ -187,21 +139,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7135721411"
   },
   {
-    "Title":"Implementation of Carcassonne: The Castle board game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135839817"
-  },
-  {
-    "Title":"Architecture of the Large Ball Game Hall at the Prague Castle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135937892"
-  },
-  {
     "Title":"Real-time strategy game in Unity with procedural castle generation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7136098634"
   },
   {
@@ -221,12 +161,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7163478124"
-  },
-  {
-    "Title":"The Impact of the Educational Game \u201cCastle of Emotions\u201d on the Social\u2013Emotional Learning of Third-Grade Students",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34190\/ecgbl.20.1.5226"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -1,9 +1,21 @@
 const papers = { 
  "data": [
   {
+    "Title":"SMARTCLOTH Prototype for Dietary Management in Patients With Diabetes Mellitus: Tutorial on Human-Centered Design Methodology for Health Care Hardware Development.",
+    "Citations":99,
+    "Game Engine - Actual":"Phaser",
+    "Link":"https:\/\/doi.org\/10.2196\/75744"
+  },
+  {
+    "Title":"Beyond the joystick: deep learning games for hand movement recovery.",
+    "Citations":23,
+    "Game Engine - Actual":"Phaser",
+    "Link":"https:\/\/doi.org\/10.3389\/fresc.2025.1653302"
+  },
+  {
     "Title":"USPOREDBA PROGRAMSKIH ALATA ZA IZRADU DIDAKTI\u010cKIH IGARA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/openalex.org\/W2593178478"
   },
   {
@@ -33,19 +45,13 @@ const papers = {
   {
     "Title":"Performance Comparison of WebAssembly and Phaser in Procedural Maze Generation",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser, SDL",
     "Link":"https:\/\/doi.org\/10.55549\/epstem.1753850"
-  },
-  {
-    "Title":"Performance Analysis of Flappy Bird Playing Agent Using Neural Network and Genetic Algorithm",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-15-1384-8_21"
   },
   {
     "Title":"Emotion engines for games in practice: Two case studies using Gamygdala",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.1109\/acii.2015.7344662"
   },
   {
@@ -63,7 +69,7 @@ const papers = {
   {
     "Title":"Mob Programming and Simultaneous Style Pair Programming in the Development of a Battle Royale Game: An Action Research",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-36701-5_4"
   },
   {
@@ -99,7 +105,7 @@ const papers = {
   {
     "Title":"Desenvolvimento de jogos multiplataforma em HTML5 com PHASER",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W2593819999"
   },
   {
@@ -117,7 +123,7 @@ const papers = {
   {
     "Title":"Implementing new mechanics on a motion game to achieve good player experience",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W3004418624"
   },
   {
@@ -125,12 +131,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W3036190613"
-  },
-  {
-    "Title":"Enemies and Permadeath",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6059-3_4"
   },
   {
     "Title":"Benchmarking de motores de jogos 2D",
@@ -159,14 +159,8 @@ const papers = {
   {
     "Title":"Game Programming in Phaser An in depth look at how frameworks are used",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W7142558437"
-  },
-  {
-    "Title":"Desenvolvimento e An\u00e1lise de Mec\u00e2nicas de Jogos 2D em Ambiente Web",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.20348404"
   },
   {
     "Title":"Finite State Machine and Behavior Tree Comparison for NPC AI in a 2D Browser Game",
@@ -183,7 +177,7 @@ const papers = {
   {
     "Title":"N\u00e1vrh a implement\u00e1cia biofeedbackov\u00fdch hier zalo\u017een\u00fdch na meran\u00ed vodivosti ko\u017ee",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W7208017738"
   },
   {
@@ -207,13 +201,13 @@ const papers = {
   {
     "Title":"Prototyping a Waste-Sorting Game using Phaser 3 Framework",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W7245019674"
   },
   {
     "Title":"Educational web games in natural and exact science.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W7248296762"
   },
   {
@@ -221,12 +215,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W7250194465"
-  },
-  {
-    "Title":"Magocracy - web multiplayer strategy game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7252356751"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -1,27 +1,9 @@
 const papers = { 
  "data": [
   {
-    "Title":"Isometrick\u00e1 strategick\u00e1 hra Citadel",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2941144335"
-  },
-  {
-    "Title":"Tinjauan Permainan Kesenian Irama Minang (KIM) Sebagai Budaya Masyarakat Minangkabau",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24036\/js.v13i1.127249"
-  },
-  {
-    "Title":"The birth of a style--the three markets",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2336425592"
-  },
-  {
     "Title":"\u00b5VR Forum",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7132264672"
   }
 ]}

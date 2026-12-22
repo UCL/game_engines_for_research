@@ -13,36 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/embc.2016.7592058"
   },
   {
-    "Title":"A novel cognitive architecture for a human-like virtual player in the mirror game",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/smc.2014.6974001"
-  },
-  {
-    "Title":"Synchrony in Old Age: Playing the Mirror Game Improves Cognitive Performance",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/07317115.2020.1799131"
-  },
-  {
-    "Title":"Design and Validation of a Virtual Player for Studying Interpersonal Coordination in the Mirror Game",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcyb.2017.2671456"
-  },
-  {
-    "Title":"Kinematic characteristics of motion in the mirror game",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/smc.2014.6974000"
-  },
-  {
-    "Title":"Comparing different control approaches to implement a human-like virtual player in the mirror game",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/ecc.2016.7810289"
-  },
-  {
     "Title":"Playing the mirror game in virtual reality with an autonomous character",
     "Citations":11,
     "Game Engine - Actual":"Not stated",
@@ -53,12 +23,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-4666-2848-9.ch023"
-  },
-  {
-    "Title":"The Mirror Game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781408184707.ch-023"
   },
   {
     "Title":"Bunce Island: Through the Mirror \u2013 Epic Games\u2019 MetaHumans and the trans-Atlantic slave trade",
@@ -75,50 +39,14 @@ const papers = {
   {
     "Title":"SynchroMouse: A Game of Improvised Joint Action",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3311957.3359482"
-  },
-  {
-    "Title":"Man in the Mirror",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315023229-3"
-  },
-  {
-    "Title":"Do your leaders pass the mirror test? It's time to take responsibility and end the blame game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/09670731111125934"
-  },
-  {
-    "Title":"Getting synchronised in the mirror game: an exploratory study",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/17432979.2019.1694071"
-  },
-  {
-    "Title":"Cyborg in the \u201cmirror\u201d of philosophical reflection (using the example of the game \u201cCyberpunk 2077\u201d)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31857\/s023620070019078-2"
   },
   {
     "Title":"Me behind the mirror: a video game reflecting school bullying",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17760\/d20420742"
-  },
-  {
-    "Title":"One-armed bandit problem and the mirror descent algorithm",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17076\/mgta_2023_3_75"
-  },
-  {
-    "Title":"Integracja spo\u0142eczna w lustrze edukacji ustawicznej, czyli gra w \u201enajs\u0142absze ogniwo\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31261\/chowanna.2005.25.04"
   },
   {
     "Title":"Within the Mirror: A Narrative RPG to Empathize About Mental Health",
@@ -131,12 +59,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.56177\/eon.6.4.2025.art.11"
-  },
-  {
-    "Title":"The Mirror: Navigating Incompleteness Through Meta-Compliance",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.18828436"
   },
   {
     "Title":"Me behind the mirror: a video game reflecting school bullying.",
@@ -153,20 +75,14 @@ const papers = {
   {
     "Title":"Brain\u2013computer interface game applications for combined neurofeedback and biofeedback treatment for children on the autism spectrum",
     "Citations":125,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3389\/fneng.2014.00021"
   },
   {
     "Title":"A Brain\u2013Computer Interface-Based Action Observation Game That Enhances Mu Suppression",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/tnsre.2018.2878249"
-  },
-  {
-    "Title":"The embodiment of attachment: Directional and shaping movements in adults\u2019 mirror game",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.aip.2017.01.006"
   },
   {
     "Title":"TARBoard: Tangible Augmented Reality System for Table-top Game Environment \u2217",
@@ -197,12 +113,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7145556223"
-  },
-  {
-    "Title":"Contradicting Hypocrites: An Original mathematical Game of Human Dishonesty",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.35442481"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

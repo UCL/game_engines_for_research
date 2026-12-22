@@ -1,35 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":": A Computer-Searched Catalogue of Loops, Arches, Domes and Spheres from 1-Tetra and 1-Octa.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25202295"
-  },
-  {
-    "Title":"Front Cover: Benzoxaborole Catalyst for Site\u2010Selective Modification of Polyols (Eur. J. Org. Chem. 11\/2020)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/ejoc.202000223"
-  },
-  {
-    "Title":"Syntheses and Crystal Structures of Intramolecularly Stabilized Organo Aluminum, Gallium, and Indium Compounds Containing the C,P-Chelating o-Carboranylphosphino Ligand [o-C2B10H10(CH2PMe2)-C,P]- (CabC,P). X-ray Structure of Pentacoordinated Group 13 Metal Complexes (CabC,P)2MX (M = Ga, In; X = Cl)",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/om050496z"
-  },
-  {
-    "Title":"PROCESI I PRODHIMIT T\u00cb QUM\u00cbSHTIT T\u00cb KONDENSUAR T\u00cb \u00cbMB\u00cbLSUAR",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59858\/bshr10000145"
-  },
-  {
-    "Title":"Loops as a Language: Hedroboros and How People and AI Hold Ideas",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25208559"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

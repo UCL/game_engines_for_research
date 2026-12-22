@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Delta3D: A Complete Open Source Game and Simulation Engine for Building Military Training Systems",
     "Citations":72,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.1177\/154851290600300302"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"An adaptable virtual engineering platform for distributed design based on open source game technology",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.advengsoft.2011.08.002"
   },
   {
@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"FIRE FIGHTING SIMULATION USING GAME MACHINE OPEN SOURCE",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/openalex.org\/W253177"
   },
   {

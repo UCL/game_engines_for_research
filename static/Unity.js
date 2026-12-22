@@ -1,6 +1,102 @@
 const papers = { 
  "data": [
   {
+    "Title":"Autonomous agents: Augmenting visual information with raw audio data.",
+    "Citations":43,
+    "Game Engine - Actual":"ViZDoom, Unity",
+    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0318372"
+  },
+  {
+    "Title":"'SOMS BrainSpace': A digital serious game for undergraduate neuroscience.",
+    "Citations":"",
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.1002\/ase.70086"
+  },
+  {
+    "Title":"Augmented reality in pelvic surgery: using an AR-headset as intraoperative radiation-free navigation tool.",
+    "Citations":"",
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.1007\/s11548-025-03462-6"
+  },
+  {
+    "Title":"AdaptRehab VR: Development of an Immersive Virtual Reality System for Upper Limb Stroke Rehabilitation Designed for Low- and Middle-Income Countries Using a Participatory Co-Creation Approach.",
+    "Citations":106,
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.3390\/bioengineering12060581"
+  },
+  {
+    "Title":"Development of a Serious Game to Simulate Neonatal Intensive Care Unit Experiences: Collaborative Quasi-Experimental Study.",
+    "Citations":17,
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.2196\/73009"
+  },
+  {
+    "Title":"The Creation of Artificial Data for Training a Neural Network Using the Example of a Conveyor Production Line for Flooring.",
+    "Citations":54,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.3390\/jimaging11050168"
+  },
+  {
+    "Title":"Virtual Reality with Moodle for Training in Telemedicine.",
+    "Citations":"",
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.3233\/SHTI250193"
+  },
+  {
+    "Title":"Proposal of a Serious Game for Dynamic Balance Training Using a Force Platform: A Pilot Study.",
+    "Citations":"",
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.1089\/g4h.2023.0194"
+  },
+  {
+    "Title":"VR-NRP: A development study of a virtual reality simulation for training in the neonatal resuscitation program.",
+    "Citations":55,
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.1177\/20552076251323989"
+  },
+  {
+    "Title":"Rehabilitative game-based system for enhancing physical and cognitive abilities of neurological disorders.",
+    "Citations":21,
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.1007\/s11571-025-10229-x"
+  },
+  {
+    "Title":"Haptic-Enhanced Mixed Reality for Upper Limb Rehabilitation in Parkinson's Disease.",
+    "Citations":"",
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.1109\/EMBC53108.2024.10782637"
+  },
+  {
+    "Title":"Augmented Reality for extremity hemorrhage training: a usability study.",
+    "Citations":61,
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.3389\/fdgth.2024.1479544"
+  },
+  {
+    "Title":"High-fidelity color characterization in virtual reality across head mounted displays, game engines, and materials.",
+    "Citations":"",
+    "Game Engine - Actual":"Unity, Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1364\/OE.520168"
+  },
+  {
+    "Title":"Golden Breath: Feasibility and acceptability of a biofeedback-based virtual reality game on reducing children's needle-related pain and fear.",
+    "Citations":"",
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1016\/j.pedn.2024.09.008"
+  },
+  {
+    "Title":"LlymX: Multimodal LLM-Augmented XR for Context-Aware Information Access.",
+    "Citations":"",
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.1109\/MCG.2026.3701906"
+  },
+  {
+    "Title":"Virtual reality skinner box: A step-by-step guide with Unity and Spatial.io.",
+    "Citations":"",
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.3758\/s13428-026-03067-0"
+  },
+  {
     "Title":"A History of the Unity Game Engine",
     "Citations":427,
     "Game Engine - Actual":"Unity",
@@ -15,7 +111,7 @@ const papers = {
   {
     "Title":"Game Development using Unity Game Engine",
     "Citations":63,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/ican56228.2022.10007155"
   },
   {
@@ -23,18 +119,6 @@ const papers = {
     "Citations":51,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.35793\/jti.13.1.2018.20191"
-  },
-  {
-    "Title":"Unity 2D Game Development",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2413253443"
-  },
-  {
-    "Title":"Unity Tutorial Game Engine",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2564000198"
   },
   {
     "Title":"Game Development on Unity.",
@@ -93,20 +177,8 @@ const papers = {
   {
     "Title":"Adaptive artificial intelligence in RPG-game on the Unity game engine",
     "Citations":46,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.55056\/ceur-ws.org\/vol-2292\/paper16.pdf"
-  },
-  {
-    "Title":"Unity 3D Game Development by Example Beginner's Guide",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2339843477"
-  },
-  {
-    "Title":"Mudah Membuat Game 3 Dimensi Menggunakan Unity 3D",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2610345586"
   },
   {
     "Title":"Adaptive artificial intelligence in RPG-game on the Unity game engine",
@@ -117,14 +189,8 @@ const papers = {
   {
     "Title":"Using Unity to Teach Game Development",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.5220\/0010933400003364"
-  },
-  {
-    "Title":"Thematic Unity Across a Video Game Series",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2276950961"
   },
   {
     "Title":"Mobile Game Development Using Unity Engine",
@@ -139,12 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.25124\/ijait.v3i02.2779"
   },
   {
-    "Title":"Learning Unity Android game development",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2262042905"
-  },
-  {
     "Title":"Game Edukasi Tembung Aran Menggunakan Tools Engine Game Unity",
     "Citations":7,
     "Game Engine - Actual":"Unity",
@@ -157,22 +217,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5954\/icarob.2023.os4-1"
   },
   {
-    "Title":"Game Development with Unity",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2316-1_7"
-  },
-  {
     "Title":"Game Engine (Unity, Unreal Engine)",
     "Citations":3,
     "Game Engine - Actual":"Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.3169\/itej.71.353"
-  },
-  {
-    "Title":"2D Game Development with Unity",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9780429328664"
   },
   {
     "Title":"Experimental design with Unity Game Engine",
@@ -199,12 +247,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2175156871"
   },
   {
-    "Title":"3D Fighting Game dengan Menggunakan Unity Game Engine 4.0",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2234432363"
-  },
-  {
     "Title":"Mobile Game Development using Unity game engine",
     "Citations":0,
     "Game Engine - Actual":"Unity",
@@ -221,18 +263,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3171971644"
-  },
-  {
-    "Title":"Game Demo in Unity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135550916"
-  },
-  {
-    "Title":"Game Demo in Unity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135579257"
   },
   {
     "Title":"2D Game in Unity",

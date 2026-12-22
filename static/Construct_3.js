@@ -3,25 +3,25 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME EDUKASI MATEMATIKA \u201cMaTriG\u201d DENGAN SOFTWARE CONSTRUCT 3 DI SMP",
     "Citations":37,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.24853\/fbc.8.1.21-30"
   },
   {
     "Title":"MaTriG: Game Edukasi Matematika dengan Construct 3",
     "Citations":24,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.19184\/jomeal.v2i1.29323"
   },
   {
     "Title":"MaTriG: Game Edukasi Matematika dengan Construct 3",
     "Citations":23,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.33022\/ijcs.v11i1.3025"
   },
   {
     "Title":"Multimedia Learning dengan Game Engine Construct 2 (Game Bubble Click untuk Latihan Membaca)",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.38204\/tematik.v7i1.375"
   },
   {
@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"PERANCANGAN GAME EDUKASI PETUALANGAN ANAK PRAMUKA DENGAN MENGGUNAAN SCIRRA CONSTRUCT 3",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7220539316"
   },
   {
@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME ARCADE 2D \u201cFRUIT DASH\u201d MENGGUNAKAN JAVASCRIPT PADA GAME ENGINE CONSTRUCT 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.46880\/mtk.v10i2.3104"
   },
   {
@@ -141,7 +141,7 @@ const papers = {
   {
     "Title":"Development of an Adventure Game Using Construct 3: The Lost: Roux's Escape",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.62205\/mjgcs.v2i1.98"
   },
   {
@@ -153,7 +153,7 @@ const papers = {
   {
     "Title":"EDUCATIONAL GAME STORY ADVENTURE OF CAKRA INDEPENDENCE HISTORY VERSION",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.33005\/tekmapro.v20i1.877"
   },
   {
@@ -177,7 +177,7 @@ const papers = {
   {
     "Title":"APLIKASI GAME EDUKASI ANDROID PENGENALAN HEWAN UNTUK ANAK USIA DINI MENGGUNAKAN CONSTRUCT 3",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.56670\/jsrd.v5i2.252"
   },
   {
@@ -195,7 +195,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Edukasi Tebak Bendera Menggunakan Metode Game Development Life Cycle",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7221128920"
   },
   {
@@ -231,7 +231,7 @@ const papers = {
   {
     "Title":"PKM PELATIHAN PEMBUATAN GAME EDUKASI MENGGUNAKAN CONSTRUCT 3 UNTUK SISWA SMK N 8 PEKANBARU",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.31849\/jcoscis.v3i2.13175"
   },
   {
@@ -255,13 +255,13 @@ const papers = {
   {
     "Title":"DEVELOPMENT OF THE EDUCATIONAL GAME \u2018FRACTIFY\u2019 BASED ON CONSTRUCT 3 SOFTWARE AS A LEARNING MEDIA FOR FRACTION MATERIAL IN FOURTH GRADE ELEMENTARY SCHOOL",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.26858\/jnp.v12i2.66685"
   },
   {
     "Title":"ALGORITMA FISHER YATES SHUFFLE PADA GAME EDUKASI PENGENALAN KENDARAAN UNTUK ANAK USIA DINI BERBASIS ANDROID",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.56670\/jsrd.v5i2.256"
   },
   {
@@ -339,13 +339,13 @@ const papers = {
   {
     "Title":"PENGEMBANGAN MEDIA PEMBELAJARAN APLIKASI GIM EDUKASI \u201cSTRUCT EDU\u201d MENGGUNAKAN CONSTRUCT 3 PADA MATERI STRUKTUR BANGUNAN DI SMK PROGRAM KEAHLIAN DPIB",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7112463197"
   },
   {
     "Title":"Pengembangan Game Edukasi My Animal World Menggunakan Construct 3 Sebagai Media Pembelajaran Tentang Habitat Hewan Untuk Siswa Sekolah Dasar",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7112602895"
   },
   {
@@ -363,7 +363,7 @@ const papers = {
   {
     "Title":"Pengembangan media digital game based learning \u201cConstruct 3\u201d dan integrasi nilai karakter Islam untuk meningkatkan keterampilan berpikir kreatif",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7124230650"
   },
   {
@@ -393,7 +393,7 @@ const papers = {
   {
     "Title":"FRACTIFY Game Edukasi Berbasis Software Contruct 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7132686709"
   },
   {
@@ -423,7 +423,7 @@ const papers = {
   {
     "Title":"Pengaruh Game edukasi \u201cFRACTIFY\u201d berbasis Software Construct 3 terhadap pemahaman siswa pada materi pecahan kelas IV di SD Muhammadiyah 5 Samarinda",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.29303\/jm.v8i2.11590"
   },
   {
@@ -453,7 +453,7 @@ const papers = {
   {
     "Title":"Menghadirkan Gamifikasi dalam Pembelajaran Bahasa Jerman untuk Pemula: Desain Aplikasi BRIX Berbasis Construct 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7217176478"
   },
   {
@@ -471,13 +471,13 @@ const papers = {
   {
     "Title":"Pembuatan Game Petualangan ke Kebun Binatang Berbasis Android Menggunakan Construct 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7220272249"
   },
   {
     "Title":"Developing a Physics Educational Game Using Construct 3 on Fluids to Improve Student Learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7220451348"
   },
   {
@@ -543,7 +543,7 @@ const papers = {
   {
     "Title":"Educational digital game for the development of skills in children outside the literacy range",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.53660\/clm-1601-23i26"
   },
   {
@@ -573,7 +573,7 @@ const papers = {
   {
     "Title":"PERANCANGAN MEDIA PEMBELAJARAN BERBASIS GAME MOBILE PADA MATERI STRUKTUR BUMI KELAS VIII SMPN 2 KEBAKKRAMAT",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7216205262"
   }
 ]}

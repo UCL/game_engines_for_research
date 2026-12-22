@@ -7,6 +7,30 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
+    "Title":"The impact of design on improved learning in virtual worlds: an experimental study.",
+    "Citations":34,
+    "Game Engine - Actual":"OpenSimulator",
+    "Link":"https:\/\/doi.org\/10.1007\/s11042-022-12593-w"
+  },
+  {
+    "Title":"Immersive learning laboratory in health and nursing: learning biosafety in a virtual world.",
+    "Citations":"",
+    "Game Engine - Actual":"OpenSimulator",
+    "Link":"https:\/\/doi.org\/10.1590\/0034-7167-2020-0385"
+  },
+  {
+    "Title":"Emergency preparedness in the 21st century: training and preparation modules in virtual environments.",
+    "Citations":"",
+    "Game Engine - Actual":"Second Life, OpenSimulator",
+    "Link":"https:\/\/doi.org\/10.1016\/j.resuscitation.2012.05.014"
+  },
+  {
+    "Title":"MPML3D: Scripting Agents for the 3D Internet.",
+    "Citations":"",
+    "Game Engine - Actual":"Second Life, OpenSimulator",
+    "Link":"https:\/\/doi.org\/10.1109\/TVCG.2010.66"
+  },
+  {
     "Title":"Effects of game-based learning in an OpenSim-supported virtual environment on mathematical performance",
     "Citations":105,
     "Game Engine - Actual":"OpenSimulator",
@@ -33,7 +57,7 @@ const papers = {
   {
     "Title":"Effects of Simulation Games on students\u2019 Computational Thinking and Game Experience for Programming Courses in Primary School",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator, Scratch",
     "Link":"https:\/\/doi.org\/10.1080\/07380569.2023.2206825"
   },
   {
@@ -69,7 +93,7 @@ const papers = {
   {
     "Title":"Extension of OAR Converter for Compatibility with Unity and Unreal Engine:Implementation of Avatar Joint Support and WebGL Support for OpenSimulator 3D Assets",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator, Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.15029\/0002000196"
   },
   {
@@ -81,13 +105,13 @@ const papers = {
   {
     "Title":"Collective awareness in self-organising socio-technical systems",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.25560\/30771"
   },
   {
     "Title":"Modela\u00e7\u00e3o expedita de jogos digitais para dinamiza\u00e7\u00e3o de grupos",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Second Life, OpenSimulator",
     "Link":"https:\/\/doi.org\/10.34626\/90f9-xr43"
   },
   {

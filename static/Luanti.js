@@ -9,13 +9,13 @@ const papers = {
   {
     "Title":"Simulations in the Minetest video game (Luanti) for sustainable development themes",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Luanti",
     "Link":"https:\/\/doi.org\/10.5194\/ica-proc-7-4-2025"
   },
   {
     "Title":"Education for Sustainable Development in Five European Countries: Educators\u2019 Perceptions and a Teacher Training Course",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Luanti",
     "Link":"https:\/\/doi.org\/10.3390\/su182412885"
   }
 ]}

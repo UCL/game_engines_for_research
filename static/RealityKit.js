@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Using Virtual and Augmented Reality with GIS Data",
     "Citations":44,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.3390\/ijgi13070241"
   },
   {
@@ -11,12 +11,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"RealityKit",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.23771154"
-  },
-  {
-    "Title":"Tower Defense game in Augmented Reality",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7252374021"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

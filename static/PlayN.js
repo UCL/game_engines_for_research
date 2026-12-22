@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Pelinkehitysty\u00f6kalujen API-k\u00e4ytett\u00e4vyys",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Flash, PlayN",
     "Link":"https:\/\/openalex.org\/W7111637481"
   }
 ]}

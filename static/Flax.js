@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Natural Fibre Polymer Composites - A game changer for the aviation sector?",
-    "Citations":70,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jclepro.2020.124986"
-  },
-  {
     "Title":"Learning collocations with FLAX apps",
     "Citations":5,
     "Game Engine - Actual":"Not stated",
@@ -29,12 +23,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/097061a0"
-  },
-  {
-    "Title":"Autumn and winter diet of wood pigeon (Columba palumbus) in the Central Ciscaucasia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21603\/2308-4057-2025-2-652"
   },
   {
     "Title":"Evaluating Feature Extraction Model for Extracting Semantic Information from Game Engine Documentation",

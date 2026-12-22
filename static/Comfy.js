@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Virtual Reality Technologies and Real Life Applications",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.70593\/978-81-982935-1-0"
-  },
-  {
     "Title":"Jogos digitais : uma experi\u00eancia de aprendizagem de l\u00edngua inglesa em uma escola p\u00fablica",
     "Citations":5,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.14393\/ufu.di.2017.404"
-  },
-  {
-    "Title":"Kill Your Darlings (a Holonovel)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-02242-6_22"
-  },
-  {
-    "Title":"IOT IN DEFENCE AND MILITARY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7224697960"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

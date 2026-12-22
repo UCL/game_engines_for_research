@@ -21,26 +21,14 @@ const papers = {
   {
     "Title":"Designing a Virtual Reality Game for the CAVE",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2312\/localchapterevents\/italianchapconf2006\/111-115"
-  },
-  {
-    "Title":"THE GAME IS ON: DON QUIXOTE IN THE CAVE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21125\/inted.2022.2022"
   },
   {
     "Title":"Evaluating Display Fidelity and Interaction Fidelity in a Virtual Reality Game",
     "Citations":504,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/tvcg.2012.43"
-  },
-  {
-    "Title":"A uniquely broad spectrum diet during the Middle Pleistocene at Bolomor Cave (Valencia, Spain)",
-    "Citations":212,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.quaint.2011.03.019"
   },
   {
     "Title":"Cellular automata for real-time generation of infinite cave levels",
@@ -61,27 +49,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3396249"
   },
   {
-    "Title":"Small and large game: Human use of diverse faunal resources at Level IV of Bolomor Cave (Valencia, Spain)",
-    "Citations":96,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.crpv.2012.01.003"
-  },
-  {
-    "Title":"Feathers and food: Human-bird interactions at Middle Pleistocene Qesem Cave, Israel",
-    "Citations":64,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jhevol.2019.102653"
-  },
-  {
-    "Title":"New radiocarbon dates for the Zagros Aurignacian from Yafteh cave, Iran",
-    "Citations":76,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jhevol.2011.05.011"
-  },
-  {
     "Title":"Developing an Interactive VR CAVE for Immersive Shared Gaming Experiences",
     "Citations":35,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3390\/virtualworlds2020010"
   },
   {
@@ -109,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2407336.2407363"
   },
   {
-    "Title":"Cave paintings and the human spirit: the origin of creativity and belief",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.46-5114"
-  },
-  {
     "Title":"CAVE-VR and Unity Game Engine for Visualizing City Scale 3D Meshes",
     "Citations":18,
     "Game Engine - Actual":"Unity",
@@ -139,15 +103,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-24598-8_51"
   },
   {
-    "Title":"Bioshock in the Cave: Ethical Education in Plato and in Video Games",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/978-1-61520-845-6.ch006"
-  },
-  {
     "Title":"Ilha Musical: a CAVE for nurturing cultural appreciation",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2307096.2307133"
   },
   {
@@ -155,12 +113,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/aero.2012.6187349"
-  },
-  {
-    "Title":"TO ACHIEVE REAL IMMERSION: THE 3D VIRTUAL AND PHYSICAL RECONSTRUCTION OF CAVE 3 AND CAVE 12 OF YUNGANG GROTTOES",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5194\/isprs-archives-xlii-2-w9-297-2019"
   },
   {
     "Title":"Development of an Economized CAVE System Emulating an HMD-Based IVR Therapy Game",
@@ -211,34 +163,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/iceta57911.2022.9974661"
   },
   {
-    "Title":"Stratigraphic integrity and large game hunting at Hogup Cave, Utah.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W832893088"
-  },
-  {
     "Title":"Archie's Cave",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1121028739"
-  },
-  {
-    "Title":"Iconography : Small and large game: Human use of diverse faunal resources at Level IV of Bolomor Cave (Valencia, Spain)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W178055265"
-  },
-  {
-    "Title":"I.\u2014Cave Hunting in Cyprus",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0016756800112518"
-  },
-  {
-    "Title":"Insert Awesome Game Name Here",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2765505238"
   },
   {
     "Title":"3D virtual environment of Klang Cave, Krabi Province and development of role-playing game",
@@ -259,12 +187,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7112619257"
   },
   {
-    "Title":"Colossal Cave: A Book You Can Walk Through",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19601893"
-  },
-  {
     "Title":"CAVE Challenges and Use Cases: A Case Study of the X-SITE CAVE",
     "Citations":0,
     "Game Engine - Actual":"Godot",
@@ -273,7 +195,7 @@ const papers = {
   {
     "Title":"Immersion From The Onlife Education Perspective: The Cave Project",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.56198\/s7usiln1j"
   },
   {
@@ -285,14 +207,8 @@ const papers = {
   {
     "Title":"A Procedural Technique for 3D Cave Generation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames.2026.25525"
-  },
-  {
-    "Title":"IPTV for the Man Cave | Best IPTV for Game Day Rooms",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24043318"
   },
   {
     "Title":"Escaping Dunhuang Cave 736: An Embodied AR Game for Experiencing Dunhuang Dance Postures",

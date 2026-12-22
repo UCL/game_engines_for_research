@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"REVIEW OF THE DOMESTIC GAME DEVELOPMENT PLATFORM UNIGINE, FEATURES AND FUNCTIONALITY. AS COMPARISON WITH EUROPEAN COUNTERPART",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unigine",
     "Link":"https:\/\/doi.org\/10.51691\/2541-8327_2023_4_20"
   },
   {

@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Interactive Runtime Visualization of Robotic Software Behavior with O3DE and ROS2",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"O3DE",
     "Link":"https:\/\/doi.org\/10.1109\/vissoft71254.2026.00038"
   }
 ]}

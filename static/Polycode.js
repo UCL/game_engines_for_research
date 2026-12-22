@@ -1,53 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Hashtag as a Linguocognitive Unit of Spanish Political Discourse",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22363\/2313-2299-2021-12-3-774-788"
-  },
-  {
-    "Title":"Polycode Essence of Postmodern Comic Literary Text",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17507\/tpls.1209.02"
-  },
-  {
-    "Title":"Quiz show as a hybrid genre of media discourse",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23951\/1609-624x-2023-4-110-118"
-  },
-  {
-    "Title":"Using Educational And Non-Educational Video Games At English Lessons",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15405\/epsbs.2020.12.03.18"
-  },
-  {
-    "Title":"\u0424\u0443\u043d\u043a\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u044b\u0439 \u0430\u0441\u043f\u0435\u043a\u0442 \u0438\u043d\u0442\u0435\u0440\u0442\u0435\u043a\u0441\u0442\u0443\u0430\u043b\u044c\u043d\u043e\u0439 \u0438\u0433\u0440\u044b \u0432 \u0441\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u043e\u043c \u043c\u0435\u0434\u0438\u0430\u0442\u0435\u043a\u0441\u0442\u0435",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2937927851"
-  },
-  {
-    "Title":"Speci c features of implementing communicative strategies and tacticsin anti-virus social discourse",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47475\/1994-2796-2022-10108"
-  },
-  {
-    "Title":"Pragmatics of Code-Switching in Memes With Different Degrees of Creolization",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35231\/25419803_2024_2_186"
-  },
-  {
-    "Title":"The verbal component of video game text as a resource for retraining large language models",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33910\/2686-830x-2026-8-1-6-13"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

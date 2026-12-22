@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Fundamentals of shaders with modern game engines",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Defold, PixiJS",
     "Link":"https:\/\/openalex.org\/W2969703265"
   },
   {

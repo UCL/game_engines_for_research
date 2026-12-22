@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Performance analysis of Navigation AI on Commercial Game Engine: Autodesk Stingray and Unity3D",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Autodesk Stingray, Unity",
     "Link":"https:\/\/openalex.org\/W3158068852"
   }
 ]}

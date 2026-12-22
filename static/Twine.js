@@ -7,6 +7,24 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1186\/s12909-023-04231-2"
   },
   {
+    "Title":"Advancing Nursing Education: Evaluating Artificial Intelligence (AI) and Escape Room (ER) Approaches for E-Learning and Interpretation Skills.",
+    "Citations":39,
+    "Game Engine - Actual":"Twine",
+    "Link":"https:\/\/doi.org\/10.1155\/nrp\/8869482"
+  },
+  {
+    "Title":"Grandad forgot my name: interactive narratives for dementia support.",
+    "Citations":47,
+    "Game Engine - Actual":"Twine",
+    "Link":"https:\/\/doi.org\/10.1017\/S1463423626100838"
+  },
+  {
+    "Title":"Developing virtual immersive simulations to promote practice readiness for pharmacy and pharmacy technician students.",
+    "Citations":"",
+    "Game Engine - Actual":"Twine",
+    "Link":"https:\/\/doi.org\/10.1016\/j.cptl.2025.102508"
+  },
+  {
     "Title":"The Persona in Autobiographical Game-Making as a Playful Performance of the Self",
     "Citations":26,
     "Game Engine - Actual":"Twine, Ren'Py",
@@ -75,7 +93,7 @@ const papers = {
   {
     "Title":"Spontaneity and the Supernatural: Simulating Improv on Twine",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W3131770651"
   },
   {
@@ -87,7 +105,7 @@ const papers = {
   {
     "Title":"It's Like a Video Game: How to Use Twine to Create Scenario Based Learning Online",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W3131686532"
   },
   {
@@ -147,7 +165,7 @@ const papers = {
   {
     "Title":"Loominary: Crafting Tangible Artifacts from Player Narrative",
     "Citations":32,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1145\/3173225.3173249"
   },
   {
@@ -171,7 +189,7 @@ const papers = {
   {
     "Title":"Playful Resilience: Empowering Recovery through Autobiographical Game-Based Storytelling in the Opioid Epidemic",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch, Twine, Bitsy",
     "Link":"https:\/\/doi.org\/10.1145\/3677095"
   },
   {
@@ -183,7 +201,7 @@ const papers = {
   {
     "Title":"Nonlinear Storytelling Method and Tools for Low-Threshold Game Development",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.7577\/seminar.3074"
   },
   {
@@ -213,7 +231,7 @@ const papers = {
   {
     "Title":"Evaluation of Learning Rate in a Serious Game - Based on Anatolian cultural heritage",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.52842\/conf.ecaade.2021.2.273"
   },
   {
@@ -261,13 +279,13 @@ const papers = {
   {
     "Title":"Rewriting the Game: Queer Trans Strategies of Survival, Resistance, and Relationality in TwineGames",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W3157230173"
   },
   {
     "Title":"Using Twine to Deliver a Grammar-Linked Creative Writing Assignment in a Hybrid ESL Course",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.55420\/2693.9193.v9.n1.267"
   },
   {
@@ -361,12 +379,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-22298-6_32"
   },
   {
-    "Title":"1755.6 \"The Bat and Ball\": A Distinct Game or a Generic Term?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3172\/bb.5.1.37"
-  },
-  {
     "Title":"Novel games can come from novice game makers",
     "Citations":0,
     "Game Engine - Actual":"Twine",
@@ -417,7 +429,7 @@ const papers = {
   {
     "Title":"new fileset",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.1621404"
   },
   {
@@ -501,7 +513,7 @@ const papers = {
   {
     "Title":"Choose Your Own A(I)dventure: Design, Development, and Evaluation of a Rule-Based Serious Game to Foster AI Risk Awareness in Students.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.4995\/head26.2026.21747"
   },
   {
@@ -531,7 +543,7 @@ const papers = {
   {
     "Title":"Rehousing Memory: Black Queer Archival Practice and the Video Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W7223166915"
   },
   {

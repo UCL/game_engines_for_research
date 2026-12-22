@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"MINIGL: GAME AND LEARNING",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.12753\/2066-026x-15-027"
   }
 ]}

@@ -5,48 +5,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
-  },
-  {
-    "Title":"Daniel Pick. War Machine: The Rationalisation of Slaughter in the Modern Age. New Haven: Yale University Press. 1993. Pp. 292. $30.00",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/ahr\/99.5.1657-a"
-  },
-  {
-    "Title":"Privatisering av Forsvaret: hvor g\u00e5r grensen?",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2465936822"
-  },
-  {
-    "Title":"NATO IN THE NEW STRATEGIC ENVIRONMENT: CYBER ATTACKS NOW COVERED BY ARTICLE 5 OF THE NORTH ATLANTIC TREATY",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37055\/sbn\/135246"
-  },
-  {
-    "Title":"Defense Suppression: Building Some Operational Concepts",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W278356911"
-  },
-  {
-    "Title":"A Game of War",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1818452439"
-  },
-  {
-    "Title":"Gamification: Social Trends, Revolutions in Military Affairs and Drone Warfare.- Unknown Knowns: a study of the Gamification of the Military Edutainment Complex and the Reformation of War Post September 11th 2001.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2969262529"
-  },
-  {
-    "Title":"Intoxicated with Raison d'etat",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32855\/1930-014x.1218"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

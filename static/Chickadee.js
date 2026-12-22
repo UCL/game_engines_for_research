@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Habitat Evaluation Procedure (HEP) Report for the Pend Oreille Wetlands Wildlife Project, Technical Report 2002.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2172\/947114"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

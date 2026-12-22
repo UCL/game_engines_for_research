@@ -1,70 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Conclusion: Test Matches, Globalisation, and Superpowers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-76339-2_9"
-  },
-  {
-    "Title":"Are we Doomed to an AI Race? Why Self-Interest Could Drive Countries Towards a Moratorium on Superintelligence",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2605.01297"
-  },
-  {
-    "Title":"Keynes Goes Nuclear: Thomas Schelling and the Macroeconomic Origins of Strategic Stability",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s1479244319000271"
-  },
-  {
-    "Title":"Game theory and the Cuban missile crisis",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W69610292"
-  },
-  {
-    "Title":"Towards a Neo-bipolar Model of the World Order: Scouting Game in Africa",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23932\/2542-0240-2019-12-3-6-29"
-  },
-  {
     "Title":"The Rights Hero \u2013 Serious Games for Human Rights Education and Integration of Migrant and Refugee Children in Europe",
     "Citations":12,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1163\/15718182-30010004"
-  },
-  {
-    "Title":"The Rules of the Game",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1747-7093.1987.tb00513.x"
-  },
-  {
-    "Title":"Non-proliferation regimes: immoral and risky - a game-theoretic approach",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W65897076"
-  },
-  {
-    "Title":"Poland\u2019s double game strategy during the US-Iranian crises (1979\u201388)",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/14682745.2019.1581767"
-  },
-  {
-    "Title":"Uniekies game: Changing a child's mindset towards children with disabilities",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2582970867"
-  },
-  {
-    "Title":"Genocide by proxy: Cambodian pawn on a superpower chessboard",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.29-5909"
   },
   {
     "Title":"Playing Entrepreneurship as a Memorable Experience for All Sorts of Talented Warriors",
@@ -79,52 +19,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/b978-0-443-15248-1.00001-1"
   },
   {
-    "Title":"Embedded Game Analysis of a Problem in International Relations",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tsmc.1978.4310037"
-  },
-  {
     "Title":"Investigating the Effect of Superpower Priming and Representation on Virtual Reality Interaction",
     "Citations":2,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3565970.3567704"
   },
   {
-    "Title":"The Logic of Deterrence",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/auk-1987-1-202"
-  },
-  {
-    "Title":"A Game-theoretic Analysis of the Role of the Arms Industry in the International Security System",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-349-09117-1_15"
-  },
-  {
     "Title":"T-Cell [serious game]",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2913626173"
-  },
-  {
-    "Title":"Superhero as transmedium. The stylistic and narrative strategies of remediation in Batman: The Telltale Series",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5604\/01.3001.0013.6425"
-  },
-  {
-    "Title":"Guerra e deterrenza: Il mondo post-bipolare e la crisi delle regole",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4000\/qds.5090"
-  },
-  {
-    "Title":"\u201cQuantum Quest\u201d: A Card Game for Responsible Quantum Governance",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/qce65121.2025.20547"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

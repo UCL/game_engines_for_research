@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2793107.2793128"
   },
   {
-    "Title":"Seizing the Moment: Can Game Sense Further Inform Sport Teaching in Australian Physical Education?",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1776517060"
-  },
-  {
     "Title":"Using extracted features to inform alignment-driven design ideas in an educational game",
     "Citations":16,
     "Game Engine - Actual":"Not stated",
@@ -41,12 +35,6 @@ const papers = {
     "Citations":13,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-34350-7_38"
-  },
-  {
-    "Title":"Game-Q: Gamification to Inform Code Quality in an Assessment Submission System",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18178\/ijiet.2025.15.12.2472"
   },
   {
     "Title":"A Character in Your Hand: Puppetry to Inform Game Controls",
@@ -91,22 +79,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/978-1-6684-4291-3.ch011"
   },
   {
-    "Title":"Inform, Game Rules, World State, and Interfaces",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-72092-5_2"
-  },
-  {
     "Title":"Engaging by design: How engagement strategies in popular computer and video games can inform instructional design",
     "Citations":861,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/bf02504866"
-  },
-  {
-    "Title":"Game accessibility: a survey",
-    "Citations":539,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10209-010-0189-5"
   },
   {
     "Title":"Game Design Narrative for Learning: Appropriating Adventure Game Design Narrative Devices and Techniques for the Design of Interactive Learning Environments",
@@ -123,26 +99,8 @@ const papers = {
   {
     "Title":"Mind Games: Game Engines as an Architecture for Intuitive Physics",
     "Citations":329,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.tics.2017.05.012"
-  },
-  {
-    "Title":"Why Video Game Genres Fail: A Classificatory Analysis",
-    "Citations":210,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1555412015591900"
-  },
-  {
-    "Title":"Cognitive Radio game for secondary spectrum access problem",
-    "Citations":144,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/twc.2009.080884"
-  },
-  {
-    "Title":"Designing Game Feel: A Survey",
-    "Citations":72,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tg.2021.3072241"
   },
   {
     "Title":"Mental Health Professionals\u2019 Views on Gaming to Inform Game-Based Interventions: Qualitative Cross-Sectional Study",
@@ -155,12 +113,6 @@ const papers = {
     "Citations":59,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.compedu.2017.03.015"
-  },
-  {
-    "Title":"Examining a Massive Multiplayer Online Role-Playing Game as a Digital Game-Based Learning Platform",
-    "Citations":56,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/07380569.2013.878975"
   },
   {
     "Title":"Understanding Clinician Experiences with Game-Based Interventions for Autistic Children to Inform a Future Game Platform Focused on Improving Motor Skills",
@@ -183,7 +135,7 @@ const papers = {
   {
     "Title":"Research into effective gamification features to inform e-learning design",
     "Citations":43,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.25304\/rlt.v27.2093"
   },
   {
@@ -191,12 +143,6 @@ const papers = {
     "Citations":18,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3685276"
-  },
-  {
-    "Title":"Using Design Fiction to Inform Shape-Changing Interface Design and Use",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/14606925.2017.1352913"
   },
   {
     "Title":"How Co-design and Personas can Inform Game Implementation for Robot-assisted Speech Therapy in Clinical Settings",
@@ -225,7 +171,7 @@ const papers = {
   {
     "Title":"Learner Analysis to Inform the Design and Development of a Serious Game for Nongaming Female Emerging Health Care Preprofessionals: Qualitative Sample Study",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/16003"
   },
   {
@@ -277,12 +223,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3920\/978-90-8686-916-9_93"
   },
   {
-    "Title":"Imitation Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4135\/9781526421036838862"
-  },
-  {
     "Title":"Using classroom based research to inform learning and teaching \u2013 using an ethics simulation game to design an effective learning experience",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -291,19 +231,13 @@ const papers = {
   {
     "Title":"Can seasonal hydrological forecasts inform local decisions and actions? A decision-making game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2989687695"
-  },
-  {
-    "Title":"Game Theory",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/9781316663011.020"
   },
   {
     "Title":"Engaging Districts to Inform High-Quality Implementation of a Game-Based Social Skills Training Program",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3102\/1577021"
   },
   {
@@ -313,15 +247,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2196\/preprints.96669"
   },
   {
-    "Title":"NLP methods to inform Marketing Strategy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217904303"
-  },
-  {
     "Title":"Understanding Children\u2019s Expectations And Preferences For A Dog-Themed Exercise Game: A Qualitative Study To Inform Mobile Game Design For 9\u201314-Year-Olds",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7240582897"
   }
 ]}

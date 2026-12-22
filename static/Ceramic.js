@@ -13,22 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-35979-8_8"
   },
   {
-    "Title":"Oxidation Driven Damage on SiC\/BN\/SiC Ceramic Matrix Composite Aero-Engine Structures: An Iterative Computational Framework",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/ma17123034"
-  },
-  {
     "Title":"A synthetic high-voltage power line insulator images dataset",
     "Citations":16,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.dib.2024.110688"
-  },
-  {
-    "Title":"Long-Term Trends in Prehistoric Fishing and Hunting on Tobago, West Indies",
-    "Citations":40,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/25063055"
   },
   {
     "Title":"Translating Laboratory Research of BIOCERAMIC Material, Application on Computer Mouse and Bracelet, to Ameliorate Computer Work-Related Musculoskeletal Disorders",
@@ -43,70 +31,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.17770\/latg2014.6.1651"
   },
   {
-    "Title":"Women playing a man's game : reconstructing ceremonial and ritual history of the Mesoamerican ballgame",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W323561803"
-  },
-  {
-    "Title":"The Brick Sculptures of Peter Lange: Tokens from the Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2261957638"
-  },
-  {
-    "Title":"Research and Application of Two-Player Game Model of the Ceramic Pattern Cooperative Design",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/iscid.2009.127"
-  },
-  {
     "Title":"Game-engine based design system for mass customization",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1201\/9781315198101-21"
-  },
-  {
-    "Title":"Monety ceramiczne - kr\u00f3tko o historii i wyst\u0119powaniu na ziemiach polskich",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2896725768"
-  },
-  {
-    "Title":"A Study on an experiment designed to develop ceramic ornaments in a game-based primary school art class",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2955863834"
-  },
-  {
-    "Title":"Generating Facial Character: A Systematic Method Accumulating Expressive Histories",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/leon_a_02138"
-  },
-  {
-    "Title":"Proceedings of the International Symposium on Methodologies for Intelligent Systems (Poster Session) (7th) held at Trondheim, Norway, on 15-18 June, 1993",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W340074016"
-  },
-  {
-    "Title":"A Taste for Novelty",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003016359-2"
-  },
-  {
-    "Title":"Reduce OPEX and Capex in Refining Process Unit Fired Heaters Using Ceramic Coating Technology",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5006\/mecc2023-19920"
-  },
-  {
-    "Title":"Energy shocks, war, and supply chain reconfiguration: The case of Italy and Spain in ceramic tiles",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.inteco.2026.100764"
   },
   {
     "Title":"Chrono-Pottery : designing a 3D digital restoration puzzle game for engaging with archaeological ceramic heritage",

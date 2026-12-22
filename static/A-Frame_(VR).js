@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Triadic Game Design: Balancing Reality, Meaning and Play",
-    "Citations":380,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-84996-157-8"
-  },
-  {
     "Title":"On Educational Game Design: Building Blocks of Flow Experience",
     "Citations":131,
     "Game Engine - Actual":"Not stated",
@@ -25,18 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/bjet.12245"
   },
   {
-    "Title":"Mitigating bullwhip effect in an agent-based supply chain through a fuzzy reverse ultimatum game negotiation module",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.asoc.2021.108278"
-  },
-  {
-    "Title":"Gallinaceous-birds. Part II, Game-birds",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.119905"
-  },
-  {
     "Title":"Vision-Based Game Interface Using Human Gesture",
     "Citations":26,
     "Game Engine - Actual":"Not stated",
@@ -45,7 +27,7 @@ const papers = {
   {
     "Title":"Level up: a frame work for the design and evaluation of educational games",
     "Citations":21,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1536513.1536575"
   },
   {
@@ -53,18 +35,6 @@ const papers = {
     "Citations":15,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2858036.2858588"
-  },
-  {
-    "Title":"Hardware Design of a Real-Time Pong Game on FPGA with VGA Display Support",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.18104368"
-  },
-  {
-    "Title":"Using Game Design as a Frame for Evaluating Experiences in Hybrid Digital\/Physical Spaces",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/20507828.2015.1094227"
   },
   {
     "Title":"Vision Based Game Development Using Human Computer Interaction",
@@ -91,52 +61,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/ms.2025.3646195"
   },
   {
-    "Title":"The Game Frame: Systemizing a Goffmanian Approach to Video Game Theory [Extended Abstract]",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26503\/dl.v2009i1.370"
-  },
-  {
     "Title":"Designing a Game for Playful Communication within Families",
     "Citations":5,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7557\/23.6137"
   },
   {
-    "Title":"How to Define Trust in Medical Consultation? A New Perspective With the Game Theory Approach",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15373\/22778160\/august2014\/81"
-  },
-  {
-    "Title":"Game theory and power theory: a critical comparison",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2226699649"
-  },
-  {
-    "Title":"Motion-Matching: A Challenge Game to Generate Motion Concepts",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1119\/1.3225502"
-  },
-  {
     "Title":"The Construction of a Predictive Collision 2D Game Engine",
     "Citations":3,
     "Game Engine - Actual":"Predictive Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/eurosim.2013.22"
-  },
-  {
-    "Title":"KDGT: Knowledge Discovery in Game Theory",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/wkdd.2009.220"
-  },
-  {
-    "Title":"Opportunities, Traps, and Sanctuaries: A Frame Analysis of Learned Societies",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/089124168201100104"
   },
   {
     "Title":"A-Frame as a Tool to Create Artistic Collective Installations in Virtual Reality",
@@ -157,40 +91,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-10-7850-7_4"
   },
   {
-    "Title":"Quickly Build a Frame-by-Frame Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3711-2_5"
-  },
-  {
     "Title":"Multi-language and multi-purpose educational tool for kids: design of Crazipes, a SMAALL project game",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/health.2005.1500442"
   },
   {
-    "Title":"Thayam: A Frame Game from a Folk Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1046878197283007"
-  },
-  {
     "Title":"How long can you keep tracking?: a flying mission game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1167\/14.10.349"
-  },
-  {
-    "Title":"The Game of Relief Relations between Central and Local Government in 1931 Flood",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2393265515"
-  },
-  {
-    "Title":"Rice vs. University of Texas football game in Rice Stadium",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2529371113"
   },
   {
     "Title":"Authoring the \"Intelligence\" of an Educational Game",

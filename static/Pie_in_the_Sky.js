@@ -5,12 +5,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
-  },
-  {
-    "Title":"\u201cWe\u2019re not there yet\u201d but it\u2019s not \u201cpie-in-the-sky\u201d: Legal Consciousness, Decertification and the Equality Sector in England and Wales",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10691-022-09509-2"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

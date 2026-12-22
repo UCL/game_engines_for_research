@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Penerapan Sprint Design dalam Pengembangan Game Edukasi sebagai Media Belajar Kosakata Bahasa Arab",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.30864\/eksplora.v13i1.984"
   },
   {
@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"Games by End-Users: Analyzing Development Environments",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop, Stencyl",
     "Link":"https:\/\/doi.org\/10.1109\/sbgames54170.2021.00018"
   },
   {
@@ -135,7 +135,7 @@ const papers = {
   {
     "Title":"Guardi\u00f5es do Folclore: uma proposta de resgate do folclore brasileiro",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.47385\/tudoeciencia.2525.2025"
   },
   {
@@ -165,7 +165,7 @@ const papers = {
   {
     "Title":"PERANCANGAN APLIKASI GAME EDUKASI BERBASIS A UGMENTED REALITY (AR) PADA MATA PELAJARAN IPS SISWA KELAS VII SMP N 2 TANGEN",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7216509348"
   },
   {

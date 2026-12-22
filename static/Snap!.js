@@ -7,28 +7,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2538862.2538978"
   },
   {
-    "Title":"IPTV for the Man Cave | Best IPTV for Game Day Rooms",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24043318"
-  },
-  {
-    "Title":"Promptable Game Models: Text-guided Game Simulation via Masked Diffusion Models",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3635705"
-  },
-  {
     "Title":"SnapCheck: Automated Testing for Snap! Programs",
     "Citations":18,
     "Game Engine - Actual":"Snap!",
     "Link":"https:\/\/doi.org\/10.1145\/3430665.3456367"
-  },
-  {
-    "Title":"Application Designed to Revolutionize the Way People Discover and Book Sports Grounds Effortlessly (Game Snap)",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.71086\/iajir\/v11i2\/iajir1108"
   },
   {
     "Title":"Snap & play: auto-generate personalized find-the-difference mobile game",
@@ -49,15 +31,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/andescon56260.2022.9989767"
   },
   {
-    "Title":"SNaP 2: The Evolution of a Board Game for Smart Nature Environments",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3162105709"
-  },
-  {
     "Title":"Efficacy and Safety of a Video Game\u2013Like Digital Therapy Intervention for Chinese Children With Attention-Deficit\/Hyperactivity Disorder: Single-Arm, Open-Label Pre-Post Study",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/76114"
   },
   {
@@ -85,18 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1038\/s41398-024-02964-2"
   },
   {
-    "Title":"Game Theoretical Analysis of Cross-Chain Swaps",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icdcs47774.2020.00060"
-  },
-  {
-    "Title":"Mind Game for Cover Steganography: A Refuge",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3923\/rjit.2013.137.148"
-  },
-  {
     "Title":"Joining the game and the experiment in peer-to-peer remote laboratories for STEM education",
     "Citations":15,
     "Game Engine - Actual":"Not stated",
@@ -105,7 +69,7 @@ const papers = {
   {
     "Title":"BIM LOD + Virtual Reality -- Using Game Engine for Visualization in Architectural & Construction Education",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2201.09954"
   },
   {
@@ -117,7 +81,7 @@ const papers = {
   {
     "Title":"BIM LOD + Virtual Reality",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.52842\/conf.acadia.2021.238"
   },
   {
@@ -151,12 +115,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/mti7120112"
   },
   {
-    "Title":"Working time among video game developers 2004-2014: Summary Report",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7210100861"
-  },
-  {
     "Title":"Game Development-Based Learning Approach to Teaching Programming in Upper Secondary Education: A Case Study",
     "Citations":2,
     "Game Engine - Actual":"Snap!",
@@ -169,58 +127,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2020.1716"
   },
   {
-    "Title":"Functional game programming in Java-based CS1",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1588904941"
-  },
-  {
-    "Title":"COKO III and the future of inter-snap judgment communication",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/800192.805706"
-  },
-  {
-    "Title":"\u201cWord Association\u201d\u2014A Snap Shot of What Is in the Mind",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1055\/s-0036-1597662"
-  },
-  {
     "Title":"Photogeist Snapping Ghosts' Pictures in an Augmented Reality Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.11575\/prism\/31025"
-  },
-  {
-    "Title":"Behavioral Traits of the Online Parent-Child Game Players: A Case Study and Its Inspirations",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-23456-9_45"
-  },
-  {
-    "Title":"Client Server iOS in Player versus Player (PVP)of \u201cBorneo Snap\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5815\/ijieeb.2021.01.03"
-  },
-  {
-    "Title":"Increased Snap Counts Were Not Seen Prior to Lisfranc Injuries in the National Football League",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7759\/cureus.32736"
-  },
-  {
-    "Title":"\u201cCrunch-Time\u201d Self-Test\u2014Time to Get Your Game On",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003522454-3"
-  },
-  {
-    "Title":"Case Studies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003386865-8"
   },
   {
     "Title":"Efficacy of a Digital Game-Based Intervention for Children With Clinical and Subclinical Attention-Deficit\/Hyperactivity Disorder: An 8-Week Randomized Controlled Trial (Preprint)",

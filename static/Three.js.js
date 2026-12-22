@@ -1,6 +1,12 @@
 const papers = { 
  "data": [
   {
+    "Title":"Multi-Resolution 3D Rendering for High-Performance Web AR.",
+    "Citations":54,
+    "Game Engine - Actual":"Three.js",
+    "Link":"https:\/\/doi.org\/10.3390\/s23156885"
+  },
+  {
     "Title":"An optimal solution for implementing a specific 3D web application",
     "Citations":3,
     "Game Engine - Actual":"Three.js, Babylon.js",
@@ -25,27 +31,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5194\/isprs-annals-xi-4-2026-349-2026"
   },
   {
-    "Title":"Desenvolvimento e An\u00e1lise de Mec\u00e2nicas de Jogos 2D em Ambiente Web",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.20348404"
-  },
-  {
     "Title":"ThuyHuong Digital 2026 \u2014 Games: C\u1ed5ng Tr\u00f2 Ch\u01a1i S\u1eed Vi\u1ec7t (Vietnamese History Game Portal)",
     "Citations":0,
     "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21850564"
   },
   {
-    "Title":"WebGL: Up and Running",
-    "Citations":160,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W617138896"
-  },
-  {
     "Title":"Using Virtual and Augmented Reality with GIS Data",
     "Citations":44,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.3390\/ijgi13070241"
   },
   {
@@ -105,7 +99,7 @@ const papers = {
   {
     "Title":"The impact of multimodal design on meaning-making in hypertext fiction",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.17918\/00011240"
   },
   {
@@ -119,12 +113,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.47307\/gmc.2026.134.s2.3"
-  },
-  {
-    "Title":"Game Of Swords: A React-Based Territorial Strategy Game with a Standalone Three.JS Duel Arena",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55248\/gengpi.07.0426.b1107"
   },
   {
     "Title":"The Phaistos Disc \u2014 Complete Structural Dossier & Interactive 3D Procedural Engine (v3)",
@@ -149,12 +137,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.65237\/2336-3630-2026-7(1)-7"
-  },
-  {
-    "Title":"The Little System That Couldn't: A Formal Proof of Systemic Deadlock (v3: Now with a 3D Visualiser!)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21360851"
   },
   {
     "Title":"\u0397 \u03b5\u03ba\u03c0\u03b1\u03af\u03b4\u03b5\u03c5\u03c3\u03b7 \u03bc\u03ad\u03c3\u03b1 \u03b1\u03c0\u03cc \u03c4\u03b1 \u03b7\u03bb\u03b5\u03ba\u03c4\u03c1\u03bf\u03bd\u03b9\u03ba\u03ac \u03c0\u03b1\u03b9\u03c7\u03bd\u03af\u03b4\u03b9\u03b1",
@@ -217,12 +199,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3860005.3860013"
   },
   {
-    "Title":"Building Interactive Environments for 3D Models with three.js (Part 1)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46430\/phen0136"
-  },
-  {
     "Title":"Lifesynth Cell: an open, biology-grounded artificial-life laboratory",
     "Citations":0,
     "Game Engine - Actual":"Three.js",
@@ -259,15 +235,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7248729313"
   },
   {
-    "Title":"INSURED FUTURE: SIMULATION (Chat6Pro Mode)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24970676"
-  },
-  {
     "Title":"AI-Assisted Real-Time Shader and Material Authoring in a Browser-Based Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Nilo",
     "Link":"https:\/\/openalex.org\/W7252530838"
   }
 ]}

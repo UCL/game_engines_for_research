@@ -7,18 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cog52621.2021.9619109"
   },
   {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003441984-1"
-  },
-  {
-    "Title":"Creating Scenes, Dialogue, NPCs, and Cutscenes",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003441984-10"
-  },
-  {
     "Title":"Fragmented Agency and Narrative Multiplicity: Crafting Existential Dread in Deadeus",
     "Citations":0,
     "Game Engine - Actual":"GB Studio",

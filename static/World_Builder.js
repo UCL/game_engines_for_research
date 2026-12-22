@@ -1,15 +1,9 @@
 const papers = { 
  "data": [
   {
-    "Title":"Michael Alyn \u2018Maximum Mike\u2019 Pondsmith (1954\u2013)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003091189-33"
-  },
-  {
     "Title":"A Modular AI\/VR Pipeline for Educational, Cultural, and Sustainability in Game Creation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.25048830"
   }
 ]}

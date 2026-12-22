@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Microbiological conditions of meats from large game animals and birds",
-    "Citations":156,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.meatsci.2007.03.007"
-  },
-  {
     "Title":"Impact of Ambient Lighting and 3D Game Content on Depth Perception",
     "Citations":3,
     "Game Engine - Actual":"Unity",
@@ -51,7 +45,7 @@ const papers = {
   {
     "Title":"An ambient intelligence platform for physical play",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1101149.1101313"
   },
   {
@@ -81,14 +75,8 @@ const papers = {
   {
     "Title":"VAO++: Practical Volumetric Ambient Occlusion for Games",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.2312\/sre.20171192"
-  },
-  {
-    "Title":"Context-Aware Tuples for the Ambient",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-16949-6_6"
   },
   {
     "Title":"Gaming for Therapy in a Healthcare Smart Ambient",
@@ -99,7 +87,7 @@ const papers = {
   {
     "Title":"Smart Tales: An Awareness Game for Ambient Assisted Living",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-26005-1_13"
   },
   {
@@ -123,20 +111,14 @@ const papers = {
   {
     "Title":"The design of Physical Rehabilitation Games: The Physical Ambient Abstract Minimalist Game Style.",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2771548467"
   },
   {
     "Title":"An Ambient Casual Game to Promote Socialization and Active Ageing",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-10166-8_7"
-  },
-  {
-    "Title":"ambient environmental inspections in repeated enforcement games",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1573916986"
   },
   {
     "Title":"NuSense: A Sensor-Based Framework for Ambient Awareness applied in Game Therapy Monitoring",
@@ -199,12 +181,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/app11073276"
   },
   {
-    "Title":"Ambient Charge Effects on Non-point Source Pollution in a Three-stage Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18898\/0002000844"
-  },
-  {
     "Title":"Virtual Paintball Game implemented using the symbiosis between Java and Ambient Talk",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -213,7 +189,7 @@ const papers = {
   {
     "Title":"An Efficient Ambient Service Model based on Personalizing Real-Life Space, and the Implementation of a Game Application",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4156\/jnit.vol4.issue2.8"
   },
   {
@@ -233,12 +209,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.36253\/979-12-215-0289-3.13"
-  },
-  {
-    "Title":"Stackelberg Game for Cognitive Ambient Backscatter Network With Perfect and Imperfect Spectrum Sensing",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tgcn.2025.3551116"
   },
   {
     "Title":"Simple touch sensor based game as ambient assistive device for mild autism spectrum disorder children",
@@ -267,7 +237,7 @@ const papers = {
   {
     "Title":"FROM LECTURE SLIDES TO LEARNING GAMES: AUTOMATED GENERATION OF GAME-SEEDS FOR AMBIENT SERIOUS GAMES USING LARGE LANGUAGE MODELS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21125\/iceri.2026.2096"
   },
   {
@@ -295,22 +265,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1575842398"
   },
   {
-    "Title":"Generative Atmospheres: Ambient Modes of Experience in Digital Games",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14361\/9783839462645-015"
-  },
-  {
     "Title":"Motivational Ambient and Latent Behaviors in Computer RPGs",
     "Citations":0,
     "Game Engine - Actual":"Neverwinter Nights",
     "Link":"https:\/\/doi.org\/10.1609\/aiide.v3i1.18788"
-  },
-  {
-    "Title":"Orchestrating and Choreographing Distributed Self-Explaining Ambient Applications",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/network5030040"
   },
   {
     "Title":"Efficient Ambient Occlusion Computation in Point Clouds",

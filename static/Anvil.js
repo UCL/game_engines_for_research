@@ -3,14 +3,8 @@ const papers = {
   {
     "Title":"Forging Information Literacy Skills With ANVIL: An Innovative Game-based Approach to Teaching Information Literacy",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W625600897"
-  },
-  {
-    "Title":"FAIR-Compute: A Roadmap for Fair and Efficient Allocation of Federated Digital Research Infrastructure",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2607.28290"
   },
   {
     "Title":"NarrativeWorlds: A Framework for Authorial Control and Game-State Consistency in LLM-Driven Interactive Digital Narratives",

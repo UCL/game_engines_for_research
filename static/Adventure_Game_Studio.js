@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"USPOREDBA PROGRAMSKIH ALATA ZA IZRADU DIDAKTI\u010cKIH IGARA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/openalex.org\/W2593178478"
   }
 ]}

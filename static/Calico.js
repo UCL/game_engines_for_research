@@ -15,14 +15,8 @@ const papers = {
   {
     "Title":"Game-Based Learning in Language Education: A Review of Empirical Studies from 2009 to 2018",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7218246099"
-  },
-  {
-    "Title":"\u0393\u03b5\u03ce\u03c1\u03b3\u03b9\u03bf\u03c2 \u039a\u03bf\u03c1\u03ad\u03c3\u03c3\u03b9\u03bf\u03c2 (1570 ci - 1659\/60)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12681\/eadd\/14239"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

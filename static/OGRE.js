@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/educsci15020112"
   },
   {
-    "Title":"The Structure of Games",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25148\/etd.fi08081528"
-  },
-  {
     "Title":"Design and Implementation of OGRE-Based Game Scene Editor Software",
     "Citations":5,
     "Game Engine - Actual":"OGRE",
@@ -51,7 +45,7 @@ const papers = {
   {
     "Title":"Game rendering: a material editor for the object-oriented game rendering engine",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W1591158677"
   },
   {
@@ -135,7 +129,7 @@ const papers = {
   {
     "Title":"Ogre-based dynamic simulation of water in three-dimensional games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2363423082"
   },
   {
@@ -175,12 +169,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2809383802"
   },
   {
-    "Title":"Active Child Program by Electronic Craft Work",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1541\/ieejfms.139.463"
-  },
-  {
     "Title":"Research of Battlefield Visualization Shadow Effects on Ogre",
     "Citations":0,
     "Game Engine - Actual":"OGRE",
@@ -201,7 +189,7 @@ const papers = {
   {
     "Title":"Entwicklung eines Vorgehensmodells zur systematischen Erzeugung webbasierter 3D-Welten",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.3239\/9783836640534"
   }
 ]}

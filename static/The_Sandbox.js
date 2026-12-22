@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Simulations in the Minetest video game (Luanti) for sustainable development themes",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Luanti",
     "Link":"https:\/\/doi.org\/10.5194\/ica-proc-7-4-2025"
   },
   {
@@ -79,18 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/s18061896"
   },
   {
-    "Title":"Who Is at the Center?: Designing Playful Experiences by Using Player-Centered Approach",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-22602-2_2"
-  },
-  {
-    "Title":"El videojuego: cibertexto y caj\u00f3n de arena",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W67215084"
-  },
-  {
     "Title":"Development of algebra learning game media by integrating metaverse technology for interactive mathematics learning",
     "Citations":1,
     "Game Engine - Actual":"The Sandbox",
@@ -125,12 +113,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"The Sandbox",
     "Link":"https:\/\/doi.org\/10.1016\/j.procir.2024.04.022"
-  },
-  {
-    "Title":"COUNTERPOINT: Want to keep playing in the sandbox? Change the game.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31189\/2165-6193-4.1.36"
   },
   {
     "Title":"Web 3.0 Business Model Canvas of Metaverse Gaming Platform, The Sandbox",
@@ -193,18 +175,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7159750133"
   },
   {
-    "Title":"The Architecture of Sound: On the Auditory Construction of Sandbox Game Scenes in Free Guy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12677\/jc.2026.147183"
-  },
-  {
-    "Title":"Exclusive franchise license to use the 'Sandbox VR' trademarks, processes and system to operate a business which operates facilities, game rooms and holodecks to offer live-action, hyperreality experiences, including virtual reality and physical adventures with a full body tracking system.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34675\/l42060"
-  },
-  {
     "Title":"Comparison of Text-Based and Visual-Based Programming Input Methods for First-Time Learners",
     "Citations":31,
     "Game Engine - Actual":"Minecraft",
@@ -217,15 +187,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.70764\/gdpu-jmb.2025.1(1)-03"
   },
   {
-    "Title":"Toward Secure and Standardized AI Frameworks in Metaverse-Enabled Cognitive Digital Twins for Healthcare",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/mcomstd.2025.3629149"
-  },
-  {
     "Title":"Video Games for Environmental Communication: Raising Awareness through Sandbox Games and Streamers",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.26350\/001200_000103"
   },
   {
@@ -235,22 +199,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.54254\/2753-7048\/4\/2022146"
   },
   {
-    "Title":"The Games they Play (At Siesta Time): Juegos a la hora de siesta",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3138\/ctr.32.006"
-  },
-  {
     "Title":"Participant Gaming Experience Predicts Mental Model Formation, Task Performance, and Teaming Behavior in Simulated Search and Rescue",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.54941\/ahfe1003569"
-  },
-  {
-    "Title":"Building Belonging: An Ethnographic Exploration of Autistic Communication and Community in Minecraft",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7113629373"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

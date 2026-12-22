@@ -1,33 +1,15 @@
 const papers = { 
  "data": [
   {
-    "Title":"A whole new ball game: Fan perceptions of augmented reality enhanced sport broadcasts",
-    "Citations":51,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.chb.2022.107388"
-  },
-  {
-    "Title":"Elasticity in the \u2018rules\u2019 of the game: Exploring organizational expedience",
-    "Citations":84,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0018726709355331"
-  },
-  {
     "Title":"Serious Games for Lean Manufacturing: The 5S Game",
     "Citations":63,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/rita.2013.2284955"
   },
   {
-    "Title":"Game On: Transforming CLABSI Prevention Through Adult Learning Theory",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ajic.2026.02.061"
-  },
-  {
     "Title":"SeGAE: A Serious Game Authoring Environment",
     "Citations":43,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icalt.2010.153"
   },
   {
@@ -43,28 +25,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3410404.3414241"
   },
   {
-    "Title":"Chapter 7 Information Phenomena in Game-Related Social Media",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s1876-0562(2012)0000005009"
-  },
-  {
     "Title":"Mastering the Game: How Level Structure and Game Elements Shape Competency Acquisition",
     "Citations":8,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.34190\/ecgbl.18.1.2695"
-  },
-  {
-    "Title":"Caution, Overload: The Troubled Past of Genetic Load",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1534\/genetics.118.301093"
-  },
-  {
-    "Title":"Compensation of Charging Station Overload via On-Road Mobile Energy Storage Scheduling",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/globecom38437.2019.9013285"
   },
   {
     "Title":"Game-Based Learning Design Optimized for Cognitive Load",
@@ -79,22 +43,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32890\/jcisc2024.3.7"
   },
   {
-    "Title":"A failure and overload tolerance mechanism for continuous media servers",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/266180.266350"
-  },
-  {
     "Title":"Game Multimedia in Numeracy Learning for Elementary School Students",
     "Citations":8,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1088\/1757-899x\/180\/1\/012068"
-  },
-  {
-    "Title":"Effect of an eccentric overload and small-side games training in training accelerations and decelerations",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7752\/jpes.2021.s6431"
   },
   {
     "Title":"Info Overload: A Cooperative Evacuation Game",
@@ -115,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-13437-1_97"
   },
   {
-    "Title":"Information Overload in Multi-Stage Selection Procedures",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2103319434"
-  },
-  {
     "Title":"Exercise intensity during interactive video game",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
@@ -137,12 +83,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2896150928"
-  },
-  {
-    "Title":"Analyzing on Coal Enterprises under Resourse-Depleting of Competetively Overload Mining",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2367534287"
   },
   {
     "Title":"Using a Serious Game to Illustrate Supervisory Control Technology",
@@ -163,18 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18260\/1-2--19499"
   },
   {
-    "Title":"Game between Robustness and Cost in Complex Networks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/ccis.2018.8691268"
-  },
-  {
-    "Title":"Dynamic Game Theoretic Electric Vehicle Decision Making",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4271\/14-13-01-0002"
-  },
-  {
     "Title":"Neuroadaptive game design for cognitive enhancement",
     "Citations":0,
     "Game Engine - Actual":"Unity",
@@ -191,12 +119,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.18420\/muc2026-mci-src-298"
-  },
-  {
-    "Title":"Enhancing Simple Interest Understanding through Game-Based Learning",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7218013297"
   },
   {
     "Title":"Video Game Programming with Python to Develop Logical Thinking in High School: A Methodological Proposal to Counter Cognitive Overload in the Age of Artificial Intelligence.",

@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Coverage in Arbit rary 3D Environments The Art Gallery Problem in Shooter Games",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GoldSrc, Irrlicht",
     "Link":"https:\/\/openalex.org\/W2184740672"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Porting and Implementation of a 3D Cube Game using Android NDK(Native Development Kit)",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Irrlicht",
     "Link":"https:\/\/doi.org\/10.9728\/dcs.2013.14.3.381"
   },
   {
@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"Developing 3D Games Authoring Tool with Irrlicht Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Irrlicht",
     "Link":"https:\/\/openalex.org\/W1032265126"
   },
   {

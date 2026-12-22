@@ -15,14 +15,8 @@ const papers = {
   {
     "Title":"Edge Computing for Computer Games by Offloading Physics Computation",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bevy",
     "Link":"https:\/\/doi.org\/10.54287\/gujsa.1338594"
-  },
-  {
-    "Title":"Hemingway's Faith",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798881869243"
   },
   {
     "Title":"Development of dependable simulation software",
@@ -51,7 +45,7 @@ const papers = {
   {
     "Title":"Kasteran* \u2014 Entity-Component-System Architecture \u2014 Compiler, Programming Languages, Type Theory, Sovereign AI, and Post-Cloud Architecture (Kasteran)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bevy, Flecs, Unity",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.20776169"
   },
   {

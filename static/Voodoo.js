@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/1461444817715020"
   },
   {
-    "Title":"Active voodoo dolls: a vision based input device for nonrigid control",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/ca.1998.681918"
-  },
-  {
     "Title":"The Time Machine and the Voodoo Doll: Exploring Customized Computer Game Controllers and Their Influence on the Experience of Play",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
@@ -31,33 +25,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jesp.2015.10.009"
   },
   {
-    "Title":"The norwegian approach to peace : an analysis of the norwegian conflict preventive involvement between Haiti and the Dominican Republic",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2256659931"
-  },
-  {
-    "Title":"Examining the Effect of Threatened Masculinity on Gun Violence",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/00332941231219789"
-  },
-  {
     "Title":"Social interaction and gamification with youth at risk of social exclusion: The technological approach of the Keystone project",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.entcom.2022.100502"
   },
   {
-    "Title":"\u201cThe Name Game\u201d: A Case against Hidden Identity on Social Media during the Plastic Surgery Interview Season",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/prs.0000000000007030"
-  },
-  {
     "Title":"A Texture Cache",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2184163708"
   },
   {
@@ -65,12 +41,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1037\/e627782009-001"
-  },
-  {
-    "Title":"Racing Simulacra? A Personal Prehistory of Racing Sims",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.1728"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

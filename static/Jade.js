@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-4049-3_52"
   },
   {
-    "Title":"Multi-Agent-System for General Strategic Interaction",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-01665-3_65"
-  },
-  {
     "Title":"JADE - An Experimenting in Distributed Simulation Based Joint Tactical Training",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
@@ -67,45 +61,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7132554792"
   },
   {
-    "Title":"Tangled Power Game: Tatmadaw and Corporate Influence on Myanmar's Jade Industry",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003787587-6"
-  },
-  {
-    "Title":"The Iron Cage of Jade and Ash: Bureaucratic Rationality, Sacrificial Economies, and Biopolitical Extraction in Black Myth: Wukong",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23397784"
-  },
-  {
-    "Title":"The Fragmented Identity of the Yucatecan People in Joaqu\u00edn Bestard V\u00e1zquez\u2019s Un tigre con ojos de jade (The Jaguar with Eyes of Jade)\/La identidad fragmentada de la gente yucateca: Un tigre con ojos de jade por Joaqu\u00edn Bestard V\u00e1zquez",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W80531980"
-  },
-  {
     "Title":"Mayhem in Online Game and Virtual Environment Development",
     "Citations":0,
     "Game Engine - Actual":"JADE (Java Adaptive Dynamic Environment)",
     "Link":"https:\/\/doi.org\/10.2312\/egs.20011043"
   },
   {
-    "Title":"A Secure Trust Method for Multi-Agent System in Smart Grids Using Blockchain",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/access.2021.3071431"
-  },
-  {
-    "Title":"The Elephant and Its Ivory in Ancient China",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/593732"
-  },
-  {
     "Title":"An Approach for Integrating 3D Virtual Worlds with Multiagent Systems",
     "Citations":27,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/waina.2011.15"
   },
   {
@@ -127,21 +91,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2271116565"
   },
   {
-    "Title":"Future Frontier: Ante Up",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25904\/1912\/1385"
-  },
-  {
-    "Title":"Playwrights and Literary Games in Seventeenth-Century China: Plays by Tang Xianzu, Mei Dingzuo, Wu Bing, Li Yu, and Kong Shanren. By Jing Shen. Lanham, MD: Lexington Books, 2010. xiii, 320 pp. $80.00 (cloth); $80.00 (electronic).",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0021911811002567"
-  },
-  {
     "Title":"An Integrated Architecture for Multiagent Virtual Worlds for Performing Adaptive Testing Games.",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2402293347"
   },
   {
@@ -149,24 +101,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2188148862"
-  },
-  {
-    "Title":"Modeling the Impact of Jamming Attacks on Time-Critical Traffic with Applications to Smart Grid",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-23288-1_2"
-  },
-  {
-    "Title":"Enhancing Online Games with Agents",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/978-1-60960-567-4.ch005"
-  },
-  {
-    "Title":"Audience Testimonies from Binaural Dinner Date [Live Performance]",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3032849380"
   },
   {
     "Title":"RADIO GHOST",

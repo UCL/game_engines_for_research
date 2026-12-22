@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"\u00b5VR Forum",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7132264672"
   },
   {
@@ -25,36 +25,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3038504782"
   },
   {
-    "Title":"Percep\u00e7\u00e3o dos visitantes em rela\u00e7\u00e3o a aglomera\u00e7\u00e3o no Parque Nacional do Igua\u00e7u (PR)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34024\/revbea.2025.v20.21453"
-  },
-  {
-    "Title":"La biblioteca tra linguaggio e rappresentazione. Per un'indagine filosofica della biblioteconomia",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4403\/jlis.it-20"
-  },
-  {
-    "Title":"Feasible Aural Rehabilitation Services for Busy Clinical Settings",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1044\/1059-0889.0303.33"
-  },
-  {
-    "Title":"Gamifica\u00e7\u00e3o e turismo: uma proposta de inova\u00e7\u00e3o e co-cria\u00e7\u00e3o de experi\u00eancias em destinos tur\u00edsticos a partir de um videogame",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22398\/2525-2828.71928-45"
-  },
-  {
-    "Title":"Podcast no metaverso? explorando o desconhecido",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55738\/alaic.v22i44.1073"
-  },
-  {
     "Title":"Interac\u00e7\u00e3o e colabora\u00e7\u00e3o no contexto dos jogos : the Sims Carnival Game Creator",
     "Citations":1,
     "Game Engine - Actual":"The Sims Carnival Game Creator",
@@ -63,7 +33,7 @@ const papers = {
   {
     "Title":"A guideline towards designing serious games in manufacturing education",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3035518121"
   },
   {
@@ -79,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.6093\/978-88-6887-094-2"
   },
   {
-    "Title":"O RPG VAMPIRO: A M\u00c1SCARA E A CONSTITUI\u00c7\u00c3O DE IDENTIDADES JUVENIS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1510596734"
-  },
-  {
     "Title":"A framework for real time MMO game content generation",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -97,22 +61,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2567302110"
   },
   {
-    "Title":"La montagna di Mao",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2796118675"
-  },
-  {
     "Title":"ROLE-PLAYING GAME NO ENSINO H\u00cdBRIDO: pr\u00e1ticas interdisciplinares",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17143\/ciaed\/xxvciaed.2019.30695"
-  },
-  {
-    "Title":"LEAN MANUFACTURING E INDUSTRY 4.0 SI FONDONO: APPLICAZIONE DELLA LEAN 4.0 AL SYNCHRO GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3018661054"
   },
   {
     "Title":"weDraw Movement Corpus",
@@ -159,7 +111,7 @@ const papers = {
   {
     "Title":"Un videogioco a Paestum. Assedianti e assediati: ricostruzione virtuale di una battaglia intorno alle mura",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7250783990"
   }
 ]}

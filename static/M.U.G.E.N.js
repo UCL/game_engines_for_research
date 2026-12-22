@@ -17,12 +17,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"M.U.G.E.N",
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.2.21431.83365"
-  },
-  {
-    "Title":"Interview with Javier Garc\u00eda, Spanish Artist at Capcom",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19089182"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

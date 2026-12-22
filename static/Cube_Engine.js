@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evolving AI opponents in a first-person-shooter video game",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cube Engine",
     "Link":"https:\/\/openalex.org\/W6293537"
   }
 ]}

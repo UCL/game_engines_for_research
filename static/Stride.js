@@ -1,6 +1,12 @@
 const papers = { 
  "data": [
   {
+    "Title":"A Study on the Effectiveness of VR Rehabilitation Training Content for Older Individuals with Total Knee Replacement: Pilot Study.",
+    "Citations":29,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.3390\/healthcare12151500"
+  },
+  {
     "Title":"Development and implementation of the frog-in-maze game to study upper limb movement in people with Parkinson's disease.",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
@@ -9,26 +15,20 @@ const papers = {
   {
     "Title":"Game-based intradialytic non-weight-bearing exercise training on gait speed and balance in older adults with diabetes: a single-blind randomized controlled trial.",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/s41598-023-41290-3"
   },
   {
-    "Title":"Effects of a Simulated Game on Pitching Kinematics in Youth Softball Pitcher.",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1055\/a-1062-6475"
+    "Title":"Seated gait training with arm swing synchronized to a walking virtual avatar.",
+    "Citations":"",
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1038\/s41598-026-56629-9"
   },
   {
     "Title":"AWATO: A Serious Game to Improve Cybersecurity Awareness",
     "Citations":19,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-05637-6_33"
-  },
-  {
-    "Title":"Expanding the duopoly Stackelberg game with marginal costs into a multipoly game with lowering the burden of mathematical calculations: a numerical analysis",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.chaos.2022.112645"
   },
   {
     "Title":"Fine Motor Serious Game Training Improves Gait in Parkinson\u2019s Disease: A Pilot Study",
@@ -55,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5143\/jesk.2024.43.3.245"
   },
   {
-    "Title":"EFFECTS OF A SIMULATED GAME ON PITCHING KINEMATICS IN YOUTH FEMALE SOFTBALL PITCHERS",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/2325967120s00135"
-  },
-  {
     "Title":"Tangible Pointer Trailing and Signal Appreciation for Electronic Video Gaming",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
@@ -77,18 +71,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Quake engine",
     "Link":"https:\/\/doi.org\/10.13089\/jkiisc.2018.28.2.437"
-  },
-  {
-    "Title":"BASEBALL PITCHING BIOMECHANICS, PITCH VELOCITY, AND BODY POSITION DURING AN INTRASQUAD GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1542673862"
-  },
-  {
-    "Title":"DEVELOPING OF HADANG TRADITIONAL GAME THROUGH PLYOMETRIC TRAINING ON FIFTH GRADE STUDENTS OF SD NEGERI 98 NORTH BENGKULU",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24114\/pjkr.v4i1.14031"
   },
   {
     "Title":"Development of a serious game for gait intervention in Augmented reality: a prospective study on the impact of virtual feedback on walking speed. Abstract Background. Improving walking speed can be a time consuming and tiresome process for people with disabilities. Integrating augmented reality (AR) games into gait training programs could increase motivation and engagement in rehabilitation sessions. Research question. Does an AR game with visual feedback help to achieve or exceed target walking speed without increasing variability in walking speed? Methods. This prospective study presents the game framework used to develop five AR mini-game activities for gait training. These mini-games combine different feedback modalities. 15 he (Preprint)",
@@ -139,22 +121,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-8385-8_8"
   },
   {
-    "Title":"Efficacy of Vibration Exercise as a Warm-up Modality for Overground Sprinting",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.70252\/eljr9018"
-  },
-  {
     "Title":"Designing Policy Network with Deep Learning in Turn-Based Strategy Games",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-65883-0_12"
-  },
-  {
-    "Title":"\u5c0f\u5b66\u6821\u9ad8\u5b66\u5e74\u306b\u304a\u3051\u308b\u77ed\u8ddd\u96e2\u8d70\u6388\u696d\u306b\u95a2\u3059\u308b\u7814\u7a76 : 60m\u8d70\u30bf\u30a4\u30e0\u3001\u6700\u9ad8\u901f\u5ea6\u3001\u6700\u9ad8\u6b69\u5e45\u3001\u6700\u9ad8\u6b69\u6570\u983b\u5ea6\u306e\u77ed\u7e2e\u91cf\u306b\u3064\u3044\u3066",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14945\/00001758"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

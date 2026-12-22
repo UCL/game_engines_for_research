@@ -19,15 +19,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1186\/1744-9081-2-20"
   },
   {
-    "Title":"Recurrent glioma clinical trial, CheckMate-143: the game is not over yet",
-    "Citations":396,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18632\/oncotarget.21586"
-  },
-  {
     "Title":"Binocular iPad Game vs Patching for Treatment of Amblyopia in Children: A Randomized Clinical Trial",
     "Citations":255,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1001\/jamaophthalmol.2016.4224"
   },
   {
@@ -57,7 +51,7 @@ const papers = {
   {
     "Title":"Video Game Intervention for Sexual Risk Reduction in Minority Adolescents: Randomized Controlled Trial",
     "Citations":100,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/jmir.8148"
   },
   {
@@ -105,20 +99,8 @@ const papers = {
   {
     "Title":"Randomized Controlled Trial of a Perceptual Training Game for Tinnitus Therapy",
     "Citations":36,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1089\/g4h.2015.0068"
-  },
-  {
-    "Title":"Online Video Game Laundering: A Bayesian Trial",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5087476"
-  },
-  {
-    "Title":"A card game for the treatment of delusional ideas: A naturalistic pilot trial",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1186\/1471-244x-6-48"
   },
   {
     "Title":"Transformational Game Trial in Nutrition Education",
@@ -133,15 +115,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/iceeem.2011.6137798"
   },
   {
-    "Title":"VALUE PERCEPTION IN THE ULTIMATUM GAME: A BLINDED RANDOMIZED TRIAL",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2976349416"
-  },
-  {
     "Title":"The trial of galileo: a game of motion graphs",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2658537.2662977"
   },
   {
@@ -153,38 +129,20 @@ const papers = {
   {
     "Title":"Trial by Fire: Beginning the Game Designer's Journey",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2394875570"
   },
   {
     "Title":"Knight Elimar's Last Joust Game Field Trial Report",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2552534345"
-  },
-  {
-    "Title":"A losing game? Social democracy's trial by ordeal",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3009429182"
-  },
-  {
-    "Title":"END-GAME: TRIAL, APPEAL, FINALITY AND ENFORCEMENT",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3188506337"
   },
   {
     "Title":"Trial treatment game a great success with children",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7748\/ncyp2013.06.25.5.4.s2"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent game with N-player\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/vi591n"
   },
   {
     "Title":"Mixed-Initiative Trial Design for Video Game Quests",
@@ -203,12 +161,6 @@ const papers = {
     "Citations":209,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.nedt.2017.04.027"
-  },
-  {
-    "Title":"The Efficacy of Balance Training with Video Game-Based Therapy in Subacute Stroke Patients: A Randomized Controlled Trial",
-    "Citations":174,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1155\/2014\/580861"
   },
   {
     "Title":"A Randomized Trial of Binocular Dig Rush Game Treatment for Amblyopia in Children Aged 7 to 12 Years",
@@ -231,7 +183,7 @@ const papers = {
   {
     "Title":"A Smartphone Game-Based Intervention (Tumaini) to Prevent HIV Among Young Africans: Pilot Randomized Controlled Trial",
     "Citations":80,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/10482"
   },
   {

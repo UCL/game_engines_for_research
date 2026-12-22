@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Game Engine Learning from Video",
     "Citations":63,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.24963\/ijcai.2017\/518"
   },
   {
@@ -41,12 +41,6 @@ const papers = {
     "Citations":6,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1051\/itmconf\/20257003002"
-  },
-  {
-    "Title":"Pretty as a pixel: issues and challenges in developing a controlled vocabulary for video game visual styles",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2467696.2467747"
   },
   {
     "Title":"From Paper to Pixel: The Digitalization of a Serious Game",
@@ -63,7 +57,7 @@ const papers = {
   {
     "Title":"Evolving pixel shaders for the prototype video game Subversion",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3019421331"
   },
   {
@@ -91,22 +85,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2699276.2721395"
   },
   {
-    "Title":"Reseach on the Application of Pixel Art in Game Character Design",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21512\/ijvcdc.v2i1.8238"
-  },
-  {
     "Title":"One Pixel, One Interaction, One Game: An Experiment in Minimalist Game Design",
     "Citations":4,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2207.03827"
-  },
-  {
-    "Title":"Cameras and Pixel Perfection",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6230-5_8"
   },
   {
     "Title":"Generating Pixel Art from Game Characters with Convolutional-Neural Network",
@@ -127,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cgames.2011.6000332"
   },
   {
-    "Title":"Pixel-Perfect Collision Detection",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003345916-32"
-  },
-  {
     "Title":"Mystery of the Pixel: Educational Game on Basic of Computer Vision",
     "Citations":0,
     "Game Engine - Actual":"Unity",
@@ -141,20 +117,14 @@ const papers = {
   {
     "Title":"Proposta de Game 2D Pixel Art que auxilia na supera\u00e7\u00e3o de problemas mentais como depress\u00e3o ou ansiedade",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.36229\/978-65-5866-522-9.cap.03"
   },
   {
     "Title":"Summon Arcane: An AI-Driven Pixel Art Game with Interactive Narrative and Immersive Summoning Experience",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-95-0100-7_15"
-  },
-  {
-    "Title":"Shayanthn\/Pixel-Show---Turtle-Graphics-Game: v0.0.0",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.17683264"
   },
   {
     "Title":"PixelWizard: pixel art VFX tool",
@@ -169,22 +139,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7124124255"
   },
   {
-    "Title":"Czech pixel world",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135514539"
-  },
-  {
     "Title":"A Secure Cloud Rendering System for Multiple Game Engines Based on Pixel Streams and Identity Verification",
     "Citations":0,
     "Game Engine - Actual":"Unreal Engine, Unity",
     "Link":"https:\/\/doi.org\/10.1109\/cis69366.2025.11433904"
-  },
-  {
-    "Title":"The PIXEL board game: exploring dynamics of scientific research through game-based learning",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/02635143.2026.2656728"
   },
   {
     "Title":"AI VS HUMAN : PLAYER PERCEPTION OF 2D PIXEL ART IN INDIE PLATFORMER GAME",
@@ -201,7 +159,7 @@ const papers = {
   {
     "Title":"Perancangan Aset Animasi 2D Pixel \u201cTingkuluak: Pusaka Perempuan Minang dalam Sehelai Kain\u201d dalam Mobile Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.58578\/yasin.v6i5.11582"
   },
   {
@@ -279,7 +237,7 @@ const papers = {
   {
     "Title":"Tools for creating dialogues in video games : case study: implementing Pixel Crushers' Dialogue System in Unity game \"RiverHaven\"",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7245359894"
   }
 ]}

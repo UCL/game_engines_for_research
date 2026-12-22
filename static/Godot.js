@@ -1,6 +1,18 @@
 const papers = { 
  "data": [
   {
+    "Title":"PES-trotter: A Cross-Platform Open-Source Application for the Analysis of Molecular Processes on 3D Potential-Energy Landscapes.",
+    "Citations":"",
+    "Game Engine - Actual":"Godot",
+    "Link":"https:\/\/doi.org\/10.1002\/jcc.70397"
+  },
+  {
+    "Title":"Non-immersive virtual environments for the treatment of hoarding disorder: a preliminary randomized controlled trial based on a non-clinical sample.",
+    "Citations":43,
+    "Game Engine - Actual":"Godot",
+    "Link":"https:\/\/doi.org\/10.1186\/s40359-025-03446-w"
+  },
+  {
     "Title":"On the relevance of the Godot Engine in the indie game development industry",
     "Citations":42,
     "Game Engine - Actual":"Godot",
@@ -73,12 +85,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7216845072"
   },
   {
-    "Title":"An Application of Game Theory to Beckett\u2019s Waiting for Godot and Endgame",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1163\/18757405-03402013"
-  },
-  {
     "Title":"GoDraw : Creative Coding i Godot Game Engine",
     "Citations":0,
     "Game Engine - Actual":"Godot",
@@ -99,14 +105,8 @@ const papers = {
   {
     "Title":"\u0420\u0435\u0430\u043b\u0456\u0437\u0430\u0446\u0456\u044f game-based learning \u0437\u0430\u0441\u043e\u0431\u043e\u043c \u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0438 \u0456\u0433\u0440\u043e\u0432\u0438\u0445 \u0434\u043e\u0434\u0430\u0442\u043a\u0456\u0432 godot",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W3182174517"
-  },
-  {
-    "Title":"Introducing Godot",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003484523-1"
   },
   {
     "Title":"Comparative Analysis of Unity and Godot for 2D Game Development",
@@ -123,14 +123,8 @@ const papers = {
   {
     "Title":"The implementation of procedural generation in puzzle adventure game development using godot engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.1063\/5.0318649"
-  },
-  {
-    "Title":"Flougo Game 2026 v2.5: Official Open-Source Game & 2D Assets (Godot 3)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19474174"
   },
   {
     "Title":"Vergleichende Analyse der Spiele-Engines Unity und Godot hinsichtlich ihrer Benutzbarkeit",
@@ -207,7 +201,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Escape From Basement dengan AI Berbasis Finite State Machine di Godot Engine Menggunakan Metode GDLC",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.24002\/prosidingkonstelasi.v2i1.11083"
   },
   {
@@ -227,12 +221,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Godot, Unity, Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7132975592"
-  },
-  {
-    "Title":"Getting Started with Godot",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-7455-2_2"
   },
   {
     "Title":"Comparative analysis of the implementation performance using selected scripting languages in the Godot game engine",
@@ -255,7 +243,7 @@ const papers = {
   {
     "Title":"Procedural generation implemented in Godot",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7112668029"
   },
   {
@@ -297,7 +285,7 @@ const papers = {
   {
     "Title":"Flutter-Godot Bridge: A Framework For Embedding Godot Engine Games Into Cross-Platform Flutter Applications",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.20489877"
   },
   {
@@ -309,7 +297,7 @@ const papers = {
   {
     "Title":"Integrating Real-Time Facial Ethnicity Classification with a Godot Game Client for Personalized Cultural Interactive Exhibition",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.35970\/jinita.v8i1.3021"
   },
   {
@@ -323,12 +311,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Godot, Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7204743702"
-  },
-  {
-    "Title":"Aplikasi Game Endless Runner 2D \u201cShadow Veil\u201d Menggunakan Godot Engine Dengan Metode GDLC",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.63447\/jikti.v3i2.2042"
   },
   {
     "Title":"Comparative Analysis of Data-Oriented Design Performance in Game Engines: A Case Study of Unity and Godot",
@@ -351,7 +333,7 @@ const papers = {
   {
     "Title":"Reinforcement Learning in Godot",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7236896600"
   },
   {
@@ -371,12 +353,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.9734\/cjast\/2026\/v45i124837"
-  },
-  {
-    "Title":"The Idea of \"Game\" and \"Play\" in Samuel Beckett's Theatre: From Waiting for Godot to Play",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W94831537"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

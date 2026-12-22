@@ -1,6 +1,36 @@
 const papers = { 
  "data": [
   {
+    "Title":"Evaluating planning through play: Exploring the use of mini games to assess planning abilities.",
+    "Citations":"",
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1016\/j.actpsy.2025.105252"
+  },
+  {
+    "Title":"Perceptions Toward an Attentional Bias Modification Mobile Game Among Individuals With Low Socioeconomic Status Who Smoke: Qualitative Study.",
+    "Citations":64,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.2196\/59515"
+  },
+  {
+    "Title":"Digital Ergonomics of NavegApp, a Novel Serious Game for Spatial Cognition Assessment: Content Validity and Usability Study.",
+    "Citations":73,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.2196\/66167"
+  },
+  {
+    "Title":"Effectiveness evaluation of a serious game for dental lost wax casting training.",
+    "Citations":39,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1186\/s12909-025-06643-8"
+  },
+  {
+    "Title":"Beyond lectures: leveraging competition, peer discussion and real-world scenarios in a digital card game to enhance learning of microbiology and immunology concepts.",
+    "Citations":21,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1099\/acmi.0.000900.v3"
+  },
+  {
     "Title":"Pembuatan Game Edukasi Tata Surya dengan Construct 2 berbasis Android",
     "Citations":103,
     "Game Engine - Actual":"Construct 2",
@@ -33,7 +63,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME EDUKASI MATEMATIKA \u201cMaTriG\u201d DENGAN SOFTWARE CONSTRUCT 3 DI SMP",
     "Citations":37,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.24853\/fbc.8.1.21-30"
   },
   {
@@ -45,7 +75,7 @@ const papers = {
   {
     "Title":"MaTriG: Game Edukasi Matematika dengan Construct 3",
     "Citations":24,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.19184\/jomeal.v2i1.29323"
   },
   {
@@ -57,14 +87,8 @@ const papers = {
   {
     "Title":"MaTriG: Game Edukasi Matematika dengan Construct 3",
     "Citations":23,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.33022\/ijcs.v11i1.3025"
-  },
-  {
-    "Title":"Construct 2 Tutorial Game Engine",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2735230418"
   },
   {
     "Title":"RANCANGBANGUN GAME EDUKASI PENGENALAN HURUF HIJAIYAH DENGAN GAME EGINE CONSTRUCT 2",
@@ -81,7 +105,7 @@ const papers = {
   {
     "Title":"Multimedia Learning dengan Game Engine Construct 2 (Game Bubble Click untuk Latihan Membaca)",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.38204\/tematik.v7i1.375"
   },
   {
@@ -93,7 +117,7 @@ const papers = {
   {
     "Title":"Perancangan Game Trivia Budaya Sunda Menggunakan Scirra Construct",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.32672\/jnkti.v6i2.6065"
   },
   {
@@ -101,18 +125,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.47747\/jurnalnik.v4i3.1657"
-  },
-  {
-    "Title":"PEMBANGUNAN GAME MY KALIMBA SOUNDMENGGUNAKAN CONSTRUCT 2",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3122333514"
-  },
-  {
-    "Title":"Implementasi Game Mechanics Pada Game Menggunakan Game Engine Construct 2 (Studi Kasus : Game Cookurubukan)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3013546837"
   },
   {
     "Title":"Pembangunan game edukasi mountaineering menggunakan construct 2",
@@ -141,13 +153,13 @@ const papers = {
   {
     "Title":"DEVELOPMENT OF GAME SEASON EXPLORER USING CONSTRUCT 2",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W7220449930"
   },
   {
     "Title":"PEMANFAATAN MEDIA PEMBELAJARAN BERBASIS GAME EDUKASI MENGGUNAKAN APLIKASI CONSTRUCT 2 PADA MATA PELAJARAN KOMPUTER DAN JARINGAN DASAR",
     "Citations":174,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W3128886343"
   },
   {
@@ -201,7 +213,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Edukasi Berbasis Web Pada Materi Bangun Ruang Dengan Construct 2",
     "Citations":26,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.30762\/factor_m.v4i1.3355"
   },
   {
@@ -217,27 +229,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.36040\/jati.v9i6.16321"
   },
   {
-    "Title":"How to construct a believable opponent using cognitive modeling in the game of set",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2572623731"
-  },
-  {
     "Title":"Pengembangan Game Edukasi Berbasis Web Untuk Anak Usia Dini Dengan Construct 2",
     "Citations":13,
     "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.32672\/jnkti.v6i3.6213"
   },
   {
-    "Title":"Testing the Predictive Validity and Construct of Pathological Video Game Use",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/bs5040602"
-  },
-  {
     "Title":"Rancang Bangun Game Edukasi Pengenalan Huruf Hijaiyah Menggunakan Construct 2",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.33084\/jsakti.v6i1.4639"
   },
   {
@@ -321,7 +321,7 @@ const papers = {
   {
     "Title":"PERANCANGAN GAME EDUKASI PETUALANGAN ANAK PRAMUKA DENGAN MENGGUNAAN SCIRRA CONSTRUCT 3",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7220539316"
   },
   {
@@ -367,12 +367,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.31949\/stima.v7i0.863"
   },
   {
-    "Title":"PERANCANGAN GAME MULTIPLAYER ONLINE ULAR TANGGA BERGENRE STRATEGI MENGGUNAKAN CONSTRUCT 2",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2978524486"
-  },
-  {
     "Title":"RANCANG BANGUN GAME PETUALANGAN SAVE ORANGUTAN BERBASIS ANDROID MENGGUNAKAN CONSTRUCT 2Build Design Adventure Game Save Orangutan Based on Android Using Construct 2",
     "Citations":1,
     "Game Engine - Actual":"Construct 2",
@@ -393,7 +387,7 @@ const papers = {
   {
     "Title":"Pembuatan Game Android \u201cRescue Ranger\u201d Menggunakan Construct 2 Bagian Banjir",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W2261650250"
   },
   {
@@ -417,7 +411,7 @@ const papers = {
   {
     "Title":"RANCANG BANGUN APLIKASI GAME PADA PLATFORM ANDROID MENGGUNAKAN CONSTRUCT 2",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W3047167886"
   },
   {
@@ -447,13 +441,13 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME ARCADE 2D \u201cFRUIT DASH\u201d MENGGUNAKAN JAVASCRIPT PADA GAME ENGINE CONSTRUCT 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.46880\/mtk.v10i2.3104"
   },
   {
     "Title":"Pemanfaatan Media Pembelajaran Game Edukasi Untuk Siswa SMP Berbasis Construct",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct",
     "Link":"https:\/\/doi.org\/10.38204\/darmaabdikarya.v3i2.2092"
   },
   {

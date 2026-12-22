@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W8815801"
   },
   {
-    "Title":"Building Your First Multi-Level Game in Kivy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5031-0_5"
-  },
-  {
     "Title":"Quantum Tic Tac Toe",
     "Citations":0,
     "Game Engine - Actual":"Kivy",

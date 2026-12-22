@@ -1,6 +1,162 @@
 const papers = { 
  "data": [
   {
+    "Title":"UBG: An Unreal BattleGround Benchmark With Object-Aware Hierarchical Proximal Policy Optimization.",
+    "Citations":"",
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1109\/TNNLS.2025.3567001"
+  },
+  {
+    "Title":"Unidentified: Simulation-based education in forensic odontology.",
+    "Citations":"",
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1016\/j.jflm.2025.102865"
+  },
+  {
+    "Title":"U3UNet: An accurate and reliable segmentation model for forest fire monitoring based on UAV vision.",
+    "Citations":"",
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1016\/j.neunet.2025.107207"
+  },
+  {
+    "Title":"DomeVR: Immersive virtual reality for primates and rodents.",
+    "Citations":39,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0308848"
+  },
+  {
+    "Title":"Rendering protein structures inside cells at the atomic level with Unreal Engine.",
+    "Citations":21,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1101\/2023.12.08.570879"
+  },
+  {
+    "Title":"Design and Evaluation of Using Head-Mounted Virtual Reality for Learning Clinical Procedures: Mixed Methods Study.",
+    "Citations":38,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.2196\/46398"
+  },
+  {
+    "Title":"Accuracy and precision of stimulus timing and reaction times with Unreal Engine and SteamVR.",
+    "Citations":53,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0231152"
+  },
+  {
+    "Title":"Transformer-based 3D pose estimation pipeline with modular SmoothNet integration for animation generation.",
+    "Citations":"",
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1038\/s41598-026-54621-x"
+  },
+  {
+    "Title":"A model of the Unity High-Definition Render Pipeline, with applications to flat-panel and head-mounted display characterization.",
+    "Citations":24,
+    "Game Engine - Actual":"Unity",
+    "Link":"https:\/\/doi.org\/10.1167\/jov.26.4.12"
+  },
+  {
+    "Title":"Application of mixed augmented reality with holographic platform for interactive teaching of veterinary osteology.",
+    "Citations":23,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1186\/s41205-026-00313-1"
+  },
+  {
+    "Title":"Building an Extracorporeal Membrane Oxygenation Digital Twin Using High-Resolution Patient Data: An artificial intelligence model for virtual reality simulation.",
+    "Citations":"",
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1093\/icvts\/ivag047"
+  },
+  {
+    "Title":"Research on the influence of virtual reality on muscle fatigue during rowing ergometer exercise - pilot study.",
+    "Citations":46,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0342166"
+  },
+  {
+    "Title":"OCC-Based Positioning Method for Autonomous UAV Navigation in GNSS-Denied Environments: An Offshore Wind Farm Simulation Study.",
+    "Citations":27,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.3390\/s25247569"
+  },
+  {
+    "Title":"MetaAcuPoint: MetaHuman-Generated Synthetic Data for Hand Acupoint Localization.",
+    "Citations":36,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.3390\/healthcare13233093"
+  },
+  {
+    "Title":"Integration of a virtual reality system with a FES-assisted trike for rehabilitation of individuals with spinal cord injury.",
+    "Citations":"",
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1109\/EMBC58623.2025.11253356"
+  },
+  {
+    "Title":"Multi-Weather DomainShifter: A Comprehensive Multi-Weather Transfer LLM Agent for Handling Domain Shift in Aerial Image Processing.",
+    "Citations":106,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.3390\/jimaging11110395"
+  },
+  {
+    "Title":"Construction of UE4 model and virtual experience technology for Qiang ethnic architectural environment based on improved A* algorithm.",
+    "Citations":37,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1038\/s41598-025-25617-w"
+  },
+  {
+    "Title":"Graph-Driven Micro-Expression Rendering with Emotionally Diverse Expressions for Lifelike Digital Humans.",
+    "Citations":50,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.3390\/biomimetics10090587"
+  },
+  {
+    "Title":"SegGen: An Unreal Engine 5 Pipeline for Generating Multimodal Semantic Segmentation Datasets.",
+    "Citations":34,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.3390\/s25175569"
+  },
+  {
+    "Title":"Instance Segmentation Method for Insulators in Complex Backgrounds Based on Improved SOLOv2.",
+    "Citations":27,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.3390\/s25175318"
+  },
+  {
+    "Title":"TRIumph in nanotoxicology: simplifying transcriptomics into a single predictive variable.",
+    "Citations":"",
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1039\/d5nh00330j"
+  },
+  {
+    "Title":"An End-to-End Depth-Based Pipeline for Selfie Image Rectification.",
+    "Citations":"",
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1109\/TPAMI.2025.3604574"
+  },
+  {
+    "Title":"Development of an Interactive Digital Human with Context-Sensitive Facial Expressions.",
+    "Citations":41,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.3390\/s25165117"
+  },
+  {
+    "Title":"AUSPEX: An integrated open-source decision-making framework for UAVs in rescue missions.",
+    "Citations":62,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.3389\/frobt.2025.1583479"
+  },
+  {
+    "Title":"Research on the improvement of daily living skills of children with autism in virtual campus environments.",
+    "Citations":28,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1038\/s41598-025-08224-7"
+  },
+  {
+    "Title":"Improved double DQN with deep reinforcement learning for UAV indoor autonomous obstacle avoidance.",
+    "Citations":39,
+    "Game Engine - Actual":"Unreal Engine",
+    "Link":"https:\/\/doi.org\/10.1038\/s41598-025-02356-6"
+  },
+  {
     "Title":"PENGARUH UNREAL ENGINE DALAM PERKEMBANGAN DUNIA GAME",
     "Citations":8,
     "Game Engine - Actual":"Unreal Engine",
@@ -21,7 +177,7 @@ const papers = {
   {
     "Title":"Game Based Learning Using Unreal Engine",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-14070-0_72"
   },
   {
@@ -35,24 +191,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.3169\/itej.71.353"
-  },
-  {
-    "Title":"Game Development with Unreal Engine 4",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3094678209"
-  },
-  {
-    "Title":"GAME DEVELOPMENT USING UNREAL ENGINE 4",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3188480161"
-  },
-  {
-    "Title":"3d coop game using unreal engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36948\/ijfmr.2025.v07i03.41000"
   },
   {
     "Title":"UnrealCV: Connecting Computer Vision to Unreal Engine",
@@ -93,7 +231,7 @@ const papers = {
   {
     "Title":"Verifying Game Logic in Unreal Engine 5 Blueprint Visual Scripting System Using Model Checking",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1145\/3551349.3560505"
   },
   {
@@ -101,12 +239,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.23919\/mipro.2018.8400282"
-  },
-  {
-    "Title":"Unreal engine 4 for computer scientists",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3014183336"
   },
   {
     "Title":"What\u2019s Inside Unreal Engine? - A Curious Gaze!",
@@ -129,14 +261,8 @@ const papers = {
   {
     "Title":"\u041e\u0421\u041e\u0411\u041b\u0418\u0412\u041e\u0421\u0422\u0406 \u0420\u041e\u0417\u0420\u041e\u0411\u041a\u0418 \u0410\u0412\u0422\u041e\u0420\u0421\u042c\u041a\u041e\u0407 2D \u0413\u0420\u0418 \u0417 \u0412\u0418\u041a\u041e\u0420\u0418\u0421\u0422\u0410\u041d\u041d\u042f\u041c \u0406\u0413\u0420\u041e\u0412\u041e\u0413\u041e \u0420\u0423\u0428\u0406\u042f UNREAL ENGINE 5",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.31891\/2307-5732-2025-351-29"
-  },
-  {
-    "Title":"Unreal Engine 4 AI programming essentials : create responsive and intelligent game AI using Blueprints in Unreal Engine 4",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2618058532"
   },
   {
     "Title":"Naval Wargame Prototyping: Multiplayer Real-Time Strategy Game Simulation Using Unreal Engine",
@@ -169,28 +295,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2797107431"
   },
   {
-    "Title":"Universal Real-Time Strategy Game in Unreal Engine",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22214\/ijraset.2022.40800"
-  },
-  {
     "Title":"Teaching introductory game development with unreal engine: Challenges, strategies, and experiences",
     "Citations":0,
     "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W1810960314"
-  },
-  {
-    "Title":"Pembuatan Game \u201cLabirin Escape\u201d Berbasis Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2626686263"
-  },
-  {
-    "Title":"Dreamkeeper: 3D Game Using Unreal Engine 4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2734986290"
   },
   {
     "Title":"Viability of developing a video game with Unreal Engine",
@@ -201,14 +309,8 @@ const papers = {
   {
     "Title":"Jumping AI for Unreal Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W3035904900"
-  },
-  {
-    "Title":"The cartographer : 3D unreal-engine exploration game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3122331491"
   },
   {
     "Title":"First-person 3D game development with Unreal Engine 4",
@@ -243,13 +345,13 @@ const papers = {
   {
     "Title":"Exploring Unreal Engine: Developing a Single-Player Digital Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.26258\/heal.hua.7467"
   },
   {
     "Title":"Comparative Analysis of Modern Game Engines: Unity and Unreal Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1109\/ecai69016.2026.11613575"
   },
   {
@@ -279,7 +381,7 @@ const papers = {
   {
     "Title":"Marauder: Recovering Unreal Engine type mappings from game files alone",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.36645"
   },
   {

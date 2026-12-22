@@ -15,25 +15,19 @@ const papers = {
   {
     "Title":"Convincing Cloud Rendering \u2013 An Implementation of Real-Time Dynamic Volumetric Clouds in Frostbite",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/openalex.org\/W2531356153"
-  },
-  {
-    "Title":"Resource defense in a group-foraging context",
-    "Citations":95,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/beheco\/14.1.2"
   },
   {
     "Title":"ANCIENT ARCHITECTURE IN VIRTUAL REALITY DOES IMMERSION REALLY AID LEARNING",
     "Citations":27,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W52522874"
   },
   {
     "Title":"A remote training platform for learning physical skills using an AI powered virtual coach and a novel IoT sensing mat",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3610542.3640770"
   },
   {
@@ -65,12 +59,6 @@ const papers = {
     "Citations":14,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1201\/b21261-11"
-  },
-  {
-    "Title":"Modeling the exploitation of common oil and gas resources under different conditions of resource distribution and extraction power: A game theory approach",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.resourpol.2023.103862"
   },
   {
     "Title":"Measuring Game-Play Performance and Perceived Immersion in a Domed Planetarium Projection Environment",
@@ -133,12 +121,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1524085655"
   },
   {
-    "Title":"Iran and Qatar Cooperation in Gas Production from South Pars (North Dome) Gas-Condensate Field: A Game Theory Framework",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2968628867"
-  },
-  {
     "Title":"An innovative breathing game applied with textile sensors",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
@@ -159,7 +141,7 @@ const papers = {
   {
     "Title":"A Dome-Shaped Interface Embedded with Low-Cost Infrared Sensors for Car-Game Control by Gesture Recognition",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-20916-6_53"
   },
   {
@@ -179,12 +161,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"OpenRelativity",
     "Link":"https:\/\/openalex.org\/W2567044008"
-  },
-  {
-    "Title":"Impact Analysis and Sound Insulation Improvement Plan for Inflow and Outflow Noise in Domestic Domed Stadium Construction - Focus on Gocheok Sky Dome -",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2789286920"
   },
   {
     "Title":"Independent game development for immersive dome projection",
@@ -207,14 +183,8 @@ const papers = {
   {
     "Title":"\u4f4e\u30b3\u30b9\u30c8\u666e\u53ca\u578b\u3092\u6307\u5411\u3057\u305f\u533b\u7642\u753b\u50cf\u30b7\u30b9\u30c6\u30e0\u306e\u7814\u7a76",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7208494787"
-  },
-  {
-    "Title":"The Chronicle, Vol. LXXIII, Issue 9",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7210373357"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

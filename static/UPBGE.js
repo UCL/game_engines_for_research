@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"SIMULADOR DE LAN\u00c7AMENTO OBL\u00cdQUO DE UM CORPO EXTENSO COM BLENDER : Simulador aplicado ao ensino de F\u00edsica",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"UPBGE",
     "Link":"https:\/\/openalex.org\/W7220619252"
   },
   {

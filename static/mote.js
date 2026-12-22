@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Initial usability assessment of off-the-shelf video game consoles for clinical game-based motor rehabilitation",
     "Citations":184,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1179\/108331909x12488667117258"
   },
   {
@@ -39,14 +39,8 @@ const papers = {
   {
     "Title":"Elevers m\u00f8te med komplekse utfordringer i digitale spill i naturfag Students\u2019 dealing with complex issues in video gaming in school science",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5617\/nordina.779"
-  },
-  {
-    "Title":"Interactive Exploration System: A User-Centered Interaction Approach in Semantics Visualizations",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/cw.2012.45"
   },
   {
     "Title":"Learning through Virtual Environment",
@@ -55,34 +49,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.35940\/ijeat.f1062.0886s219"
   },
   {
-    "Title":"Dreams, Freedom of Speech, and the Demonic Affiliations of Robin Goodfellow",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17613\/147gk-h7h45"
-  },
-  {
     "Title":"Er olje og gass kontroversielt i geofagsundervisningen? : et casestudie av arrangementet PetroChallenge",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2500132845"
   },
   {
-    "Title":"Estimating the orientation of a game controller from inertial and magnetic measurements",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2942088380"
-  },
-  {
     "Title":"Projeto Pula-Carrapato: o jogo digital como forma de di\u00e1logo para a preven\u00e7\u00e3o em sa\u00fade de um p\u00fablico infantojuvenil",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3088293580"
-  },
-  {
-    "Title":"Book Reviews",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1540-6563.2001.tb01480.x"
   },
   {
     "Title":"Supply and Demand - A Multiplayer Classroom Learning Game",

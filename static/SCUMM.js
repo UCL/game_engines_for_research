@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Narrative and Spatial Form in Digital Media: A Platform Study of the SCUMM Engine and Ron Gilbert\u2019s The Secret of Monkey Island",
     "Citations":33,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SCUMM",
     "Link":"https:\/\/doi.org\/10.1177\/1555412012440317"
   },
   {

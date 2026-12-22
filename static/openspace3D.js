@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"AN\u00c1LISE DE GAME ENGINE PARA PROTOTIPA\u00c7\u00c3O DE OBJETO DE APRENDIZAGEM EM REALIDADE AUMENTADA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSpace3D",
     "Link":"https:\/\/doi.org\/10.5151\/16ergodesign-0008"
   }
 ]}

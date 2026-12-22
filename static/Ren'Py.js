@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Pengembangan Media Edubuddy Menggunakan Ren\u2019py untuk Meningkatkan Keterampilan Membaca Nyaring Siswa Kelas II Sekolah Dasar",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.53494\/jpvr.v3i2.266"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"\"Just because it's gay?\": transgressive design in queer coming of age visual novels",
     "Citations":71,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.1145\/3235765.3235778"
   },
   {
@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"Pembuatan Game Visual Novel Sebagai Media Perkuliahan Menggunakan Ren\u2019Py Berbasis Android",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.61179\/jurnalinfact.v8i01.467"
   },
   {
@@ -117,7 +117,7 @@ const papers = {
   {
     "Title":"Learning Programming Using Python: The Case of the DigiWorld Educational Game",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.24018\/ejeng.2021.0.cie.2750"
   },
   {
@@ -243,7 +243,7 @@ const papers = {
   {
     "Title":"VISUAL NOVEL \u2018DUSTBIN DREAMING\u2019A BULLY STORY",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W2971069423"
   },
   {
@@ -303,7 +303,7 @@ const papers = {
   {
     "Title":"Making A Web-Based Visual Novel Game To Introduce The Library Of UNIKA Soegijapranata",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.24167\/jbt.v4i1.10515"
   },
   {
@@ -375,7 +375,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME VISUAL NOVEL DENGAN METODE GDLC (STUDI KASUS PADA MATERI GEOMETRI ANALITIK BIDANG)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7165284774"
   },
   {
@@ -453,7 +453,7 @@ const papers = {
   {
     "Title":"EVORIS: Development of a Ren\u2019Py-Based Educational Game Using MDLC for Creativity, Innovation, and Entrepreneurship Learning in Vocational High Schools",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7225434104"
   },
   {

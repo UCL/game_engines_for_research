@@ -1,47 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Dis-Enclosure: The Deconstruction of Christianity",
-    "Citations":40,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W593262923"
-  },
-  {
-    "Title":"\u201cTo condemn the Revolution is to condemn Christ\u201d: Radicalization, Moral Redemption, and the Sacrifice of Civil Society in Cuba, 1960",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/00182168-2008-045"
-  },
-  {
-    "Title":"\u904a\u6232\u8207\u5716\uff08\u5f62\uff09\u50cf\uff1a\u9ad8\u9054\u7f8e\u300a\u771f\u7406\u8207\u65b9\u6cd5\u300b\u4e4b\u85dd\u8853\u8a6e\u91cb\u5e95\u8a6e\u91cb",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.6840\/cycu.2014.00379"
-  },
-  {
-    "Title":"Revisiting Gabriel Knight. Troubled Hero and Unknowing Servant of the King of Kings",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.11588\/rel.2015.0.18516"
-  },
-  {
-    "Title":"Introduction: Solidarity and Utopia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/utopianstudies.29.2.0127"
-  },
-  {
-    "Title":"An Arresting Portrayal: Marco Cianfanelli's Release at the Nelson Mandela Capture Site",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/afar_a_00433"
-  },
-  {
-    "Title":"Book Reviews",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.0022-3840.1977.1101_128.x"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

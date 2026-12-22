@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME ARCADE 2D \u201cFRUIT DASH\u201d MENGGUNAKAN JAVASCRIPT PADA GAME ENGINE CONSTRUCT 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.46880\/mtk.v10i2.3104"
   },
   {
@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3656156.3665432"
   },
   {
-    "Title":"Arcade mania! : the turbo-changed world of Japan's game centers",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W358057289"
-  },
-  {
     "Title":"Virtual Reality Arcade Game in Game-Based Learning for Cultural Heritage",
     "Citations":12,
     "Game Engine - Actual":"Not stated",
@@ -63,26 +57,20 @@ const papers = {
   {
     "Title":"Simulation Bicycle Arcade Game with VR Bike",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/iseeie55684.2022.00039"
   },
   {
     "Title":"MakeCode arcade platform for game-based learning",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"MakeCode Arcade",
     "Link":"https:\/\/doi.org\/10.2298\/csis231111021v"
   },
   {
     "Title":"Arcade video game platform built upon multiple sensors",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/mfi.2008.4648118"
-  },
-  {
-    "Title":"\u2018Game Viewing\u2019 as a Meta\/Game: From Viewing Arcade Game To Viewing Internet Game Broadcasting",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2945118746"
   },
   {
     "Title":"Game On! Inspired CS Education with MakeCode Arcade",
@@ -93,7 +81,7 @@ const papers = {
   {
     "Title":"Development of multi arcade game platform applying smart devices",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.7583\/jkgs.2015.15.5.119"
   },
   {
@@ -109,34 +97,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.24912\/jiksi.v8i2.11534"
   },
   {
-    "Title":"Commodore 64 Assembly Language Arcade Game Programming",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2418350719"
-  },
-  {
     "Title":"Development of Mobile Arcade Game using Unity 3D Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2909585671"
-  },
-  {
-    "Title":"Payback - A Revenge Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2948133697"
-  },
-  {
-    "Title":"FPGA Arcade-Style game: Unicorn Run",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3207419302"
-  },
-  {
-    "Title":"\u25fe Moon Wolf, a Space Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b16727-11"
   },
   {
     "Title":"PEMBUATAN GAME ARCADE \u201cSAVE OUR PLANET\u201d BERBASIS ANDROID",
@@ -163,12 +127,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3721251.3734057"
   },
   {
-    "Title":"Reviving the Classic Arcade Experience: Designing a Video Game and Arcade Cabinet",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7155462377"
-  },
-  {
     "Title":"Game Analysis using Blockly Programming MakeCode arcade",
     "Citations":0,
     "Game Engine - Actual":"MakeCode Arcade",
@@ -177,37 +135,19 @@ const papers = {
   {
     "Title":"Game Avoid Viruses: Pengembangan Game Edukasi 3D Unity Berbasis Arcade",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7220021182"
-  },
-  {
-    "Title":"Development of a Web-Based Game Arcade Platform",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7224699136"
-  },
-  {
-    "Title":"GAME ACTION ARCADE \\\"COCO RUSH\\\" PADA PLATFORM ANDROID",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W88344200"
-  },
-  {
-    "Title":"A game interface for a video arcade machine simulator",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W965009995"
   },
   {
     "Title":"PEMBUATAN GAME MOBILE ARCADE \u201cCOVID GO AWAY\u201d BER PLATFORM ANDROID",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.24912\/jiksi.v9i1.11564"
   },
   {
     "Title":"The Game Optimization using the Action Patterns of Monster in Mobile Arcade Game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W289779333"
   },
   {
@@ -227,12 +167,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3179053460"
-  },
-  {
-    "Title":"Design and Development of 2D Space Shooter Game and Arcade Game Using Unity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003465775-17"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

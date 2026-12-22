@@ -43,21 +43,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/morse48060.2019.8998719"
   },
   {
-    "Title":"CRYENGINE Game Development Blueprints",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2764088271"
-  },
-  {
     "Title":"An analysis of game engines",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, CryEngine, Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7213711790"
   },
   {
     "Title":"Reinforcement Learning for All: An Implementation Using Unreal Engine Blueprint",
     "Citations":17,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1109\/csci.2017.136"
   },
   {
@@ -99,13 +93,13 @@ const papers = {
   {
     "Title":"Adding stereoscopic 3D to 3D games with the TriOviz SDK, optimizing the stereoscopic viewing experience",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine",
     "Link":"https:\/\/doi.org\/10.22819\/kscg.2014.27.1.012"
   },
   {
     "Title":"Real-time aplikace v prostor\u00e1ch budovy FAI UTB",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine",
     "Link":"https:\/\/openalex.org\/W2264660322"
   },
   {

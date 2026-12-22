@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/digitalheritage.2013.6744840"
   },
   {
-    "Title":"Game Development with Blender",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2620639717"
-  },
-  {
     "Title":"Using the blender game engine for real-time emulation of production devices",
     "Citations":11,
     "Game Engine - Actual":"Blender Game Engine",
@@ -65,12 +59,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.17667\/riim.2019.1\/5."
-  },
-  {
-    "Title":"PEMBANGUNAN GAME FIRST PERSON SHOOTER 3D ALIEN HUNTER",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34010\/komputa.v2i1.73"
   },
   {
     "Title":"Real-Time Particle Systems in the Blender Game Engine",
@@ -171,7 +159,7 @@ const papers = {
   {
     "Title":"PROJEKT GRY KOMPUTEROWEJ Z WYKORZYSTANIEM BLENDER GAME ENGINE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W7248281055"
   },
   {
@@ -291,7 +279,7 @@ const papers = {
   {
     "Title":"BlenderCAVE: Easy VR Authoring for Multi-Screen Displays",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.2312\/pt.20111134"
   },
   {
@@ -363,7 +351,7 @@ const papers = {
   {
     "Title":"Simulador de ve\u00edculos subaqu\u00e1ticos n\u00e3o tripulados e estruturas do tipo cabo",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W3200947622"
   },
   {
@@ -387,7 +375,7 @@ const papers = {
   {
     "Title":"SIMULADOR DE LAN\u00c7AMENTO OBL\u00cdQUO DE UM CORPO EXTENSO COM BLENDER : Simulador aplicado ao ensino de F\u00edsica",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"UPBGE",
     "Link":"https:\/\/openalex.org\/W7220619252"
   },
   {

@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/mce.2025.3565227"
   },
   {
-    "Title":"3D Shooters for Doom",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0587-7_5"
-  },
-  {
     "Title":"Automated Tailoring of the Doom Engine for Handheld Gaming Devices",
     "Citations":0,
     "Game Engine - Actual":"Doom engine",

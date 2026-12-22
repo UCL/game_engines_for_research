@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Hunting in the jungle with gun and guide after large game; adapted from \"Les animaux sauvages,\" by Warren F. Kellogg ...",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.42429"
-  },
-  {
-    "Title":"THE SMELL OF SOPHOKLES'SALMONEUS: TECHNOLOGY, SCATOLOGY, METATHEATRE",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/rmu.2014.1"
-  },
-  {
     "Title":"Aroma Release of Olfactory Displays Based on Audio-Visual Content",
     "Citations":12,
     "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.3390\/app9224866"
-  },
-  {
-    "Title":"Instream Flow Incremental Methodology (IFIM) for Modelling Fish Habitat",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14796\/jwmm.r176-01"
   },
   {
     "Title":"Towards a User-Friendly System for Environmental Sound Synthesis in Games",
@@ -31,34 +13,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3182142085"
   },
   {
-    "Title":"Mary Dooley oral history interview by Danielle Riley, April 6, 2004",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1566755608"
-  },
-  {
     "Title":"Study of Graphic Engine Arithmetic and Application",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2360686412"
-  },
-  {
-    "Title":"Days of Thunder (2010 Video Game)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2990223966"
-  },
-  {
-    "Title":"Distance-Delayed Sounds",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b22247-10"
-  },
-  {
-    "Title":"First Grade",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/453103"
   },
   {
     "Title":"Chanting Cupcake",
@@ -67,46 +25,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-16466-8_3"
   },
   {
-    "Title":"Yezidi Rain-Making and Rain-Stopping Rituals in Armenia: Semantics of Mythological Motifs",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31250\/2618-8600-2023-2(20)-139-162"
-  },
-  {
-    "Title":"Seminole",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7134592427"
-  },
-  {
-    "Title":"IM- (prefix)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135543343"
-  },
-  {
     "Title":"Real-Time Procedural Audio for Immersive Gameplay with MetaSounds",
     "Citations":0,
     "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-33805-1_17"
-  },
-  {
-    "Title":"Artistic research and the \"Butterfly effect\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1139196488"
-  },
-  {
-    "Title":"A Diversity of Voices in a \"Vast Wasteland\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W143746446"
-  },
-  {
-    "Title":"Takeshi Kitano",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/obo\/9780199791286-0356"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

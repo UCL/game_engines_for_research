@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Perancangan Game Virus Survivor Untuk Pendidikan Kesehatan Dengan Metode Game Development Life Cycle",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Buildbox",
     "Link":"https:\/\/doi.org\/10.35746\/jtim.v1i2.20"
   },
   {

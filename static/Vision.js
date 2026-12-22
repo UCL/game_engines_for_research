@@ -7,6 +7,42 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
+    "Title":"The Creation of Artificial Data for Training a Neural Network Using the Example of a Conveyor Production Line for Flooring.",
+    "Citations":54,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.3390\/jimaging11050168"
+  },
+  {
+    "Title":"Low-cost Vision-Based 3D Elbow Tracking for Post-Stroke Rehabilitation: Development and Pilot Evaluation of a Serious Game.",
+    "Citations":"",
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1109\/TNSRE.2025.3591104"
+  },
+  {
+    "Title":"Generative AI in Game Design: Enhancing Creativity or Constraining Innovation?",
+    "Citations":62,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.3390\/jintelligence13060060"
+  },
+  {
+    "Title":"Comparison of a novel gamified binocular therapy and standard monocular patching therapy in treating unilateral amblyopia in young children: a prospective, multicenter, randomized controlled trial.",
+    "Citations":38,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1186\/s13063-025-08933-4"
+  },
+  {
+    "Title":"Efficacy of patching combined with action video games in amblyopic children aged 4-10\u2009years: A randomised clinical trial.",
+    "Citations":"",
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1111\/opo.13534"
+  },
+  {
+    "Title":"Haptic-Driven Serious Card Games for Older Adults: User Preferences Study.",
+    "Citations":55,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.2196\/73135"
+  },
+  {
     "Title":"Vision-Based Game Interface Using Human Gesture",
     "Citations":26,
     "Game Engine - Actual":"Not stated",
@@ -31,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s00779-015-0844-1"
   },
   {
-    "Title":"Are Large Vision Language Models Good Game Players?",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2503.02358"
-  },
-  {
     "Title":"VideoGameQA-Bench: Evaluating Vision-Language Models for Video Game Quality Assurance",
     "Citations":28,
     "Game Engine - Actual":"Not stated",
@@ -47,12 +77,6 @@ const papers = {
     "Citations":88,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s10846-018-0966-6"
-  },
-  {
-    "Title":"Video Game Vision Syndrome: A New Clinical Picture in Children?",
-    "Citations":85,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3928\/01913913-20170510-01"
   },
   {
     "Title":"Human-AI Collaborative Game Testing with Vision Language Models",
@@ -81,7 +105,7 @@ const papers = {
   {
     "Title":"Development of Augmented Reality Game Using Computer Vision Technology",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/sist61555.2024.10629276"
   },
   {
@@ -99,7 +123,7 @@ const papers = {
   {
     "Title":"A Vision Based Game Control Method",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/11573425_7"
   },
   {
@@ -111,7 +135,7 @@ const papers = {
   {
     "Title":"A Vision For Continuous Automated Game Design",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1707.09661"
   },
   {
@@ -119,12 +143,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3474699"
-  },
-  {
-    "Title":"Game Maps: Parkour Vision and Urban Relations",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9781137385673_11"
   },
   {
     "Title":"Stereo vision based 3D game interface",
@@ -147,7 +165,7 @@ const papers = {
   {
     "Title":"Multi-dimensional Game Interface with Stereo Vision",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/11558651_36"
   },
   {
@@ -171,7 +189,7 @@ const papers = {
   {
     "Title":"Visi\u00f3n Computacional aplicada a Game Balancing",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1125430931"
   },
   {
@@ -181,27 +199,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1664279283"
   },
   {
-    "Title":"Evaluation of vision training using 3D play game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1117\/12.2082781"
-  },
-  {
     "Title":"Vision based game controller interface",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icara.2000.4803973"
-  },
-  {
-    "Title":"Sports vision services afford patients 'good game'",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2134522172"
   },
   {
     "Title":"Vision: immersive locomotion interface for an AAA game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2183076443"
   },
   {
@@ -209,12 +215,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2246057084"
-  },
-  {
-    "Title":"Chapter 3 - The End Game: Values and Vision",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3169795741"
   },
   {
     "Title":"Ping pong game using computer vision",
@@ -225,7 +225,7 @@ const papers = {
   {
     "Title":"3D Escape Game on Chicken Vision - Playthrough",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.31890214"
   },
   {
@@ -255,13 +255,13 @@ const papers = {
   {
     "Title":"Altering gameplay behavior using stereoscopic 3D vision-based video game design",
     "Citations":21,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2556288.2557283"
   },
   {
     "Title":"DoDo game, a color vision deficiency screening test for young children",
     "Citations":17,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2556288.2557334"
   },
   {
@@ -305,24 +305,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1051\/epjconf\/202639101026"
-  },
-  {
-    "Title":"EYE SURGERY: THE VISION LAB - A Mathematical Horror Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.34524921"
-  },
-  {
-    "Title":"Can Vision-Language Models Synthesize Executable Game-Playing Programs?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.27741"
-  },
-  {
-    "Title":"COMMERCE AND VISION A GAME CHANGER IN DIGITAL WORLD",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.70945\/jsld.v06i01.0042"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

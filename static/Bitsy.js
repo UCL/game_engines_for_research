@@ -3,13 +3,13 @@ const papers = {
   {
     "Title":"Anti-Games, Fantasy Consoles, and the Rise of Speculative Game Development on Itch.io",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PICO-8, Bitsy",
     "Link":"https:\/\/doi.org\/10.1145\/3723498.3723739"
   },
   {
     "Title":"Playful Resilience: Empowering Recovery through Autobiographical Game-Based Storytelling in the Opioid Epidemic",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch, Twine, Bitsy",
     "Link":"https:\/\/doi.org\/10.1145\/3677095"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Shortest bitsies : une microexploration de Bitsy et des jeux d\u2019une minute ou moins cr\u00e9\u00e9s \u00e0 l\u00e6 Pang Pang Club",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/doi.org\/10.35562\/marge.1049"
   },
   {
@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"\u0406\u041d\u0422\u0415\u0413\u0420\u0410\u0426\u0406\u042f \u0406\u041d\u0421\u0422\u0420\u0423\u041c\u0415\u041d\u0422\u0423 \u0414\u041b\u042f \u0421\u0422\u0412\u041e\u0420\u0415\u041d\u041d\u042f \u0412\u0406\u0414\u0415\u041e\u0406\u0413\u041e\u0420 BITSY \u0412 \u041f\u0420\u0410\u041a\u0422\u0418\u041a\u0418 \u0412\u0418\u041a\u041b\u0410\u0414\u0410\u041d\u041d\u042f \u0413\u0423\u041c\u0410\u041d\u0406\u0422\u0410\u0420\u041d\u0418\u0425 \u0414\u0418\u0421\u0426\u0418\u041f\u041b\u0406\u041d",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/doi.org\/10.32782\/2412-9208-2024-3-333-344"
   },
   {
@@ -63,19 +63,13 @@ const papers = {
   {
     "Title":"Resonating Histories: Guaman Poma and Machiavelli in Pixel Art",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/doi.org\/10.32920\/ifmj.v5i1-2.2426"
-  },
-  {
-    "Title":"Getting Started with Bitsy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_2"
   },
   {
     "Title":"SACAR LA VOZ - INTERNATIONAL PERSPECTIVES ON CHILDREN'S VIDEO GAME DESIGN",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/doi.org\/10.25112\/bcij.v5i2.4489"
   },
   {
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"DPASSH 2026 call for proposals bitsy game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/doi.org\/10.7486\/dri.zc786x625"
   }
 ]}

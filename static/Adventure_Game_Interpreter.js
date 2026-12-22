@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"The Animation of Gamers and the Gamers as Animators in Sierra On-Line\u2019s Adventure Games",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Adventure Game Interpreter",
     "Link":"https:\/\/doi.org\/10.1177\/17468477211025665"
   }
 ]}

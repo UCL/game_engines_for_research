@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Games by End-Users: Analyzing Development Environments",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop, Stencyl",
     "Link":"https:\/\/doi.org\/10.1109\/sbgames54170.2021.00018"
   },
   {
@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"\u0e01\u0e32\u0e23\u0e40\u0e02\u0e35\u0e22\u0e19\u0e42\u0e1b\u0e23\u0e41\u0e01\u0e23\u0e21\u0e40\u0e01\u0e21\u0e14\u0e49\u0e27\u0e22 Stencyl \u0e01\u0e32\u0e23\u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e43\u0e19\u0e41\u0e1a\u0e1a\u0e28\u0e15\u0e27\u0e23\u0e23\u0e29\u0e17\u0e35\u0e48 21: Programming Game with Stencye Learning in the 21St Century",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Stencyl",
     "Link":"https:\/\/openalex.org\/W2465151562"
   },
   {
@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"Razvoj igara u Stencyl okru\u017eenju",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Stencyl",
     "Link":"https:\/\/openalex.org\/W2802063684"
   }
 ]}

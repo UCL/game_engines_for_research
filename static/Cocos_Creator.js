@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Scrutiny of Game-Based Learning Method as a Mechanism of Technology Integration to Ameliorate the Knowledge of High School Students in Chemistry 8",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos Creator",
     "Link":"https:\/\/openalex.org\/W7215247624"
   }
 ]}

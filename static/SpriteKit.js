@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"iOS Game Development using SpriteKit Framework with Swift Programming Language",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SpriteKit",
     "Link":"https:\/\/openalex.org\/W2419556963"
   },
   {
@@ -17,12 +17,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"SpriteKit",
     "Link":"https:\/\/doi.org\/10.14400\/jdc.2016.14.2.369"
-  },
-  {
-    "Title":"Adding Points and Sound",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2310-9_7"
   },
   {
     "Title":"Gamified AR fitness & calorie tracking iOS application",

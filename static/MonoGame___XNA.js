@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/1384271.1384338"
   },
   {
-    "Title":"Beginning XNA 3.0 Game Programming",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1818-0"
-  },
-  {
     "Title":"Object Oriented Design through game development in XNA",
     "Citations":12,
     "Game Engine - Actual":"XNA",
@@ -57,7 +51,7 @@ const papers = {
   {
     "Title":"Teaching game development using microsoft XNA game studio",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W2067142615"
   },
   {
@@ -65,12 +59,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.1145\/1597849.1384338"
-  },
-  {
-    "Title":"MonoGame Mastery: Build a Multi-Platform 2D Game and Reusable Game Engine",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6309-9"
   },
   {
     "Title":"Game Architecture for Business Simulation Games in XNA: The VTeam case",
@@ -97,15 +85,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W142397073"
   },
   {
-    "Title":"Pembuatan Game \"The Conqueror\" Menggunakan XNA 4.0",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1870175487"
-  },
-  {
     "Title":"3D visualization of conic sections in XNA game programming framework",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W1918099459"
   },
   {
@@ -163,28 +145,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2596947229"
   },
   {
-    "Title":"Introduction to Programming Through Game Development Using Microsoft Xna Game Studio",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2911770656"
-  },
-  {
     "Title":"WiiPlay: A XNA Third Person Game",
     "Citations":0,
     "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.2312\/pt.20091245"
-  },
-  {
-    "Title":"Introduction to XNA Game Studio 3.0",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1862-3_2"
-  },
-  {
-    "Title":"\u306f\u3058\u3081\u3066\u306eXNA Game Studio",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W635431851"
   },
   {
     "Title":"Technologie XNA",
@@ -197,12 +161,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"MonoGame",
     "Link":"https:\/\/openalex.org\/W7250454625"
-  },
-  {
-    "Title":"XNA Fundamental Game Programming Concepts",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1862-3_5"
   },
   {
     "Title":"Teaching graphics for games using Microsoft XNA",
@@ -225,7 +183,7 @@ const papers = {
   {
     "Title":"Evaluation and Extension of an XNA Game Library used in Software Architecture Projects",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W628756236"
   },
   {
@@ -243,7 +201,7 @@ const papers = {
   {
     "Title":"Fun, phone, and the future: Microsoft XNA game studio, Windows phone, and Kinect SDK",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.1145\/2157136.2157232"
   },
   {
@@ -265,18 +223,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2181582634"
   },
   {
-    "Title":"PEMBUATAN STRATEGY ROLE PLAYING GAME \\\"VIDDAR LEIT\\\" MENGGUNAKAN XNA STUDIO 4.O UNTUK PLATFORM XBOX 360",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W148227336"
-  },
-  {
-    "Title":"Building 2D Games with the XNA Framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3220-9_7"
-  },
-  {
     "Title":"XNA - based collision detection of camera",
     "Citations":0,
     "Game Engine - Actual":"XNA",
@@ -287,12 +233,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W2177845309"
-  },
-  {
-    "Title":"Adding Sounds to Your XNA 3.0 Project",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1856-2_7"
   },
   {
     "Title":"Koncepce a pou\u017eit\u00ed frameworku Monogame a knihovny Farseer Physics Engine",
@@ -307,22 +247,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2916998032"
   },
   {
-    "Title":"\u30b2\u30fc\u30e0\u4f5c\u308a\u3067\u5b66\u3076Visual C# 2008\u5165\u9580 : XNA Game Studio 3.0\u5bfe\u5fdc",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W629791072"
-  },
-  {
     "Title":"Moteur 3D,Systeme de navigation dans une sc\u00e8ne 3D avec XNA Game studio.",
     "Citations":0,
     "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W7135341867"
-  },
-  {
-    "Title":"To the Core - 2D sandbox roguelike in MonoGame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135680983"
   },
   {
     "Title":"Object-oriented Concept Learning using Reverse-engineering Method Based on XNA Game Development Environment",

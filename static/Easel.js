@@ -5,18 +5,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Pygame, Easel",
     "Link":"https:\/\/doi.org\/10.5120\/21323-4353"
-  },
-  {
-    "Title":"The Fine Art of Advertising",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W616483817"
-  },
-  {
-    "Title":"CONTEMPORARY ASPECTS IN THE FORMING OF THE ARCHITECTURAL AND ART ENVIRONMENT OF THE CITY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34660\/inf.2023.59.15.143"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -1,42 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"A Comprehensive Review on Cybersecurity Issues and Their Mitigation Measures in FinTech",
-    "Citations":78,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.52866\/ijcsm.2024.05.03.004"
-  },
-  {
-    "Title":"The Integration of Artificial Intelligence in Project Management: A Systematic Literature Review of Emerging Trends and Challenges",
-    "Citations":61,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.38043\/tiers.v5i2.5963"
-  },
-  {
-    "Title":"Sustainable Futures with Predictive Intelligence for Organizations in a Post-Growth Economy",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003633273"
-  },
-  {
-    "Title":"The Influence of Critical Thinking Implementation in Education: A Systematic Literature Review",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59188\/eduvest.v5i9.51391"
-  },
-  {
-    "Title":"Pengaruh Implementasi Game-Based Learning Terhadap Motivasi Belajar Siswa Pada Jenjang Pendidikan Dasar Di Indonesia",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55681\/nusra.v7i3.6538"
-  },
-  {
-    "Title":"The English park : royal, private & public",
-    "Citations":81,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1517958123"
-  },
-  {
     "Title":"Serious games and eating behaviors: A systematic review of the last 5 years (2018\u20132022)",
     "Citations":32,
     "Game Engine - Actual":"Not stated",
@@ -55,34 +19,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/infoman.2019.8714678"
   },
   {
-    "Title":"\u2018Gaming the System?\u2019 The Merits, Myths and Realities in Understanding Prison Architect: Security, Rehabilitation and Violence as Represented in the World's Bestselling Carceral Video Game",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/978-1-83867-447-220201010"
-  },
-  {
-    "Title":"Plato Meets Lawnmower Man in the Virtual Polis: The Case of PS 776",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/420718"
-  },
-  {
-    "Title":"STRIKE ONE! ALUMINUM. STRIKE TWO! MAPLE. WILL EAB BE STRIKE THREE?",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7139215"
-  },
-  {
     "Title":"Emerald City: A Roleplaying Sustainability Game",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7135\/upo9780857284006.017"
-  },
-  {
-    "Title":"Volume Editors",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0573-8555(08)00216-2"
   },
   {
     "Title":"Qualitative Evidence Synthesis of Juiciness Components in Educational Game Design: A Thematic Meta-Synthesis Using the MDA Framework",
@@ -95,12 +35,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21960087"
-  },
-  {
-    "Title":"Identifying the Key Success Factors of Advergames: A Meta-Synthesis Approach",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22059\/mmr.2026.411273.1250"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

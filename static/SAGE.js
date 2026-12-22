@@ -1,10 +1,40 @@
 const papers = { 
  "data": [
   {
+    "Title":"A Serious Game \"DiaPed\": Impact on Therapeutic Education for Children with Type 1 Diabetes in Tunisia.",
+    "Citations":27,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1177\/30502225251357044"
+  },
+  {
     "Title":"Identifying Key Principles and Commonalities in Digital Serious Game Design Frameworks: Scoping Review.",
     "Citations":68,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/54075"
+  },
+  {
+    "Title":"A Pilot Controlled Trial of Relaxation Training Combined with a Video Game Reinforcing Emotional Regulation to Improve Anger Management in Children and Adolescents.",
+    "Citations":"",
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1007\/s10802-024-01259-w"
+  },
+  {
+    "Title":"The Treasures of Renal Isle: Evaluating a Gamified Module While Enhancing Student Learning.",
+    "Citations":9,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1177\/23779608241290683"
+  },
+  {
+    "Title":"Using Gaming to Promote Vaccination Among Youth: A Systematic Review.",
+    "Citations":46,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1177\/23779608241256998"
+  },
+  {
+    "Title":"Testing a Behavioral Activation Gaming App for Depression During Pregnancy: Multimethod Pilot Study.",
+    "Citations":54,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.2196\/44029"
   },
   {
     "Title":"SAGE: Semantic-aware gray-box game regression testing with large language models",
@@ -25,124 +55,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W384363862"
   },
   {
-    "Title":"The Impact of Online Game Addiction on Adolescent Mental Health: A Systematic Review and Meta-analysis",
-    "Citations":116,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3889\/oamjms.2021.6234"
-  },
-  {
-    "Title":"Effects of Organophosphorus Insecticides on Sage Grouse in Southeastern Idaho",
-    "Citations":75,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3809623"
-  },
-  {
-    "Title":"The SAGE handbook of leadership",
-    "Citations":58,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.49-0972"
-  },
-  {
-    "Title":"Spatial Heterogeneity in Response of Male Greater Sage-Grouse Lek Attendance to Energy Development",
-    "Citations":50,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0097132"
-  },
-  {
-    "Title":"Brood Habitats of Sympatric Sage Grouse and Columbian Sharp-Tailed Grouse in Wyoming",
-    "Citations":63,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3808905"
-  },
-  {
-    "Title":"Movements and Radionuclide Concentrations of Sage Grouse in Southeastern Idaho",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3808063"
-  },
-  {
-    "Title":"Longest sage\u2010grouse migratory behavior sustained by intact pathways",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/jwmg.21274"
-  },
-  {
-    "Title":"Nesting Ecology of Greater Sage\u2010Grouse Centrocercus urophasianus at the Eastern Edge of their Historic Distribution",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2981\/09-005"
-  },
-  {
-    "Title":"Introducing the Berkeley Method of Entrepreneurship \u2013 a Game-Based Teaching Approach",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18260\/p.24367"
-  },
-  {
     "Title":"A Review of Research Questions, Theories and Methodologies for Game-Based Learning",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2894513333"
-  },
-  {
-    "Title":"The Hats Game. the Power of Constructors",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10958-021-05355-w"
-  },
-  {
-    "Title":"Finding Meaning in Abstract Games: A Deep Reading of Sage Solitaire",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26503\/dl.v2016i1.794"
-  },
-  {
-    "Title":"Social Effects of Online Game Addiction in Adolescents: A Systematic Review",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3174402116"
   },
   {
     "Title":"Game Genre Evolution for Educational Games",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1525425186"
-  },
-  {
-    "Title":"Book reviews : PASSIONATE SOCIOLOGY Ann Game and Andrew Metcalfe London, Sage, 1996, viii, 182 pp., \u00a335.00 (hardback)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/144078339703300322"
-  },
-  {
-    "Title":"She got Game: Das Spiel der Frau in der F\u00fchrungsrolle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-658-07498-2_18"
-  },
-  {
-    "Title":"Book Reviews No Shame in My Game: The Working Poor in the Inner City. By Katherine Newman. New York: Alfred A. Knopf and Russell Sage Foundation, 1999. Pp. 388. $27.95 (cloth).",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/516417"
-  },
-  {
-    "Title":"Parathyroid Identification and Preservation: Is Autofluorescence a Game Changer?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1089\/ve.2020.0190"
-  },
-  {
-    "Title":"CHAPTER SEVEN. Harvest Management for Greater Sage-Grouse: A CHANGING PARADIGM FOR GAME BIRD MANAGEMENT",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1525\/9780520948686-011"
-  },
-  {
-    "Title":"Data from: Greater sage-grouse (Centrocercus urophasianus) microsatellite genotypes and sample metadata, Northeastern Wyoming (2017\u20132023)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5061\/dryad.15dv41pd3"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

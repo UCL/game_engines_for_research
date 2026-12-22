@@ -17,12 +17,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"MelonJS",
     "Link":"https:\/\/openalex.org\/W1511032438"
-  },
-  {
-    "Title":"PEMBUATAN GAME \u201cPRINCE OF AYODYA\u201d MENGGUNAKAN HTML5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1525431713"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

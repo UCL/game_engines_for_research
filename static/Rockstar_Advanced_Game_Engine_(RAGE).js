@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"ANALISIS VISUAL SCENE VIDEO GAME RED DEAD REDEMPTION 2",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Rockstar Advanced Game Engine (RAGE)",
     "Link":"https:\/\/doi.org\/10.23887\/jjpsp.v13i2.65538"
   }
 ]}

@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Mobiilipelin toteuttaminen ja sill\u00e4 ansaitseminen",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/openalex.org\/W7245735533"
   }
 ]}

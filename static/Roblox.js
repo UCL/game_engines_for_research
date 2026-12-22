@@ -1,9 +1,57 @@
 const papers = { 
  "data": [
   {
+    "Title":"The impact of online games on creativity and the role of imagination.",
+    "Citations":89,
+    "Game Engine - Actual":"Roblox",
+    "Link":"https:\/\/doi.org\/10.3389\/fnbeh.2025.1561548"
+  },
+  {
+    "Title":"Developing a Roblox-Based Fire Drill Simulation for Safety Training in Occupational Health Education.",
+    "Citations":"",
+    "Game Engine - Actual":"Roblox",
+    "Link":"https:\/\/doi.org\/10.3233\/SHTI260642"
+  },
+  {
+    "Title":"Navigating parental concerns in children's engagement with roblox - a multi-method analysis of emotional and thematic patterns across online communities.",
+    "Citations":40,
+    "Game Engine - Actual":"Roblox",
+    "Link":"https:\/\/doi.org\/10.1186\/s40359-025-03802-w"
+  },
+  {
+    "Title":"Level Generation With Quantum Reservoir Computing.",
+    "Citations":"",
+    "Game Engine - Actual":"Roblox",
+    "Link":"https:\/\/doi.org\/10.1109\/MCG.2025.3591956"
+  },
+  {
+    "Title":"Evaluating the Effectiveness of a Roblox Video Game (Super U Story) in Improving Body Image Among Children and Adolescents in the United States: Randomized Controlled Trial.",
+    "Citations":96,
+    "Game Engine - Actual":"Roblox",
+    "Link":"https:\/\/doi.org\/10.2196\/66625"
+  },
+  {
+    "Title":"Empirical Evaluation of Metaverse Accessibility for People Who Use Alternative Input\/Output Methods.",
+    "Citations":"",
+    "Game Engine - Actual":"Roblox",
+    "Link":"https:\/\/doi.org\/10.3233\/SHTI230646"
+  },
+  {
+    "Title":"Metaverse-based social skills training programme for children with autism spectrum disorder to improve social interaction ability: an open-label, single-centre, randomised controlled pilot trial.",
+    "Citations":38,
+    "Game Engine - Actual":"Roblox",
+    "Link":"https:\/\/doi.org\/10.1016\/j.eclinm.2023.102072"
+  },
+  {
+    "Title":"Development and Application of a Metaverse-Based Social Skills Training Program for Children With Autism Spectrum Disorder to Improve Social Interaction: Protocol for a Randomized Controlled Trial.",
+    "Citations":40,
+    "Game Engine - Actual":"Roblox",
+    "Link":"https:\/\/doi.org\/10.2196\/35960"
+  },
+  {
     "Title":"Virtual Socialization Through Online Game: Social Interaction in Roblox",
     "Citations":17,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.24235\/edueksos.v14i01.18440"
   },
   {
@@ -33,7 +81,7 @@ const papers = {
   {
     "Title":"Using the Roblox Video Game Engine for Creating Virtual tours and Learning about the Sculptural Heritage",
     "Citations":126,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.3991\/ijet.v15i20.16535"
   },
   {
@@ -63,7 +111,7 @@ const papers = {
   {
     "Title":"Perception of Roblox game players toward interest in using Roblox Studio in the Karis Community (a community of female creators and developers in Roblox)",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.55681\/sentri.v5i2.5731"
   },
   {
@@ -99,7 +147,7 @@ const papers = {
   {
     "Title":"Representasi konten bertema LGBT pada platform game online Roblox: analisis perspektif komunikasi Islam",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.66914\/ygjf0957"
   },
   {
@@ -171,13 +219,13 @@ const papers = {
   {
     "Title":"Software Quality Enhancement Through Code Refactoring: An Empirical Evaluation of Roblox Game Development",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.1109\/icocseti63724.2025.11019538"
   },
   {
     "Title":"Analisis Perlindungan Hukum Anak Sebagai Korban Kejahatan Seksual Pada Platform Game Roblox",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.24815\/jr.v8i4.51194"
   },
   {
@@ -291,7 +339,7 @@ const papers = {
   {
     "Title":"JARGON TEKNIS DALAM KOMUNITAS GAME VIOLENCE DISTRICT DI ROBLOX",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.36277\/basataka.v9i1.1372"
   },
   {
@@ -303,13 +351,13 @@ const papers = {
   {
     "Title":"POLA KOMUNIKASI ORANG TUA DAN ANAK PECANDUM GAME ONLINE (ROBLOX) DI KOTA PURWAKARTA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7167444534"
   },
   {
     "Title":"PENGARUH KECANDUAN GAME ONLINE ROBLOX TERHADAP KOMUNIKASI INTERPERSONAL MAHASISWA DI KOTA BANDUNG",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7168440538"
   },
   {
@@ -327,7 +375,7 @@ const papers = {
   {
     "Title":"The Effect of Game Addiction and Perceived Value on App Purchase Intention of Roblox Game Players in Indonesia",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.26740\/jdbim.v5i1.74095"
   },
   {
@@ -363,7 +411,7 @@ const papers = {
   {
     "Title":"Efektivitas Pembelajaran Algoritma Menggunakan Game Edukasi Berbasis Roblox terhadap Motivasi Belajar Siswa",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.55681\/armada.v4i8.3457"
   },
   {
@@ -393,13 +441,13 @@ const papers = {
   {
     "Title":"KETIDAKSANTUNAN KESEMBRONOAN DAN MELECEHKAN MUKA PADA TUTURAN ANTARPEMAIN GAME ROBLOX",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7215997044"
   },
   {
     "Title":"PENGARUH INTENSITAS BERMAIN GAME ROBLOX TERHADAP DISIPLIN BELAJAR SISWA KELAS IV SEKOLAH DASAR",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7216194480"
   },
   {
@@ -459,7 +507,7 @@ const papers = {
   {
     "Title":"Pengaruh Trend dan Perilaku Konsumen terhadap Keputusan Pembelian Virtual Item Game Online Roblox",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7222366798"
   },
   {
@@ -477,7 +525,7 @@ const papers = {
   {
     "Title":"PENGARUH INTENSITAS BERMAIN GAME ROBLOX TERHADAP KOMPETENSI KOMUNIKASI INTERPERSONAL DI RUANG DIGITAL (Studi Pada Anggota Discord Asosiasi Komunitas Roblox Indonesia)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7225840552"
   },
   {
@@ -495,7 +543,7 @@ const papers = {
   {
     "Title":"Peer Pressure dan Agresi Verbal pada Remaja Pengguna Game Roblox di Surabaya",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.30996\/fn.v35i1.134108"
   },
   {
@@ -519,7 +567,7 @@ const papers = {
   {
     "Title":"Multiplayer Quartet Card Educational Game on Roblox Studio for Elementary School IPAS Learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.32877\/bt.v9i2.3985"
   },
   {

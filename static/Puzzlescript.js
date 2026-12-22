@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"The Puzzle Forecast: Tutorial Analytics Predict Trial and Error",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PuzzleScript",
     "Link":"https:\/\/doi.org\/10.1145\/3649921.3659854"
   },
   {
@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"vrozen \/ScriptButler",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PuzzleScript",
     "Link":"https:\/\/openalex.org\/W7162895039"
   }
 ]}

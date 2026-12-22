@@ -1,23 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Autopoetic essay: Attempting the living in poetic text",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54375\/001\/l7ftqjvm1m"
-  },
-  {
-    "Title":"Summary of the 1987 Fall Meeting",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209224799"
-  },
-  {
-    "Title":"Northern Light, volume 1, number 6",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7211368891"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

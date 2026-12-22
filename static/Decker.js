@@ -7,58 +7,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3217\/zfhe-7-04\/04"
   },
   {
-    "Title":"The Lord of the Rings' Interlace: From Tolkien to Tarot",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W214327579"
-  },
-  {
     "Title":"Breathing Games: Promoting Respiratory Health Through Co-creation",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1080\/14606925.2017.1352976"
   },
   {
-    "Title":"Illustrated Beetles of Quail Ridge Reserve",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2583185313"
-  },
-  {
-    "Title":"\u2026From the Editor",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/joe.21558"
-  },
-  {
-    "Title":"Introduction to the Focus Issue: Women and Museums",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/15501906241263501"
-  },
-  {
-    "Title":"BUILDING FORTITUDE: STRATEGIES FOR TEACHING TENDER TOPICS IN GERONTOLOGY CURRICULA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/geroni\/igae098.0880"
-  },
-  {
-    "Title":"HELIX Protocol: A Cryptographic Replacement Architecture for Global Healthcare Finance",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5199550"
-  },
-  {
     "Title":"From Here to There (FH2T): Educator Perceptions of Game-Based Algebraic Learning",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.51388\/20.500.12265\/262"
-  },
-  {
-    "Title":"Summer in the City: Baltimore Program Recruits SLPs to Help Students",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1044\/leader.scm1.11162006.4"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

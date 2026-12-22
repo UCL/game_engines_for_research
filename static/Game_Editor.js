@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"Cooperative game editor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7135953679"
   },
   {
@@ -69,7 +69,7 @@ const papers = {
   {
     "Title":"Evaluation of a mobile-based scaffolding board game developed by scaffolding-based game editor: analysis of learners\u2019 performance, anxiety and behavior patterns",
     "Citations":59,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s40692-022-00231-1"
   },
   {
@@ -87,13 +87,13 @@ const papers = {
   {
     "Title":"Improved visible to IR image transformation using synthetic data augmentation with cycle-consistent adversarial networks",
     "Citations":22,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1117\/12.2519121"
   },
   {
     "Title":"TANGO:H: Creating Active Educational Games for Hospitalized Children",
     "Citations":19,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-00569-0_17"
   },
   {
@@ -147,7 +147,7 @@ const papers = {
   {
     "Title":"Should I use my imagination?' An attempt at co-designing a game editor within an app for alternative communication with children with autism",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3702038.3702039"
   },
   {
@@ -159,7 +159,7 @@ const papers = {
   {
     "Title":"A game development environment to make 2D games",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.33115\/udg_bib\/cp.v9i18.22380"
   },
   {
@@ -201,7 +201,7 @@ const papers = {
   {
     "Title":"Computer Games for Interacting with a Rural Landscape",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-69168-6_27"
   },
   {
@@ -219,13 +219,13 @@ const papers = {
   {
     "Title":"The Educational Game Editor: The Design of a Program for Making Educational Computer Games",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W593836026"
   },
   {
     "Title":"A Demonstration of KiaiTime: A Mixed-Initiative PCGML Rhythm Game Editor",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1609\/aiide.v17i1.18916"
   },
   {
@@ -309,7 +309,7 @@ const papers = {
   {
     "Title":"A Game Editor for Virtual-Prismaker Learning Environment to Improve Teaching and Learning in Classroom",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2201344778"
   },
   {
@@ -339,7 +339,7 @@ const papers = {
   {
     "Title":"Jogo Enigmas da Divis\u00e3o",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Game Editor",
     "Link":"https:\/\/doi.org\/10.5540\/03.2015.003.01.0512"
   },
   {
@@ -453,7 +453,7 @@ const papers = {
   {
     "Title":"Ferramenta para edi\u00e7\u00e3o de jogos did\u00e1ticos por parametriza\u00e7\u00e3o",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7215755935"
   },
   {

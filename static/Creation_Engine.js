@@ -15,20 +15,14 @@ const papers = {
   {
     "Title":"Pengembangan Media Edubuddy Menggunakan Ren\u2019py untuk Meningkatkan Keterampilan Membaca Nyaring Siswa Kelas II Sekolah Dasar",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.53494\/jpvr.v3i2.266"
   },
   {
     "Title":"Augmenting Blueprints: A Mobile AR Viewer for Architectural Prototypes",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/accai61061.2024.10602426"
-  },
-  {
-    "Title":"A Living Lab Test Apartment for autonomy improvement of elderly and disabled people",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.rehab.2015.07.140"
   },
   {
     "Title":"Planning For Non-Player Characters By Learning From Demonstration",

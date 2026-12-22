@@ -7,6 +7,18 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
+    "Title":"Restoration Design of Chu Architecture: Zhanghua Tower Based on VR Technology.",
+    "Citations":22,
+    "Game Engine - Actual":"Virtools, Unity",
+    "Link":"https:\/\/doi.org\/10.1155\/2022\/1310462"
+  },
+  {
+    "Title":"Wayfinding in a virtual environment and Down syndrome: The impact of navigational aids.",
+    "Citations":"",
+    "Game Engine - Actual":"Virtools",
+    "Link":"https:\/\/doi.org\/10.1037\/neu0000578"
+  },
+  {
     "Title":"Computer Game Technology as a Tool for Participatory Design",
     "Citations":29,
     "Game Engine - Actual":"Virtools",
@@ -39,7 +51,7 @@ const papers = {
   {
     "Title":"Effective Optimization by Comparison with Game Loading Time for File Format of Textures - Based on Virtools Engine -",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.5392\/jkca.2007.7.5.072"
   },
   {
@@ -87,7 +99,7 @@ const papers = {
   {
     "Title":"A Case Study on the Development for P2P Network Connection Module by using Virtools Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W853239353"
   },
   {
@@ -159,7 +171,7 @@ const papers = {
   {
     "Title":"Systematic Research and Implementation of Sinology Knowledge with VR Technology",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.4304\/jcp.9.3.781-786"
   },
   {
@@ -177,7 +189,7 @@ const papers = {
   {
     "Title":"Parametric Design in Protospace 1.1",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W1550100539"
   },
   {
@@ -225,13 +237,13 @@ const papers = {
   {
     "Title":"Via Flaminia project. relief and Postprocesing data techniques",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W7250541995"
   },
   {
     "Title":"Cultural and Archaeological Virtual landscapes: the Case Study of the Appia Antica Park",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W7250623769"
   },
   {

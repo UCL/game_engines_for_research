@@ -1,40 +1,16 @@
 const papers = { 
  "data": [
   {
+    "Title":"Neurocognitive Dynamics of Translating Information From a Spatial Map Into Action.",
+    "Citations":93,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.1111\/psyp.70265"
+  },
+  {
     "Title":"JEDi - a digital educational game to support student training in identifying portuguese-written fake news: Case studies in high school, undergraduate and graduate scenarios",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s10639-023-12309-z"
-  },
-  {
-    "Title":"Escape game : du casse-t\u00eate \u00e0 l\u2019immersif",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221406865"
-  },
-  {
-    "Title":"Physically Interactive Robogames: Definition and design guidelines",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.robot.2013.04.017"
-  },
-  {
-    "Title":"Modern Death: How Medicine Changed the End of Life",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/aln.0000000000001716"
-  },
-  {
-    "Title":"Infinite Information, Worlds Without End: The Internet, Religion, and Virtual Realities",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780429285271-10"
-  },
-  {
-    "Title":"The following currencies will likely be used",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.5069066"
   },
   {
     "Title":"AI Detectives 101: A Digital Room Workshop for Critical AI Literacies, Co-Creation, and Ethical AI Design",

@@ -1,23 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Competitiveness of reutericyclin producing and nonproducing Limosilactobacillus reuteri in food and intestinal ecosystems: a game of rock, paper, and scissors?",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/lambio\/ovae007"
-  },
-  {
-    "Title":"Exploring the Obesity Epidemic",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/08998280.2012.11928848"
-  },
-  {
-    "Title":"Natural Biased Coin Encoded in the Genome Determines Cell Strategy",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0103569"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

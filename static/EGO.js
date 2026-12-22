@@ -1,22 +1,16 @@
 const papers = { 
  "data": [
   {
-    "Title":"Ego Sum Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/9780822399070-019"
+    "Title":"Biostatistics Disruptive Acculturation Through Serious Gaming: A New Hope.",
+    "Citations":"",
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.3233\/SHTI200369"
   },
   {
-    "Title":"Lose your Self-Control to Video Game Violence: The Dual Impact of Ego Depletion and Violent Video Game Play on Aggression",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2603848401"
-  },
-  {
-    "Title":"An Application of Games as an Assessing Tool for ego strength of Children in Game Play Therapy",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2886338805"
+    "Title":"The Effect of Distance on Moral Engagement: Event Related Potentials and Alpha Power are Sensitive to Perspective in a Virtual Shooting Task.",
+    "Citations":66,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.3389\/fpsyg.2015.02008"
   },
   {
     "Title":"Ego-perspective enhanced fitness training experience of AR Try to Move game",
@@ -25,58 +19,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.54254\/2755-2721\/41\/20230766"
   },
   {
-    "Title":"Narratywizowanie przesz\u0142o\u015bci w cyfrowym ego-dokumencie na przyk\u0142adzie gry autobiograficznej Cosmic Top Secret",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14746\/i.2025.38.47.8"
-  },
-  {
-    "Title":"Game Theoretic Motion Planning for Multi-robot Racing",
-    "Citations":98,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-05816-6_16"
-  },
-  {
-    "Title":"Enhancing Game-Theoretic Autonomous Car Racing Using Control Barrier Functions",
-    "Citations":52,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icra40945.2020.9196757"
-  },
-  {
-    "Title":"Game play : therapeutic use of childhood games",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1565233775"
-  },
-  {
-    "Title":"Sweetened blood sweetens behavior. Ego depletion, glucose, guilt, and prosocial behavior",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.appet.2014.05.023"
-  },
-  {
     "Title":"EGO\u2010TRAP: A Mobile Augmented Reality Tool for Science Learning in a Semi\u2010formal Setting",
     "Citations":19,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1111\/j.2151-6952.2010.00050.x"
   },
   {
-    "Title":"Can Good People Commit Evil Acts? Evidence of Ego-depletion on Individuals' Altruistic Behavior",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3724\/sp.j.1041.2014.00841"
-  },
-  {
     "Title":"Task-involved versus Ego-Involved: Motivating children to exercise in a pervasive exergame",
     "Citations":6,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/percomw.2011.5766922"
-  },
-  {
-    "Title":"\u201cBring Your A-game and Leave your Ego at the Door!\u201d: Songwriting Camps as Sites for the (Re-)production of Practice-based Knowledge",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5429\/2079-3871(2023)v13i1.2en"
   },
   {
     "Title":"Study on environmental serious game design from the game UI\/UX",
@@ -95,30 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-7998-4087-9.ch005"
-  },
-  {
-    "Title":"The great Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19386867"
-  },
-  {
-    "Title":"PSN Game: Game-theoretic Prediction and Planning via a Player Selection Network",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.65109\/nzap5192"
-  },
-  {
-    "Title":"Cooperative Differential Games on Networks with Ego-Network Partner Sets",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7223516486"
-  },
-  {
-    "Title":"A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2612.13376"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

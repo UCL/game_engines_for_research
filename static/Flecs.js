@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Kasteran* \u2014 Entity-Component-System Architecture \u2014 Compiler, Programming Languages, Type Theory, Sovereign AI, and Post-Cloud Architecture (Kasteran)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bevy, Flecs, Unity",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.20776169"
   },
   {

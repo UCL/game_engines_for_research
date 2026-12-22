@@ -25,21 +25,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.56486\/jeis.vol2no2.226"
   },
   {
-    "Title":"Sacred fantasy in Game of Thrones",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/criq.12174"
-  },
-  {
-    "Title":"A Ride to Khiva: Travels and Adventures in Central Asia",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780192880505.001.0001"
-  },
-  {
     "Title":"Convincing Cloud Rendering \u2013 An Implementation of Real-Time Dynamic Volumetric Clouds in Frostbite",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/openalex.org\/W2531356153"
   },
   {
@@ -63,7 +51,7 @@ const papers = {
   {
     "Title":"\u201dHustle by Day, Risk it all at Night\u201d: The Lighting of Need for Speed Heat in Frostbite",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/doi.org\/10.1145\/3388767.3407314"
   },
   {
@@ -93,7 +81,7 @@ const papers = {
   {
     "Title":"Simulering av spr\u00f6d fraktur i realtid i datorspel",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/openalex.org\/W7204413454"
   }
 ]}

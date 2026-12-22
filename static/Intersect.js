@@ -1,22 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Video games and heritage intersect: an investigation of Black Myth: Wukong from antiquarian to critical perspectives",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/13642529.2025.2582284"
-  },
-  {
     "Title":"Instructional and Gaming Elements: What Are They and Where Do They Intersect?",
     "Citations":4,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1017\/cbo9781107280137.004"
-  },
-  {
-    "Title":"Intersectionality Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-12771-8_57"
   },
   {
     "Title":"Fixing Intersect Regions in Racetrack Generation",
@@ -31,18 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/acrefore\/9780190264093.013.1438"
   },
   {
-    "Title":"Pseudo-finite hard instances for a student-teacher game with a Nisan-Wigderson generator",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2168\/lmcs-8(3:9)2012"
-  },
-  {
-    "Title":"The Policy Blame Game: How Polarization Distorts Democratic Accountability across the Local, State, and Federal Level",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/spq.2022.21"
-  },
-  {
     "Title":"Demo overview-Matryoshka: design of NDN multiplayer online game",
     "Citations":7,
     "Game Engine - Actual":"Not stated",
@@ -53,12 +29,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-11647-6_7"
-  },
-  {
-    "Title":"Fun By Design: The Game Design Activity and Its Iterative Process as (Playful) Learning Practices",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7146\/tjcp.v3i1.23643"
   },
   {
     "Title":"Hack, Slash & Backstab: A Post-Mortem of University Game Development at Scale",
@@ -85,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.28925\/2414-0325.2024.162"
   },
   {
-    "Title":"Tragic Oedipus, Precarious Oedipus: Inheritance, Legacy and Crisis\u2019 Imaginary in Game of Thrones",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13125\/2039-6597\/2694"
-  },
-  {
     "Title":"Game User Research as a Service",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -103,34 +67,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/978-1-7998-9732-3.ch021"
   },
   {
-    "Title":"The Remaking of The Slum: Strategies for Adapting Alu\u00edsio Azevedo\u2019s Novel to a Board Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.11756814"
-  },
-  {
-    "Title":"From Checklists to Playability: A systematic mapping of player reviews to the Game Accessibility Guidelines",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26503\/dl.v2026i3.2833"
-  },
-  {
-    "Title":"Rules to the game : (Black) doctoral socialization at U.S. historically white institutions",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26153\/tsw\/64020"
-  },
-  {
     "Title":"Crafting virtual cities: procedural generation of 3D urban environments with general-purpose game engines",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine, Unity",
     "Link":"https:\/\/doi.org\/10.1080\/14626268.2026.2692347"
-  },
-  {
-    "Title":"\u2018I feel like the game is really lacking good pants\u2019: What is the relationship between Infinity Nikki players\u2019 gender expression and their desires for diverse in-game dress-up options?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7253072154"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

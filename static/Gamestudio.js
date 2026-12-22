@@ -11,12 +11,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W3082155808"
-  },
-  {
-    "Title":"First Person Shooter Game.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5381\/jot.2008.7.1.c5"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

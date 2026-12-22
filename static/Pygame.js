@@ -1,6 +1,18 @@
 const papers = { 
  "data": [
   {
+    "Title":"A New Socially Assistive Robot with Integrated Serious Games for Therapies with Children with Autism Spectrum Disorder and Down Syndrome: A Pilot Study.",
+    "Citations":32,
+    "Game Engine - Actual":"Pygame",
+    "Link":"https:\/\/doi.org\/10.3390\/s21248414"
+  },
+  {
+    "Title":"Assimilating human feedback from autonomous vehicle interaction in reinforcement learning models.",
+    "Citations":22,
+    "Game Engine - Actual":"Pygame",
+    "Link":"https:\/\/doi.org\/10.1007\/s10458-024-09659-4"
+  },
+  {
     "Title":"AI Gesture-Based Game Assistant with Real-Time Hand Tracking",
     "Citations":0,
     "Game Engine - Actual":"Pygame",
@@ -17,12 +29,6 @@ const papers = {
     "Citations":33,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s10639-019-10087-1"
-  },
-  {
-    "Title":"Beginning Game Development with Python and Pygame",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0325-4"
   },
   {
     "Title":"Improving the Mental Health of Senior Citizens using Pygame",
@@ -69,7 +75,7 @@ const papers = {
   {
     "Title":"Development of a PyGame workshop for extracurricular Computer Science education",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.55056\/ceur-ws.org\/vol-4043\/paper07.pdf"
   },
   {
@@ -93,7 +99,7 @@ const papers = {
   {
     "Title":"Teaching CS1 with Python GUI Game Programming",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.1063\/1.3460234"
   },
   {
@@ -113,18 +119,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.52731\/liir.v004.090"
-  },
-  {
-    "Title":"Penerapan library pygame dalam game RPG \u201cthe adventure\u201d",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221208046"
-  },
-  {
-    "Title":"Beginning Game Programming with Pygame Zero: Coding Interactive Games on Raspberry Pi Using Python",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5650-3"
   },
   {
     "Title":"Using Incremental Worked Examples for Teaching Python and Game Programming Teaching Python with Tkinter and Pygame Modules",
@@ -163,22 +157,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.34190\/ecgbl.16.1.481"
   },
   {
-    "Title":"Implementation of a Tic-Tac-Toe game Using Python Environment for gaming application",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46647\/ijetms.2022.v06i06.056"
-  },
-  {
     "Title":"Rancang Bangun Game Edukasi Bahasa Pemrograman Java Menggunakan Pygame",
     "Citations":1,
     "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/openalex.org\/W7215809610"
-  },
-  {
-    "Title":"Packaging Your Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0970-7_14"
   },
   {
     "Title":"Learning to play a real-time strategy game with deep reinforcement learning",
@@ -187,28 +169,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2995572104"
   },
   {
-    "Title":"Become a Game Developer with Pygame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6812-4_20"
-  },
-  {
-    "Title":"Flappy Bird Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55041\/ijsrem17133"
-  },
-  {
     "Title":"Towards AI Robustness Multi-Agent Adversarial Planning in Game Play",
     "Citations":0,
     "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.1109\/wsc57314.2022.10015292"
-  },
-  {
-    "Title":"The Development and Implementation of a 2-Dimensional Platform Adventure Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4108\/eai.2-12-2022.2328047"
   },
   {
     "Title":"Impact of algorithmic and data structure implementation to game development",
@@ -243,7 +207,7 @@ const papers = {
   {
     "Title":"Hydropower Market Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.11578\/dc.20251228.6"
   },
   {
@@ -257,12 +221,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/openalex.org\/W7131032944"
-  },
-  {
-    "Title":"Ematere The Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19931394"
   },
   {
     "Title":"AI-Driven Gesture and Voice-Controlled Car Racing Game",

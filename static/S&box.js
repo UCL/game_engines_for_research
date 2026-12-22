@@ -5,12 +5,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
-  },
-  {
-    "Title":"Perancangan Kriptografi Block Cipher Berbasis Pola Bercocok Tanam pada Game Harvest Moon",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2911188663"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

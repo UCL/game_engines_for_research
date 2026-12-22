@@ -1,48 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Jargon alert: Zero-sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1483476627"
-  },
-  {
-    "Title":"Dust Might (Video Game)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7127227281"
-  },
-  {
-    "Title":"Integrated modelling for mapping spatial sources of dust in central Asia - An important dust source in the global atmospheric system",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.apr.2021.101173"
-  },
-  {
-    "Title":"An unprecedented fall drought drives Dust Bowl\u2013like losses associated with La Ni\u00f1a events in US wheat production",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1126\/sciadv.ado6864"
-  },
-  {
-    "Title":"Dust and bullets: Stable isotopes and GPS tracking disentangle lead sources for a large avian scavenger",
-    "Citations":43,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.envpol.2020.115022"
-  },
-  {
-    "Title":"Resolution of Internal conflicts for conservation of the Hour Al-Azim wetland using AHP-SWOT and game theory approach",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.landusepol.2021.105495"
-  },
-  {
-    "Title":"Applying cooperative game theory to develop water management strategies for the restoration of Hour Al-Azim wetland",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10661-025-14156-6"
-  },
-  {
     "Title":"A Serious Game for Training Balance Control over Different Types of Soil",
     "Citations":15,
     "Game Engine - Actual":"Not stated",
@@ -61,34 +19,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-61814-8_7"
   },
   {
-    "Title":"How Central Asia Was Won: A Revival of the Great Game",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2737382086"
-  },
-  {
     "Title":"Exploring Mars: An Immersive Survival Game for Planetary Education",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.34190\/ecgbl.18.1.3104"
-  },
-  {
-    "Title":"Distributed, Low-Cost, Non-Expert Fine Dust Sensing with Smartphones",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5445\/ir\/1000092736"
-  },
-  {
-    "Title":"A GAME THEORY APPROACH TO SALINIZATION PROBLEM OF THE ARAL SEA BASIN",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15666\/aeer\/0904_399410"
-  },
-  {
-    "Title":"Black baseball's national showcase: the East-West All-Star Game, 1933-1953",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.40-0978"
   },
   {
     "Title":"Game pengenalan sifat wajib Allah menggunakan metode Fuzzy Decision Tree",
@@ -103,28 +37,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.29007\/d9rm"
   },
   {
-    "Title":"Acquired Savant: Brain\u2011Immune Reset, Game\u2011Primed Plasticity, and External Bio\u2011Topo Cues",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.17545686"
-  },
-  {
     "Title":"Penerapan Fuzzy State Machine Untuk Menentukan Quest Dialog Pada Game Visual Novel Light Of The Dust",
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.62411\/tcv.v3i2.3249"
-  },
-  {
-    "Title":"Expression of Concern: How to optimize dust pollution control in opencast coal mines: Analysis of a joint social regulation model based on evolutionary game theory",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0360866"
-  },
-  {
-    "Title":"Spaceborne hybrid 1D-CNN deep stacking GeoAI for aeolian dust emission dynamics and regional atmospheric transport",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.asr.2026.12.023"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

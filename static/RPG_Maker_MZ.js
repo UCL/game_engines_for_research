@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"RPG Maker: A Didactic Approach to Game-making for Creative Writing and Multimedia Translation Training Programs",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.7203\/efit.33070"
   },
   {
@@ -111,7 +111,7 @@ const papers = {
   {
     "Title":"Um jogo interdisciplinar em l\u00edngua inglesa com RPG digital",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.21527\/2179-1309.2026.123.17294"
   },
   {

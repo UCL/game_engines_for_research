@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"APPLICATION OF MULTI-AGENT APPROACH IN THE PROCESS OF IMPLEMENTATION OF THE GAME PROGRAM \"BACTERIAL WAR\"",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/doi.org\/10.15421\/40270636"
   },
   {
@@ -81,13 +81,13 @@ const papers = {
   {
     "Title":"Game-based learning approach for learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W2978426906"
   },
   {
     "Title":"Smartphone-based plant leaf area meter",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/doi.org\/10.1088\/1755-1315\/839\/3\/032032"
   },
   {

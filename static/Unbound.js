@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Molecular Communication Is the Internet of Brain Missing Key: A Comprehensive Overview of Background Technologies and the Generic Framework",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/eng2.70708"
-  },
-  {
     "Title":"Learning programming with serious games",
     "Citations":49,
     "Game Engine - Actual":"Not stated",
@@ -19,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21203\/rs.3.rs-6279213\/v1"
   },
   {
-    "Title":"IMERSI DAN NOSTALGIA DALAM GAME A SPACE FOR THE UNBOUND",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25105\/jsrr.v5i1.15276"
-  },
-  {
     "Title":"Augmented Reality Gaming Experience: Assessing Satisfaction Level Towards Post Event Behavior for MARA 1.0",
     "Citations":2,
     "Game Engine - Actual":"Not stated",
@@ -33,20 +21,8 @@ const papers = {
   {
     "Title":"A Framework for Constructing Serious Games",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W16785007"
-  },
-  {
-    "Title":"Title not found",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7588\/worllitetoda.93.2.0087"
-  },
-  {
-    "Title":"AN ANALYSIS OF THE CULTURAL REPRESENTATION IN\"A SPACE FOR THE UNBOUND\u201d VIDEO GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7126143443"
   },
   {
     "Title":"Safe Haven Game - App",
@@ -59,12 +35,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7130780277"
-  },
-  {
-    "Title":"End of Memories: Coming-of-Age, Love, Loss, and Friendship. Ludonarrative Writing in Indie Games about Asia-Pacific",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.51698\/tripodos.2026.59.08"
   },
   {
     "Title":"Pervasive Games with Persistent Worlds",

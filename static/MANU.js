@@ -1,39 +1,9 @@
 const papers = { 
  "data": [
   {
-    "Title":"THE MAMMALS OF PARACOU, FRENCH GUIANA: A NEOTROPICAL LOWLAND RAINFOREST FAUNA PART 2. NONVOLANT SPECIES",
-    "Citations":320,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1206\/0003-0090(2001)263<0003:tmopfg>2.0.co;2"
-  },
-  {
-    "Title":"Bushmeat and the Fate of Trees with Seeds Dispersed by Large Primates in a Lowland Rain Forest in Western Amazonia",
-    "Citations":204,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1744-7429.2007.00276.x"
-  },
-  {
-    "Title":"A Study on GST in India",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2994147523"
-  },
-  {
-    "Title":"Notes and News",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0030605300006608"
-  },
-  {
-    "Title":"Research on Real-Time Safey Risk Evaluation and Prediction of Power Battery for Electric Passenger Vehicles Based on Multidimen-Sional Feature Fusion",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5236407"
-  },
-  {
     "Title":"KA KOR\u012a TE HENUA - Metaverse Heritage Game Alpha Demo (v.1.0)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.17866\/rd.salford.30490685"
   },
   {

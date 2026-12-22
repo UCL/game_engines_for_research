@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Unity Tutorial Game Engine",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2564000198"
-  },
-  {
     "Title":"Hand Cricket Game Application Using Computer Vision",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
@@ -17,12 +11,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Core Engine",
     "Link":"https:\/\/openalex.org\/W3033376477"
-  },
-  {
-    "Title":"From Policy Catalysis to Market Relay: A Tripartite Evolutionary Game Study on Digital\u2013Green Synergy in E-Commerce",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/jtaer21040117"
   },
   {
     "Title":"Puzzle-it: An HTML5 Serious Games Platform for Education",
@@ -51,7 +39,7 @@ const papers = {
   {
     "Title":"Interactive TV by Text-To-Vision : Application Using TVML SDK on UNITY",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W148163712"
   },
   {
@@ -83,18 +71,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21262790"
-  },
-  {
-    "Title":"AutoBus - Computer Vision-Driven Autonomous Agent for Decision-Making in Complex Game Environments",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7199103368"
-  },
-  {
-    "Title":"Editorial: Future paths for local and alternative food systems",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fsufs.2026.1945558"
   },
   {
     "Title":"Commodity flight simulation: a SWOT analysis",

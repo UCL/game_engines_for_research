@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"USPOREDBA PROGRAMSKIH ALATA ZA IZRADU DIDAKTI\u010cKIH IGARA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/openalex.org\/W2593178478"
   },
   {
@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Use of digital game creation tools in computer assisted language learning",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/doi.org\/10.4324\/9781003240075-3"
   },
   {
@@ -145,12 +145,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2676723.2678307"
   },
   {
-    "Title":"GameMaker Cookbook",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2913897538"
-  },
-  {
     "Title":"GAMEMAKER AS AN INSTRUMENT TO CREATE EDUCATIONAL RESOURCES BASED ON GAME ELEMENTS",
     "Citations":2,
     "Game Engine - Actual":"GameMaker",
@@ -161,18 +155,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W7221302456"
-  },
-  {
-    "Title":"Pemanfaatan Microsoft Powerpoint Dalam Pembuatan Game Flappy Cursor",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3181640205"
-  },
-  {
-    "Title":"Developing Turn-Based Multiplayer Games: with GameMaker Studio 2 and NodeJS",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3861-5"
   },
   {
     "Title":"Pengembangan Media Pembelajaran Fisika Berbasis GameMaker: Studio Berbantu Permainan Ular Tangga pada Materi Dinamika Rotasi dan Kesetimbangan Benda Tegar",
@@ -195,7 +177,7 @@ const papers = {
   {
     "Title":"KREBER`S ADVENTURES: COMPUTER GAME ABOUT THE ATP FORMATION",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.16923\/reb.v13i2.579"
   },
   {
@@ -209,12 +191,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W2803678476"
-  },
-  {
-    "Title":"Making Your First Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3861-5_3"
   },
   {
     "Title":"Rancang Bangun Game Tema Sejarah Perjuangan Indonesia",
@@ -231,7 +207,7 @@ const papers = {
   {
     "Title":"Digital games as a tool for fiscal awareness: the case of TECA game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.55905\/oelv23n12-077"
   },
   {
@@ -295,12 +271,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2538862.2539000"
   },
   {
-    "Title":"Sounds and Music",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2373-4_14"
-  },
-  {
     "Title":"Effect of Game Development-Based Learning on the Ability of Information Technology Undergraduates to Learn Computer and Object-Oriented Programming.",
     "Citations":0,
     "Game Engine - Actual":"GameMaker",
@@ -349,21 +319,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/979-8-3373-4657-1.ch005"
   },
   {
-    "Title":"Forest Cafe",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.60593\/ur.d.32086239"
-  },
-  {
     "Title":"RIGEL - Real-World Interactive Games and Electronics Link: A Universal Sensor Interface Invented by Subverting Game Design Software for Authentic STEM Learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.19508520"
   },
   {
     "Title":"Pelatihan Pembuatan Game Edukasi Pengenalan TNI Untuk Mendukung Peningkatan Kompetensi Guru di SD Vianney",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.36914\/q3nq1r41"
   },
   {

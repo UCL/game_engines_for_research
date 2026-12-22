@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Exploring Need-based AI Behaviour and its Effect on the Game Experience of Neverwinter Nights",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Neverwinter Nights (Aurora toolset)",
     "Link":"https:\/\/openalex.org\/W1185111488"
   }
 ]}

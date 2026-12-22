@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"THE CARLO UNIFIED SUPERCHAIN ENGINE \u2014 Interactive Visualiser (COMPLETE THEORY)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.20691630"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

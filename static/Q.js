@@ -1,16 +1,16 @@
 const papers = { 
  "data": [
   {
-    "Title":"Analysis of Q-Learning Like Algorithms Through Evolutionary Game Dynamics",
-    "Citations":94,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcsii.2022.3161655"
+    "Title":"Autonomous agents: Augmenting visual information with raw audio data.",
+    "Citations":43,
+    "Game Engine - Actual":"ViZDoom, Unity",
+    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0318372"
   },
   {
-    "Title":"Deep transfer Q-learning with virtual leader-follower for supply-demand Stackelberg game of smart grid",
-    "Citations":78,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.energy.2017.05.114"
+    "Title":"A Self-Adaptive Serious Game to Improve Motor Learning Among Older Adults in Immersive Virtual Reality: Short-Term Longitudinal Pre-Post Study on Retention and Transfer.",
+    "Citations":80,
+    "Game Engine - Actual":"Not stated",
+    "Link":"https:\/\/doi.org\/10.2196\/64004"
   },
   {
     "Title":"Q' Game - An Interactive Game Developed for Teaching Quantum Computing Basics",
@@ -19,40 +19,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/dcas69364.2026.11545119"
   },
   {
-    "Title":"Nash Q-learning based equilibrium transfer for integrated energy management game with We-Energy",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.neucom.2019.01.109"
-  },
-  {
-    "Title":"Monte Carlo Q-learning for General Game Playing",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1802.05944"
-  },
-  {
     "Title":"An empirical study of Q&A websites for game developers",
     "Citations":24,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s10664-021-10014-4"
   },
   {
-    "Title":"Assessing the Potential of Classical Q-learning in General Game Playing",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-31978-6_11"
-  },
-  {
     "Title":"A Deep Q-Learning based approach applied to the Snake game",
     "Citations":22,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/med51440.2021.9480232"
-  },
-  {
-    "Title":"A Game Characterisation of Tree-like Q-resolution Size",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-15579-1_38"
   },
   {
     "Title":"Improving decision-making efficiency of image game based on deep Q-learning",
@@ -65,12 +41,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.54097\/hset.v34i.5448"
-  },
-  {
-    "Title":"IoT Security Situational Awareness Based on Q-Learning and Bayesian Game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-16-5943-0_16"
   },
   {
     "Title":"Improving Computer Game Bots' behavior using Q-Learning",
@@ -91,22 +61,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/idap.2018.8620897"
   },
   {
-    "Title":"Q -ary R\u00e9nyi\u2013Ulam pathological liar game with one lie",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.dam.2010.12.021"
-  },
-  {
     "Title":"Flappy Bird Game Based on Reinforcement Learning Q-Learning Algorithm",
     "Citations":2,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.54097\/hset.v34i.5475"
-  },
-  {
-    "Title":"Q Learning applied on the Board Game Dominion",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3437120.3437269"
   },
   {
     "Title":"Participatory Simulation Environment gumonji\/Q: A Network Game Empowered by Agents",
@@ -115,40 +73,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-11161-7_29"
   },
   {
-    "Title":"FDQN: A Flexible Deep Q-Network Framework for Game Automation",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2405.18761"
-  },
-  {
-    "Title":"A crowded Q-point under CPA_{prism}^{game}",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7249103331"
-  },
-  {
-    "Title":"Q-learning adaptations in the game Othello",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3203001245"
-  },
-  {
     "Title":"Implementation of an Interactive NPC Based on Game Ontology and Game Community Q\/A Bulletin Board",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-71618-1_49"
-  },
-  {
-    "Title":"Q&a elizabeth blackburn: End-game winner",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2507557574"
-  },
-  {
-    "Title":"Q&a: David sweeney the numbers game.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2560265426"
   },
   {
     "Title":"Augmented Reality Ludo Board Game with Q-Learning on Handheld",
@@ -171,7 +99,7 @@ const papers = {
   {
     "Title":"Pembuatan Playful Game dengan Perilaku Lawan Berbasis Deep Q-Network",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7166416566"
   },
   {
@@ -185,24 +113,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7239682806"
-  },
-  {
-    "Title":"Applying Q learning algorithm to the game of Tetris",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.71590\/1992\/64372"
-  },
-  {
-    "Title":"On the Game Phenomenon in The True Story of Ah Q",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2380313841"
-  },
-  {
-    "Title":"Improved Q-Learning-Based Stackelberg Game Optimization for 6-DOF Manipulators",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tie.2026.3750506"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

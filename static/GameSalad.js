@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Educational Math Game for Stimulation of Children with Dyscalculia",
     "Citations":19,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-73450-7_58"
   },
   {
@@ -33,13 +33,13 @@ const papers = {
   {
     "Title":"Use of digital game creation tools in computer assisted language learning",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/doi.org\/10.4324\/9781003240075-3"
   },
   {
     "Title":"Perancangan dan Pengembangan Permainan Jelajah Indonesia Berbasis iOS Menggunakan GameSalad",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.14710\/jtsiskom.3.1.2015.26-35"
   },
   {
@@ -57,13 +57,13 @@ const papers = {
   {
     "Title":"Perancangan Permainan Gelembung Huruf (Tokoh Wayang) Berbasis Sistem Operasi iOS Menggunakan Gamesalad",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.14710\/jtsiskom.2.1.2014.1-10"
   },
   {
     "Title":"Helping as Participation in an Open Online Community: An Exploratory Study",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.1.1558.6165"
   },
   {
@@ -95,12 +95,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.24191\/jcrinn.v3i2.92"
-  },
-  {
-    "Title":"Device Internal Clock and Cyclic Movement: Non-Game Apps",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4357-1_10"
   },
   {
     "Title":"Comparative Analysis of GameSalad and GameMaker",

@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Anti-Games, Fantasy Consoles, and the Rise of Speculative Game Development on Itch.io",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PICO-8, Bitsy",
     "Link":"https:\/\/doi.org\/10.1145\/3723498.3723739"
   },
   {

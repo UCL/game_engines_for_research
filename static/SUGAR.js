@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Lose your Self-Control to Video Game Violence: The Dual Impact of Ego Depletion and Violent Video Game Play on Aggression",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2603848401"
-  },
-  {
-    "Title":"Introduction of the Sugar Glider, Petaurus breviceps, into Re-established Forest of the Tower Hill State Game Reserve, Vic.",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1071\/wr9830249"
-  },
-  {
     "Title":"Sweet care against sugar bitterness, designing health-based electronic game",
     "Citations":5,
     "Game Engine - Actual":"Not stated",
@@ -25,58 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/bf01112807"
   },
   {
-    "Title":"The Brazilian Sugar and Ethanol Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2569409041"
-  },
-  {
     "Title":"Hybrid Game for dealing with changes in blood sugar level of children with Diabetes",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3048956108"
-  },
-  {
-    "Title":"Biomass-to-sugar plant is possible game changer for sugar, paper industries",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1351-4180(14)70462-3"
-  },
-  {
-    "Title":"New-Generation Glucokinase Activators: Potential Game-Changers in Type 2 Diabetes Treatment",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/ijms25010571"
-  },
-  {
-    "Title":"Livestock, Sugar and Slavery: Contested Terrain in Colonial Jamaica",
-    "Citations":61,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7275\/600"
-  },
-  {
-    "Title":"Electronic device use and beverage related sugar and caffeine intake in US adolescents",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0223912"
-  },
-  {
-    "Title":"Enhancing Peach Tree Fertilization: Investigating Methylobacterium symbioticum SB23 as Game-Changing Agent",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/agronomy15030521"
-  },
-  {
-    "Title":"Association of Video Game Use With Body Mass Index and Other Energy-Balance Behaviors in Children",
-    "Citations":34,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1001\/jamapediatrics.2020.0202"
-  },
-  {
-    "Title":"Nutritious Diet, Physical Activity and Mobiles. The Game Changers of ADHD",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47577\/biochemmed.v3i2.6916"
   },
   {
     "Title":"Narrative and Content Combine in a Learning Game for Virtual Heritage",
@@ -109,22 +49,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.47176\/mjiri.35.68"
   },
   {
-    "Title":"The Role of Metformin in cancer Prevention and Treatment: A Game Changer?",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29011\/2574-710x.10296"
-  },
-  {
     "Title":"Building an education ecology on serious game design and development for the One Laptop Per Child and Sugar platforms: A service learning course builds a base for peer mentoring, Cooperative Education internships and sponsored research",
     "Citations":8,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icegic.2010.5716882"
-  },
-  {
-    "Title":"Effect of Functional Strategies on Competitiveness of Sugar Industry in Western Kenya",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29226\/tr1001.2022.304"
   },
   {
     "Title":"Virtual Learning Object to Support the Teaching of Sugar Production Technology",
@@ -151,40 +79,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s0022-3182(86)80232-1"
   },
   {
-    "Title":"Impacts of U.S. Sugar Policy and the North American Free Trade Agreement in North American Sugar Containing Products",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22004\/ag.econ.21084"
-  },
-  {
-    "Title":"Financial Fair Play at the bottom of the club game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2288786659"
-  },
-  {
-    "Title":"Sugar Aerobic Energy Training Methods in Use in Swimming",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2380058926"
-  },
-  {
     "Title":"KALO AND SUGA: A Mobile Game On Awareness Of Calorie and Sugar Intake For Teenagers",
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3126430903"
-  },
-  {
-    "Title":"Watch! Queen Sugar Season 5 Episode 9 HD Online Full",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3153595186"
-  },
-  {
-    "Title":"DEVELOPMENT OF KOKAI SUGAR LEARNING MEDIA \"GAME OF LADDER SNAKE AND MAGIC BOX\" FOR CLASS XI HIGH SCHOOL",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35457\/josar.v5i1.1738"
   },
   {
     "Title":"Game Virtual Reality Sorgum Untuk Ketahanan Pangan",
@@ -195,7 +93,7 @@ const papers = {
   {
     "Title":"Enhancing Public Knowledge on Sugar Consumption Limits Through Educational Games with Fuzzy Logic Implementation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.31937\/ijnmt.v13i1.4787"
   },
   {
