@@ -14,6 +14,7 @@ repos:
           [
             "types-requests",
             "pandas-stubs",
+            "beautifulsoup4",
           ]
         files: \.py$
   # ----------
