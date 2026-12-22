@@ -15,13 +15,13 @@ const papers = {
   {
     "Title":"Comparative Study on Game Engines",
     "Citations":43,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine, Unreal Engine, Unity",
     "Link":"https:\/\/doi.org\/10.34739\/si.2019.23.01"
   },
   {
     "Title":"The Role of Game Engines in Game Development and Teaching",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine, Irrlicht, Unreal Engine, Unity, Godot, OpenSceneGraph, OGRE",
     "Link":"https:\/\/doi.org\/10.5772\/intechopen.1002257"
   },
   {
@@ -41,12 +41,6 @@ const papers = {
     "Citations":5,
     "Game Engine - Actual":"CryEngine",
     "Link":"https:\/\/doi.org\/10.1109\/morse48060.2019.8998719"
-  },
-  {
-    "Title":"Mastering Cryengine",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2743162216"
   },
   {
     "Title":"CRYENGINE Game Development Blueprints",
@@ -81,7 +75,7 @@ const papers = {
   {
     "Title":"Implementing immersive virtual reality: Lessons learned and experience using open source game engine",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine",
     "Link":"https:\/\/doi.org\/10.1109\/icos.2014.7042638"
   },
   {
@@ -93,7 +87,7 @@ const papers = {
   {
     "Title":"Open source for video games: a shortlist of game engines",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/doi.org\/10.1145\/3548570.3548579"
   },
   {
@@ -123,7 +117,7 @@ const papers = {
   {
     "Title":"The listening Walker, Interactive soundwalk in a virtual city",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine",
     "Link":"https:\/\/openalex.org\/W2577701891"
   },
   {
@@ -131,18 +125,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2758317255"
-  },
-  {
-    "Title":"Integration with Unreal Engine 4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5899-6_18"
-  },
-  {
-    "Title":"Becoming a Level Designer",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003275664-25"
   },
   {
     "Title":"An Approach Towards Understanding Game Participants and Creating an Immersive, Interactive and Engaging Narrative in Modern Video Game Development",
@@ -153,13 +135,13 @@ const papers = {
   {
     "Title":"\u017daidim\u0173 varikliai ir j\u0173 pasirinkimo kriterijai",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, Godot, GameMaker, Stencyl, CryEngine",
     "Link":"https:\/\/openalex.org\/W7132620715"
   },
   {
     "Title":"Game Engines and Architecture: A Review of Key Platforms and Comparative Analysis for Novice and Professional Developers",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, CryEngine, Frostbite, Godot",
     "Link":"https:\/\/doi.org\/10.55041\/ijsrem61370"
   },
   {

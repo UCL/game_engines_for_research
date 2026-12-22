@@ -7,18 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s0167-4870(01)00067-8"
   },
   {
-    "Title":"Near-optimal no-regret learning for correlated equilibria in multi-player general-sum games",
-    "Citations":104,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3519935.3520031"
-  },
-  {
-    "Title":"Machiavellianism and leadership.",
-    "Citations":137,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1037\/0021-9010.65.1.81"
-  },
-  {
     "Title":"Neural correlates of Machiavellian strategies in a social dilemma task",
     "Citations":114,
     "Game Engine - Actual":"Unknown",
@@ -43,34 +31,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.paid.2014.02.035"
   },
   {
-    "Title":"DeepFlame 2.0: A new version for fully GPU-native machine learning accelerated reacting flow simulations under low-Mach conditions",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.cpc.2025.109595"
-  },
-  {
-    "Title":"A standard quantum mechanical treatment to rationalize the delayed-choice quantum eraser",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1088\/1402-4896\/aec816"
-  },
-  {
     "Title":"The neural basis of the Machiavellians\u2019 decision making in fair and unfair situations",
     "Citations":36,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.bandc.2015.05.006"
-  },
-  {
-    "Title":"How Do People With Borderline Personality Disorder Respond to Norm Violations? Impact of Personality Factors on Economic Decision-Making",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1521\/pedi_2012_26_036"
-  },
-  {
-    "Title":"The effect of early cooperation on the escalation of conflict",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0022-1031(70)90086-7"
   },
   {
     "Title":"Brightness of the glare illusion",
@@ -79,64 +43,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/1394281.1394297"
   },
   {
-    "Title":"Feelings and motives underlying Machiavellian behavioural strategies; narrative reports in a social dilemma situation",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/ijop.12077"
-  },
-  {
     "Title":"Least Squares Vertex Baking",
     "Citations":16,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1467-8659.2011.01991.x"
   },
   {
-    "Title":"Computationalism: Still the Only Game in Town",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11023-012-9271-5"
-  },
-  {
-    "Title":"A Competitive Game Approach for Multi Objective Robust Design Optimization",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2514\/6.2004-6511"
-  },
-  {
-    "Title":"Quantum information technology with Sagnac interferometer: interaction-free measurement, quantum key distribution and quantum secret sharing",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/09500340701633113"
-  },
-  {
-    "Title":"A Fast and Robust Adaptive Methodology for Airfoil Design Under Uncertainties based on Game Theory and Self-Organising-Map Theory",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2514\/6.2006-1472"
-  },
-  {
     "Title":"Machiavellian Individuals\u2019 Reciprocation Tend to be Smaller in a Trust Game",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22330\/heb\/331\/039-048"
-  },
-  {
-    "Title":"Combating the Joy of Destruction with Pro-social Behavior",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1561\/105.00000067"
-  },
-  {
-    "Title":"PSYCHOLOGICAL CHARACTERISTICS AND INTERPERSONAL DISTANCE",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W162235645"
-  },
-  {
-    "Title":"Normes logiques et \u00e9volution",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W981452293"
   },
   {
     "Title":"Group Composition and Machiavellianism",
@@ -151,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/jiplp\/jpz107"
   },
   {
-    "Title":"Mach-IV: Evidence of Structural, Discriminant and Predictive Validity with Argentinian Students",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5354\/0719-0581.2022.55468"
-  },
-  {
     "Title":"Hypersonic Vehicles: State-of-the-Art and Potential Game Changers for Future Warfare",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -169,28 +79,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.20961\/shes.v3i4.53292"
   },
   {
-    "Title":"BETTING ON INTERFEROMETRIC PATHS AND PHASES USING TRANSLATIONAL-INTERNAL ENTANGLEMENT: THE GREEDY KING GAME",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/s0217979206033991"
-  },
-  {
-    "Title":"A Global Optimization Approach to Nonzero Sum Six-Person Game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-39789-0_7"
-  },
-  {
     "Title":"The Universe as a Computer Game, from Virtual to Actual Reality",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.12775\/setf.2018.007"
-  },
-  {
-    "Title":"Personality characteristic and personal social attributes of junior middle school students of violent online games addictive disorder",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3760\/cma.j.issn.1674-6554.2011.08.020"
   },
   {
     "Title":"Investigating the Effects of Trend Lines with the Microworld GridRail",
@@ -217,12 +109,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3010551556"
   },
   {
-    "Title":"Aus 3DS mach 2DS \u2013 oder die Nintendo-Familie w\u00e4chst",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21240\/merz\/2014.5.18"
-  },
-  {
     "Title":"Atomix for Microsoft Kinect for Windows",
     "Citations":0,
     "Game Engine - Actual":"XNA",
@@ -235,64 +121,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7135699079"
   },
   {
-    "Title":"\u793e\u4f1a\u884c\u52d5\u306e\u6587\u5316\u30fb\u5236\u5ea6\u7684\u57fa\u76e4\uff1a\u5317\u5927Wave3",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209607099"
-  },
-  {
-    "Title":"A bizalom \u00e9s viszonz\u00e1s szerepe a machiavellista d\u00f6nt\u00e9shozatalban",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220618787"
-  },
-  {
-    "Title":"N\u00c2NG CAO \u0110\u1ed8NG L\u1ef0C H\u1eccC T\u1eacP C\u1ee6A H\u1eccC SINH TH\u00d4NG QUA BOARD GAME TRONG HO\u1ea0T \u0110\u1ed8NG LUY\u1ec6N T\u1eacP M\u1ea0CH N\u1ed8I DUNG \u0110I\u1ec6N M\u00d4N KHOA H\u1eccC T\u1ef0 NHI\u00caN L\u1edaP 8",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18173\/2354-1075.2026-0111"
-  },
-  {
-    "Title":"It\u2019s a matter of trust: The effect of Machiavellianism on economic decisions in a new experimental game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20419\/2026.35.633"
-  },
-  {
     "Title":"Stochastic Fluid-Structure-Topology Interactions: Rigorous Homogenization and Lasry-Lions Optimal Control of Fractional SPDEs via Kunita Flows",
     "Citations":23,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.22806452"
   },
   {
-    "Title":"Morphing control of a new bionic morphing UAV with deep reinforcement learning",
-    "Citations":142,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ast.2019.05.058"
-  },
-  {
-    "Title":"Liability of Media Companies for the Violent Content of Their Products Marketed to Children",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1503862101"
-  },
-  {
     "Title":"Design for Air Combat",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2514\/3.60220"
-  },
-  {
-    "Title":"Love attitudes, psychological femininity and masculinity, Machiavellianism, narcissism, and emotional intelligence of rejectors in close relationships",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5114\/cipp.2018.75647"
-  },
-  {
-    "Title":"Determinants of cooperation and competition in single-level and multi-level interactive decision-making",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2337495"
   },
   {
     "Title":"Reusability report: Comparing gradient descent and Monte Carlo tree search optimization of quantum annealing schedules",
@@ -313,34 +151,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.ast.2020.106449"
   },
   {
-    "Title":"Multi-disciplinary Design Optimization of Air-Breathing Hypersonic Vehicle Using Pareto Games and Evolutionary Algorithms",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-89988-6_19"
-  },
-  {
     "Title":"Helyzetbe hozni vagy helyzetbe ker\u00fclni",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2263087512"
   },
   {
-    "Title":"Roles of trait resilience, flexibility, and volitional self-control in social adaptation: An fMRI study",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1192\/j.eurpsy.2021.1945"
-  },
-  {
     "Title":"The importance of monitoring vergence eye movements for solutions using virtual technologies",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4302\/plp.v12i2.1015"
-  },
-  {
-    "Title":"From Learner to Scholar. An editorial",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1576676987"
   },
   {
     "Title":"An\u00e0lisi i quantificaci\u00f3 de les accions i el temps de joc en l'hoquei sobre patins en equips de l'OK Lliga",
@@ -367,12 +187,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/9781003324539-40"
   },
   {
-    "Title":"URPEACE - Basel",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.8054865"
-  },
-  {
     "Title":"Referees\u2019 Team Sensemaking in Soccer: A Matter of Confidence?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -383,12 +197,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.17863361"
-  },
-  {
-    "Title":"From External to Swap Regret 2.0: Large Action Spaces and Approximate Correlated Equilibria",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1137\/24m1699917"
   },
   {
     "Title":"BA TAY M\u1ed8T NH\u1ecaP \u2014 Di\u1ec5n ca V\u0103n \u2013 Th\u01a1 \u00b7 CPU, GPU, QPU v\u00e0 t\u1ea7ng trung gian \u0111i\u1ec1u ph\u1ed1i t\u00e1c v\u1ee5 lai",

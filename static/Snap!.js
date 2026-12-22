@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Making games a \"snap\" with Stencyl: a summer computing workshop for K-12 teachers",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Stencyl",
     "Link":"https:\/\/doi.org\/10.1145\/2538862.2538978"
   },
   {
@@ -85,12 +85,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3204559584"
   },
   {
-    "Title":"Conectando universos: uma observa\u00e7\u00e3o quantitativa de efic\u00e1cia da comunica\u00e7\u00e3o do game Marvel Rivals dentro do game Marvel Snap",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.19132\/1807-8583.57.145201"
-  },
-  {
     "Title":"Entretenimento e consumo: adquirindo bens digitais e criando distin\u00e7\u00e3o social no game Marvel Snap",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -129,7 +123,7 @@ const papers = {
   {
     "Title":"Game based learning with artificial intelligence and immersive technologies: an overview",
     "Citations":80,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Aurora Toolset, Snap!, Scratch",
     "Link":"https:\/\/doi.org\/10.55056\/ceur-ws.org\/vol-3077\/paper05.pdf"
   },
   {
@@ -141,13 +135,13 @@ const papers = {
   {
     "Title":"Effectiveness of game development-based learning for acquiring programming skills in lower secondary education in Croatia",
     "Citations":41,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s10639-021-10471-w"
   },
   {
     "Title":"A mobile device-based game prototype for ADHD: development and preliminary feasibility testing",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/s41398-024-02964-2"
   },
   {
@@ -171,7 +165,7 @@ const papers = {
   {
     "Title":"Joining the game and the experiment in peer-to-peer remote laboratories for STEM education",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/expat.2015.7463268"
   },
   {
@@ -179,12 +173,6 @@ const papers = {
     "Citations":14,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2201.09954"
-  },
-  {
-    "Title":"A multilevel model with heterogeneous variances for snap timing in the National Football League",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jrsssa\/qnaf185"
   },
   {
     "Title":"Designing a Co-located Collaborative Cross-device Game for Ad Hoc Social Settings",
@@ -219,13 +207,13 @@ const papers = {
   {
     "Title":"Resource Rush: Towards An Open-Ended Programming Game",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/bb48857.2019.8941215"
   },
   {
     "Title":"A Lightweight Game Jam Model to Evoke High School Girls' Talent in Computing",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3610602.3610603"
   },
   {
@@ -239,12 +227,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.58837\/chula.cmj.66.1.9"
-  },
-  {
-    "Title":"App Snap:A Versatile Tool for Engaging Children and Young People in Dialogue About Smartphone App Privacy",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135721946"
   },
   {
     "Title":"Innovative, wearable snap connector technology for improved device networking in electronic garments",
@@ -277,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2020.1716"
   },
   {
-    "Title":"Tile-Based Game Design",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-2740-3_8"
-  },
-  {
     "Title":"Functional game programming in Java-based CS1",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -295,30 +271,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/800192.805706"
   },
   {
-    "Title":"Cartoon and Game Effects",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-5372-3_9"
-  },
-  {
-    "Title":"Canada\u2019s Parti Qu\u00e9b\u00e9cois is playing a dangerous game in pursuit of a majority in Quebec",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2256035709"
-  },
-  {
-    "Title":"Game Theory and Its Uses",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-349-24986-2_4"
-  },
-  {
-    "Title":"THE INNER GAME OF LIFE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.66774\/etc_5901_010"
-  },
-  {
     "Title":"\u201cWord Association\u201d\u2014A Snap Shot of What Is in the Mind",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -329,18 +281,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.11575\/prism\/31025"
-  },
-  {
-    "Title":"Selangor Upset Najib\u2019s Redelineation Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00358533.2018.1545447"
-  },
-  {
-    "Title":"The strange evolution of the poco: A game-friendly kit began as a camcorder - [Resource]",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/mspec.2019.8594780"
   },
   {
     "Title":"Behavioral Traits of the Online Parent-Child Game Players: A Case Study and Its Inspirations",
@@ -411,7 +351,7 @@ const papers = {
   {
     "Title":"A feasibility trial of digital game intervention in Chinese children vulnerable to ADHD",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7160468984"
   },
   {
@@ -427,12 +367,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2196\/94736"
   },
   {
-    "Title":"Exploration of Physics Concepts through the Local Wisdom Traditional Game \u201cBedil Jepret Bambu\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7216131619"
-  },
-  {
     "Title":"STEM Learning with Solar Kits and Snap Circuits to Improve Elementary Students\u2019 Understanding of Electricity",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -443,12 +377,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.21203\/rs.3.rs-11733631\/v1"
-  },
-  {
-    "Title":"Abstract 114: Exploring Physical Activity Game Interventions to Improve Impulse Control in Children with ADHD",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18122\/ijpah.5.3.24.boisestate"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

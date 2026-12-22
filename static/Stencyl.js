@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"\u017daidim\u0173 varikliai ir j\u0173 pasirinkimo kriterijai",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, Godot, GameMaker, Stencyl, CryEngine",
     "Link":"https:\/\/openalex.org\/W7132620715"
   },
   {
@@ -15,13 +15,13 @@ const papers = {
   {
     "Title":"Making games a \"snap\" with Stencyl: a summer computing workshop for K-12 teachers",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Stencyl",
     "Link":"https:\/\/doi.org\/10.1145\/2538862.2538978"
   },
   {
     "Title":"Perancangan dan Pengembangan Permainan \u201cSuper Sigi\u201d Menggunakan Stencyl Sebagai Media Pengenalan Menyikat Gigi",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Stencyl",
     "Link":"https:\/\/doi.org\/10.14710\/jtsiskom.3.1.2015.65-71"
   },
   {

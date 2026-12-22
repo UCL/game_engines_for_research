@@ -41,12 +41,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.36229\/978-65-5866-575-5.cap.12"
-  },
-  {
-    "Title":"La decima arte - Game design e interior design: arti della narrazione",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.18072359"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Emerging Advanced Technologies for Game Engineering",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3672089.3672101"
-  },
-  {
     "Title":"Cross-Platform Game Development Without Game Engines",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

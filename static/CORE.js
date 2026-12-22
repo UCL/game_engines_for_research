@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Evolutionary Game Model between Governments and Core Enterprises in Greening Supply Chains",
-    "Citations":132,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1874-8651(08)60075-7"
-  },
-  {
     "Title":"The Game Experience Questionnaire",
     "Citations":843,
     "Game Engine - Actual":"Unknown",
@@ -49,40 +43,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1137\/0118049"
   },
   {
-    "Title":"Gamers\u2019 confidants: Massively Multiplayer Online Game participation and core networks in China",
-    "Citations":83,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.socnet.2014.11.001"
-  },
-  {
     "Title":"On the core of a traveling salesman cost allocation game",
     "Citations":82,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/0167-6377(89)90030-8"
   },
   {
-    "Title":"The core of a simple game with ordinal preferences",
-    "Citations":59,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf01766188"
-  },
-  {
-    "Title":"The core of the matching game",
-    "Citations":70,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0899-8256(90)90017-o"
-  },
-  {
     "Title":"Core Techniques and Algorithms in Game Programming",
     "Citations":64,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2133993494"
-  },
-  {
-    "Title":"Computing the Core of a Market Game",
-    "Citations":41,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-46414-0_15"
   },
   {
     "Title":"The core-partition of a hedonic game",
@@ -107,12 +77,6 @@ const papers = {
     "Citations":31,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3121277768"
-  },
-  {
-    "Title":"The general graph matching game: Approximate core",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.geb.2022.01.017"
   },
   {
     "Title":"Coalitional game with fuzzy payoffs and credibilistic core",
@@ -157,28 +121,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/b978-0-12-370182-4.50025-8"
   },
   {
-    "Title":"The Core of a Cooperative Game",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-05282-8_2"
-  },
-  {
     "Title":"The Assignment Game I: The Core",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7249\/r0874"
-  },
-  {
-    "Title":"Core implementation via dynamic game forms",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf00295860"
-  },
-  {
-    "Title":"ON THE CORE OF THE NETWORK DESIGN GAME",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15807\/jorsj.35.250"
   },
   {
     "Title":"THE EXTENDED CORE OF A COOPERATIVE NTU GAME",
@@ -191,18 +137,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1467-9787.1987.tb01168.x"
-  },
-  {
-    "Title":"The Core of a Partition Function Game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.257769"
-  },
-  {
-    "Title":"On the core: complement-reduced game and max-reduced game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s00182-013-0372-z"
   },
   {
     "Title":"The Core of a Partition Function Game",
@@ -229,34 +163,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W800235781"
   },
   {
-    "Title":"Revised Core Rulebook (Star Wars Roleplaying Game)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2528989183"
-  },
-  {
     "Title":"A cardinal convex game with empty core",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.mathsocsci.2016.06.002"
   },
   {
-    "Title":"\u03c4-Core of repeated fuzzy cooperative game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2391235905"
-  },
-  {
     "Title":"Building the Core Game Framework",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9780429317132-3"
-  },
-  {
-    "Title":"The Core in a Normal Form Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2624651961"
   },
   {
     "Title":"The assignment game: Refined core",
@@ -289,12 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7312\/chan18464-005"
   },
   {
-    "Title":"Building the Core Game Framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b17100-3"
-  },
-  {
     "Title":"Cooperative Game Theory and the Core",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -305,12 +215,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781003584308-6"
-  },
-  {
-    "Title":"The Assignment Game I: The Core",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4337\/9781035378135.00050"
   },
   {
     "Title":"A rubric on Core Game Mechanics",
@@ -359,12 +263,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.11398\/economics1950.34.1_1"
-  },
-  {
-    "Title":"Core Representations of the Standard Fixed Tree Game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2133734073"
   },
   {
     "Title":"Elongation of the Core in an Assignment Game",

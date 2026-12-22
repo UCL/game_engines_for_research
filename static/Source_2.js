@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"AN ARTICLE ON DATAMINING IN GAMES AND THE SCHEMA SYSTEM",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Source 2",
     "Link":"https:\/\/doi.org\/10.31435\/ijitss.4(48).2025.4474"
   },
   {
@@ -31,28 +31,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W772372286"
   },
   {
-    "Title":"The global storage needs of a subcomputation",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/800017.800526"
-  },
-  {
     "Title":"Desenvolvimento e valida\u00e7\u00e3o do protocolo de autocuidado em doen\u00e7a falciforme (PAUT@-DF) para apoio educacional aos jovens pelo Aplicativo M\u00f3vel Globin",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2971754254"
-  },
-  {
-    "Title":"Copyright Protection for Surveillance System Multimedia Stream with Cellular Automata Watermarking",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1950050722"
-  },
-  {
-    "Title":"Breach of Perimeter Detection using a Wireless Sensor Network",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3017718416"
   },
   {
     "Title":"Politiche attive per favorire l'offerta di lavoro",

@@ -1,40 +1,16 @@
 const papers = { 
  "data": [
   {
-    "Title":"A Deep Q-Network for the Beer Game: Deep Reinforcement Learning for Inventory Optimization",
-    "Citations":443,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1287\/msom.2020.0939"
-  },
-  {
     "Title":"Joint Differential Game and Double Deep Q-Networks for Suppressing Malware Spread in Industrial Internet of Things",
     "Citations":127,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/tifs.2023.3307956"
   },
   {
-    "Title":"Cooperative game theoretic approach using fuzzy Q-learning for detecting and preventing intrusions in wireless sensor networks",
-    "Citations":193,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.engappai.2014.02.001"
-  },
-  {
-    "Title":"Policy Iteration Q -Learning for Data-Based Two-Player Zero-Sum Game of Linear Discrete-Time Systems",
-    "Citations":153,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcyb.2020.2970969"
-  },
-  {
     "Title":"Analysis of Q-Learning Like Algorithms Through Evolutionary Game Dynamics",
     "Citations":94,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/tcsii.2022.3161655"
-  },
-  {
-    "Title":"Evolution of cooperation in the public goods game with Q-learning",
-    "Citations":57,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.chaos.2024.115568"
   },
   {
     "Title":"Deep transfer Q-learning with virtual leader-follower for supply-demand Stackelberg game of smart grid",
@@ -67,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/dcas69364.2026.11545119"
   },
   {
-    "Title":"A Q-Study of Game Player Aesthetics",
-    "Citations":58,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/104687819002100403"
-  },
-  {
     "Title":"Nash Q-learning based equilibrium transfer for integrated energy management game with We-Energy",
     "Citations":44,
     "Game Engine - Actual":"Unknown",
@@ -89,12 +59,6 @@ const papers = {
     "Citations":47,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1177\/1046878105275237"
-  },
-  {
-    "Title":"A better-performing Q-learning game-theoretic distributed routing for underwater wireless sensor networks",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1550147718754728"
   },
   {
     "Title":"Monte Carlo Q-learning for General Game Playing",
@@ -117,7 +81,7 @@ const papers = {
   {
     "Title":"A Deep Q-Learning based approach applied to the Snake game",
     "Citations":22,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/med51440.2021.9480232"
   },
   {
@@ -163,58 +127,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-27798-9_11"
   },
   {
-    "Title":"Adaptive Double Fuzzy Systems Based Q-Learning for Pursuit-Evasion Game",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ifacol.2022.05.044"
-  },
-  {
-    "Title":"q-Strategy spatial prisoner\u02bcs dilemma game",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.physleta.2011.08.049"
-  },
-  {
     "Title":"An explicit classical strategy for winning a ${\\mathrm{CHSH}}_{q}$ game",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1088\/1367-2630\/18\/2\/025013"
   },
   {
-    "Title":"Multi-agent cooperation Q-learning algorithm based on constrained Markov Game",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2298\/csis191220009g"
-  },
-  {
-    "Title":"Double Q\u2013learning Agent for Othello Board Game",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icoac44903.2018.8939117"
-  },
-  {
-    "Title":"Apollonius Partitions Based Pursuit-evasion Game Strategies by Q-Learning Approach",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23919\/ccc55666.2022.9902778"
-  },
-  {
-    "Title":"Q-Learning for a Simple Board Game",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2183704327"
-  },
-  {
     "Title":"Flappy Bird Game Based on the Deep Q Learning Neural Network",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.54097\/hset.v34i.5448"
-  },
-  {
-    "Title":"Matrix Stochastic Game with Q-learning for Multi-agent Systems",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-80472-5_26"
   },
   {
     "Title":"IoT Security Situational Awareness Based on Q-Learning and Bayesian Game",
@@ -231,7 +153,7 @@ const papers = {
   {
     "Title":"Q - Puzzle game for memorizing the recitation of Qur\u2019an surah",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2901756050"
   },
   {
@@ -259,12 +181,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.dam.2010.12.021"
   },
   {
-    "Title":"Q-STAR Game with A New Number ordered Cube Puzzle Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2903543192"
-  },
-  {
     "Title":"Q-Ary Ulam-Renyi Game with Constrained Lies",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -273,20 +189,8 @@ const papers = {
   {
     "Title":"Flappy Bird Game Based on Reinforcement Learning Q-Learning Algorithm",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.54097\/hset.v34i.5475"
-  },
-  {
-    "Title":"Sosyal Bilgiler \u00d6\u011fretiminde Zek\u00e2 Oyunlar\u0131n\u0131n Kullan\u0131m\u0131: Q-Bitz Oyunu \u00d6rne\u011fi",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.19171\/uefad.1277417"
-  },
-  {
-    "Title":"A q-player impartial avoidance game for generating finite groups",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s00182-018-0624-z"
   },
   {
     "Title":"Q Learning applied on the Board Game Dominion",
@@ -331,12 +235,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14257\/ajmahs.2017.08.28"
   },
   {
-    "Title":"WMat algorithm based on Q-Learning algorithm in taxi-v2 game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/sciot50840.2020.9250211"
-  },
-  {
     "Title":"Q-learning adaptations in the game Othello",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -345,14 +243,8 @@ const papers = {
   {
     "Title":"Implementation of an Interactive NPC Based on Game Ontology and Game Community Q\/A Bulletin Board",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-71618-1_49"
-  },
-  {
-    "Title":"Research on DDoS Attack-defense Game Model Based on Q-learning",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2369496238"
   },
   {
     "Title":"Q&a elizabeth blackburn: End-game winner",
@@ -377,12 +269,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2796632114"
-  },
-  {
-    "Title":"Game strategy selection of government financial expenditure competition ??q??qAnalysis of game model based on Stacklderg game model",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2991\/asssd-18.2018.43"
   },
   {
     "Title":"$Q$-\u043e\u0431\u0443\u0447\u0435\u043d\u0438\u0435 \u0432 \u0441\u0442\u043e\u0445\u0430\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u0439 \u0438\u0433\u0440\u0435 \u0428\u0442\u0430\u043a\u0435\u043b\u044c\u0431\u0435\u0440\u0433\u0430 \u043c\u0435\u0436\u0434\u0443 \u043d\u0435\u0438\u043d\u0444\u043e\u0440\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u043c \u043b\u0438\u0434\u0435\u0440\u043e\u043c \u0438 \u043d\u0430\u0438\u0432\u043d\u044b\u043c \u0432\u0435\u0434\u043e\u043c\u044b\u043c",
@@ -427,12 +313,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.23919\/ccc63176.2024.10662319"
   },
   {
-    "Title":"Exploring collusion through Q-learning in a duopoly pricing game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7111768609"
-  },
-  {
     "Title":"Q+blind: A Game Adaptation for the Blind",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -457,12 +337,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7166416566"
   },
   {
-    "Title":"Applying Q learning algorithm to the game of Tetris",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7214863015"
-  },
-  {
     "Title":"Q-learning Adaptive Mathematics Game for Early Numeracy Learning Evaluation",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -471,7 +345,7 @@ const papers = {
   {
     "Title":"Q-Mem\u00f3ria: Um Jogo da Mem\u00f3ria Digital para o Estudo de Qu\u00edmica no Ensino M\u00e9dio",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7239682806"
   },
   {

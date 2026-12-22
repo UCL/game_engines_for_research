@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3748522.3779910"
   },
   {
-    "Title":"Automated Multi-cloud Operations and Container Orchestration",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-78637-7_9"
-  },
-  {
     "Title":"Optimizing Bevy-ECS Using Predictive JSSP Approach",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -37,40 +31,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W834541975"
   },
   {
-    "Title":"Mary Tyrone's Crisis of Agency",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/eugeoneirevi.35.1.0041"
-  },
-  {
     "Title":"Drug use in the Australian football league: a critical survey",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W20963164"
   },
   {
-    "Title":"Mastering the Craft: Super Star Athletes and Master Surgeons: Are We the Same? Do We Differ?",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/asj\/sjad064"
-  },
-  {
-    "Title":"Coda",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0740277515578630"
-  },
-  {
     "Title":"Hemingway's Faith",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5040\/9798881869243"
-  },
-  {
-    "Title":"The Distinct Trends and Transitions in the Information Technology (IT) Space",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-78637-7_1"
   },
   {
     "Title":"Electrocardiograms You Need to Know: Brugada Syndrome",
@@ -85,18 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/01.eem.0000360598.63891.63"
   },
   {
-    "Title":"Super Mario 64: No Disc, No Problem",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9780429280542-41"
-  },
-  {
-    "Title":"Concussion- Traumatic Brain Injury",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3005470817"
-  },
-  {
     "Title":"Film and Television in Italy",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -107,24 +65,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7551\/mitpress\/13837.003.0007"
-  },
-  {
-    "Title":"A Time for Reflection: The Parallel Legacies of Baseball Icons Willie McCovey and Billy Williams",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5771\/9781538184585"
-  },
-  {
-    "Title":"Time for Reflection: The Parallel Legacies of Baseball Icons Willie McCovey and Billy Williams",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798881868819"
-  },
-  {
-    "Title":"Around the world in 80 rounds : chasing a golf ball from Tierra del Fuego to the land of the midnight sun",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W645015249"
   },
   {
     "Title":"Executive Development and Organizational Learning for Global Business",
@@ -157,12 +97,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7142565859"
   },
   {
-    "Title":"Oceans are the Real Continents",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59236\/emro.v28i1a7"
-  },
-  {
     "Title":"Kasteran* \u2014 Entity-Component-System Architecture \u2014 Compiler, Programming Languages, Type Theory, Sovereign AI, and Post-Cloud Architecture (Kasteran)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -171,7 +105,7 @@ const papers = {
   {
     "Title":"Scenario-Dependent Energy Efficiency of ECS Dedicated Game Servers",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, Bevy",
     "Link":"https:\/\/doi.org\/10.1109\/gem72276.2026.11746981"
   },
   {

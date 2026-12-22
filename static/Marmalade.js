@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
-    "Title":"A New Method for Calculating Sugars Content and Determining Appropriate Sugars Levels in Foods",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.4133577"
-  },
-  {
     "Title":"Ebullition in foliated surfaces versus gravitational clumping",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -23,18 +17,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2286888078"
-  },
-  {
-    "Title":"AN EXAMINATION OF VARIOUS METHODS USED FOR THE PROCESSING OF CRANBERRIES (VACCINIUM MACROCARPON AIT.)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17660\/actahortic.1977.61.33"
-  },
-  {
-    "Title":"British Food Journal Volume 47 Issue 8 1945",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/eb011402"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

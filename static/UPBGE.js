@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Development of a 3D Platformer Game for a Pseudo-Holographic Gaming Console",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"UPBGE",
     "Link":"https:\/\/openalex.org\/W7245014591"
   }
 ]}

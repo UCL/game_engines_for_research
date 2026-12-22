@@ -55,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5176\/2010-2283_1.1.05"
   },
   {
-    "Title":"Blender Game Engine: Beginner\u2019s Guide",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2746236743"
-  },
-  {
     "Title":"Flocking Implementation for the Blender Game Engine",
     "Citations":3,
     "Game Engine - Actual":"Blender Game Engine",
@@ -111,25 +105,25 @@ const papers = {
   {
     "Title":"Simulation of Umbilical Cable of Remotely Operated Underwater Vehicle with Blender Game Engine Package",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.18698\/0236-3933-2017-3-47-64"
   },
   {
     "Title":"Real-time interactive animated visualisations for music performances : comparing Blender game engine and TouchDesigner",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2807137276"
   },
   {
     "Title":"Case study about the creation of assembly instructions via the Blender Game Engine",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.7772768"
   },
   {
     "Title":"PEMBUATAN GAME SIMULASI PENGENALAN KAMPUS GUNADARMA MENGGUNAKAN BLENDER GAME ENGINE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2183258350"
   },
   {
@@ -141,25 +135,19 @@ const papers = {
   {
     "Title":"Game Physics on Real-Time Simulation of Mobile Work Machine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W241316109"
   },
   {
     "Title":"RANCANG BANGUN GAME 3D SIMULASI BUDIDAYA ITIKBERBASIS FINITE STATE MACHINE (FSM)MENGGUNAKAN BLENDER GAME ENGINE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2418160846"
-  },
-  {
-    "Title":"Fun and mayhem with the blender game engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2435083994"
   },
   {
     "Title":"Blender Game Engine a jeho aplikace",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2472470374"
   },
   {
@@ -177,7 +165,7 @@ const papers = {
   {
     "Title":"Achieving reuse in casual game developers - A Blender Game Engine approach?",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2914542122"
   },
   {
@@ -189,7 +177,7 @@ const papers = {
   {
     "Title":"IMPLEMENTASI PEMODELAN RAD DALAM PEMBUATAN ANIMASI PEMBELAJARAN LALU LINTAS BERBASIS 3 DIMENSI MENGGUNAKAN BLENDER GAME ENGINE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W3170439686"
   },
   {
@@ -197,12 +185,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/b17123-26"
-  },
-  {
-    "Title":"The Blender Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b11922-23"
   },
   {
     "Title":"PROJEKT GRY KOMPUTEROWEJ Z WYKORZYSTANIEM BLENDER GAME ENGINE",
@@ -231,13 +213,13 @@ const papers = {
   {
     "Title":"EVERTims: Open source framework for real-time auralization in architectural acoustics and virtual reality",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2940792110"
   },
   {
     "Title":"BlenderVR: Open-source framework for interactive and immersive VR",
     "Citations":27,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/vr.2015.7223366"
   },
   {
@@ -249,7 +231,7 @@ const papers = {
   {
     "Title":"EVERTims: Open source framework for real-time auralization in VR",
     "Citations":24,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1145\/3123514.3123559"
   },
   {
@@ -273,7 +255,7 @@ const papers = {
   {
     "Title":"Usage of VR Headsets for Rehabilitation Exergames",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-56154-7_39"
   },
   {
@@ -291,7 +273,7 @@ const papers = {
   {
     "Title":"Real-Time Predictive Control of an UR5 Robotic Arm Through Human Upper Limb Motion Tracking",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1145\/3029798.3038918"
   },
   {
@@ -327,7 +309,7 @@ const papers = {
   {
     "Title":"Dynamic stereoscopic previz",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/ic3d.2014.7032600"
   },
   {
@@ -345,49 +327,49 @@ const papers = {
   {
     "Title":"Emulation of Manufacturing Devices for Simulation of Distributed Real-Time Control",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W310666212"
   },
   {
     "Title":"Open Real-Time Control and Emulation of Robots and Production Systems",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W150342803"
   },
   {
     "Title":"HasTA: Hasta Training Application Learning Theory Based Design of Bharatanatyam Hand Gestures Tutor",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/icalt.2014.188"
   },
   {
     "Title":"Using a virtual reality headset in the simulation of the control room of a nuclear power plant",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/citds54976.2022.9914190"
   },
   {
     "Title":"Aplicaci\u00f3n de un visor de realidad virtual a juegos seriospara rehabilitaci\u00f3n",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2589250188"
   },
   {
     "Title":"PyMoCo - Python-Based Robot Motion Control",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W572259860"
   },
   {
     "Title":"SIMULATION OF UAVs AUTONOMOUSLY APPROACHING CERTAIN TARGET USING DUBINS ALGORITHM",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2280864638"
   },
   {
     "Title":"Test de la navigation de syst\u00e8mes autonomes dans des mondes virtuels",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2345163063"
   },
   {
@@ -405,7 +387,7 @@ const papers = {
   {
     "Title":"Aplikasi Strategi Board Basket Berbasis Android",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2886411658"
   },
   {
@@ -447,13 +429,13 @@ const papers = {
   {
     "Title":"Towards Application Programming Interfaces for Cloud Services Orchestration Platforms in Computer Games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot, RPG Maker, Ren'Py, Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W7245096900"
   },
   {
     "Title":"Blender for biology. The making of Protein Expressions - Study N 2",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W7250826098"
   }
 ]}

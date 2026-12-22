@@ -13,22 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s41982-019-0021-6"
   },
   {
-    "Title":"From livestock to game farming : farmers understandings of land use changes, sustainable agriculture and biodiversity conservation in the Ubuntu Municipality, South Africa",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3040998363"
-  },
-  {
     "Title":"Lyn : a story of prostitution",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1522497815"
-  },
-  {
-    "Title":"Three Short Thoughts - With Long Implications",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/003754977702900515"
   },
   {
     "Title":"Northern Light, volume 3, number 8",
@@ -61,30 +49,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2602880611"
   },
   {
-    "Title":"Interview with Betty Steffensen",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3206422238"
-  },
-  {
-    "Title":"Social psychological foundations : readings from the interactionist perspective",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W418879203"
-  },
-  {
-    "Title":"NANOS News",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/00041327-200303000-00062"
-  },
-  {
-    "Title":"Jack Dorsey: Power, Politics, and the Path Ahead",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5331837"
-  },
-  {
     "Title":"Autopoetic essay: Attempting the living in poetic text",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -101,12 +65,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7209224799"
-  },
-  {
-    "Title":"Northern Light, volume 1, number 5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7211185573"
   },
   {
     "Title":"Northern Light, volume 1, number 6",

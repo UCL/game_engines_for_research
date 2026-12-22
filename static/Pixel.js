@@ -1,15 +1,9 @@
 const papers = { 
  "data": [
   {
-    "Title":"THE DEVELOPMENT OF MINIX: A 2D PIXEL ART GAME USING GODOT 4 ENGINE",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33564\/ijeast.2024.v09i07.007"
-  },
-  {
     "Title":"Perancangan Media Pembelajaran Algoritma Sorting dan Queue menggunakan Pixel Game Maker MV",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pixel Game Maker MV",
     "Link":"https:\/\/doi.org\/10.33365\/jtk.v18i1.3888"
   },
   {
@@ -61,28 +55,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cog51982.2022.9893630"
   },
   {
-    "Title":"GAME-YOLO: Global Attention and Multi-Scale Enhancement for Low-Visibility UAV Detection with Sub-Pixel Localization",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/e27121263"
-  },
-  {
     "Title":"Leveraging Unity for 2D Pixel Game Development: Techniques and Best Practices",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1051\/itmconf\/20257003002"
-  },
-  {
-    "Title":"Game Anim: Video Game Animation Explained",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003147893"
-  },
-  {
-    "Title":"Geometric Granularity Aware Pixel-to-Mesh",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/iccv48922.2021.01285"
   },
   {
     "Title":"Pretty as a pixel: issues and challenges in developing a controlled vocabulary for video game visual styles",
@@ -93,13 +69,13 @@ const papers = {
   {
     "Title":"From Paper to Pixel: The Digitalization of a Serious Game",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-94263-1_18"
   },
   {
     "Title":"Pixel Motion: A surveillance camera-enabled public digital game.",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2573259067"
   },
   {
@@ -119,12 +95,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.34190\/ecgbl.17.1.1481"
-  },
-  {
-    "Title":"Game Theory Based Pixel Approximation for Remote Sensing Imagery",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.asoc.2020.106365"
   },
   {
     "Title":"A game theory-based approach to fuzzy clustering for pixel classification in remote sensing imagery",
@@ -151,22 +121,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cog57401.2023.10333200"
   },
   {
-    "Title":"PIXEL ART STYLE CHARACTER DESIGN FOR \u201cPANJI TALES\u201d GAME FROM CHARACTERS DEPICTED IN JAVANESE TEMPLES BAS RELIEF",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.58982\/jadam.v3i2.528"
-  },
-  {
     "Title":"Pixel Python RPG: Repurposing an Entertainment Game to an Open Educational Resource for Computer Programming Fundamentals",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/laclo54177.2021.00041"
-  },
-  {
-    "Title":"Best Practices for Pixel Art",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9780429274596-19"
   },
   {
     "Title":"Depixelizing pixel art in real-time",
@@ -187,34 +145,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2207.03827"
   },
   {
-    "Title":"Development and implementation of pixel art game based on human-computer interaction",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1117\/12.2655898"
-  },
-  {
-    "Title":"PIXEL - PICTURE (OF) THE UNIVERSE: AN EDUCATIONAL BOARD GAME ABOUT ASTROPHYSICS RESEARCH WORLD",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21125\/edulearn.2023.1117"
-  },
-  {
     "Title":"Cameras and Pixel Perfection",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6230-5_8"
-  },
-  {
-    "Title":"Game-Theoretic Internal Competitive Learning for Scene-to-Pixel Weakly-Supervised Change Detection",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/igarss53475.2024.10641938"
-  },
-  {
-    "Title":"Rancang Bangun Game Pixel Adventure 2D Menggunakan UNITY",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33395\/jmp.v13i2.14353"
   },
   {
     "Title":"Generating Pixel Art from Game Characters with Convolutional-Neural Network",
@@ -231,7 +165,7 @@ const papers = {
   {
     "Title":"Increasing game immersion through randomizing game characters' appearance in crowded scenes using inexpensive pixel shader operations",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cgames.2011.6000332"
   },
   {
@@ -257,18 +191,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3120020673"
-  },
-  {
-    "Title":"2D and Pixel Art Animation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003147893-23"
-  },
-  {
-    "Title":"Perancangan Game Kasual Pongo Tap Pixel Art 2D",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46799\/syntax-idea.v5i10.2644"
   },
   {
     "Title":"Pixel-Perfect Collision Detection",
@@ -301,12 +223,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-95-0100-7_15"
   },
   {
-    "Title":"Perancangan Space Rock Pixel Game Antariksa Menggunakan Game Maker Language",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33795\/jtim.v17i2.6858"
-  },
-  {
     "Title":"Pixel-Perfect Collision and Destructible Environments",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -319,15 +235,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.17683264"
   },
   {
-    "Title":"From Page to Pixel: An Analysis of Book to Video Game Adaptations",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7112015382"
-  },
-  {
     "Title":"PixelWizard: pixel art VFX tool",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7112787444"
   },
   {
@@ -335,12 +245,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7113267920"
-  },
-  {
-    "Title":"Artistic and Stylistic Principles of Pixel Art in Computer Game Design",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31866\/2617-7951.8.2.2025.347540"
   },
   {
     "Title":"From paper to pixel : guidelines for the game book",
@@ -351,7 +255,7 @@ const papers = {
   {
     "Title":"Dynamic lighting in pixel art",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7124124255"
   },
   {
@@ -375,7 +279,7 @@ const papers = {
   {
     "Title":"AI VS HUMAN : PLAYER PERCEPTION OF 2D PIXEL ART IN INDIE PLATFORMER GAME",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7166406866"
   },
   {
@@ -417,26 +321,20 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME EDUKASI PIXEL ADVENTURE \u201cTANTANGAN MASTERMIND MATEMATIKA: THE QUEST FOR NUMERIA\u201d SEBAGAI ALAT BANTU PEMBELAJARAN MATEMATIKA DI KELAS X",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7216465643"
   },
   {
     "Title":"Pengembangan dan Validasi Media Pembelajaran Interaktif Berbasis Game Pixel Menggunakan Godot Engine pada Materi Bangun Datar Kelas IV SD",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7216544722"
   },
   {
     "Title":"Pixel Pals \u2014 Design, study, and evaluation of a collaborative game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7217753826"
-  },
-  {
-    "Title":"Pengembangan Karakter Pixel Art Rein Sebagai Aset Game Menggunakan Pendekatan DREAM Process",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219286812"
   },
   {
     "Title":"The Design and Visual Assets Two-dimension Educational Game \u201cInfinity Of Kuku\u201d By Using Pixel Art Style: Design and Visual Assets Two-dimension Educational Game \u201cInfinity Of Kuku\u201d By Using Pixel Art Style",
@@ -491,18 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7245359894"
-  },
-  {
-    "Title":"Data and code for a chance-corrected analysis of silhouette identification of seven pixel-art game characters",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25180631"
-  },
-  {
-    "Title":"Generative Art as a Board Game: Pixel-Level Identity, Generation Histories, and the Cultural Transmission of Rules",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25481685"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

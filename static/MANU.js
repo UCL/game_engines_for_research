@@ -13,34 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/j.1744-7429.2007.00276.x"
   },
   {
-    "Title":"Game Vertebrate Densities in Hunted and Nonhunted Forest Sites in Manu National Park, Peru",
-    "Citations":174,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1744-7429.2009.00546.x"
-  },
-  {
-    "Title":"The Sustainability of Subsistence Hunting by Matsigenka Native Communities in Manu National Park, Peru",
-    "Citations":177,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1523-1739.2007.00759.x"
-  },
-  {
-    "Title":"Modelling the long\u2010term sustainability of indigenous hunting in Manu National Park, Peru: landscape\u2010scale management implications for Amazonia",
-    "Citations":139,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1365-2664.2009.01661.x"
-  },
-  {
     "Title":"Whose Time Is It? The Pluralization of Time and the Global Condition, 1870s\u20131940s",
     "Citations":78,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/ahr\/118.5.1376"
-  },
-  {
-    "Title":"Volume discounting coordinates a supply chain effectively when demand is sensitive to both price and sales effort",
-    "Citations":41,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.cor.2012.04.014"
   },
   {
     "Title":"Cock fighting all over the world",
@@ -61,24 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1645\/ge-2583.1"
   },
   {
-    "Title":"Helminths from the Exotic Game Birds of the Puuwaawaa Ranch, Hawaii",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1876528228"
-  },
-  {
-    "Title":"Diet and Phylogeny in Primate Communities",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10764-014-9794-0"
-  },
-  {
-    "Title":"The notational system as an aid to understanding arithmetic",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7223610747"
-  },
-  {
     "Title":"Rugby revealed : reaching your rugby potential : featuring advice from over 100 of the world's top players and coaches",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -89,12 +47,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W417402819"
-  },
-  {
-    "Title":"La place du \"Manuscrit trouv\u00e9 \u00e0 Saragosse\" dans l'oeuvre cin\u00e9matographique de Wojciech Jerzy Has",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W832058927"
   },
   {
     "Title":"The Influence of the No Manu Foam Game on the Cooperation Skills of Group B Children",
@@ -115,28 +67,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2604585643"
   },
   {
-    "Title":"Microscopy & Microanalysis 2018",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s1551929518000512"
-  },
-  {
-    "Title":"IDENTIFIKASI PERMAINAN TRADISIONAL KABUPATEN BELU DAN PERANNYA DALAM MENGEMBANGKAN KETERAMPILAN MOTORIK ANAK USIA DINI: Penelitian Studi Kasus Terhadap Permainan Tradisional Kabupaten Belu danKeterampilan Motorik Anak Usia Dini",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2966437451"
-  },
-  {
     "Title":"A Study on GST in India",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2994147523"
-  },
-  {
-    "Title":"Handbook of the birds of Golden Gate Park, San Francisco",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3027752172"
   },
   {
     "Title":"Notes and News",
@@ -149,12 +83,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/1753-0407.12109"
-  },
-  {
-    "Title":"Finalists Announced for 2017 MindGames at Annual Meeting",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1176\/appi.pn.2017.4b27"
   },
   {
     "Title":"Codzienno\u015b\u0107 rozszczelniona. O \"Codziennej walce\" Manu Larceneta",
@@ -175,27 +103,21 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.17866\/rd.salford.30490685"
   },
   {
-    "Title":"s.laag",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7112140380"
-  },
-  {
     "Title":"ReWilding AI: The radical mattering of narrative ecologies via immersive and distributed intelligence",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7160672462"
   },
   {
     "Title":"ReWilding AI : Weather spores",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7160684809"
   },
   {
     "Title":"KA KOR\u012a TE HENUA - The Animacy of Play: Hoa Hakananai\u2019a as a Case Study in Relational Gameplay. Paper presented at Humanizing 3D Digital Heritage: Premises, Practices, and Participation. Adelaide University. 30 September 2026 (virtual, online)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17866\/rd.salford.34046445"
   },
   {

@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"High-Pressure Synthesis of Pnictogen Nitrides",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/acs.accounts.5c00309"
-  },
-  {
-    "Title":"Sins of the Father: Schenker, Schenkerism and Ewell's On Music Theory",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/musa.12226"
-  },
-  {
     "Title":"New Ultra-Strong and Catalyst-Free PDC Cutting Element Technology",
     "Citations":9,
     "Game Engine - Actual":"Unknown",
@@ -25,28 +13,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W898722672"
   },
   {
-    "Title":"The 5th anniversary of the \u201cCrimean spring\u201d and the problems of integration of Crimea into the political system of Russia",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31119\/pe.2019.6.2.1"
-  },
-  {
     "Title":"Dungeon Master and the Rise of Real-Time 3D",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781351273404-11"
-  },
-  {
-    "Title":"IN THE NEWS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/00006324-200109000-00002"
-  },
-  {
-    "Title":"HJ Report",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.hj.0000453398.35604.d8"
   },
   {
     "Title":"Assassin\u2019s Creed, an Analysis",
@@ -81,7 +51,7 @@ const papers = {
   {
     "Title":"NarrativeWorlds: A Framework for Authorial Control and Game-State Consistency in LLM-Driven Interactive Digital Narratives",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.14711\/thesis-hdl174710"
   },
   {

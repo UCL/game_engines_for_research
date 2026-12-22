@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7753\/ijcatr1201.1001"
   },
   {
-    "Title":"Pengembangan Game Multiplayer Wibu Quest Dengan Menggunakan RPG Maker Mz",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36309\/goi.v29i1.204"
-  },
-  {
     "Title":"RPG Maker: A Didactic Approach to Game-making for Creative Writing and Multimedia Translation Training Programs",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -33,19 +27,19 @@ const papers = {
   {
     "Title":"Innovative Pedagogy in Engineering Ethics: A Digital Game-based Approach for Malaysian Pre-university Students",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.1109\/ieem62345.2024.10857174"
   },
   {
     "Title":"Glottolab: A Linguistic Adventure... In Italian! Developing a Gamified Linguistics Activity for the Italian-Speaking Community",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.60923\/issn.2532-8816\/25617"
   },
   {
     "Title":"Educational Digital Escape Rooms Footprint on Students\u2019 Feelings: A Case Study within Aerospace Engineering",
     "Citations":31,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.3390\/info13100478"
   },
   {
@@ -63,7 +57,7 @@ const papers = {
   {
     "Title":"Pengembangan Website Game-Based Learning Materi Usaha dan Energi",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.33369\/ajipf.5.1.8-14"
   },
   {
@@ -81,19 +75,19 @@ const papers = {
   {
     "Title":"Using a Level-based RPG Educational Game to Enhance Students\u2019 Knowledge of Mathematics",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.52783\/tjjpt.v44.i4.2503"
   },
   {
     "Title":"JARODS (JAKARTA ROAD SAGA) MENJELAJAHI JEJAK NAMA JALAN PAHLAWAN UNTUK MEMBANGKITKAN SEMANGAT NASIONALISME DAN MULTIKULTURALISME",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.53800\/wawasan.v5i1.267"
   },
   {
     "Title":"Penerapan GDLC Dalam Perancangan Game Cerita Daerah Kutukan Raja Pulau Mintin",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.18495\/jsi.v14i2.18270"
   },
   {
@@ -105,7 +99,7 @@ const papers = {
   {
     "Title":"Implementasi Finite State Machine untuk Dynamic Story dalam Game Simulasi Kampus",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.62411\/tcv.v3i2.3247"
   },
   {
@@ -141,7 +135,7 @@ const papers = {
   {
     "Title":"\u0e01\u0e32\u0e23\u0e1e\u0e31\u0e12\u0e19\u0e32\u0e41\u0e2d\u0e1b\u0e1e\u0e25\u0e34\u0e40\u0e04\u0e0a\u0e31\u0e19\u0e23\u0e30\u0e1a\u0e1a\u0e1b\u0e0f\u0e34\u0e1a\u0e31\u0e15\u0e34\u0e01\u0e32\u0e23\u0e41\u0e2d\u0e19\u0e14\u0e23\u0e2d\u0e22\u0e14\u0e4c \u0e19\u0e34\u0e17\u0e32\u0e19\u0e27\u0e34\u0e17\u0e22\u0e32\u0e01\u0e32\u0e23\u0e04\u0e33\u0e19\u0e27\u0e13 \u0e1e\u0e34\u0e0a\u0e34\u0e15\u0e40\u0e01\u0e21\u0e16\u0e2d\u0e14\u0e23\u0e2b\u0e31\u0e2a",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/openalex.org\/W7215173371"
   },
   {
@@ -153,13 +147,13 @@ const papers = {
   {
     "Title":"\u0e01\u0e32\u0e23\u0e1e\u0e31\u0e12\u0e19\u0e32\u0e40\u0e01\u0e21\u0e14\u0e34\u0e08\u0e34\u0e17\u0e31\u0e25\u0e1b\u0e23\u0e32\u0e2a\u0e32\u0e17\u0e18\u0e32\u0e15\u0e38\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a\u0e1c\u0e25\u0e2a\u0e31\u0e21\u0e24\u0e17\u0e18\u0e34\u0e4c\u0e17\u0e32\u0e07\u0e01\u0e32\u0e23\u0e28\u0e36\u0e01\u0e29\u0e32\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e23\u0e32\u0e22\u0e27\u0e34\u0e0a\u0e32\u0e40\u0e04\u0e21\u0e351 \u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e15\u0e32\u0e23\u0e32\u0e07\u0e18\u0e32\u0e15\u0e38 \u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e19\u0e31\u0e01\u0e40\u0e23\u0e35\u0e22\u0e19\u0e0a\u0e31\u0e49\u0e19\u0e21\u0e31\u0e18\u0e22\u0e21\u0e28\u0e36\u0e01\u0e29\u0e32 \u0e1b\u0e35\u0e17\u0e35\u0e48 4 \u0e42\u0e23\u0e07\u0e40\u0e23\u0e35\u0e22\u0e19\u0e19\u0e32\u0e2b\u0e19\u0e2d\u0e07\u0e17\u0e38\u0e48\u0e21\u0e27\u0e34\u0e17\u0e22\u0e32",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/openalex.org\/W7219170426"
   },
   {
     "Title":"\u201cGlottolab: A Linguistic Adventure\u201d: Lo sviluppo di un\u2019attivita\u0300 gamificata incentrata sulla linguistica",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/openalex.org\/W7224728231"
   },
   {

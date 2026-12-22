@@ -7,18 +7,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1483476627"
   },
   {
-    "Title":"Sources and risk assessment of heavy metals in ambient PM2.5 during Youth Asian Game period in Nanjing.",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2567292065"
-  },
-  {
-    "Title":"Per- and polyfluoroalkyl substances (PFAS) in livestock and game species: A review",
-    "Citations":288,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.scitotenv.2020.144795"
-  },
-  {
     "Title":"Economic Modeling of the Regional Polices to Combat Dust Phenomenon by Using Game Theory",
     "Citations":34,
     "Game Engine - Actual":"Unknown",
@@ -79,24 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.atmosenv.2009.08.028"
   },
   {
-    "Title":"Determining the contribution of environmental factors in controlling dust pollution during cold and warm months of western Iran using different data mining algorithms and game theory",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ecolind.2021.108287"
-  },
-  {
-    "Title":"Aerosol radiative impact during the summer 2019 heatwave produced partly by an inter-continental Saharan dust outbreak \u2013 Part 2: Long-wave and net dust direct radiative effect",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5194\/acp-22-1921-2022"
-  },
-  {
-    "Title":"How to optimize dust pollution control in opencast coal mines: Analysis of a joint social regulation model based on evolutionary game theory",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0289164"
-  },
-  {
     "Title":"Two-dimensional mineral dust radiative effect calculations from CALIPSO observations over Europe",
     "Citations":21,
     "Game Engine - Actual":"Unknown",
@@ -117,20 +87,14 @@ const papers = {
   {
     "Title":"A Serious Game for Training Balance Control over Different Types of Soil",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-33687-4_3"
   },
   {
     "Title":"Smart terrain causality chains for adventure-game puzzle generation",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cig.2012.6374173"
-  },
-  {
-    "Title":"Numerical Modeling of a Flooded-Bed Dust Scrubber Integrated into a Longwall Shearer",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s42461-020-00240-7"
   },
   {
     "Title":"Design and Implementation of a Serious Game to Make Construction Workers Aware of Exposure to Silica Dust in the Workplace",
@@ -151,12 +115,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2737382086"
   },
   {
-    "Title":"Fatal Degenerative Neurologic Illnesses in Men Who Participated in Wild Game Feasts\u2014Wisconsin, 2002",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1001\/jama.289.11.1369"
-  },
-  {
     "Title":"Noninvasive Ventilation in Pediatric Acute Respiratory Distress Syndrome: \u201cAnother Dogma Bites the Dust\u201d*",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -173,24 +131,6 @@ const papers = {
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5445\/ir\/1000092736"
-  },
-  {
-    "Title":"5 De Niro\u2019s Game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9780748643431-009"
-  },
-  {
-    "Title":"The World Trade Center attack and cancer: a waiting game",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1470-2045(01)00543-5"
-  },
-  {
-    "Title":"Erratum to: Predicting of dust storm source by combining remote sensing, statistic-based predictive models and game theory in the Sistan watershed, southwestern Asia",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s40333-022-0008-x"
   },
   {
     "Title":"A GAME THEORY APPROACH TO SALINIZATION PROBLEM OF THE ARAL SEA BASIN",
@@ -211,12 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.35940\/ijrte.f7369.038620"
   },
   {
-    "Title":"Rrrring & Play: Using a Rotary Dial Telephone as Game Controller",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3450337.3483451"
-  },
-  {
     "Title":"Playing the Race Card: Lovecraftian Play Spaces and Tentacular Sympoiesis in the Arkham Horror Board Game",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -229,46 +163,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5860\/choice.40-0978"
   },
   {
-    "Title":"Developing the interactive dynamic natural world of \"From Dust\"",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2037826.2037855"
-  },
-  {
-    "Title":"Influential environmental drivers on air pollution in dust-sensitive regions of Iran",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s12517-022-10602-8"
-  },
-  {
     "Title":"Game pengenalan sifat wajib Allah menggunakan metode Fuzzy Decision Tree",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2740334231"
   },
   {
-    "Title":"Dreams and dust",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W648892716"
-  },
-  {
     "Title":"Development of monopoly mite game as a health promotion media to increase knowledge and understanding about house dust mites in student boarding house",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22219\/raden.v1i1.18492"
-  },
-  {
-    "Title":"The Drinking Game in The Dream of the Red Chamber: Divination, Prophecy, and Imitation",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1163\/25899201-12340030"
-  },
-  {
-    "Title":"A 1-D Radiative Transfer Study of Mineral Dust During Charmex\/Adrimed 2013 Campaign",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/igarss.2018.8517278"
   },
   {
     "Title":"Antiretroviral Monotherapy for HIV: Game Over or Future Perspectives?",
@@ -283,18 +187,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.29007\/d9rm"
   },
   {
-    "Title":"Ask the \u2018Dust Jacket\u2019. Robert Towne\u2019s Film Adaptation of John Fante\u2019s Ask the Dust",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-06465-4_3"
-  },
-  {
-    "Title":"Comparison of game addiction prevalence rates between MMOFPS players and MMORPG players. A case of EVE Online and DUST 514",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1494757230"
-  },
-  {
     "Title":"Observation and simulation of dust aerosol cycle and impact on radiative fluxes during the FENNEC campaign in summer 2011",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -305,18 +197,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2376640195"
-  },
-  {
-    "Title":"Lamp in Yellow Dust Volume Woon-sum\u2014\u2014Road of Mr.Sun Li's leaning",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2382928964"
-  },
-  {
-    "Title":"Case Study\u2014Worlds Narrative: Dust: A Tale of the Wired West",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/b978-0-240-80822-2.50032-6"
   },
   {
     "Title":"Oldest-ever dust shines a light on early universe",
@@ -343,28 +223,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.4249962"
   },
   {
-    "Title":"RIRS VERSUS PCNL IN LARGER KIDNEY STONES. COULD SUPERPULSED TFL CHANGE THE GAME?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/ju.0000000000002105.04"
-  },
-  {
     "Title":"Case Study\u2014Worlds Narrative: Dust: A Tale of the Wired West",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9780080474861-26"
-  },
-  {
-    "Title":"A PERSONAL VOLUMETRIC AIR SAMPLER - GAME CHANGER FOR ALLERGIC RHINOCONJUNCTIVITIS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.chest.2023.07.4205"
-  },
-  {
-    "Title":"Trails of Dust",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780195111132.003.0021"
   },
   {
     "Title":"Acquired Savant: Brain\u2011Immune Reset, Game\u2011Primed Plasticity, and External Bio\u2011Topo Cues",
@@ -379,28 +241,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.62411\/tcv.v3i2.3249"
   },
   {
-    "Title":"Secret governors of the sea: ciliates, dinoflagellates and their ecological double game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7152344898"
-  },
-  {
-    "Title":"From Firearms to Fighter Jets: How DLC & HiPIMS Coatings Are Quietly Winning the Defense Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21108012"
-  },
-  {
     "Title":"Dust, Desire, and Discovery: Female Archaeologists and Adventurers in Date Everything!",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21839194"
-  },
-  {
-    "Title":"The Reckoning Is His | Album 90 Song 01 | THE DUST IS HIS | KJC-DNN",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23022292"
   },
   {
     "Title":"Expression of Concern: How to optimize dust pollution control in opencast coal mines: Analysis of a joint social regulation model based on evolutionary game theory",

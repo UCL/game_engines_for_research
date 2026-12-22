@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Implementa\u00e7\u00e3o do Jogo Torre de Han\u00f3i como Estrat\u00e9gia de Aprendizagem de Pilha",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5753\/cbie.sbie.2016.1311"
-  },
-  {
-    "Title":"GAME DOMINO JARINGAN MENGGUNAKAN DEV C",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2611835561"
-  },
-  {
     "Title":"Isometrick\u00e1 strategick\u00e1 hra Citadel",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -31,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.24036\/js.v13i1.127249"
   },
   {
-    "Title":"Dallapiccola\u2019s Ulisse in Frankfurt",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oq\/kbad006"
-  },
-  {
     "Title":"On the intermediality of the Lesya Ukrainka essay \"Loud strings\"",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -49,34 +31,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2336425592"
   },
   {
-    "Title":"Effects of rest on learning processes",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.euroneuro.2017.12.099"
-  },
-  {
-    "Title":"Taking the Reins: Emergence of the Director-Choreographer",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780190631093.003.0006"
-  },
-  {
     "Title":"Compositional Influences",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781315299839-6"
-  },
-  {
-    "Title":"La Bocce Vita",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/2327753x.41.1.23"
-  },
-  {
-    "Title":"CHU WANGHUA\u2019S PIANO CONCERTO \u201cMY HOMELAND\u201d: SPECIFIC REFRACTION OF THE IMMANENT PROPERTIES OF THE GENRE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36871\/hon.202401107"
   },
   {
     "Title":"\u00b5VR Forum",

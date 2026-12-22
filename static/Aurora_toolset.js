@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"NDNWN: designing games with aboriginal stories using the Aurora Toolset",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Aurora Toolset",
     "Link":"https:\/\/doi.org\/10.1145\/1328202.1328247"
   },
   {
@@ -23,12 +23,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1185111488"
-  },
-  {
-    "Title":"Level Design",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003138266-6"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

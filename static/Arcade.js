@@ -9,26 +9,8 @@ const papers = {
   {
     "Title":"A Review on Developing an Arcade Game Machine and an Arcade Game using Raspberry Pi and Pygame",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame, Easel",
     "Link":"https:\/\/doi.org\/10.5120\/21323-4353"
-  },
-  {
-    "Title":"Project 5: Do-It-Yourself Arcade Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0196-9_24"
-  },
-  {
-    "Title":"Coin-Operated Americans: Rebooting Boyhood at the Video Game Arcade",
-    "Citations":188,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5749\/9781452945200"
-  },
-  {
-    "Title":"Video-arcade game, computer game and Internet activities of Australian students: Participation habits and prevalence of addiction",
-    "Citations":174,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00049530902748283"
   },
   {
     "Title":"The Yampa arcade",
@@ -67,12 +49,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W358057289"
   },
   {
-    "Title":"Exploring the Visual Styles of Arcade Game Assets",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-31008-4_7"
-  },
-  {
     "Title":"Designing Arcade Computer Game Graphics",
     "Citations":22,
     "Game Engine - Actual":"Unknown",
@@ -87,7 +63,7 @@ const papers = {
   {
     "Title":"Airsteroids: Re-designing the Arcade Game Using MarkAirs",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2817721.2823480"
   },
   {
@@ -107,18 +83,6 @@ const papers = {
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/2647908.2655962"
-  },
-  {
-    "Title":"Selected Correlates of Computer Arcade Game Play",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2466\/pms.1985.61.3f.1123"
-  },
-  {
-    "Title":"ELECTRONIC LEISURE AND YOUTH: KITCHENER ARCADE VIDEO GAME PLAYERS",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/07053436.1985.10715226"
   },
   {
     "Title":"Simulation Bicycle Arcade Game with VR Bike",
@@ -169,22 +133,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2945118746"
   },
   {
-    "Title":"Arcade Game Maker Product Line Architecture Evaluation Report",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W9291520"
-  },
-  {
     "Title":"Game On! Inspired CS Education with MakeCode Arcade",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/3408877.3432494"
-  },
-  {
-    "Title":"Zen Arcade: un'introduzione ai game studies nipponistici",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2288843017"
   },
   {
     "Title":"Development of multi arcade game platform applying smart devices",
@@ -207,20 +159,8 @@ const papers = {
   {
     "Title":"PEMBUATAN ARCADE GAME \u201cGUESS THE ALPHABET!\u201d BERBASIS ANDROID",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.24912\/jiksi.v8i2.11534"
-  },
-  {
-    "Title":"PEMBUATAN GAME ARCADE 2D \u201cWEAPOWIZE\u201d BERBASIS ANDROID",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24912\/jiksi.v8i1.11488"
-  },
-  {
-    "Title":"Carty - Arcade Racing Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135479876"
   },
   {
     "Title":"Building your own arcade game [Hands On]",
@@ -245,12 +185,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2418350719"
-  },
-  {
-    "Title":"Permainan Ketangkasan Berbasis Arduino An Arcade Game Based Arduino",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2557834527"
   },
   {
     "Title":"Arcade Style Horse Race Game",
@@ -295,12 +229,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3207419302"
   },
   {
-    "Title":"Orion\u2122 microprocessor powers award winning arcade game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0026-2692(95)90039-x"
-  },
-  {
     "Title":"\u25fe Moon Wolf, a Space Arcade Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -309,7 +237,7 @@ const papers = {
   {
     "Title":"PEMBUATAN GAME ARCADE \u201cSAVE OUR PLANET\u201d BERBASIS ANDROID",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.24912\/jiksi.v8i2.11535"
   },
   {
@@ -321,19 +249,13 @@ const papers = {
   {
     "Title":"AI Enabled 2D Arcade Style Racing Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.47904\/ijskit.14.2.2024.20-24"
-  },
-  {
-    "Title":"Understanding Social Dynamics on Arcade Racing Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/csase63707.2025.11053997"
   },
   {
     "Title":"Scrapyard Challenge: Classic Arcade Game Controller Redesign Workshop",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3721251.3734057"
   },
   {
@@ -347,12 +269,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"MakeCode Arcade",
     "Link":"https:\/\/doi.org\/10.31763\/iota.v6i1.1111"
-  },
-  {
-    "Title":"A Study of Japanese Game Centers and Arcade Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-95-9857-1_5"
   },
   {
     "Title":"Game Avoid Viruses: Pengembangan Game Edukasi 3D Unity Berbasis Arcade",
@@ -379,12 +295,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W88344200"
   },
   {
-    "Title":"Golden Tee Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W936081506"
-  },
-  {
     "Title":"A game interface for a video arcade machine simulator",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -405,20 +315,8 @@ const papers = {
   {
     "Title":"Game Arcade Shooter Hero Dengan Fitur Quiz Huruf Hijaiyah",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.32664\/j-intech.v6i02.249"
-  },
-  {
-    "Title":"Android arcade game \u201cCity Protector\u201d with Touch Gesture Recognizer",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1088\/1757-899x\/1007\/1\/012126"
-  },
-  {
-    "Title":"Some uses and gratifications of arcade video game playing.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1596456161"
   },
   {
     "Title":"Pemanfaatan Asynchronous Advantage Actor-Critic Dalam Pembuatan AI Game Bot Pada Game Arcade",
@@ -449,12 +347,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003465775-17"
-  },
-  {
-    "Title":"Kitty Cat: A Platformer Game Design using Makecode Arcade",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55041\/isjem07847"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

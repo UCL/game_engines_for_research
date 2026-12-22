@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Uma Volta Pelo Sistema Solar: Aprendendo Astronomia atrav\u00e9s de um Serious Game",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames_estendido.2022.225644"
   },
   {
@@ -37,28 +37,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3025082690"
   },
   {
-    "Title":"Epidemiological studies on the animal reservoir of Gambiense sleeping sickness. Part III. Characterization of trypanozoon stocks by isoenzymes and sensitivity to human serum.",
-    "Citations":173,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2407888578"
-  },
-  {
     "Title":"Bionomics of Tsetse and other parasitological notes in the Gold Coast",
     "Citations":23,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/s0007485300037639"
-  },
-  {
-    "Title":"Les Moustiques Anthropophiles de la R\u00e9gion de Bobo-Dioulasso (R\u00e9publique de Haute-Volta) Cycles d'Agressivit\u00e9 et Variations Saisonni\u00e8res",
-    "Citations":41,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/21686351.1963.12278604"
-  },
-  {
-    "Title":"Chi possiede \u03a9. Il metagioco come risorsa condivisa: aggiornamento teorico, raccordi e criteri di falsificazione",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24696825"
   },
   {
     "Title":"Epidemics and pandemics in the history of humankind and how governments dealt with them. A review from the Bronze Age to the Early Modern Age",
@@ -73,33 +55,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/0035-9203(49)90040-1"
   },
   {
-    "Title":"CLIMATE CHANGE AND COOPERATION IN TRANSBOUNDARY WATER SHARING: AN APPLICATION OF STOCHASTIC STACKELBERG DIFFERENTIAL GAMES IN VOLTA RIVER BASIN",
-    "Citations":38,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1939-7445.2011.00097.x"
-  },
-  {
     "Title":"Game of Nudes: notas sobre a nudez em Game of Thrones",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.19132\/1807-8583.57.142348"
   },
   {
-    "Title":"Communication Repair Strategies for Hearing-Impaired Children",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.hj.0000524328.07946.83"
-  },
-  {
-    "Title":"Notas sobre o mart\u00edrio feminino em Game of Thrones",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30962\/ec.2483"
-  },
-  {
     "Title":"Cria\u00e7\u00e3o de um simulador educacional para empreendedores: simulando novos neg\u00f3cios B2B de base tecnol\u00f3gica",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.11606\/t.12.2009.tde-04112009-172621"
   },
   {
@@ -145,22 +109,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1044\/1059-0889.0303.33"
   },
   {
-    "Title":"Il trono di spade. Geopolitica e ombra del potere nel fantasy.",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2626460431"
-  },
-  {
     "Title":"The SLP and Early Intervention with Infants and Toddlers with Hearing Loss",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1044\/leader.ftr3.14042009.16"
-  },
-  {
-    "Title":"On the immobilization of hartebeest and kob in Upper Volta.",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2409171930"
   },
   {
     "Title":"Gamifica\u00e7\u00e3o e turismo: uma proposta de inova\u00e7\u00e3o e co-cria\u00e7\u00e3o de experi\u00eancias em destinos tur\u00edsticos a partir de um videogame",
@@ -175,12 +127,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1017\/s1479244305000429"
   },
   {
-    "Title":"O AND \u00e9 Jogo? Ensaio-conversa \u00e0 Volta da Operacionalidade do Jogo no Modo Operativo AND",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4000\/cadernosaa.1545"
-  },
-  {
     "Title":"Podcast no metaverso? explorando o desconhecido",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -191,12 +137,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14277\/2280-6792\/94p"
-  },
-  {
-    "Title":"Osservazioni sulla decorazione della volta nella grotta degli Animali a Castello",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13128\/opus-25306"
   },
   {
     "Title":"Interac\u00e7\u00e3o e colabora\u00e7\u00e3o no contexto dos jogos : the Sims Carnival Game Creator",
@@ -231,7 +171,7 @@ const papers = {
   {
     "Title":"Desenvolvimento e avalia\u00e7\u00e3o do serious game anjos azuis voltado para a educa\u00e7\u00e3o patrimonial",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.20396\/tsc.v7i1.14697"
   },
   {
@@ -241,22 +181,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.6093\/978-88-6887-094-2"
   },
   {
-    "Title":"Entre a enxada e a espada",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47749\/t\/unicamp.2021.1236940"
-  },
-  {
     "Title":"O RPG VAMPIRO: A M\u00c1SCARA E A CONSTITUI\u00c7\u00c3O DE IDENTIDADES JUVENIS",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1510596734"
-  },
-  {
-    "Title":"Gordon Calleja, In-Game- From Immersion to Incorporation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1540284556"
   },
   {
     "Title":"A framework for real time MMO game content generation",
@@ -275,18 +203,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2568827853"
-  },
-  {
-    "Title":"Lo spazio pedagogico del 'come se'. Morfologia narrativa tra oralit\u00e0 e digitalit\u00e0",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2626137075"
-  },
-  {
-    "Title":"CF i fantasia en catal\u00e0: una odissea liter\u00e0ria",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W264570201"
   },
   {
     "Title":"La montagna di Mao",
@@ -313,45 +229,21 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3018661054"
   },
   {
-    "Title":"L\u2019Avatar come altro da s\u00e9",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3111534968"
-  },
-  {
-    "Title":"Book reviews",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00220387108421382"
-  },
-  {
     "Title":"Introduction",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5040\/9781350205079.ch-001"
   },
   {
-    "Title":"ARYA STARK TORNANDO-SE SUJEITO: UMA REVIS\u00c3O DE LITERATURA SOB A \u00d3TICA LACANIANA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48195\/sepe2023.27408"
-  },
-  {
     "Title":"weDraw Movement Corpus",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.2548827"
-  },
-  {
-    "Title":"Ghana Keta Groundwater Games for Resource Governance",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7910\/dvn\/e7qn4e"
   },
   {
     "Title":"REHAB SAGA: DE VOLTA \u00c0 VIDA \u2014 O DESENVOLVIMENTO DE UM JOGO S\u00c9RIO SOBRE OS PERIGOS DA IMPRUD\u00caNCIA NO TR\u00c2NSITO E A IMPORT\u00c2NCIA DA FISIOTERAPIA NA REABILITA\u00c7\u00c3O",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.23900\/eddcs.978-65-02-15714-5_3"
   },
   {
@@ -361,15 +253,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7119358795"
   },
   {
-    "Title":"Authorship and contemporaneity: a choreocartographic game with dance artists in Southern Brazil.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7119391641"
-  },
-  {
     "Title":"Educare all\u2019accessibilit\u00e0 e all\u2019inclusione attraverso Fortnite: il caso Kimap City",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Editor for Fortnite",
     "Link":"https:\/\/doi.org\/10.61007\/qdc.2025.4.367"
   },
   {
@@ -385,27 +271,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7131325710"
   },
   {
-    "Title":"Oltre i radar: l\u2019intreccio tra Human Intelligence e fattore aereo nelle operazioni aeronavali",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7140268264"
-  },
-  {
     "Title":"Piano Learn VR",
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.71910\/supsi.13344"
   },
   {
-    "Title":"ATTIVIT\u00c0 LUDICHE PER L\u2019INSEGNAMENTO DELL\u2019ITALIANO LS IN CONTESTO SENEGALESE: UN\u2019ESPERIENZA DI FORMAZIONE DOCENTI A DAKAR",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54103\/2037-3597\/32025"
-  },
-  {
     "Title":"Analisi sull\u2019incidenza dei Serious Game nella formazione digitale dei docenti dell\u2019Universit\u00e0 di Foggia.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.14274\/lombardi-dario_phd2026-04-01"
   },
   {
@@ -437,18 +311,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22409\/profis.2021.mp.11756725721"
-  },
-  {
-    "Title":"Designing cultural resistance : an analog game for the preservation of lesser-known Portuguese folklore",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7245585832"
-  },
-  {
-    "Title":"Matera Citta\u0300 Narrata",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7250494425"
   },
   {
     "Title":"Un videogioco a Paestum. Assedianti e assediati: ricostruzione virtuale di una battaglia intorno alle mura",

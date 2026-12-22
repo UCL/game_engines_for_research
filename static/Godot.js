@@ -3,14 +3,8 @@ const papers = {
   {
     "Title":"On the relevance of the Godot Engine in the indie game development industry",
     "Citations":42,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2401.01909"
-  },
-  {
-    "Title":"Implementasi GDScript dalam Pengembangan Game Interaktif Berbasis Multimedia pada Godot Engine",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.61132\/neptunus.v4i1.1476"
   },
   {
     "Title":"Developing the Console Dash: a 2D Adventure Game using Godot Game Engine",
@@ -21,7 +15,7 @@ const papers = {
   {
     "Title":"Studi Perbandingan Pengembangan Game dalam GDScript dengan Godot dan C# dengan Unity",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot, Unity",
     "Link":"https:\/\/doi.org\/10.32877\/bt.v7i3.1876"
   },
   {
@@ -51,7 +45,7 @@ const papers = {
   {
     "Title":"A Comparison of Performance on WebGPU and WebGL in the Godot Game Engine",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.1109\/gem61861.2024.10585437"
   },
   {
@@ -61,15 +55,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/9781003484523"
   },
   {
-    "Title":"PERANCANGAN GAME PLATFORMER PEMBURU KOIN MENGGUNAKAN GODOT ENGINE",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7216963362"
-  },
-  {
     "Title":"Aplikasi Game \u201cWaddle\u201d Dengan Menggunakan Teknologi Game Engine Godot",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7220731729"
   },
   {
@@ -91,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.46984\/inf-wcd.1234"
   },
   {
-    "Title":"Beginning Game Development with Godot: Learn to Create and Publish Your First 2D Platform Game",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-7455-2"
-  },
-  {
     "Title":"Save Our Sea : Rancangan Game 2D RPG Berbasis Android Menggunakan Godot Engine",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -105,7 +87,7 @@ const papers = {
   {
     "Title":"CST-Godot: Bridging the Gap Between Game Engines and Cognitive Agents",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.1109\/sbgames56371.2022.9961082"
   },
   {
@@ -115,28 +97,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7216845072"
   },
   {
-    "Title":"THE DEVELOPMENT OF MINIX: A 2D PIXEL ART GAME USING GODOT 4 ENGINE",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33564\/ijeast.2024.v09i07.007"
-  },
-  {
-    "Title":"2D Game Creation \u201cTomorrow Will Come\u201d RPG Adventure Using Godot Engine",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21070\/ups.1642"
-  },
-  {
     "Title":"An Application of Game Theory to Beckett\u2019s Waiting for Godot and Endgame",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1163\/18757405-03402013"
-  },
-  {
-    "Title":"RANCANG BANGUN GAME PLATFORMER BINTANG KECIL MENGGUNAKAN GODOT ENGINE",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3186482244"
   },
   {
     "Title":"GoDraw : Creative Coding i Godot Game Engine",
@@ -147,7 +111,7 @@ const papers = {
   {
     "Title":"Perancangan Aplikasi Game Edukasi Kesehatan Menggunakan GODOT ENGINE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.47047\/ct.v9i2.113"
   },
   {
@@ -163,12 +127,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3182174517"
   },
   {
-    "Title":"Why Learn Programming with the Godot Game Engine?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0190-7_1"
-  },
-  {
     "Title":"Introducing Godot",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -177,13 +135,13 @@ const papers = {
   {
     "Title":"Comparative Analysis of Unity and Godot for 2D Game Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Godot",
     "Link":"https:\/\/doi.org\/10.20944\/preprints202511.1981.v1"
   },
   {
     "Title":"Image Vectorization Tool for Godot Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7112049239"
   },
   {
@@ -213,7 +171,7 @@ const papers = {
   {
     "Title":"Game development using the Godot game engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7162365280"
   },
   {
@@ -241,12 +199,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7197083019"
   },
   {
-    "Title":"Turn based role playing game in Godot engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198991419"
-  },
-  {
     "Title":"A Performance Comparison of Unity and Godot for First-Person Shooter Game Development",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -261,7 +213,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME ADVENTURE SEBAGAI MEDIA PEMBELAJARAN PEMROGRAMAN DASAR DENGAN ENGINE GODOT",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.30604\/jti.v7i2.665"
   },
   {
@@ -315,7 +267,7 @@ const papers = {
   {
     "Title":"Development of the Story of Life: A Narrative and Educational Game Using the Godot Engine for Android",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.31326\/jisa.v7i2.2094"
   },
   {
@@ -357,7 +309,7 @@ const papers = {
   {
     "Title":"Developing an interactive video game intended to teach the multiplication table in the Godot Environment",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7111708511"
   },
   {
@@ -375,14 +327,8 @@ const papers = {
   {
     "Title":"A Multimedia Pipeline for Interactive Game Archaeology on the Example of Wolfenstein 3D in Godot Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-95-6963-2_13"
-  },
-  {
-    "Title":"Dangerous Dave 2D (Somaa) 2026: Official Open-Source Game & 2D Assets (Godot 3)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19473782"
   },
   {
     "Title":"Action RPG game development for mobile devices using Godot engine: an applied study",
@@ -399,7 +345,7 @@ const papers = {
   {
     "Title":"Data-Driven Animation Controller: A Prioritized Visual System for Decoupled Animation Logic in Godot Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2605.08088"
   },
   {
@@ -439,12 +385,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7204743702"
   },
   {
-    "Title":"Game development with Godot 4 and C# develop a dynamic 3d game while exploring a robust node... system, level design, and animations",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7208562437"
-  },
-  {
     "Title":"Aplikasi Game Endless Runner 2D \u201cShadow Veil\u201d Menggunakan Godot Engine Dengan Metode GDLC",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -459,7 +399,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Edukasi Berbasis Android Menggunakan Godot Engine untuk Mengenal Huruf Hijaiyah pada Anak Usia Dini",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.46880\/jmika.vol10no2.pp877-890"
   },
   {
@@ -489,7 +429,7 @@ const papers = {
   {
     "Title":"Design and Implementation of an Optional Sortie Mechanic in a Godot Camp Defense Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.9734\/cjast\/2026\/v45i124837"
   },
   {

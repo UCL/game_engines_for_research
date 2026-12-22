@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Deep Learning for Real-Time Atari Game Play Using Offline Monte-Carlo Tree Search Planning",
-    "Citations":413,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2151210636"
-  },
-  {
-    "Title":"Advances in sous-vide technology for meat processing: A comprehensive overview",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jafr.2025.102257"
-  },
-  {
     "Title":"Sous-vide cooking of meat: A Maillarized approach",
     "Citations":79,
     "Game Engine - Actual":"Unknown",
@@ -31,45 +19,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/molecules29174179"
   },
   {
-    "Title":"Inactivation of Listeria monocytogenes in game meat applying sous vide cooking conditions",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.meatsci.2020.108164"
-  },
-  {
-    "Title":"Collective Decision-Making: Social Choice and Political Economy",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-94-015-8767-9"
-  },
-  {
     "Title":"Meta-Literacy in Gameworlds",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7238\/a.v0i55.2936"
   },
   {
-    "Title":"The double helix: \u201cPhoto 51\u201d revisited",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1096\/fj.202000119"
-  },
-  {
-    "Title":"Game analysis in a supply chain with service provision",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2359806015"
-  },
-  {
-    "Title":"Nelj\u00e4vuotiaan lapsen osallistuminen elintapakeskusteluun perheen laajassa terveystarkastuksessa",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23990\/sa.77856"
-  },
-  {
     "Title":"Revue d'intelligence artificielle - Jeu s\u00e9rieux, r\u00e9volution p\u00e9dagogique ou effet de mode ?",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W4316344874"
   },
   {
@@ -77,24 +35,6 @@ const papers = {
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2884365807"
-  },
-  {
-    "Title":"Bats of all types fly through the pages of The Anatomical Record in a novel special issue",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/ar.25325"
-  },
-  {
-    "Title":"How are Agile project management practices consistent with a creative work environment : an exploratory study within the international video-game industry",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2242799560"
-  },
-  {
-    "Title":"Let Loose With Wallballs, A Collaborative Tabletop Instrument For Tomorrow",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.1177654"
   },
   {
     "Title":"Selling Exclusion: IMAGES OF STUDENTS OF COLOR IN BOWL GAME ADVERTISING",
@@ -107,30 +47,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4108\/eai.28-10-2023.2341716"
-  },
-  {
-    "Title":"Melville and the Art of Satire: Perspective Through Parody and Caricature.",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31390\/gradschool_disstheses.3323"
-  },
-  {
-    "Title":"Meaning Negotiation and Communicative Rationality",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W84817231"
-  },
-  {
-    "Title":"Policy learning across advocacy coalitions : A policy network approach to the prospects of learning in collaborative management systems",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2783642259"
-  },
-  {
-    "Title":"Autobiography Series",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/nen.0b013e31820dd754"
   },
   {
     "Title":"Introduction to the \u201cParadigm Shifts in Perspective\u201d Series",
@@ -149,18 +65,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2621363307"
-  },
-  {
-    "Title":"Dickens and neurology",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/brain\/awaa143"
-  },
-  {
-    "Title":"METRIJSKE KARAKTERISTIKE TESTA MOTORI\u010cKIH ZNANJA \/TMZ\/ NA KLASIFIKACIJSKOM ISPITU VISOKE U\u010cITELJSKE \u0160KOLE U PULI",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W144746039"
   },
   {
     "Title":"\"In transit\" : la place vide de l'installation appr\u00e9hend\u00e9e de visu dans son contexte",
@@ -183,7 +87,7 @@ const papers = {
   {
     "Title":"Simulating Governmental Effects on Economic Development, Hugh M. Cannon",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2604301170"
   },
   {
@@ -193,22 +97,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2620934731"
   },
   {
-    "Title":"Repr\u00e9sentation de l\u2019espace ludique dans la litt\u00e9rature contemporaine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.63723\/publije.2017108"
-  },
-  {
     "Title":"Menentukan Rekomendasi Pembelian Video Game Dengan Menggunakan Metode Simple Additive Weighting",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2920739865"
-  },
-  {
-    "Title":"Machine Learning based Video Coding using Data-driven Techniques and Advanced Models",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/iccicc46617.2019.9146041"
   },
   {
     "Title":"Letter to the Editor in reply to: \u201cHardest-to-place kidney transplant outcomes in the United States\u201d (published in: Am J Transplant 2021; 21:3663-3672.)",
@@ -235,22 +127,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.29117\/cic.2023.0132"
   },
   {
-    "Title":"'Fin de partie' de Samuel Beckett : l\u00e0-bas, ici, encore (II). Jouer hors du jeu",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4391155629"
-  },
-  {
     "Title":"My Odyssey through Medical Education",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4103\/dljo.dljo_87_23"
-  },
-  {
-    "Title":"Rinderpest in History from Ancient Egypt to the 17th Century",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4419-8901-7_5"
   },
   {
     "Title":"TPN-20140419-VIDe",
@@ -263,12 +143,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7135886300"
-  },
-  {
-    "Title":"Characterizing the response space of questions in dialogue across languages",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.70675\/ae54d788z01fez4f8dz851bzb7f736860eb2"
   },
   {
     "Title":"Exploratory study of experience factors influencing attraction, satisfaction, and loyalty of escape room customers",

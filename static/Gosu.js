@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Secrets of Gosu: Understanding Physical Combat Skills of Professional Players in First-Person Shooters",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3411764.3445217"
-  },
-  {
-    "Title":"Learn Game Programming with Ruby: Bring Your Ideas to Life with Gosu",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2981217802"
-  },
-  {
     "Title":"Application to monitoring a USB control with Ruby in Windows and Linux Ubuntu",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

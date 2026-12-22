@@ -7,18 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/eng2.70708"
   },
   {
-    "Title":"BreakSense: Combining Physiological and Location Sensing to Promote Mobility during Work-Breaks",
-    "Citations":86,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3025453.3026021"
-  },
-  {
-    "Title":"Analisis Semiotika Naratif A.J. Greimas dalam Game A Space for the Unbound",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7127782351"
-  },
-  {
     "Title":"Learning programming with serious games",
     "Citations":49,
     "Game Engine - Actual":"Unknown",
@@ -31,33 +19,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3719027.3744832"
   },
   {
-    "Title":"Cracking the code of speech act and translation quality in \u201cA Space for the Unbound\u201d",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33474\/j-reall.v6i1.23178"
-  },
-  {
-    "Title":"Fashioning the digital self: a critical examination of identity and sustainable user practices within digital fashion ecosystems.",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7113010558"
-  },
-  {
-    "Title":"Gulliver unbound. Possible electoral reforms and the 2008 Italian election: Towards an end to \u2018fragmented bipolarity\u2019?",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/13532940802185147"
-  },
-  {
-    "Title":"Zapotec science: farming and food in the Northern Sierra of Oaxaca",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.39-4152"
-  },
-  {
     "Title":"Robotic pursuit evasion problem in a constrained game area using deep reinforcement learning and self-play training",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21203\/rs.3.rs-6279213\/v1"
   },
   {
@@ -67,22 +31,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.36262\/dpj.v4i2.1293"
   },
   {
-    "Title":"A Social Emotional Game untuk Meningkatkan Self-Esteem",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24123\/meraki.v3i01.6988"
-  },
-  {
     "Title":"Raya\u2019s Psychological Individuation in A Space for the Unbound: A Jungian Analysis",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26740\/nld.v6n2.p177-189"
-  },
-  {
-    "Title":"Magical Realism Depicted in A Space For The Unbound (2023) Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217402729"
   },
   {
     "Title":"Space and depth-related enhancements of the history-ADS strategy in game playing",
@@ -97,21 +49,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.25105\/jsrr.v5i1.15276"
   },
   {
-    "Title":"Unbound Queer Time in Literature, Cinema, and Video Games",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003399957"
-  },
-  {
-    "Title":"IDENTITAS BUDAYA INDONESIA DALAM GIM DIGITAL \u201cSPACE FOR THE UNBOUND\u201d",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7216042165"
-  },
-  {
     "Title":"Augmented Reality Gaming Experience: Assessing Satisfaction Level Towards Post Event Behavior for MARA 1.0",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.22610\/imbr.v16i3(i).3929"
   },
   {
@@ -121,28 +61,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W16785007"
   },
   {
-    "Title":"Proliferation, Blockages, and Paths of Escape in Resident Evil and Call of Duty",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315179490-11"
-  },
-  {
-    "Title":"A Stem Cell-rescue Operation in a Nuclear Devastation",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46582\/jsrm.0701001"
-  },
-  {
     "Title":"Intimacy Unbound: Exploring the Role of Improvisation in Online Communication and Its Influence on Address Patterns",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.54254\/2753-7048\/54\/20241629"
-  },
-  {
-    "Title":"Analysis of Post-Editing Strategies for Translating Game Headlines",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55986\/cell.2024.9.2.203"
   },
   {
     "Title":"\u2018I don\u2019t believe you...you\u2019re a liar\u2019: the fabulatory function of Bob Dylan",
@@ -151,58 +73,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1482530309"
   },
   {
-    "Title":"Governance Unbound: Public Services, Players and Rules of the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2415265842"
-  },
-  {
-    "Title":"Restrung Sounds Unbound Music and Installation Festival",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2588118521"
-  },
-  {
-    "Title":"Yinka Shonibare MBE's Critiques of Empire and His Reception in Four Transnational Case Studies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2751880698"
-  },
-  {
-    "Title":"The Value of Striving",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780190052089.003.0010"
-  },
-  {
     "Title":"The shoe and the American president",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781003010319-2"
   },
   {
-    "Title":"Yahia LababidiWhere Epics Fail: Meditations to Live",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/wlt.2019.0092"
-  },
-  {
-    "Title":"VOL 3 NO 2 EDITOR'S WORDS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31979\/2151-6014(2012).030204"
-  },
-  {
     "Title":"Title not found",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7588\/worllitetoda.93.2.0087"
-  },
-  {
-    "Title":"Pixels and Presence: How \u201cA Space For The Unbound\u201d Creates Immersion Through Cultural Details",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5220\/0013333300004557"
   },
   {
     "Title":"TRANSLATION STRATEGIES AND ACCURACY OF CONNOTATIVE NOUN PHRASES IN \u201cA SPACE FOR THE UNBOUND\u201d",
@@ -215,12 +95,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7037379168"
-  },
-  {
-    "Title":"Atlantis Unbound, an EMx TTRPG and Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.17644154"
   },
   {
     "Title":"Exploring Raya\u2019s Mental State In The Game A Space For The Unbound (2021)",
@@ -237,50 +111,20 @@ const papers = {
   {
     "Title":"Safe Haven Game - App",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18495596"
-  },
-  {
-    "Title":"Visionaire 10: Alphabet",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7128875759"
   },
   {
     "Title":"Forest Daydream",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7130780277"
-  },
-  {
-    "Title":"Framing Prediction in High Energy Physics: Epistemic Shifts and Scientific Practices",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-032-11706-9_5"
   },
   {
     "Title":"End of Memories: Coming-of-Age, Love, Loss, and Friendship. Ludonarrative Writing in Indie Games about Asia-Pacific",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.51698\/tripodos.2026.59.08"
-  },
-  {
-    "Title":"The Horror of a Monstrous Cradle. Gothic Maternities in Frankenstein, Macbeth and Game of Thrones",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35923\/bas.32.05"
-  },
-  {
-    "Title":"Cultural Adaptation in Translation: A Comparative Analysis of \u201cA Space for the Unbound\u201d from Indonesian to English",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.52620\/jls.v3i1.433"
-  },
-  {
-    "Title":"Penney's game as a tournament: nontransitivity over a fair q-sided die (Artificial Wasteland)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21943921"
   },
   {
     "Title":"Deiksis pada Cerita dalam Gim Video Buatan Indonesia A Space for the Unbound",
@@ -297,50 +141,14 @@ const papers = {
   {
     "Title":"Pervasive Games with Persistent Worlds",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-17632-1_1"
-  },
-  {
-    "Title":"Structural biology: The transformational era",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/pmic.202200084"
   },
   {
     "Title":"A Defiant Sociologist and His Craft: Jan Breman An Appreciation and a Conversation",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/dech.12252"
-  },
-  {
-    "Title":"Special issue: The (international) politics of content takedowns: Theory, practice, ethics",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/poi3.375"
-  },
-  {
-    "Title":"Binding Trauma",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/1467-8365.12572"
-  },
-  {
-    "Title":"Making a State a State",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0740277513482565"
-  },
-  {
-    "Title":"6. the Net and Its Discontents",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W226525786"
-  },
-  {
-    "Title":"Christian Globalism at Home: Child Sponsorship in the United States,",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/jworlchri.11.2.0307"
   },
   {
     "Title":"From the Editors",
@@ -353,12 +161,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1540-6563.1998.tb01399.x"
-  },
-  {
-    "Title":"An Expansive View",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1525\/fq.2024.77.4.5"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

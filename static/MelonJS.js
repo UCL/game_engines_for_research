@@ -19,22 +19,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1511032438"
   },
   {
-    "Title":"Pembuatan Game \u201cRats Eating Money\u201d Dengan Menggunakan Html5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1513054438"
-  },
-  {
     "Title":"PEMBUATAN GAME \u201cPRINCE OF AYODYA\u201d MENGGUNAKAN HTML5",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1525431713"
-  },
-  {
-    "Title":"Pembuatan Game \u201cThe Frog Prince\u201d Menggunakan HTML5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1931999283"
   },
   {
     "Title":"Pembuatan Game \u201cUnyil The Explorer\u201d Berbasis Html5",

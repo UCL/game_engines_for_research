@@ -1,15 +1,9 @@
 const papers = { 
  "data": [
   {
-    "Title":"Are low- and high-loss glass\u2013ceramic optical fibers possible game changers?",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.optcom.2024.131300"
-  },
-  {
     "Title":"Study on the suggestibility of visual element in educational game design \u2014 Intellective theme game of ceramic culture taking as an example",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/iccse.2014.6926577"
   },
   {
@@ -25,34 +19,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-35979-8_8"
   },
   {
-    "Title":"THE SIGNAL GAME RESEARCH OF ENVIRONMENTAL PURCHASING IN CERAMIC RAW MATERIALS MARKET",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2377792028"
-  },
-  {
     "Title":"Evolutionary game modeling of carbon emission reduction governance in the ceramic industry",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.egyr.2026.109950"
-  },
-  {
-    "Title":"Food, Meals, and Daily Activities: Food Habitus at Neolithic \u00c7atalh\u00f6y\u00fck",
-    "Citations":252,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/40035906"
-  },
-  {
-    "Title":"Extrusion-Based 3D Printing of Ceramic Pastes: Mathematical Modeling and In Situ Shaping Retention Approach",
-    "Citations":73,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/ma14051137"
-  },
-  {
-    "Title":"Plasmon-enhanced nano-photosensitizers: game-changers in photodynamic therapy of cancers",
-    "Citations":50,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1039\/d2tb02801h"
   },
   {
     "Title":"Recent developments in the field of additive manufacturing of ceramic-based multi-material components open the door to highly functionalized components",
@@ -67,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10437-026-09662-y"
   },
   {
-    "Title":"Development and characterization of electrochemical hydrogen sensors using different fabrication techniques",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.fusengdes.2024.114483"
-  },
-  {
     "Title":"Oxidation Driven Damage on SiC\/BN\/SiC Ceramic Matrix Composite Aero-Engine Structures: An Iterative Computational Framework",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
@@ -85,28 +49,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.dib.2024.110688"
   },
   {
-    "Title":"High-Entropy Engineering of Air Electrodes: A Game-Changer for Durable and High-Performance Reversible Protonic Ceramic Cells",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/acs.energyfuels.5c02695"
-  },
-  {
-    "Title":"Changing Exploitation of Terrestrial Vertebrates During the Past 3000 Years on Tobago, West Indies",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1023\/a:1016520602698"
-  },
-  {
     "Title":"Long-Term Trends in Prehistoric Fishing and Hunting on Tobago, West Indies",
     "Citations":40,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/25063055"
-  },
-  {
-    "Title":"The Five Feature Site (AZ CC:7:55 [ASM]): Evidence for a Prehistoric Rabbit Drive in Southeastern Arizona",
-    "Citations":40,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00231940.1999.11758403"
   },
   {
     "Title":"The glass bead game: archaeometric evidence for the existence of an Etruscan glass industry",
@@ -139,24 +85,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W175003180"
   },
   {
-    "Title":"\u039a\u03bf\u03c4\u03c4\u03b1\u03b2\u03bf\u03c2. Recherches iconographiques. C\u00e9ramique italiote. 440-300 av. J.-C.",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3406\/palla.1995.1352"
-  },
-  {
-    "Title":"Gizzard Stones or Game Pieces?",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7275\/498"
-  },
-  {
-    "Title":"Objetos durables, mundos inestables: Modos de hacer y pr\u00e1cticas referenciales en las sociedades precoloniales de la regi\u00f3n de Soto, C\u00f3rdoba, Argentina.",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3170188244"
-  },
-  {
     "Title":"Research on Innovative Development of Jingdezhen Ceramics Based on Big Data",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -167,18 +95,6 @@ const papers = {
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/s0956536100001358"
-  },
-  {
-    "Title":"A Game String and Rabbit Stick Cache from Borrego Valley, San Diego County",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W307768258"
-  },
-  {
-    "Title":"NASA's Advanced Environmental Barrier Coatings Development for SiC\/SiC Ceramic Matrix Composites: Understanding Calcium Magnesium Alumino-Silicate (CMAS) Degradations and Resistance",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W96195287"
   },
   {
     "Title":"Tecer o barro: uma constru\u00e7\u00e3o de percursos e conex\u00f5es da cer\u00e2mica em hiperm\u00eddia",
@@ -211,15 +127,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W656076502"
   },
   {
-    "Title":"Time for a game-changing nuclear technology",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1063\/pt.3.1867"
-  },
-  {
     "Title":"COLLECTION OF LATGALIAN CERAMICS IN A VIRTUAL MUSEUM",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17770\/latg2014.6.1651"
   },
   {
@@ -241,24 +151,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2261957638"
   },
   {
-    "Title":"ANALYSIS OF PHYSICS CONCEPTS IN FOLK GAME \u2018LOMPEK KODOK\u2019 ASSISTED BY VIDEO TRACKER SOFTWARE AS PHYSICS TEACHING MATERIAL",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33369\/jkf.6.3.195-202"
-  },
-  {
-    "Title":"Application of combustion of Ti-Si-NaN3-Na2SiF6-C powder mixture for the synthesis of highly dispersed Si3N4-TiC ceramic composition",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7117201665"
-  },
-  {
-    "Title":"Research on the Application of Ceramic Art Therapy in University Students\u2019 Mental Health Education",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-35946-0_43"
-  },
-  {
     "Title":"BONE AND IVORY OBJECTS FOUND IN OLD SMYRNA",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -271,22 +163,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/iscid.2009.127"
   },
   {
-    "Title":"Carl Beam : the poetics of being",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14288\/1.0081284"
-  },
-  {
     "Title":"Jinnan Heritage and Sports Culture",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2388127672"
-  },
-  {
-    "Title":"Mie Kongo Interview",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2595711061"
   },
   {
     "Title":"Game-engine based design system for mass customization",
@@ -307,22 +187,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1115\/1.861677_ch19"
   },
   {
-    "Title":"Game Theory Analysis on the Tax Collection and Management of Jingdezhen Ceramics",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12677\/ass.2018.76131"
-  },
-  {
     "Title":"Monety ceramiczne - kr\u00f3tko o historii i wyst\u0119powaniu na ziemiach polskich",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2896725768"
-  },
-  {
-    "Title":"The Numbers Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315114132-3"
   },
   {
     "Title":"A Study on an experiment designed to develop ceramic ornaments in a game-based primary school art class",
@@ -341,12 +209,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W340074016"
-  },
-  {
-    "Title":"Educational Value of Toys for Boys in Ukrainian Society of 11th \u2013 18th Centuries (on the Example of Ceramic Grasshoppers)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17721\/2518-1270.2022.68.05"
   },
   {
     "Title":"A Game\u2019s Journey. The Origin of Ceramic Discoid Game Pieces and Their Spread in the Postmedieval Period",
@@ -379,46 +241,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5006\/c2022-17657"
   },
   {
-    "Title":"Introduction. Achilles and Ajax at play: Inventing a canonical image",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4000\/14d4s"
-  },
-  {
     "Title":"Dealing with Uniqueness: A Classic Period Maya Mosaic Ceramic Patolli Board from Naachtun, Guatemala",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/laq.2025.10125"
   },
   {
-    "Title":"Study of Go stones unearthed from the tomb of Fan Xiaocun of the Northern Song Dynasty",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s40494-025-02286-6"
-  },
-  {
     "Title":"The Phaistos Disc: A Mechanical Analysis of a Magnetic Gyro-Labyrinth",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18411726"
-  },
-  {
-    "Title":"It's just a game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7137586253"
-  },
-  {
-    "Title":"A Game-Changer in Architecture: Multicurved Tempered Glass",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47982\/cgc.10.764"
-  },
-  {
-    "Title":"Evaluating the Customer Value Creation Process in Small and Medium Enterprises: A Case Study of the Tile and Ceramic Industry",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22068\/ijiepr.37.2.2377"
   },
   {
     "Title":"Technique [Volume 15, Issue 16]",
@@ -439,15 +271,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3828611.3845637"
   },
   {
-    "Title":"The evolution of board games from Pre-Roman to Roman times",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7239939473"
-  },
-  {
     "Title":"Chrono-Pottery : designing a 3D digital restoration puzzle game for engaging with archaeological ceramic heritage",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7242368994"
   }
 ]}

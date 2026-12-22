@@ -7,15 +7,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0_8"
   },
   {
-    "Title":"Components",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0_6"
-  },
-  {
     "Title":"Radiation network within a virtual environment",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Amazon Lumberyard",
     "Link":"https:\/\/openalex.org\/W2758652797"
   },
   {
@@ -23,12 +17,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0_10"
-  },
-  {
-    "Title":"Polishing Your Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0_9"
   },
   {
     "Title":"Install and Setup of Amazon Lumberyard",
@@ -47,12 +35,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3041589020"
-  },
-  {
-    "Title":"Terrain",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0_4"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

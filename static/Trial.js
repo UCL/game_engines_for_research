@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Educational video game for juvenile diabetes: results of a controlled trial",
     "Citations":562,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3109\/14639239709089835"
   },
   {
@@ -23,18 +23,6 @@ const papers = {
     "Citations":396,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.18632\/oncotarget.21586"
-  },
-  {
-    "Title":"Brain Training Game Boosts Executive Functions, Working Memory and Processing Speed in the Young Adults: A Randomized Controlled Trial",
-    "Citations":309,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0055518"
-  },
-  {
-    "Title":"Efficacy of Short-term Treatment of Internet and Computer Game Addiction: A Randomized Clinical Trial",
-    "Citations":256,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1001\/jamapsychiatry.2019.1676"
   },
   {
     "Title":"Binocular iPad Game vs Patching for Treatment of Amblyopia in Children: A Randomized Clinical Trial",
@@ -63,13 +51,13 @@ const papers = {
   {
     "Title":"Plasticity of Attentional Functions in Older Adults after Non-Action Video Game Training: A Randomized Controlled Trial",
     "Citations":135,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0092269"
   },
   {
     "Title":"Educational benefits of using game consoles in a primary classroom: A randomised controlled trial",
     "Citations":148,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1111\/j.1467-8535.2010.01114.x"
   },
   {
@@ -115,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/sla.0b013e31825b3912"
   },
   {
-    "Title":"Impact of a board-game approach on current smokers: a randomized controlled trial",
-    "Citations":60,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1186\/1747-597x-8-3"
-  },
-  {
     "Title":"Incentive-Based Game for Allaying Preoperative Anxiety in Children: A Prospective, Randomized Trial",
     "Citations":54,
     "Game Engine - Actual":"Unknown",
@@ -141,7 +123,7 @@ const papers = {
   {
     "Title":"Virtual Reality Game Playing in Amblyopia Therapy: A Randomized Clinical Trial",
     "Citations":44,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3928\/01913913-20210108-02"
   },
   {
@@ -149,12 +131,6 @@ const papers = {
     "Citations":36,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1089\/g4h.2015.0068"
-  },
-  {
-    "Title":"Neural correlates of successful costly punishment in the Ultimatum game on a trial-by-trial basis",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/scan\/nsab126"
   },
   {
     "Title":"Online Video Game Laundering: A Bayesian Trial",
@@ -187,15 +163,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2527344964"
   },
   {
-    "Title":"Multiple-trial conflicts and stochastic evolutionary game dynamics",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1239\/aap\/1231340169"
-  },
-  {
     "Title":"Research on educational game design of the blank trial procedure",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/iceeem.2011.6137798"
   },
   {
@@ -280,37 +250,7 @@ const papers = {
     "Title":"Review of: \"A trial-dependent game with N-player\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/k5lrjk"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent game with N-player\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.32388\/llnfu1"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent game with N-player\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/ziy1kj"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent N-player game\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/vrkog0"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent game with N-player\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/bqpnhr"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent N-player game\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/ldvsgl"
   },
   {
     "Title":"Review of: \"A trial-dependent N-player game\"",
@@ -322,19 +262,7 @@ const papers = {
     "Title":"Review of: \"A trial-dependent N-player game\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/lx8saa"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent N-player game\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.32388\/r5tpgz"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent N-player game\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/y8rqx6"
   },
   {
     "Title":"Mixed-Initiative Trial Design for Video Game Quests",
@@ -345,7 +273,7 @@ const papers = {
   {
     "Title":"Effects of adaptive scaffolding on performance, cognitive load and engagement in game-based learning: a randomized controlled trial",
     "Citations":155,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1186\/s12909-024-05698-3"
   },
   {
@@ -399,13 +327,13 @@ const papers = {
   {
     "Title":"A Video-Game-Based Oral Health Intervention in Primary Schools\u2014A Randomised Controlled Trial",
     "Citations":42,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3390\/dj10050090"
   },
   {
     "Title":"A Biofeedback Based Virtual Reality Game for Pediatric Population (BioVirtualPed): A Feasibility Trial",
     "Citations":23,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.soncn.2024.151615"
   },
   {
@@ -425,12 +353,6 @@ const papers = {
     "Citations":41,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/10749357.2017.1394633"
-  },
-  {
-    "Title":"Randomised controlled trial of the use of an educational board game in neonatology",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3109\/0142159x.2013.769679"
   },
   {
     "Title":"Training Working Memory in Adolescents Using Serious Game Elements: Pilot Randomized Controlled Trial",
@@ -461,12 +383,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W246228089"
-  },
-  {
-    "Title":"Trial and evaluation of pet upbringing game in a network",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2505608768"
   },
   {
     "Title":"Trial edition of the card game for disaster prevention education",

@@ -7,22 +7,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/23259671241274137"
   },
   {
-    "Title":"Risk of using smartphones while walking for digital natives in realistic environments: Effects of cognitive-motor interference.",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.heliyon.2024.e28901"
-  },
-  {
     "Title":"Development and implementation of the frog-in-maze game to study upper limb movement in people with Parkinson's disease.",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1038\/s41598-023-49382-w"
-  },
-  {
-    "Title":"Range of Motion Adaptations During a Simulated Game Exposure in Softball Pitchers.",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1055\/a-2134-3456"
   },
   {
     "Title":"Game-based intradialytic non-weight-bearing exercise training on gait speed and balance in older adults with diabetes: a single-blind randomized controlled trial.",
@@ -61,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s00221-005-2280-3"
   },
   {
-    "Title":"Movement patterns in cricket vary by both position and game format",
-    "Citations":221,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/02640410903348665"
-  },
-  {
     "Title":"Neuromuscular Fatigue Induced by a 90-Minute Soccer Game Modeling",
     "Citations":148,
     "Game Engine - Actual":"Unknown",
@@ -91,15 +73,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2997723226"
   },
   {
-    "Title":"Kontribusi Latihan Small-Sided Game dan Jog-Stride terhadap Performa Aerobik Atlet Sepak Bola",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55081\/joki.v5i2.4147"
-  },
-  {
     "Title":"AWATO: A Serious Game to Improve Cybersecurity Awareness",
     "Citations":19,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-05637-6_33"
   },
   {
@@ -109,22 +85,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.chaos.2022.112645"
   },
   {
-    "Title":"Robust Foot Motion Recognition Using Stride Detection and Weak Supervision-Based Fast Labeling",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/jsen.2021.3075151"
-  },
-  {
     "Title":"Fine Motor Serious Game Training Improves Gait in Parkinson\u2019s Disease: A Pilot Study",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1101\/2025.09.16.676299"
-  },
-  {
-    "Title":"Acute Decrease in Glenohumeral Internal Rotation During Repetitive Baseball Pitching Is Associated with Transient Structural Changes in Medial Longitudinal Arch of Stride Leg: Pilot Study Using Mixed Model",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/sports13120446"
   },
   {
     "Title":"A Choke-Up Grip Facilitates Faster Swing and Stride Times Without Compromising Bat Velocity and Bat Control",
@@ -133,15 +97,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W192106044"
   },
   {
-    "Title":"Fluctuation of stride time intervals during walking with smartphone",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/lifetech.2019.8884072"
-  },
-  {
     "Title":"The Right Foot in the Wrong Place: Half-Life Character LocomotionCharacter Locomotion in Half-Life: Alyx",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Source 2",
     "Link":"https:\/\/doi.org\/10.1145\/3450623.3469664"
   },
   {
@@ -153,7 +111,7 @@ const papers = {
   {
     "Title":"Comparative Study of Effects of Motor-Sensing-Input-Based Game and Conventional Rehabilitation on Gait and Balance in Children with Spastic Diplegic Cerebral Palsy: A Randomized Controlled Trial",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.apmr.2024.02.197"
   },
   {
@@ -175,21 +133,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/2325967120s00135"
   },
   {
-    "Title":"Kinetics Analysis of 20 km Race Walking Athletes in 29~(th) Olympic Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2348940996"
-  },
-  {
-    "Title":"Impact of Psychology on Indigenous Game of India",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2599858469"
-  },
-  {
     "Title":"Tangible Pointer Trailing and Signal Appreciation for Electronic Video Gaming",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5120\/cae2016652105"
   },
   {
@@ -197,12 +143,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3628516.3659401"
-  },
-  {
-    "Title":"Analysis of the Kinematic Characteristics at Entrance to the Straight Course from the Curvilinear Course in the 200m-Track Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5103\/kjsb.2002.12.2.051"
   },
   {
     "Title":"VR Threat Analysis for Information Assurance of VR Device and Game System",
@@ -223,40 +163,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2284770416"
   },
   {
-    "Title":"Lower extremity kinematic and temporal changes in adolescent baseball pitchers during a simulated game : a thesis presented in partial fulfilment of the requirements for the degree of Master of Health Science in Sport and Exercise at Massey University, Wellington, New Zealand",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2287692578"
-  },
-  {
-    "Title":"Analysis of Characteristics of Technique and Tactics of Chen Ding,the Olympic Games Champion of Men's 20 km Race Walking",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2355235469"
-  },
-  {
     "Title":"Analysis of the Running Technique of Chinese Elite Male Sprinting Athletes in the 9th National Game of China(NGC)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2356369577"
-  },
-  {
-    "Title":"The self-examination of documentary popular Nan Tong City Children Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2393955746"
-  },
-  {
-    "Title":"Changes in the mechanical works of pitching during a simulated baseball game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1299\/jsmesports.2009.0_39"
-  },
-  {
-    "Title":"Penerapan Teknik Walking Bass Piano Jazz Blues Pada Lagu \u201cBlame Game\u201d Karya Luca Sestak",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2936828403"
   },
   {
     "Title":"DEVELOPING OF HADANG TRADITIONAL GAME THROUGH PLYOMETRIC TRAINING ON FIFTH GRADE STUDENTS OF SD NEGERI 98 NORTH BENGKULU",
@@ -279,20 +189,8 @@ const papers = {
   {
     "Title":"Development of a serious game for gait intervention in Augmented reality: a prospective study on the impact of virtual feedback on walking speed. Abstract Background. Improving walking speed can be a time consuming and tiresome process for people with disabilities. Integrating augmented reality (AR) games into gait training programs could increase motivation and engagement in rehabilitation sessions. Research question. Does an AR game with visual feedback help to achieve or exceed target walking speed without increasing variability in walking speed? Methods. This prospective study presents the game framework used to develop five AR mini-game activities for gait training. These mini-games combine different feedback modalities. 15 he (Preprint)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/preprints.34457"
-  },
-  {
-    "Title":"End-Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.11126\/stanford\/9780804790987.003.0008"
-  },
-  {
-    "Title":"Hitting Basics",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781718219199.ch-001"
   },
   {
     "Title":"Echoes of Change: Game Driven Urban Regeneration",
@@ -327,13 +225,13 @@ const papers = {
   {
     "Title":"A World Built of Actors: The Ironic Design Language of Game Engines",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.65272\/978-88-6977-566-6_4"
   },
   {
     "Title":"Longitudinal Changes in Spatiotemporal Gait Parameters During Serious Game-Assisted Self-Paced Treadmill Training in Older Adults",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.22213908"
   },
   {
@@ -351,7 +249,7 @@ const papers = {
   {
     "Title":"Cyber Detective : a STRIDE-based gamified cybersecurity awareness platform using React",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7252958257"
   },
   {
@@ -375,7 +273,7 @@ const papers = {
   {
     "Title":"From Classroom to Metaverse: A Study on Gamified Constructivist Teaching in Higher Education",
     "Citations":30,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-8385-8_8"
   },
   {
@@ -383,12 +281,6 @@ const papers = {
     "Citations":30,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3390\/su10061929"
-  },
-  {
-    "Title":"Exploring Cognitive Paradoxes in Video Games: A Quantum Mechanical Perspective",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2307.08758"
   },
   {
     "Title":"Efficacy of Vibration Exercise as a Warm-up Modality for Overground Sprinting",
@@ -419,12 +311,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14945\/00001758"
-  },
-  {
-    "Title":"Development and testing of a gait estimation system",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26053\/0h-5d10-nmg0"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

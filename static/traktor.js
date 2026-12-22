@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Perancangan Multiplayer Serious Game Pengolahan Tanah Menggunakan Bajak Singkal",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.52985\/insyst.v4i1.191"
   },
   {

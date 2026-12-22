@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Edukasi Siklus Air untuk Media Pembelajaran Siswa Kelas 5 SD",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7215368224"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Penguatan Profil Pelajar Pancasila: Pelatihan Coding Game pada Siswa SMA Negeri 5 Jember",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.55338\/jpkmn.v5i2.3169"
   },
   {
@@ -67,15 +67,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.25126\/jtiik.20235961"
   },
   {
-    "Title":"Development of Obstacle Odyssey, an Interactive Game by Using GDevelop",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29103\/game.v1i2.15882"
-  },
-  {
     "Title":"Pelatihan Penerapan Gim Edukasi dalam Pembelajaran Bahasa Indonesia di Sekolah Dasar",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.47178\/tongkonan.v2i1.1846"
   },
   {
@@ -91,12 +85,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/iceta57911.2022.9974737"
   },
   {
-    "Title":"Jump Hurdlers: an Adventure game based on 2D using Gdevelop 5",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29103\/game.v1i2.15886"
-  },
-  {
     "Title":"Game Edukasi Pengenalan Batik Nusantara Berbasis HTML5 Menggunakan Metode Game Development Life Cycle",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -105,13 +93,13 @@ const papers = {
   {
     "Title":"Evaluasi kinerja AI Prompt dalam proses pembuatan Video Game pada Game Engine GDevelop",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.33096\/busiti.v6i2.2798"
   },
   {
     "Title":"Seminar Generasi Muda Merancang Game untuk Pemula bagi Siswa SMK",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct, Unity, Unreal Engine, GameMaker, GDevelop",
     "Link":"https:\/\/doi.org\/10.37253\/madani.v3i3.10560"
   },
   {
@@ -135,7 +123,7 @@ const papers = {
   {
     "Title":"GAME VOLT: JOGO EDUCATIVO SOBRE ELETRICIDADE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.29327\/9786527219859.1059800"
   },
   {
@@ -159,7 +147,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Interaktif CHANGET IT Berbasis Gdevelop 5 Pada IPAS Perubahan Wujud Benda Kelas IV SD Negeri Sumberejo 02",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7166985680"
   },
   {
@@ -219,13 +207,13 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME EDUKASI BERBASIS ROLE-PLAY GAME PADA MATERI PECAHAN KELAS V SEKOLAH DASAR",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7250424954"
   },
   {
     "Title":"AscoQuest: Jogo educativo digital para o ensino de fungos do filo Ascomycota",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.25391128"
   }
 ]}

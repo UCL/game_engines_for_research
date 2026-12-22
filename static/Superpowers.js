@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-76339-2_9"
   },
   {
-    "Title":"Superhero Way: Enhancing Regulatory Supervision with Superpowers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781119362197.ch62"
-  },
-  {
     "Title":"The great game : what new order will emerge from the rivalry of superpowers?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -61,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s00146-022-01423-0"
   },
   {
-    "Title":"The Geometry of the Arms Race",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/2600329"
-  },
-  {
     "Title":"Keynes Goes Nuclear: Thomas Schelling and the Macroeconomic Origins of Strategic Stability",
     "Citations":25,
     "Game Engine - Actual":"Unknown",
@@ -79,40 +67,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W69610292"
   },
   {
-    "Title":"Chess Game for Democracy: Hungary between East and West, 1944-1947",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9780773587434"
-  },
-  {
-    "Title":"Non-Kinetic Warfare : The New Game Changer in the Battle Space",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3028069267"
-  },
-  {
-    "Title":"Margins for Manoeuvre in Cold War Europe: The Influence of Smaller Powers",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780429425592"
-  },
-  {
     "Title":"Boycott of the Los Angeles 1984 Olympic Games as an Example of Political Play\u2013Acting of the Cold War Superpowers",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.15804\/ppsy2015008"
-  },
-  {
-    "Title":"Is it Always Efficient to be Nice? A Computer Simulation of Axelrod\u2019s Computer Tournament",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-95874-8_9"
-  },
-  {
-    "Title":"The Political Economy of Vietnam and Its Development Strategy under China\u2013USA Power Rivalry and Hegemonic Competition: Hedging for Survival",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/10971475.2022.2136690"
   },
   {
     "Title":"Evaluating the Feasibility of a Multiplayer Role-Playing Game as a Behavioral Health Intervention in Adolescent Patients With Chronic Physical or Mental Conditions: Protocol for a Cohort Study",
@@ -137,12 +95,6 @@ const papers = {
     "Citations":14,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/2131642"
-  },
-  {
-    "Title":"The Double Game",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780190459925.001.0001"
   },
   {
     "Title":"GAME INDICES IN INFORMATION TECHNOLOGIES FOR INTERNATIONAL COMMUNICATIONS: CYBER RESILIENCE, CYBER POWER AND CYBERSECURITY",
@@ -181,12 +133,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/14682745.2019.1581767"
   },
   {
-    "Title":"Afghanistan \u2013 the \u201cgreat game\u201d without end?",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/17479881211230673"
-  },
-  {
     "Title":"Uniekies game: Changing a child's mindset towards children with disabilities",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -199,22 +145,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5860\/choice.29-5909"
   },
   {
-    "Title":"Ewolucja stanowiska Francji wobec Ukrainy w latach 2014\u20132022 jako przyk\u0142ad gry geopolitycznej mocarstw na obszarze Europy Wschodniej",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35757\/stp.2024.52.1.03"
-  },
-  {
     "Title":"Bangladesh and China Connectivity: Impacts on Regional Security",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-97-4848-8_11"
-  },
-  {
-    "Title":"A Pawn in the Great Game. Latin America and the Emerging Global Order",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15804\/ppsy202446"
   },
   {
     "Title":"Playing Entrepreneurship as a Memorable Experience for All Sorts of Talented Warriors",
@@ -233,24 +167,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/tsmc.1978.4310037"
-  },
-  {
-    "Title":"3. Breaking the Ice: Alexei Kosygin and the Secret Background of the 1972 Hockey Summit Series",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9781503611016-005"
-  },
-  {
-    "Title":"Book Review of \"AI Superpowers: China, Silicon Valley, and the New World Order\" by Kai-Fu Lee",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7290\/ijns050107"
-  },
-  {
-    "Title":"Dynamics of a trilateral game of influence: Interactions between major powers\u2019 foreign policy instruments and the behavior of weaker states",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/03050629608434887"
   },
   {
     "Title":"Investigating the Effect of Superpower Priming and Representation on Virtual Reality Interaction",
@@ -283,28 +199,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/030437547900500105"
   },
   {
-    "Title":"Vietnam Game Between USA and China",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18778\/1641-4233.22.04"
-  },
-  {
     "Title":"The Logic of Deterrence",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1515\/auk-1987-1-202"
-  },
-  {
-    "Title":"Influential Cultural Determinants of American Decision-Making in the Foreign Policy Realm",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1607871980"
-  },
-  {
-    "Title":"HISTORICALLY THEMED CHESS GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2096096005"
   },
   {
     "Title":"A Game-theoretic Analysis of the Role of the Arms Industry in the International Security System",
@@ -317,12 +215,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2355771427"
-  },
-  {
-    "Title":"An Overview of Coordination Concerns",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-349-22445-6_17"
   },
   {
     "Title":"CHAPTER 4 The Great Socialist Game (Show)",
@@ -343,22 +235,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5604\/01.3001.0013.6425"
   },
   {
-    "Title":"World Domination Games and its Impact on the 21st Century",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31703\/gmcr.2017(ii-i).03"
-  },
-  {
     "Title":"Why Nuclear Disarmament May Be Easier to Achieve Than an End to Partisan Conflict over Judicial Appointments",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3122906383"
-  },
-  {
-    "Title":"G. Whitney Azoy, Buzkashi: Game and Power in Afghanistan (Philadelphia: University of Pennsylvania Press, 1982). Pp. xi + 147. - Henry S. Bradsher, Afghanistan and the Soviet Union (Durham: Duke University Press, 1983). Pp. viii + 324. - Gerard Chaliand, Report from Afghanistan (New York: Viking Press, 1982). Pp. xiii + 112. - Beverley Male, Revolutionary Afghanistan: A Reappraisal (New York: St. Martin's Press, 1982). Pp. 229. - Nancy Peabody Newell and Richard S. Newell, The Struggle for Afghanistan (Ithaca and London: Cornell University Press, 1981). Pp. 236. - Stanley Wolpert, Roots of Confrontation in South Asia: Afghanistan, Pakistan. India, and the Superpowers (New York and Oxford: Oxford University Press, 1982). Pp. xi + 222.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0020743800027999"
   },
   {
     "Title":"Software Reviews : BALANCE OF POWER: Geopolitics in the Nuclear Age by Chris Crawford Reviewed by Dennis Rohatyn and Lukasz Pruski, University of San Diego Publisher: Mindscape, Inc., 3444 Dundee Road, Northbrook, IL 60062 (telephone: 312-480-7667) Year of Publication: 1985 Materials: Diskette, manual Price: $49.95 System Requirements: Macintosh 128K Effectiveness: Good User-Friendliness: Excellent Documentation: Excellent",
@@ -371,12 +251,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-349-10864-0_9"
-  },
-  {
-    "Title":"The global context of North Pacific security",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003408017-2"
   },
   {
     "Title":"The new \u201cGreat Game\u201d? Decolonizing wargames in the era of China\u2019s rise",
@@ -407,12 +281,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.18848\/2152-7857\/cgp\/v16i03\/23-45"
-  },
-  {
-    "Title":"China Versus USA: A Game-Theoretic Simulation Approach",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47363\/jesmr\/2025(6)280"
   },
   {
     "Title":"\u201cQuantum Quest\u201d: A Card Game for Responsible Quantum Governance",

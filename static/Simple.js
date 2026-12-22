@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Q-Learning for a Simple Board Game",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2183704327"
-  },
-  {
     "Title":"Extending SAGE: a simple adaptable game engine",
     "Citations":0,
     "Game Engine - Actual":"SAGE",
@@ -17,12 +11,6 @@ const papers = {
     "Citations":635,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s003550000067"
-  },
-  {
-    "Title":"The core of a simple game with ordinal preferences",
-    "Citations":59,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf01766188"
   },
   {
     "Title":"The emergence of simple languages in an experimental coordination game",
@@ -37,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1515\/9781400881727-011"
   },
   {
-    "Title":"A Simple Game Model of Kidnapping",
-    "Citations":34,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-94-015-7774-8_4"
-  },
-  {
     "Title":"Simple Constrained Bargaining Game",
     "Citations":15,
     "Game Engine - Actual":"Unknown",
@@ -53,12 +35,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1467-9639.2007.00307.x"
-  },
-  {
-    "Title":"Simple game induced manifolds",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1311.6966"
   },
   {
     "Title":"On Simple MIX game",
@@ -77,12 +53,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781315363868-4"
-  },
-  {
-    "Title":"A Simple Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2793876206"
   },
   {
     "Title":"A Simple Game",
@@ -115,12 +85,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1023\/a:1009951108693"
   },
   {
-    "Title":"A Simple Card Game To Teach Synthesis in Organic Chemistry Courses",
-    "Citations":71,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/acs.jchemed.5b00646"
-  },
-  {
     "Title":"A Game-Theoretic Approach to the Simple Coevolutionary Algorithm",
     "Citations":98,
     "Game Engine - Actual":"Unknown",
@@ -133,34 +97,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1006\/jeth.1993.1037"
   },
   {
-    "Title":"The Simple Game Theory of AI Races",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.7727142"
-  },
-  {
-    "Title":"Loss of monetary discretion in a simple dynamic policy game",
-    "Citations":51,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0165-1889(94)90030-2"
-  },
-  {
-    "Title":"Car Parking as a Game Between Simple Heuristics",
-    "Citations":34,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/acprof:oso\/9780195315448.003.0133"
-  },
-  {
     "Title":"Statistical equilibrium in simple exchange games II. The redistribution game",
     "Citations":41,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1140\/epjb\/e2007-00338-5"
-  },
-  {
-    "Title":"A Simple Game Model of Kidnapping",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-45494-3_11"
   },
   {
     "Title":"Game-Based Evacuation Drills Using Simple Augmented Reality",
@@ -199,12 +139,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/0025570x.1972.11976241"
   },
   {
-    "Title":"Simple Heuristics in a Social Game",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/acprof:oso\/9780195388435.003.0002"
-  },
-  {
     "Title":"Simple Mediation in a Cheap-Talk Game",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -217,15 +151,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/0021-8928(93)90097-6"
   },
   {
-    "Title":"Creating A Simple Powerpoint Multimedia Game",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1152\/advan.00040.2002"
-  },
-  {
     "Title":"A Simple Health-Based Game for Children",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/comapp.2018.8460213"
   },
   {
@@ -233,12 +161,6 @@ const papers = {
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-37210-0_7"
-  },
-  {
-    "Title":"A simple game with a singular focal line",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf00939457"
   },
   {
     "Title":"Simple Strategies in a Challenging Game",
@@ -253,22 +175,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/00220485.1971.10845328"
   },
   {
-    "Title":"A Simple Game to Introduce Scrum Concepts",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3328778.3372593"
-  },
-  {
     "Title":"A simple indeterminate infinite game",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1515\/9781614518044.205"
-  },
-  {
-    "Title":"Probability theory of a simple card game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5951\/mt.47.4.0245"
   },
   {
     "Title":"A simple dynamic jamming game",
@@ -295,22 +205,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1137\/0606002"
   },
   {
-    "Title":"MANHUNTING \u2014 A SIMPLE SEARCH GAME",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/s0219198910002696"
-  },
-  {
     "Title":"Game Programming with the Simple DirectMedia Layer",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W175912515"
-  },
-  {
-    "Title":"Simple game semantics and Day convolution",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1810.06991"
   },
   {
     "Title":"Policy diffusion in a simple Stackelberg game",
@@ -361,12 +259,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1542432035"
   },
   {
-    "Title":"Simple Winning Strategies for Wythoff's Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W194416351"
-  },
-  {
     "Title":"A Simple Income Distribution Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -383,12 +275,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/00220310.1972.11646102"
-  },
-  {
-    "Title":"Simple Space: 2D game design and development",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2785389330"
   },
   {
     "Title":"Variations on a simple dice game",
@@ -409,28 +295,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1038\/scientificamerican11151890-308"
   },
   {
-    "Title":"Simple Set Game Proof Stuns Mathematicians",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7551\/mitpress\/11910.003.0022"
-  },
-  {
     "Title":"Chapter 10: A Simple Game of Pong",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1515\/9781942270218-011"
-  },
-  {
-    "Title":"Project: A Simple Guessing Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-9774-2_2"
-  },
-  {
-    "Title":"A Simple Sequential Social Dilemma Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/ica58824.2023.00011"
   },
   {
     "Title":"The Simple Inspection Game",
@@ -443,12 +311,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.29007\/6wtm"
-  },
-  {
-    "Title":"A Simple Data Exfiltration Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2509.06571"
   },
   {
     "Title":"Differential game with simple movement",

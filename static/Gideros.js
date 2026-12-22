@@ -1,21 +1,15 @@
 const papers = { 
  "data": [
   {
-    "Title":"Learn Lua for iOS Game Development",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4663-3"
-  },
-  {
     "Title":"TEACHING PROGRAMMING TO MIDDLE SCHOOL CHILDREN THROUGH THE DEVELOPMENT OF MOBILE GAMES",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Gideros",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2018.1295"
   },
   {
     "Title":"Implementing touch interaction in a casual mobile game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Gideros",
     "Link":"https:\/\/openalex.org\/W234444291"
   }
 ]}

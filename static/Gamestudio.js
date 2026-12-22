@@ -3,14 +3,8 @@ const papers = {
   {
     "Title":"Du game design au play design : \u00e9thos et m\u00e9diation ludique",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4000\/books.pulg.24756"
-  },
-  {
-    "Title":"Getting started with Conitec's 3D gamestudio: Step by Step Training Guide for Conitec's 3D gamestudio World Editor Software",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2225460911"
   },
   {
     "Title":"\u30b2\u30fc\u30e0\u7528\u5165\u529b\u30c7\u30d0\u30a4\u30b9\u3092\u7528\u3044\u305f 3 \u6b21\u5143\u30b0\u30e9\u30d5\u30a3\u30af\u30b9\u30d3\u30e5\u30fc\u30ef\u30bd\u30d5\u30c8\u30a6\u30a7\u30a2\u306e\u958b\u767a\u3068\u533b\u7528\u753b\u50cf\u8868\u793a",

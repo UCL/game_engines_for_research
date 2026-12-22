@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/jj.25814213.8"
   },
   {
-    "Title":"The possession game? A comparative analysis of ball retention and team success in European and international football, 2007\u20132010",
-    "Citations":434,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/02640414.2012.727455"
-  },
-  {
     "Title":"Play between worlds: exploring online game culture",
     "Citations":226,
     "Game Engine - Actual":"Unknown",
@@ -31,28 +25,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.46298\/theoretics.26.7"
   },
   {
-    "Title":"Wireless Multiplayer Interactive Virtual Reality Game Systems With Edge Computing: Modeling and Optimization",
-    "Citations":70,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/twc.2022.3178618"
-  },
-  {
-    "Title":"Love\u2019s a game, wanna play? The Proverbiality of Taylor Swift\u2019s Lyrics",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23817\/lingtreff.29-16"
-  },
-  {
     "Title":"Mathematics for 3D game programming and computer graphics",
     "Citations":74,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2106321985"
-  },
-  {
-    "Title":"The Shapley Taylor Interaction Index",
-    "Citations":41,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1902.05622"
   },
   {
     "Title":"Chaos in game dynamics",
@@ -61,52 +37,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/bf00171693"
   },
   {
-    "Title":"The Price Equation, Gradient Dynamics, and Continuous Trait Game Theory",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/694891"
-  },
-  {
-    "Title":"\u201cTaylor Was Here\u201d",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003509271-5"
-  },
-  {
     "Title":"Development of Big Game Management Plans through Simulation Modeling",
     "Citations":24,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/3799195"
   },
   {
-    "Title":"Mathematics for 3D Game Programming and Computer Graphics, Second Edition",
-    "Citations":36,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W139925263"
-  },
-  {
     "Title":"Work Is Not a Game",
     "Citations":22,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5437\/08956308x5606007"
-  },
-  {
-    "Title":"Utility Fair Resource Allocation Based on Game Theory in OFDM Systems",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icccn.2007.4317854"
-  },
-  {
-    "Title":"Evolutionary game dynamics in diploid populations",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0040-5809(83)90032-1"
-  },
-  {
-    "Title":"Taylor Expansion as a Monad in Models of DiLL",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/lics56636.2023.10175753"
   },
   {
     "Title":"Game Equilibrium Models I",
@@ -125,12 +65,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7146\/mediekultur.v34i64.97015"
-  },
-  {
-    "Title":"Metafora Konseptual Cinta dalam Lirik Lagu Taylor Swift di Album 1989",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26499\/surbet.v16i1.213"
   },
   {
     "Title":"Analyzing Figurative Language in Taylor Swift\u2019s Selected Songs: A Qualitative Study",
@@ -155,30 +89,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2187936155"
-  },
-  {
-    "Title":"Taylor Swift \u2013 od skromnej \u201edziewczyny z s\u0105siedztwa\u201d do bohaterki postfeministycznego \u015bwiata",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14746\/se.2015.36.8"
-  },
-  {
-    "Title":"A note on the Replicator Equations of dynamical game theory",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0893-9659(93)90119-8"
-  },
-  {
-    "Title":"Taylor approximation pricing for K -user multiple-input multiple-output (MIMO) interference channels",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1049\/iet-com.2010.0848"
-  },
-  {
-    "Title":"Game dynamics and evolutionary transitions",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf00320478"
   },
   {
     "Title":"Systemic NPC-Side Branching in Linear AAA Video Game Stories",
@@ -217,52 +127,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/00107519608222157"
   },
   {
-    "Title":"All done by mirrors: reflectivity in the novels of Elizabeth Taylor (1912-75)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W943011361"
-  },
-  {
-    "Title":"Book Review: T.L. Taylor, Play Between WorldS: Exploring Online Game Culture. Cambridge, MA: MIT Press, 2006. vii+197 pp. ISBN 0262201631, $29.95 hbk",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1461444807077945"
-  },
-  {
-    "Title":"Hazards ahead in the disasters game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/385129a0"
-  },
-  {
     "Title":"Gambling: addicted to the game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9780429471599-8"
   },
   {
-    "Title":"Testing Game-Theoretic Comparative Statics Using Bayesian Model Selection",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/0022250x.2015.1022281"
-  },
-  {
-    "Title":"Book review: 'Play between worlds: exploring online game culture', by T. L. Taylor",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2272668548"
-  },
-  {
     "Title":"Howard F. Taylor, The IQ game. A methodological inquiry into the heredityenvironment controversy, Brighton, Sussex, Harvester Press, 1980, 8vo, pp. xiii, 276, \u00a318.50.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/s0025727300035213"
-  },
-  {
-    "Title":"Rogan Taylor. Football and its Fans: Supporters and Their Relations with the Game, 1885\u20131995. Leicester: Leicester University Press; distributed by St. Martin's Press, New York, N.Y. 1992. Pp. viii, 198. $22.50 paper.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/4050929"
   },
   {
     "Title":"Mammals of Mount Taylor, Valencia County, New Mexico",
@@ -277,40 +151,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2792076810"
   },
   {
-    "Title":"Bagging the game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2921309793"
-  },
-  {
-    "Title":"The Way to Game the Walk of Shame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2924567331"
-  },
-  {
-    "Title":"Political game of brag. Shew of hands",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2938783315"
-  },
-  {
-    "Title":"Three Game Changers in Rheumatoid Arthritis Treatment",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2977336009"
-  },
-  {
     "Title":"Chandler, Heather Maxwell. 2020. The Game Production Toolbox. Boca Raton: Taylor Francis Group.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3125247826"
-  },
-  {
-    "Title":"R. Beecher Taylor III, DDS: 1st District",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2979\/spectrum.9.1_2.14"
   },
   {
     "Title":"Interview: With Laura Taylor, Senior UX Designer, Unity Technologies",
@@ -323,12 +167,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/4072196"
-  },
-  {
-    "Title":"The blame game - individuals vs organisations",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s41415-022-5212-8"
   },
   {
     "Title":"George H. Taylor: From Colorado to the Pinnacle of Black Baseball",
@@ -367,34 +205,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/9781003534624-13"
   },
   {
-    "Title":"\"Love's a Game, Wanna Play?\" Games in and around Taylor Swift's Music",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26503\/dl.v2025i3.2491"
-  },
-  {
     "Title":"The Game Laws : speech of Mr. P.A. Taylor in the House of Commons, March 2nd, 1880",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W578533966"
   },
   {
-    "Title":"Play Between Worlds: Exploring On-line Game Culture, by TL Taylor",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W57915745"
-  },
-  {
     "Title":"Designing a Difference: How to Win the Design\/Build Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W605314048"
-  },
-  {
-    "Title":"Tim Summers, The Queerness of Video Game Music",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35562\/emergences.113"
   },
   {
     "Title":"Pop culture. Da Disney a Squid Game",
@@ -407,12 +227,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7132698783"
-  },
-  {
-    "Title":"The Card Game Dobble as a Diagnostic Tool",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135512861"
   },
   {
     "Title":"Lawrence Taylor, Giants vs Los Angeles Rams",

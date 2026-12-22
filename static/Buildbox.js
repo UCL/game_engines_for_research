@@ -9,20 +9,14 @@ const papers = {
   {
     "Title":"MEDIA PEMBELAJARAN BERBASIS GAME ANDROID PADA PEMBELAJARAN ANGKA DAN HURUF DI PAUD",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Buildbox",
     "Link":"https:\/\/doi.org\/10.36341\/rabit.v8i2.3354"
   },
   {
     "Title":"Analisis Kebutuhan Gim Visual Novel Legenda Ikan Mas Danau Toba",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Buildbox",
     "Link":"https:\/\/doi.org\/10.37595\/mediainfo.v22i1.165"
-  },
-  {
-    "Title":"Buildbox 2.x Game Development",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2782245349"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -7,21 +7,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4020-9496-5_2"
   },
   {
-    "Title":"A Cave at Giant's Castle Game Reserve",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3886965"
-  },
-  {
     "Title":"Ancient Cave Exploration : A Screen Climbing Game for Children",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7583\/jkgs.2016.16.3.117"
   },
   {
     "Title":"Experimental Game Interactions in a Cave Automatic Virtual Environment",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/gem.2018.8516559"
   },
   {
@@ -29,12 +23,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2312\/localchapterevents\/italianchapconf2006\/111-115"
-  },
-  {
-    "Title":"First Cherokee cave inscriptions commemorate sacred lacrosselike game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1126\/science.aax6384"
   },
   {
     "Title":"THE GAME IS ON: DON QUIXOTE IN THE CAVE",
@@ -49,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tvcg.2012.43"
   },
   {
-    "Title":"Upper Paleolithic raw material economies at \u00dc\u00e7a\u011f\u0131zl\u0131 cave, Turkey",
-    "Citations":253,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jaa.2004.09.001"
-  },
-  {
     "Title":"A uniquely broad spectrum diet during the Middle Pleistocene at Bolomor Cave (Valencia, Spain)",
     "Citations":212,
     "Game Engine - Actual":"Unknown",
@@ -63,7 +45,7 @@ const papers = {
   {
     "Title":"Cellular automata for real-time generation of infinite cave levels",
     "Citations":191,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1814256.1814266"
   },
   {
@@ -75,7 +57,7 @@ const papers = {
   {
     "Title":"Sidh \u2013 a Game Based Firefighter Training Simulation",
     "Citations":164,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/iv.2007.100"
   },
   {
@@ -87,14 +69,8 @@ const papers = {
   {
     "Title":"On Shooting Stars: Comparing CAVE and HMD Immersive Virtual Reality Exergaming for Adults with Mixed Ability",
     "Citations":81,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3396249"
-  },
-  {
-    "Title":"Somewhere Nearby is Colossal Cave: Examining Will Crowther's Original Adventure in Code and in Kentucky",
-    "Citations":103,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.63744\/svhsuvygt9zf"
   },
   {
     "Title":"Small and large game: Human use of diverse faunal resources at Level IV of Bolomor Cave (Valencia, Spain)",
@@ -107,12 +83,6 @@ const papers = {
     "Citations":64,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.jhevol.2019.102653"
-  },
-  {
-    "Title":"Cave bears and paleolithic artifacts in Yarimburgaz Cave, Turkey: Dissecting a palimpsest",
-    "Citations":95,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/(sici)1520-6548(199607)11:4<279::aid-gea1>3.0.co;2-z"
   },
   {
     "Title":"New radiocarbon dates for the Zagros Aurignacian from Yafteh cave, Iran",
@@ -135,14 +105,8 @@ const papers = {
   {
     "Title":"Implementing a low-cost CAVE system using the CryEngine2",
     "Citations":69,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine 2",
     "Link":"https:\/\/doi.org\/10.1016\/j.entcom.2010.10.001"
-  },
-  {
-    "Title":"Reconstructing cave bear paleoecology from skeletons: a cross-disciplinary study of middle Pleistocene bears from Yarimburgaz Cave, Turkey",
-    "Citations":76,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0094837300019989"
   },
   {
     "Title":"Uni-CAVE: A Unity3D plugin for non-head mounted VR display systems",
@@ -161,12 +125,6 @@ const papers = {
     "Citations":42,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/oa.1238"
-  },
-  {
-    "Title":"SmartCaveDrone: 3D cave mapping using UAVs as robotic co-archaeologists",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icuas.2017.7991499"
   },
   {
     "Title":"Entering Aladdin's cave: Developing an app for children with Down syndrome",
@@ -189,7 +147,7 @@ const papers = {
   {
     "Title":"CaveUDK: a VR game engine middleware",
     "Citations":33,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1145\/2407336.2407363"
   },
   {
@@ -207,13 +165,13 @@ const papers = {
   {
     "Title":"CAVE-VR and Unity Game Engine for Visualizing City Scale 3D Meshes",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/ccnc49033.2022.9700515"
   },
   {
     "Title":"Research on Digital Experience Game Design for Intangible Cultural Heritage Communication: Starting from the \"Digital Scripture Cave\" of Dunhuang Academy",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.54097\/ctmezv16"
   },
   {
@@ -231,7 +189,7 @@ const papers = {
   {
     "Title":"Ghost in the Cave \u2013 An Interactive Collaborative Game Using Non-verbal Communication",
     "Citations":24,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-24598-8_51"
   },
   {
@@ -247,15 +205,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2307096.2307133"
   },
   {
-    "Title":"Cave bear hunting in Hohle Fels Cave in the Ach Valley of the Swabian Jura",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13140\/rg.2.1.2271.0249"
-  },
-  {
     "Title":"Stage: Controlling space robots from a CAVE on Earth",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/aero.2012.6187349"
   },
   {
@@ -265,22 +217,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5194\/isprs-archives-xlii-2-w9-297-2019"
   },
   {
-    "Title":"Pleistocene Man and Megafauna in Tasmania: Dated Evidence from Cave Sites",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.6372549"
-  },
-  {
     "Title":"Vertebrate remains in Holocene limestone cave sediments: faunal succession in the Sirijorda Cave, northern Norway",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1502-3885.2006.tb01118.x"
-  },
-  {
-    "Title":"Health Care Mergers and Acquisitions: Implications of Robbers Cave Realistic Conflict Theory and Prisoner\u2019s Dilemma Game Theory",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/hcm.0b013e31827edadd"
   },
   {
     "Title":"Development of an Economized CAVE System Emulating an HMD-Based IVR Therapy Game",
@@ -301,33 +241,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icicyta57421.2022.10037856"
   },
   {
-    "Title":"The Cellular Automaton Method for Cave Generation",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59350\/xjyaw-q6c36"
-  },
-  {
     "Title":"Cave quid optes: waterfalls and central counterparty capital",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.21314\/jfmi.2015.042"
   },
   {
-    "Title":"Large game hunting strategies in Middle Palaeolithic of Southern France: contribution of dental cementum analysis through the study of the Canalettes rockshelter and Lazaret cave sites",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4206890407"
-  },
-  {
-    "Title":"BioShock as Plato's Cave",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781118915899.ch7"
-  },
-  {
     "Title":"A multi-cave Visualization System for Digital Manufacturing",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3182\/20090603-3-ru-2001.0470"
   },
   {
@@ -345,7 +267,7 @@ const papers = {
   {
     "Title":"Dynamic Generation of Immersive CAVE Environments: Using Digital Game Mechanisms",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cscwd57460.2023.10152798"
   },
   {
@@ -357,7 +279,7 @@ const papers = {
   {
     "Title":"Desktop-CAVE for First Person Shooter Games",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/sbgames.2010.18"
   },
   {
@@ -387,7 +309,7 @@ const papers = {
   {
     "Title":"Archie's Cave",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1121028739"
   },
   {
@@ -433,15 +355,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6059-3_9"
   },
   {
-    "Title":"proton: The Proton Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32614\/cran.package.proton"
-  },
-  {
     "Title":"3D virtual environment of Klang Cave, Krabi Province and development of role-playing game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.58837\/chula.sp.2022.68"
   },
   {
@@ -481,12 +397,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.56198\/sv6kez33"
   },
   {
-    "Title":"Cave and Code: A Poetological Reading of \"Colossal Cave Adventure\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46500\/83536017-022"
-  },
-  {
     "Title":"BEING \u201cIN THE GAME\u201d",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -503,12 +413,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24043318"
-  },
-  {
-    "Title":"Student Created Content within the CAVE Environment",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7225689744"
   },
   {
     "Title":"Escaping Dunhuang Cave 736: An Embodied AR Game for Experiencing Dunhuang Dance Postures",

@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Pesquisa Escolar Ou Hist\u00f3ria Do Brasil Para Crian\u00e7as",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22456\/2179-8001.116124"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

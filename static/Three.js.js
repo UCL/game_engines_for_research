@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"The UoC Virtual Campus 3D Geospatial Data Infrastructure",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, O3DE, Three.js",
     "Link":"https:\/\/doi.org\/10.5194\/isprs-annals-xi-4-2026-349-2026"
   },
   {
@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"ThuyHuong Digital 2026 \u2014 Games: C\u1ed5ng Tr\u00f2 Ch\u01a1i S\u1eed Vi\u1ec7t (Vietnamese History Game Portal)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21850564"
   },
   {
@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"The disappeared Castle \u2013 The Return of the Horneburg in Virtual and Augmented Reality",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.5194\/isprs-archives-xlviii-2-w12-2026-207-2026"
   },
   {
@@ -65,12 +65,6 @@ const papers = {
     "Citations":59,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icmt.2011.6001673"
-  },
-  {
-    "Title":"Programming 3D Applications with HTML5 and WebGL: 3D Animation and Visualization for Web Pages",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2442146407"
   },
   {
     "Title":"Utilization of Three.JS and Unity to Make A Webgl API to Perform 3D Immersiveness In Web",
@@ -103,12 +97,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1017619719"
   },
   {
-    "Title":"Design and Implement of Cross-Platform 3D Cube Online Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2356462916"
-  },
-  {
     "Title":"Impaired Vision Simulation",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -123,13 +111,13 @@ const papers = {
   {
     "Title":"The creation of 'Uvira's Pot', a virtual reality puzzle to promote engagement with archaeological research.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.8107987"
   },
   {
     "Title":"Adaptive 3D Gameplay with Dynamic Generative Gaming using Three.js and Semi-Supervised Learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.1109\/icaiss61471.2025.11042114"
   },
   {
@@ -171,7 +159,7 @@ const papers = {
   {
     "Title":"Development of a Web-Based First-Person Game of the Legend of Toar and Lumimuut Using Three.js",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.58602\/jaiti.v4i2.261"
   },
   {
@@ -189,37 +177,31 @@ const papers = {
   {
     "Title":"\u0397 \u03b5\u03ba\u03c0\u03b1\u03af\u03b4\u03b5\u03c5\u03c3\u03b7 \u03bc\u03ad\u03c3\u03b1 \u03b1\u03c0\u03cc \u03c4\u03b1 \u03b7\u03bb\u03b5\u03ba\u03c4\u03c1\u03bf\u03bd\u03b9\u03ba\u03ac \u03c0\u03b1\u03b9\u03c7\u03bd\u03af\u03b4\u03b9\u03b1",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/openalex.org\/W7169703348"
   },
   {
     "Title":"GAME - find out where on Earth",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/openalex.org\/W7199970729"
   },
   {
     "Title":"non-gon: A Non-Polygonal Collision Detection Library for Real-Time Queries Between Smooth Convex Shapes",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.5334\/jors.585"
-  },
-  {
-    "Title":"The Carlo Deduction on Why the Bee Gees Are the Masters of Harmony",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.22459665"
   },
   {
     "Title":"SPLAT! A Web3D Platform for Exploring Intangible Cultural Heritage through Interactive Storytelling and 3D Visualization",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.1145\/3822516.3837797"
   },
   {
     "Title":"Scene-Code-as-Topology: Bypassing the 2D Tokenizer Bottleneck in Large Language Models via Procedural 3D\/4D Scene Graph Representations",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.34829706"
   },
   {
@@ -237,7 +219,7 @@ const papers = {
   {
     "Title":"Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24508082"
   },
   {
@@ -267,19 +249,13 @@ const papers = {
   {
     "Title":"3D modeling software and modern web technologies in Computer game development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/openalex.org\/W7245958456"
-  },
-  {
-    "Title":"Ant Games (2026): Complete 5-Game 3D WebGL2 & Android Google Play Strategy, Controls & Engineering Handbook",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24884334"
   },
   {
     "Title":"GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js, Godot",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2612.08539"
   },
   {

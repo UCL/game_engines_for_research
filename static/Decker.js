@@ -1,40 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"MOTIVATIONS FOR DEER HUNTING: IMPLICATIONS FOR ANTLERLESS DEER HARVEST AS A MANAGEMENT TOOL",
-    "Citations":105,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2488811722"
-  },
-  {
-    "Title":"DETERMINANTS OF MULTIPLE SATISFACTION FOR DEER HUNTING",
-    "Citations":96,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2418699988"
-  },
-  {
-    "Title":"Mobile & social game design : monetization methods and mechanics",
-    "Citations":50,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1242539582"
-  },
-  {
-    "Title":"Teaching Number in the Classroom with 4-8 year olds",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1911307233"
-  },
-  {
     "Title":"Preservation of video games and their role as cultural heritage",
     "Citations":28,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/jiplp\/jpac090"
-  },
-  {
-    "Title":"A Starling-Deterrent Wood Duck Nest Box",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3799789"
   },
   {
     "Title":"A theoretical framework for game jams in applied contexts",
@@ -43,28 +13,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3082105762"
   },
   {
-    "Title":"Alien and Philosophy: I Infest, Therefore I Am",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781119280873"
-  },
-  {
-    "Title":"HELIX Protocol: A Blockchain Architecture for Healthcare Finance",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5198764"
-  },
-  {
     "Title":"Computergest\u00fctzte Planspiele als Instrument zur F\u00f6rderung von Soft Skills bei Studierenden",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3217\/zfhe-7-04\/04"
-  },
-  {
-    "Title":"Blood Parasites of Wood Ducks",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3799879"
   },
   {
     "Title":"HUNTING: A THEORETICAL EXPLANATION WITH MANAGEMENT IMPLICATIONS",
@@ -79,12 +31,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W214327579"
   },
   {
-    "Title":"Dickens and the Variations\/Nominations Game-2: The Mystery of Edwin Drood and the Wanders of the Genre",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22455\/978-5-9208-0777-9-314-340"
-  },
-  {
     "Title":"The American Debate Association",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -93,32 +39,8 @@ const papers = {
   {
     "Title":"Breathing Games: Promoting Respiratory Health Through Co-creation",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1080\/14606925.2017.1352976"
-  },
-  {
-    "Title":"Virtualia 2016, la r\u00e9alit\u00e9 virtuelle au service de la recherche",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2886451676"
-  },
-  {
-    "Title":"Special Book Article: Electronic Publishing: Past, Present, and Future",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/1313514"
-  },
-  {
-    "Title":"Intimate Violence in Anne Tyler's Fiction: \"The Clock Winder\" and \"Dinner at the Homesick Restaurant\"",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W230198218"
-  },
-  {
-    "Title":"Gettin Outta the Game: Trajectories, Triggers, Turning Points and Tugs in Gang Disengagement and Desistance",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7127543744"
   },
   {
     "Title":"UTAH STATE UNIVERSITY'S ACADEMIC PROGRAM IN WILDLIFE DAMAGE MANAGEMENT",
@@ -131,18 +53,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W157016134"
-  },
-  {
-    "Title":"\u201cAn Open Invitation to Empirical Biologists\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1558-5646.2007.00306.x"
-  },
-  {
-    "Title":"Why Create a Social Game?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/b978-0-240-81766-8.00004-x"
   },
   {
     "Title":"Illustrated Beetles of Quail Ridge Reserve",
@@ -163,40 +73,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1086\/693153"
   },
   {
-    "Title":"Battle Over Black Bears: Investigating Perceptions of the Black Bear Hunting Referendums in Maine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2980014983"
-  },
-  {
-    "Title":"Resilience, Creativity, Game Theory: Meet Warner Bros.' Exec and Dickinson College Alumnus David Decker '90",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3012541549"
-  },
-  {
     "Title":"\u2026From the Editor",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/joe.21558"
-  },
-  {
-    "Title":"Neuroeconomics and Patient-centred Healthcare",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5334\/ijic.icic22265"
-  },
-  {
-    "Title":"Decision letter: The interpretation of computational model parameters depends on the context",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7554\/elife.75474.sa1"
-  },
-  {
-    "Title":"(Invited) The Importance of Patent Claim Language on the Path from Invention to Product",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1149\/ma2023-01271771mtgabs"
   },
   {
     "Title":"Introduction to the Focus Issue: Women and Museums",
@@ -219,26 +99,14 @@ const papers = {
   {
     "Title":"From Here to There (FH2T): Educator Perceptions of Game-Based Algebraic Learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.51388\/20.500.12265\/262"
-  },
-  {
-    "Title":"Living in America : a popular culture reader",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W567353454"
   },
   {
     "Title":"April 2026 JUOP Editorial: Highlights from the 2026 EAU in London\u2014Part 2",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1097\/ju9.0000000000000472"
-  },
-  {
-    "Title":"The Mockingbird - 1978",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7210703684"
   },
   {
     "Title":"Iowa State College Journal of Science 10.4",
@@ -251,12 +119,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1044\/leader.scm1.11162006.4"
-  },
-  {
-    "Title":"EAST 2015 Presidential Address: Look both ways",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/ta.0000000000000665"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

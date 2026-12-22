@@ -105,13 +105,13 @@ const papers = {
   {
     "Title":"The CHEM Jam - how to integrate a game creation event in curriculum-based engineering education",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.ece.2022.04.001"
   },
   {
     "Title":"InAuthoring environment: interfaces for creating spatial stories and gaming activities",
     "Citations":22,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1178823.1178835"
   },
   {
@@ -129,7 +129,7 @@ const papers = {
   {
     "Title":"Development of a Multiplayer Online Role-Playing Game-based Learning System for Multiple Curriculums",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/digitel.2012.18"
   },
   {
@@ -137,12 +137,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/2663806.2663853"
-  },
-  {
-    "Title":"Hybridization of CP and VLNS for Eternity II",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1744910660"
   },
   {
     "Title":"Learning objects in educational games",
@@ -165,7 +159,7 @@ const papers = {
   {
     "Title":"Developing a navigational 3D audio game with hierarchical levels of difficulty for the visually impaired players.",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2572374618"
   },
   {
@@ -183,7 +177,7 @@ const papers = {
   {
     "Title":"Don't Hide the Code!: Empowering Novice and Beginner Programmers Using a HTML Game Editor",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/iv.2014.56"
   },
   {
@@ -195,7 +189,7 @@ const papers = {
   {
     "Title":"PELATIHAN PENINGKATAN KEAHLIHAN DASAR PEMROGRAMAN GAME 2D DI SMK NEGERI 10 SEMARANG",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7217913403"
   },
   {
@@ -279,13 +273,13 @@ const papers = {
   {
     "Title":"PENGEMBANGAN MODEL BIMBINGAN TIK BLENDED LEARNING MENGGUNAKAN APLIKASI CONSTRUCT 2 PADA PESERTA DIDIK SMAN 2 PROBOLINGGO",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W2972301122"
   },
   {
     "Title":"Drag 'n' Hear: Creating, Playing, and Understanding Audio Games Online",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3341215.3356986"
   },
   {
@@ -309,7 +303,7 @@ const papers = {
   {
     "Title":"Usability and learnability improvements for the TaleBlazer game editor",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"TaleBlazer",
     "Link":"https:\/\/openalex.org\/W2327236767"
   },
   {
@@ -321,7 +315,7 @@ const papers = {
   {
     "Title":"Development of a novel intelligent social game design learning platform - \u2018Gamewiz\u2019",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2763234974"
   },
   {
@@ -339,7 +333,7 @@ const papers = {
   {
     "Title":"A Lunar Spacewalk Simulation to Support the Artemis Outreach Program and Promote Remote Public Engagement",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.13016\/m2l1me-wwge"
   },
   {
@@ -399,13 +393,13 @@ const papers = {
   {
     "Title":"PLAYFUL LEARNING WITH EDUCATIONAL TECHNOLOGY: THE WENDYTD PROJECT",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21125\/iceri.2016.0446"
   },
   {
     "Title":"An extensible AI tool implementation to 2D game editor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2605849123"
   },
   {
@@ -423,7 +417,7 @@ const papers = {
   {
     "Title":"Usability and learnability improvements for theTaleBlazer game editor; Intuitive and functional design for the TaleBlazer gameeditor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"TaleBlazer",
     "Link":"https:\/\/openalex.org\/W2949258149"
   },
   {
@@ -435,7 +429,7 @@ const papers = {
   {
     "Title":"CONCEPT AND IMPLEMENTATION OF A WEB BASED TOOL FOR THE DEVELOPMENT OF ONLINE GAMES FOR EARLY CHILDHOOD EDUCATORS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2019.0987"
   },
   {
@@ -453,26 +447,14 @@ const papers = {
   {
     "Title":"Lepi-Board: An Infrastructure for the Development of Digital Storytelling Games by Blind-Users",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-92325-9_10"
   },
   {
     "Title":"Studying Thracian Civilization Through Serious Games and Storytelling",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-7998-9223-6.ch021"
-  },
-  {
-    "Title":"Title not found",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/cobi.13302"
-  },
-  {
-    "Title":"Turning Points in Game Development",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-8182-6_4"
   },
   {
     "Title":"GAME SEJARAH UMRI SEBAGAI MEDIA PENGENALAN UMRI BERBASIS ANDROID",
@@ -489,7 +471,7 @@ const papers = {
   {
     "Title":"TGDG - Test-Driven Game Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ludii",
     "Link":"https:\/\/openalex.org\/W7126305555"
   },
   {

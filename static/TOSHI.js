@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Virtual Earthquakes and Real-World Survival in Japan's Disaster Report Video Game",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0021911818002620"
-  },
-  {
     "Title":"Beyond the Casual: Situating Ambient and Cultural Play",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -17,12 +11,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9780429024801-13"
-  },
-  {
-    "Title":"Games como estrat?gia de ensino e aprendizagens na abordagem do tema ?gua na perspectiva da Educa??o Ambiental no 6 ? ano do Ensino Fundamental",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7120597310"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

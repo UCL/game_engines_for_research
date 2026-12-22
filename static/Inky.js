@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Response to Carol Schaechterle Loranger",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.16995\/pn.125"
-  },
-  {
     "Title":"Critical Modding: A Design Framework for Exploring Representation in Games",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

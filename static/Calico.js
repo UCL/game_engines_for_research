@@ -37,18 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.12681\/eadd\/14239"
   },
   {
-    "Title":"Flakes, Breaks and the First Americans",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3971545"
-  },
-  {
-    "Title":"Economic Development in Early Modern France: The Privilege of Liberty, 1650\u20131820. By Jeff Horn. Cambridge Studies in Economic History. Edited by Paul Johnson et al.Cambridge: Cambridge University Press, 2015. Pp. viii+320. $105.00 (cloth); $84.00 (Adobe eBook reader).",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/690163"
-  },
-  {
     "Title":"Marvelous Mini in Arizona",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -59,12 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781003368397-13"
-  },
-  {
-    "Title":"Artificial Intelligence for the Calico Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135652464"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -7,15 +7,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-84996-157-8"
   },
   {
-    "Title":"The clash of Titans: France, Germany and the discursive double game of EMU reform",
-    "Citations":174,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/13501763.2014.914629"
-  },
-  {
     "Title":"On Educational Game Design: Building Blocks of Flow Experience",
     "Citations":131,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W986902125"
   },
   {
@@ -23,18 +17,6 @@ const papers = {
     "Citations":69,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/09557571.2021.1968794"
-  },
-  {
-    "Title":"Terminological Ambiguity: Game and Simulation",
-    "Citations":84,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1046878108325500"
-  },
-  {
-    "Title":"On using game theory to optimize the rate control in video coding",
-    "Citations":63,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcsvt.2005.856899"
   },
   {
     "Title":"Learning Sustainable Development with a New Simulation Game",
@@ -47,12 +29,6 @@ const papers = {
     "Citations":38,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/bjet.12245"
-  },
-  {
-    "Title":"Modes of Play: A Frame Analytic Account of Video Game Play.",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13140\/rg.2.1.3411.8488"
   },
   {
     "Title":"Mitigating bullwhip effect in an agent-based supply chain through a fuzzy reverse ultimatum game negotiation module",
@@ -87,14 +63,8 @@ const papers = {
   {
     "Title":"Investigating the Impact of 'Emphasis Frames' and Social Loafing on Player Motivation and Performance in a Crowdsourcing Game",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2858036.2858588"
-  },
-  {
-    "Title":"The Game Frame: Systemizing a Goffmanian Approach to Video Game Theory",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2111029555"
   },
   {
     "Title":"Triadic game design: balancing reality, meaning and play",
@@ -117,7 +87,7 @@ const papers = {
   {
     "Title":"Vision Based Game Development Using Human Computer Interaction",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1002.2191"
   },
   {
@@ -129,14 +99,8 @@ const papers = {
   {
     "Title":"Frame Selection for Automatic Comic Generation from Game Log",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-89222-9_21"
-  },
-  {
-    "Title":"FPSSeer: Visual analysis of game frame rate data",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/vast.2015.7347633"
   },
   {
     "Title":"\"The Academic Game\" as a Frame Game.",
@@ -151,22 +115,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-50182-6_22"
   },
   {
-    "Title":"Bilateral Bargaining-Based Adaptive Video Transmission: A Frame Rate Perspective",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcsvt.2025.3578038"
-  },
-  {
     "Title":"Energy Profiling in Games: Introducing a Frame-Based Power Consumption Metric",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/ms.2025.3646195"
-  },
-  {
-    "Title":"Optimal Insurance Pricing and Demands in a Stochastic Stackelberg Differential Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/irfi.70057"
   },
   {
     "Title":"The Game Frame: Systemizing a Goffmanian Approach to Video Game Theory [Extended Abstract]",
@@ -181,21 +133,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4615-1107-6_6"
   },
   {
-    "Title":"3-North: A Game for Teaching Concepts of Patient Care",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/00006223-198300830-00012"
-  },
-  {
-    "Title":"Can a Good Break Shot Determine the Game Outcome in 9-Ball?",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fpsyg.2021.691043"
-  },
-  {
     "Title":"Designing a Game for Playful Communication within Families",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7557\/23.6137"
   },
   {
@@ -237,7 +177,7 @@ const papers = {
   {
     "Title":"The Construction of a Predictive Collision 2D Game Engine",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Predictive Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/eurosim.2013.22"
   },
   {
@@ -267,7 +207,7 @@ const papers = {
   {
     "Title":"A-Frame as a Tool to Create Artistic Collective Installations in Virtual Reality",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"A-Frame",
     "Link":"https:\/\/doi.org\/10.3390\/proceedings2020054047"
   },
   {
@@ -277,22 +217,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.17169\/fqs-18.3.2587"
   },
   {
-    "Title":"Agent-based game theoretic model for block motion estimation and its multicore implementation",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.swevo.2018.02.012"
-  },
-  {
     "Title":"Creating a Homemade Mobile Augmented Reality Game in a Community College Library: An Open Source Approach",
     "Citations":2,
     "Game Engine - Actual":"A-Frame",
     "Link":"https:\/\/doi.org\/10.1080\/19322909.2024.2431735"
-  },
-  {
-    "Title":"Mitigating Throughput Starvation in Dense WLANs through Potential Game-Based Channel Selection",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1587\/transfun.e100.a.2341"
   },
   {
     "Title":"Building a Frame-Based Cyber Security Learning Game",
@@ -313,12 +241,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2193991178"
   },
   {
-    "Title":"(083) Visual Attention, Affective, and Sexual Responses Toward a Sexualized Video Game Female Character",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jsxmed\/qdae002.075"
-  },
-  {
     "Title":"A Study on Montage and Expression Styles in Cut-scenes of Mobile Game",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -329,18 +251,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/fas-w.2018.00050"
-  },
-  {
-    "Title":"Identifying player centric digital game attributes using repertory grid technique",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22819\/kscg.2020.33.4.002"
-  },
-  {
-    "Title":"Embodied Rationality Through Game Theoretic Glasses: An Empirical Point of Contact",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fpsyg.2022.815691"
   },
   {
     "Title":"Quickly Build a Frame-by-Frame Game",
@@ -355,12 +265,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/health.2005.1500442"
   },
   {
-    "Title":"Game theoretical models and algorithms for rate control in video compression",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W192991272"
-  },
-  {
     "Title":"Thayam: A Frame Game from a Folk Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -373,28 +277,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1167\/14.10.349"
   },
   {
-    "Title":"Rule Breaking by Building a Frame for Restoration",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1523-1739.2005.s02_1.x"
-  },
-  {
-    "Title":"The anxiety game: crafting a winning strategy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2301514601"
-  },
-  {
     "Title":"The Game of Relief Relations between Central and Local Government in 1931 Flood",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2393265515"
-  },
-  {
-    "Title":"Metaphor as a frame for course redesign",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s2044-9968(2013)0000008002"
   },
   {
     "Title":"Rice vs. University of Texas football game in Rice Stadium",
@@ -421,18 +307,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2795309907"
   },
   {
-    "Title":"Receptions of the syntactic game in the advertising discourse of Ukraine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18524\/2307-4558.2017.28.115856"
-  },
-  {
-    "Title":"Hello, Game Graphics",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4457-9_1"
-  },
-  {
     "Title":"Newer initiatives towards the End TB game \u2013The Puducherry Scenario",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -453,14 +327,8 @@ const papers = {
   {
     "Title":"Learning efficacy and user acceptance of a game-based social skills learning environment",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.32657\/10356\/53394"
-  },
-  {
-    "Title":"A Study on the frame within a frame as a Digital Game Design Tool",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7583\/jkgs.2021.21.6.111"
   },
   {
     "Title":"Comparing AI Media and Traditional Media: A Frame Analysis of NewsGPT and Reuters Coverage of the 2024 Olympic Game",
@@ -497,12 +365,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7217451666"
-  },
-  {
-    "Title":"Payoffs to Contestants on U.S. Reality Television Game Shows, 1976-2025",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24400514"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

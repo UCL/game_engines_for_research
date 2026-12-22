@@ -1,24 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Work and life: the end of the zero-sum game.",
-    "Citations":196,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1573508718"
-  },
-  {
-    "Title":"The Game of Timing: Circadian Rhythms Intersect with Changing Environments",
-    "Citations":49,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1146\/annurev-arplant-070522-065329"
-  },
-  {
-    "Title":"Schmidt\u2019s game, fractals, and orbits of toral endomorphisms",
-    "Citations":63,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0143385710000374"
-  },
-  {
     "Title":"Perspective Transform Based YOLO With Weighted Intersect Fusion for Forecasting the Possession Sequence of the Live Football Game",
     "Citations":19,
     "Game Engine - Actual":"Unknown",
@@ -73,24 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/dsit67006.2025.11390032"
   },
   {
-    "Title":"Repairing the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003668411-24"
-  },
-  {
-    "Title":"Never give up, never surrender: Game live streaming, neoliberal work, and personalized media economies",
-    "Citations":135,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1461444819831653"
-  },
-  {
-    "Title":"Reclaiming the game: Challenges and opportunities to address mental health in youth sport",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/10413200.2026.2672085"
-  },
-  {
     "Title":"Digital Game-Based Learning: Foundations, Applications, and Critical Issues",
     "Citations":48,
     "Game Engine - Actual":"Not stated",
@@ -115,40 +79,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2168\/lmcs-8(3:9)2012"
   },
   {
-    "Title":"A past that never was: historical poaching in Game of Thrones fans\u2019 Tumblr practices",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/15405702.2018.1453070"
-  },
-  {
-    "Title":"Multiple identities juggling game: types of identity integration and their outcomes",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/15298868.2022.2067222"
-  },
-  {
-    "Title":"Collision Avoidance Strategies for a Three-Player Game",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-0-8176-8089-3_13"
-  },
-  {
     "Title":"The Policy Blame Game: How Polarization Distorts Democratic Accountability across the Local, State, and Federal Level",
     "Citations":15,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/spq.2022.21"
-  },
-  {
-    "Title":"Beyond a Game: A Narrative Review of Psychopathic Traits in Sporting Environments",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/sports11110228"
-  },
-  {
-    "Title":"Legitimising disciplinary literacy: rewriting the rules of the literacy game and enhancing secondary teachers\u2019 professional habitus",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s44020-022-00022-2"
   },
   {
     "Title":"Rethinking the policing of homelessness: navigating the urban \u2018game\u2019 as social peacekeepers",
@@ -169,40 +103,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5204\/mcj.155"
   },
   {
-    "Title":"A systematic analysis of the N\u2010person chicken game",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/cplx.20308"
-  },
-  {
     "Title":"Demo overview-Matryoshka: design of NDN multiplayer online game",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2660129.2660139"
-  },
-  {
-    "Title":"Agent-Based Simulation of the N-Person Chicken Game",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-0-8176-4553-3_34"
   },
   {
     "Title":"Scaffolding Self-regulated Learning in Game-Based Learning Environments Based on Complex Systems Theory",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-11647-6_7"
-  },
-  {
-    "Title":"Game saturation of intersecting families",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2478\/s11533-014-0420-3"
-  },
-  {
-    "Title":"Toward a Systemic Perspective on Game Studies: Mapping the Macro, Meso, and Micro Fields of Influence in Virtual Game Environments",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5348111"
   },
   {
     "Title":"A cop-robber game on metric graphs",
@@ -217,22 +127,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7146\/tjcp.v3i1.23643"
   },
   {
-    "Title":"Representation and Performance of Gender in Speculative Video Games and Game Mods",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003082934-33"
-  },
-  {
     "Title":"Hack, Slash & Backstab: A Post-Mortem of University Game Development at Scale",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14434\/ijdl.v12i1.31263"
-  },
-  {
-    "Title":"Partial Equilibrium Analysis in a Market Game:the Strategic Marshallian Cross",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1480931896"
   },
   {
     "Title":"Weaving Nature Mage: Collective Intertextuality in the Design of a Book-to-Game Adaptation",
@@ -249,7 +147,7 @@ const papers = {
   {
     "Title":"Design and Development of the \u201cPETUALANGAN AKSA\u201d Game as Javanese Alphabet Introduction Media",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17509\/edsence.v5i2.65067"
   },
   {
@@ -271,28 +169,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.13125\/2039-6597\/2694"
   },
   {
-    "Title":"The Geopolitical Game of BRICS",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54664\/meho3844"
-  },
-  {
-    "Title":"Activism, Science and the Infinite Game: Exploring the relationship between science and environmental activism",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2945686959"
-  },
-  {
     "Title":"\u201cThe Great Game\u201d: Grids and Boxes in Cold War Screen Spaces",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3998\/fc.13761232.0043.205"
-  },
-  {
-    "Title":"The game of politics",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.numa.0000530427.45904.e3"
   },
   {
     "Title":"Equilibrium in a Symmetric Game of Resource Extraction with Coalitional Structure",
@@ -301,22 +181,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18523\/2617-70804202141-47"
   },
   {
-    "Title":"King Abdullah's Game: Autocrats and Globalized Interests",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1031049198"
-  },
-  {
     "Title":"Game User Research as a Service",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.1.1137.2409"
-  },
-  {
-    "Title":"Enchanted Fusion: Bringing Together Game Play and Gender",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-35129-8_3"
   },
   {
     "Title":"Life is (not) a game: the abysses of image in the film eXistenZ",
@@ -355,28 +223,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.25969\/mediarep\/24442"
   },
   {
-    "Title":"Research Runway to Level Up Your Money Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7126793287"
-  },
-  {
     "Title":"From Checklists to Playability: A systematic mapping of player reviews to the Game Accessibility Guidelines",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2026i3.2833"
-  },
-  {
-    "Title":"Environmental Awareness of Balinese Ecoculture in the Video Game Coral Island: Ludonarrative and Intertextuality Studies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22515\/ljbs.v11i3.14439"
-  },
-  {
-    "Title":"Gender in video game cultures",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7163090461"
   },
   {
     "Title":"Global Game, Local Meanings: Sport, Cultures and Communities in a Changing World",
@@ -395,12 +245,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.46628\/ahu.1678499"
-  },
-  {
-    "Title":"Game Theoretic Resource Allocation in Cloud Computing using Auction Mechanism",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.procs.2026.06.447"
   },
   {
     "Title":"Crafting virtual cities: procedural generation of 3D urban environments with general-purpose game engines",

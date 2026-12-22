@@ -9,13 +9,13 @@ const papers = {
   {
     "Title":"COMPARISON OF MODERN GAME ENGINES WITH A CUSTOM CORE FOR NATIVE GAME DEVELOPMENT ON THE ANDROID PLATFORM",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, Godot, Defold, Cocos2d-x",
     "Link":"https:\/\/doi.org\/10.20998\/2079-0023.2025.01.13"
   },
   {
     "Title":"From Code to Playable Systems: CEGame-Bench for Long-Horizon Game Creation Agents",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Defold, Godot, Roblox, Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2610.26098"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Design tools for educational games.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot, Defold",
     "Link":"https:\/\/openalex.org\/W7248158728"
   }
 ]}

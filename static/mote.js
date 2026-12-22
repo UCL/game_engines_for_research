@@ -25,22 +25,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.phycom.2023.102038"
   },
   {
-    "Title":"Velgere i m\u00f8te med gamle og nye medier: Valgkampens informasjonslandskap og politisk kunnskap",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7239023502"
-  },
-  {
     "Title":"An ephemeral investigation on energy proficiency mechanisms in WSN",
     "Citations":33,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icatcct.2017.8389129"
-  },
-  {
-    "Title":"From Cold War to hot peace : UN interventions 1947-1994",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1974534805"
   },
   {
     "Title":"Pervasive games in a mote-enabled virtual world using tuple space middleware",
@@ -73,12 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5962\/bhl.title.22112"
   },
   {
-    "Title":"TRANSFERS, EQUALITY, AND THE LIMITS OF PUBLIC POLICY",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1520002821"
-  },
-  {
     "Title":"Sensorium games: usability considerations for pervasive gaming",
     "Citations":9,
     "Game Engine - Actual":"Not stated",
@@ -109,28 +91,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cw.2012.45"
   },
   {
-    "Title":"Implementation of the i-GAME mechanism in IEEE 802.15.4 WPANs",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1584774567"
-  },
-  {
     "Title":"Introduction to a Framework for Multi-modal and tangible interaction",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icsmc.2010.5641977"
-  },
-  {
-    "Title":"Analysis of network performance of mobile WSN using game theory",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icetets.2016.7602999"
-  },
-  {
-    "Title":"A Multiagent and Workflow System for Structural Health Monitoring Using the Contract Net Protocol and Alternatives.",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2396799636"
   },
   {
     "Title":"Promoting Engagement Through Means of Gamification : Case: A Saudi Arabian Massive Open Online Courses Platform",
@@ -157,30 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/biosci\/biac081"
   },
   {
-    "Title":"Cognitive Power Management in Wireless Sensor Networks",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11390-015-1600-8"
-  },
-  {
-    "Title":"Loter\u00eda de sones jarochos: la emblem\u00e1tica en la cultura popular",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W45180471"
-  },
-  {
-    "Title":"Assessing Binational Civil Society Coalitions - eScholarship",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2766429688"
-  },
-  {
-    "Title":"The Bag Game: An Activity to Heighten Phonemic Awareness.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W304778776"
-  },
-  {
     "Title":"The Second International Congress of Complex Systems in Sport",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -197,24 +137,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1508978200"
-  },
-  {
-    "Title":"Tenet: An Architecture for Tiered Sensor Networks - eScholarship",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W191969056"
-  },
-  {
-    "Title":"The Jewish day school matriculate",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2248056334"
-  },
-  {
-    "Title":"Co-design of sensor networking technology and privacy policy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2261794133"
   },
   {
     "Title":"Er olje og gass kontroversielt i geofagsundervisningen? : et casestudie av arrangementet PetroChallenge",
@@ -265,12 +187,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003430445-2"
   },
   {
-    "Title":"A remodelagem em 3D das pe\u00e7as do jogo de xadrez, inspirada no movimento armorial, como instrumento de promo\u00e7\u00e3o da cultura nordestina",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7119441775"
-  },
-  {
     "Title":"Supply and Demand - A Multiplayer Classroom Learning Game",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -283,15 +199,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7236906112"
   },
   {
-    "Title":"Game Changer: Barnevernets erfaringer og holdninger til gaming som hjelpetiltak",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7236908538"
-  },
-  {
     "Title":"Supply and Demand - A Multiplayer Classroom Learning Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7236965616"
   },
   {

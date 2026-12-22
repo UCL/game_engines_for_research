@@ -1,42 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Mobile Edge Computing Enabled 5G Health Monitoring for Internet of Medical Things: A Decentralized Game Theoretic Approach",
-    "Citations":412,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/jsac.2020.3020645"
-  },
-  {
-    "Title":"Beyond Performance: Cognitive Overload and Related Cognitive, Psychophysiological, and Performance States in Competitive Esports\u2014A Scoping Review",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/medsci14030395"
-  },
-  {
-    "Title":"Recommender Systems for Online Video Game Platforms: the Case of STEAM",
-    "Citations":85,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3308560.3316457"
-  },
-  {
-    "Title":"Solving machine overload for re-scheduling of dynamic flexible job shop by adaptive tripartite game theory-based genetic algorithm",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.swevo.2025.101938"
-  },
-  {
-    "Title":"Game-theoretical Regulated Decentralized Coordination for Airspace Sector Overload Mitigation",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.7117569"
-  },
-  {
-    "Title":"The transfer of learning from play practices to game play in young adult soccer players",
-    "Citations":113,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/17408980600708270"
-  },
-  {
     "Title":"A whole new ball game: Fan perceptions of augmented reality enhanced sport broadcasts",
     "Citations":51,
     "Game Engine - Actual":"Unknown",
@@ -47,12 +11,6 @@ const papers = {
     "Citations":84,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1177\/0018726709355331"
-  },
-  {
-    "Title":"Physical demands of game-based training drills in women\u2019s team handball",
-    "Citations":66,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/02640414.2017.1325964"
   },
   {
     "Title":"Serious Games for Lean Manufacturing: The 5S Game",
@@ -89,12 +47,6 @@ const papers = {
     "Citations":29,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/ijgbl.2012040106"
-  },
-  {
-    "Title":"Reactive Control for Transmission Overload Relief Based on Sensitivity Analysis and Cooperative Game Theory",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tpwrs.2012.2186831"
   },
   {
     "Title":"Fair-QoS Broker Algorithm for Overload-State Downlink Resource Scheduling in LTE Networks",
@@ -141,7 +93,7 @@ const papers = {
   {
     "Title":"PADANAN PINTAR: TOWARDS A GAME-BASED APPROACH FOR REGULATING SENSORY AND EMOTIONAL OVERLOAD IN CHILDREN WITH ASD",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.32890\/jcisc2024.3.7"
   },
   {
@@ -151,34 +103,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/266180.266350"
   },
   {
-    "Title":"Research on the Highway Freight Overload Supervision Based on Game Theory",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1061\/9780784412602.0106"
-  },
-  {
-    "Title":"Enforcement of Highway Weight Regulations: A Game Theoretic Model",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22004\/ag.econ.317306"
-  },
-  {
-    "Title":"A Game-Theoretic Approach for Charging Demand Management of Electric Vehicles During System Overload",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/epec52095.2021.9621384"
-  },
-  {
     "Title":"Game Multimedia in Numeracy Learning for Elementary School Students",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1088\/1757-899x\/180\/1\/012068"
-  },
-  {
-    "Title":"A distributed charging coordination of plug-in electric vehicles based on potential game considering feeder overload constraint",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icems.2015.7385205"
   },
   {
     "Title":"Effect of an eccentric overload and small-side games training in training accelerations and decelerations",
@@ -205,22 +133,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.29025\/2079-6021-2025-2-127-145"
   },
   {
-    "Title":"Research on long-term solution mechanism and counter-measure to overload and oversize transportation of highway",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2370648788"
-  },
-  {
     "Title":"Teaching system for a polishing robot using a game joystick",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/sice.2000.889676"
-  },
-  {
-    "Title":"Nonlinear Differential Game Guidance Law for Guarding a Target",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/iccar49639.2020.9108001"
   },
   {
     "Title":"Coordinate Geometry Learning Environment with Game-Like Properties",
@@ -241,12 +157,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2103319434"
   },
   {
-    "Title":"Teaching and Learning Game Design",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003042709-4"
-  },
-  {
     "Title":"Collaborative Intrusion Detection System in SDN Using Game Theory",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -259,12 +169,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s1569-1993(14)60311-8"
   },
   {
-    "Title":"Advergaming \u2013 How Does Cognitive Overload Effect Brand Recall? Differences between In-Game Advertising (IGA) and Advergames",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/978-1-5225-0435-1.ch020"
-  },
-  {
     "Title":"Debate-Based Learning Game for Constructing Mathematical Proofs",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -273,26 +177,8 @@ const papers = {
   {
     "Title":"Data-driven Security Game - STIX and Stones",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2896150928"
-  },
-  {
-    "Title":"Aircraft Guiding in Windshear through Differential Game-Based Overload Control",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ifacol.2019.12.045"
-  },
-  {
-    "Title":"Efficient and scalable Online Game Server Architecture for Massive Users",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W848882842"
-  },
-  {
-    "Title":"Hypotensive Resuscitation in Penetrating Trauma: Rules of the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-20453-1_3"
   },
   {
     "Title":"Multicast Routing Strategy Based on Game Traffic Overload",
@@ -311,12 +197,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2367534287"
-  },
-  {
-    "Title":"Analysis on freight-overload-treatment based on game theory",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2374013901"
   },
   {
     "Title":"Using a Serious Game to Illustrate Supervisory Control Technology",
@@ -349,18 +229,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2969640097"
   },
   {
-    "Title":"Pinball game over",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/ehjci\/jez319.101"
-  },
-  {
-    "Title":"Research of New Cloud Agent Game Model",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23919\/ccc52363.2021.9550369"
-  },
-  {
     "Title":"Retaining Expert Knowledge: What to Keep in an Age of Information Overload",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -389,12 +257,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.64628\/aa.k5x9tjgev"
-  },
-  {
-    "Title":"Possibilities of physiotherapy at chronic overload of shoulder girdles on ice hockey players",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7128348231"
   },
   {
     "Title":"Design Method and Performance Analysis of High Overload Permanent Magnet Synchronous Motor",

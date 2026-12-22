@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME INTERAKTIF BERBASIS WICK EDITOR UNTUK MENINGKATKAN KEMAMPUAN KOMUNIKASI MATEMATIS SISWA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Wick Editor",
     "Link":"https:\/\/openalex.org\/W7219483172"
   }
 ]}

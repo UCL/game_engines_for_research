@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Rubah: DSU for Java on a stock JVM",
     "Citations":50,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Jake2",
     "Link":"https:\/\/doi.org\/10.1145\/2660193.2660220"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Rubah: DSU for Java on a stock JVM",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Jake2",
     "Link":"https:\/\/doi.org\/10.1145\/2714064.2660220"
   },
   {

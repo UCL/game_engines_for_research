@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Adventure of Unsrat Menggunakan Game Engine Unity",
     "Citations":51,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.35793\/jti.13.1.2018.20191"
   },
   {
@@ -55,12 +55,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3206360674"
   },
   {
-    "Title":"Unity Game Optimization",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3007104308"
-  },
-  {
     "Title":"Using Unity 3D to facilitate mobile augmented reality game development",
     "Citations":193,
     "Game Engine - Actual":"Unity",
@@ -69,7 +63,7 @@ const papers = {
   {
     "Title":"The Unity Game Engine and the Circuits of Cultural Software",
     "Citations":151,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-25012-6"
   },
   {
@@ -87,13 +81,13 @@ const papers = {
   {
     "Title":"DESIGNING VIRTUAL WORKPLACE USING UNITY 3D GAME ENGINE",
     "Citations":57,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.22306\/atec.v7i1.101"
   },
   {
     "Title":"GAME EDUKASI DENGAN MENGGUNAKAN UNITY 3D UNTUK MENUNJANG PROSES PEMBELAJARAN",
     "Citations":64,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.35968\/jsi.v8i2.741"
   },
   {
@@ -105,14 +99,8 @@ const papers = {
   {
     "Title":"Using Unity to Teach Game Development: When You've Never Written a Game",
     "Citations":48,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1145\/2729094.2742591"
-  },
-  {
-    "Title":"Beginning 3D Game Development with Unity 4:",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4900-9"
   },
   {
     "Title":"Adaptive artificial intelligence in RPG-game on the Unity game engine",
@@ -121,34 +109,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55056\/ceur-ws.org\/vol-2292\/paper16.pdf"
   },
   {
-    "Title":"Prototipe Game Musik Bambu Menggunakan Engine Unity 3D",
-    "Citations":43,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35793\/jti.4.2.2014.6990"
-  },
-  {
     "Title":"Unity 3D Game Development by Example Beginner's Guide",
     "Citations":48,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2339843477"
   },
   {
-    "Title":"PEMBUATAN GAME BALAP KELINCI DENGAN UNITY BERBASIS ANDROID",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24014\/rmsi.v7i1.10531"
-  },
-  {
     "Title":"Mudah Membuat Game 3 Dimensi Menggunakan Unity 3D",
     "Citations":31,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2610345586"
-  },
-  {
-    "Title":"C# Game Programming Cookbook for Unity 3D",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b17100"
   },
   {
     "Title":"Adaptive artificial intelligence in RPG-game on the Unity game engine",
@@ -181,12 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-42134-1_13"
   },
   {
-    "Title":"Game Audio with FMOD and Unity",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780429455971"
-  },
-  {
     "Title":"Zetcil: Game Mechanic Framework for Unity Game Engine",
     "Citations":11,
     "Game Engine - Actual":"Unity",
@@ -197,12 +161,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6230-5"
-  },
-  {
-    "Title":"3D Adventure Game Using Unity",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.9756\/bijsesc.9015"
   },
   {
     "Title":"Learn Unity for Android Game Development",
@@ -225,7 +183,7 @@ const papers = {
   {
     "Title":"Game Edukasi Tembung Aran Menggunakan Tools Engine Game Unity",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.51211\/biict.v7i2.1406"
   },
   {
@@ -277,12 +235,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1167\/jov.20.11.810"
   },
   {
-    "Title":"3D Game Development with Unity",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9780429328725"
-  },
-  {
     "Title":"Constructing A 3d Game With Unity 3d Game Engine",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -291,14 +243,8 @@ const papers = {
   {
     "Title":"EDUCATIONAL GAME FOR FORESTRY : Creating Unity 3D Game",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2788544192"
-  },
-  {
-    "Title":"Mobile Game Prototype for Savonia : Game Development with Unity",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2254615658"
   },
   {
     "Title":"Game Ramayana Menggunakan Unity 3d Game Engine",
@@ -321,14 +267,8 @@ const papers = {
   {
     "Title":"Game architectures in Unity projects",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3159541449"
-  },
-  {
-    "Title":"Introduction to Game Audio and the Unity game engine",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003055167-1"
   },
   {
     "Title":"Pembuatan Game 2D \u201cFarm Heroes\u201d Menggunakan Unity Game Engine",
@@ -349,12 +289,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2562945611"
   },
   {
-    "Title":"Racing game using Unity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2891144221"
-  },
-  {
     "Title":"Mobile Game Development using Unity game engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -363,7 +297,7 @@ const papers = {
   {
     "Title":"Unity Essentials - Unity asset package for new mobile game developers",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3112667997"
   },
   {
@@ -379,12 +313,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.33564\/ijeast.2024.v09i01.025"
   },
   {
-    "Title":"Constructing a 3D Game with UNITY 3D Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7132560568"
-  },
-  {
     "Title":"Game Demo in Unity",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -395,12 +323,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7135579257"
-  },
-  {
-    "Title":"Smoking Rubber - Unity Racing Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135818219"
   },
   {
     "Title":"2D Game in Unity",
@@ -415,34 +337,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7162352928"
   },
   {
-    "Title":"Video game development in Unity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7162359005"
-  },
-  {
     "Title":"Game development using unity engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7162380513"
-  },
-  {
-    "Title":"Game development in Unity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198733045"
-  },
-  {
-    "Title":"Unity strategy game : senior thesis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7218106673"
-  },
-  {
-    "Title":"1990 Unity Classic Basketball Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221382132"
   },
   {
     "Title":"Unity Game Projects \u2013 20+ Mini Projects in Unity and C#",

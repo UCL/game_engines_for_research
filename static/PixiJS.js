@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Fundamentals of HTML5 game optimization",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PixiJS",
     "Link":"https:\/\/openalex.org\/W2995824132"
   },
   {

@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Edukasi Tata Surya Menggunakan Construct 3 Berbasis Android",
     "Citations":21,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.59562\/intec.v1i2.237"
   },
   {
@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"GAME PEMBELAJARAN MENULIS ANGKA DENGAN CONSTRUCT 3 DI SDN PUSPAJAYA",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.23960\/jitet.v12i1.3602"
   },
   {
@@ -171,7 +171,7 @@ const papers = {
   {
     "Title":"Evaluasi Pembelajaran Interaktif untuk SD Kelas 1-3 dengan Game Kuis Construct 3",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.58794\/santi.v5i2.788"
   },
   {
@@ -183,7 +183,7 @@ const papers = {
   {
     "Title":"The 2D Educational Game Prevention of Covid-19 in Indonesia",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.23887\/jet.v6i2.42100"
   },
   {
@@ -201,13 +201,13 @@ const papers = {
   {
     "Title":"PENINGKATAN KEMAMPUAN TEKNOLOGI DIGITAL SISWA MELALUI APLIKASI CONSTRUCT 3: GAMES FOR EDUCATION",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.33365\/comment.v3i1.313"
   },
   {
     "Title":"Pengembangan Game \u201cMarko\u201d Dengan Konsep Game-Based Learning untuk Siswa VII SMP",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.21831\/jiety.v1i2.202"
   },
   {
@@ -219,13 +219,13 @@ const papers = {
   {
     "Title":"Design and Building A 2D Game as Educational Media for The Babad Pasirluhur Folklore Using Construct 3",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.20895\/inista.v7i1.1459"
   },
   {
     "Title":"CREATE DIGITAL GAMES FOR EDUCATION: GAME DESIGN AS A TEACHING METHODOLOGY",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch, RPG Maker, Construct 3, GameMaker, Unity",
     "Link":"https:\/\/doi.org\/10.21125\/iceri.2020.0764"
   },
   {
@@ -273,7 +273,7 @@ const papers = {
   {
     "Title":"Game Interaktif Untuk Melatih Kemampuan Visualisasi Pada Anak TK dengan Metode MDLC",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.58794\/santi.v4i2.792"
   },
   {
@@ -307,27 +307,21 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.7171047"
   },
   {
-    "Title":"Aplikasi Permainan Sepeda Menggunakan Construct 3 di Gowes Baraya Bandung",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37366\/jpcs.v3i1.2370"
-  },
-  {
     "Title":"DEVELOPMENT OF CONSTRUCT 3-BASED EDUCATION GAME STEM PEDIA SIAR FOR LEARNING SCIENCE MATERIAL OF WATER CYCLE IN GRADE V ELEMENTARY SCHOOL",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.17509\/eh.v16i1.60947"
   },
   {
     "Title":"Design And Build an Android-Based Educational Gaming App Using Construct 3 Software at PT. EDUCA SISFOMEDIA INDONESIA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.26710\/relate.v4i2.2654"
   },
   {
     "Title":"Optional course on algorithmization and programming based on the Construct 3 game engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.58224\/2618-7175-2024-6-258-262"
   },
   {
@@ -345,7 +339,7 @@ const papers = {
   {
     "Title":"Practicality test of the RUPAD educational game on money-related problems material",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.1063\/5.0290986"
   },
   {
@@ -363,13 +357,13 @@ const papers = {
   {
     "Title":"Word wonders via game-based learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7116589993"
   },
   {
     "Title":"Explorando opera\u00e7\u00f5es: o uso do Construct 3 para produ\u00e7\u00e3o de jogos",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7120662849"
   },
   {
@@ -381,7 +375,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Edukasi \u201cDimotil\u201d Untuk Mendukung Pembelajaran Tumbuhan Dikotil Dan Monokotil",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.32764\/epic.v7i4.1584"
   },
   {
@@ -393,13 +387,13 @@ const papers = {
   {
     "Title":"GAME MONOPOLI SEBAGAI SARANA PEMBELAJARAN TATA SURYA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7127223500"
   },
   {
     "Title":"Pengembangan Media Pembelajaran Digital Berbasis Game dalam Meningkatkan Kemampuan Menghafal Huruf Hijaiyah",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7131769881"
   },
   {
@@ -417,7 +411,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Berbasis Construct 3 Untuk Meningkatkan Minat dan Pemahaman Konsep IPA Pada Siswa Sekolah Dasar",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.33998\/mediasisfo.2026.20.1.2796"
   },
   {
@@ -429,7 +423,7 @@ const papers = {
   {
     "Title":"DESENVOLVIMENTO DE JOGOS DIGITAIS COM CONSTRUCT 3 E PARTICIPA\u00c7\u00c3O NA EXPO GAMES 2025 COMO EXPERI\u00caNCIA DE APRENDIZAGEM SIGNIFICATIVA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.29327\/9786527225041.1439726"
   },
   {
@@ -441,7 +435,7 @@ const papers = {
   {
     "Title":"Development of PolyQuest educational game using Construct 3 to stimulate students' learning interest in polynomials",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.30738\/union.v14i2.22901"
   },
   {
@@ -513,19 +507,13 @@ const papers = {
   {
     "Title":"DESIGN AND EVALUATION OF A CONSTRUCT 3-BASED EDUCATIONAL GAME TO PROMOTE LEARNING ON SDG 7: AFFORDABLE AND CLEAN ENERGY",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.26858\/jnp.v13i2.76639"
-  },
-  {
-    "Title":"Pembuatan Game Petualangan \u201cRunaway\u201d Berbasis Android",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7238696366"
   },
   {
     "Title":"Pengembangan Game \u2018BioSort\u2019 berbasis Construct 3 pada Materi Klasifikasi Makhluk Hidup untuk Meningkatkan Literasi Sains",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7250695921"
   },
   {
@@ -537,13 +525,13 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME EDUKASI CABEKO DAN EVALUASI PENERIMAANNYA UNTUK PEMBELAJARAN PENGENALAN POLA MENGGUNAKAN TECHNOLOGY ACCEPTANCE MODEL",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.36040\/jati.v10i3.18204"
   },
   {
     "Title":"What goes wrong during phishing education? A probe into a game-based assessment with unfavorable results",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.entcom.2024.100815"
   },
   {

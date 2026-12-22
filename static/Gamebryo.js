@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Open Sandbox: New Modalities of Animation Delivery",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Gamebryo",
     "Link":"https:\/\/doi.org\/10.18848\/1833-1874\/cgp\/v05i04\/38111"
   },
   {
@@ -21,14 +21,8 @@ const papers = {
   {
     "Title":"Gamebryo based smoke effect system",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Gamebryo",
     "Link":"https:\/\/openalex.org\/W2779323368"
-  },
-  {
-    "Title":"\u6e38\u620f\u5f00\u53d1\u80fd\u6709\u591a\u5feb\uff1f!\u2014\u2014Emergent\u53d1\u5e03Gamebryo Light Speed",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W768095987"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

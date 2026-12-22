@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Development of a Web-Based First-Person Game of the Legend of Toar and Lumimuut Using Three.js",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.58602\/jaiti.v4i2.261"
   },
   {
@@ -55,22 +55,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5406\/illinois\/9780252038389.001.0001"
   },
   {
-    "Title":"Friending to Flame: How Social Features Affect Player Behaviours in an Online Collectible Card Game",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3290605.3300567"
-  },
-  {
     "Title":"Controllable Self\u2010Assembly of Carbon Nanotubes on Ammonium Polyphosphate as a Game\u2010Changer for Flame Retardancy and Thermal Conductivity in Epoxy Resin",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/marc.202400356"
-  },
-  {
-    "Title":"Task Scheduling Optimization in Cloud-Fog-MCS Environment Using Genetic Algorithm and Game Theory",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18178\/ijeetc.13.3.200-213"
   },
   {
     "Title":"Flame Badges and Virtual Pets: Gamified Sociality on Douyin",
@@ -85,15 +73,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.erss.2020.101819"
   },
   {
-    "Title":"The Name Game: Learning the Connectivity between the Concepts",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/ed080p421"
-  },
-  {
     "Title":"Game-based Simulation of Distributed Denial of Service (DDoS) Attack and Defense Mechanisms of Critical Infrastructures",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/aina.2013.66"
   },
   {
@@ -111,7 +93,7 @@ const papers = {
   {
     "Title":"Analysis of Flutter Mobile Game Implementation with Flame Library in Indonesian History Education for Students",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Flame",
     "Link":"https:\/\/doi.org\/10.1109\/icimcis63449.2024.10956369"
   },
   {
@@ -121,22 +103,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/s1475-9152(2013)0000004008"
   },
   {
-    "Title":"FLAME tutorial examples : cellular automata - the game of life",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5286\/raltr.2012018"
-  },
-  {
     "Title":"A Study on the Development of a VR Game to Experience the Fire Evacuation and its Effect Analysis",
     "Citations":2,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7583\/jkgs.2020.20.2.153"
-  },
-  {
-    "Title":"Keepers of the flame: NFL Films and the rise of sports media",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.51-6578"
   },
   {
     "Title":"FireVolleyball: multi-player interactive game providing a sense of touching fire",
@@ -149,12 +119,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5632\/jila.69.671"
-  },
-  {
-    "Title":"CFD-Based Overpressure Prediction for Single Modules-Extended GAME Correlation",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-13-7948-2_4"
   },
   {
     "Title":"Flying with a game controller: RC through an Intel Edison",
@@ -199,15 +163,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0063-4_3"
   },
   {
-    "Title":"The game Flame in attraction to raising children and the young",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7128418036"
-  },
-  {
     "Title":"FireImpact-Fracture: Unreal Engine-Python framework for interactive thin-shell fracture with flame-induced material weakening",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1016\/j.softx.2026.102723"
   },
   {
@@ -229,22 +187,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.17605\/osf.io\/q8euz"
   },
   {
-    "Title":"Heavy Metals in Big Game Tissue in Croatia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7245900437"
-  },
-  {
     "Title":"A Technique for Building 3D Game Characters from Cartoon Character Images Using Deep 3D Face Reconstruction",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22819\/kscg.2023.36.2.006"
-  },
-  {
-    "Title":"Incentive-based demand response optimization method based on federated learning with a focus on user privacy protection",
-    "Citations":85,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.apenergy.2023.122570"
   },
   {
     "Title":"Windows of the Soul: Physiognomy in European Culture 1470\u20131780",
@@ -295,12 +241,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s12220-023-01523-3"
   },
   {
-    "Title":"Study links TiO2 nanoparticles with potential for brain-cell damage | News Briefs: Ozone, traffic, and developing countries ` Solar power cuts pollution ` Nanotechnology-based consumer products ` U.S. streams faring poorly | Are red blood cells defenseless against smaller nanoparticles? | Still life with nanoparticles | Bacteria may break down popular flame retardant to produce toxics | Capturing \"real-world\" aircraft emissions | Large carbon sequestration project planned to enhance oil recovery | Mercury model at the top of its game? | Perspective: Mis-lead",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/es062989g"
-  },
-  {
     "Title":"NARCSim an agent-based illegal drug market simulation",
     "Citations":12,
     "Game Engine - Actual":"Unknown",
@@ -319,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/su15119029"
   },
   {
-    "Title":"You Are Not Expected to Survive: Affective Friction in the Combat Shooter Game Battlefield 1",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.1207"
-  },
-  {
     "Title":"Evaluating the Combustion Performance of the Usual Timbers in Furniture Using a Grey Correlation Method Based on Thermolysis, Ignition, and Flame Spread",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -335,12 +269,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2362466519"
-  },
-  {
-    "Title":"Book Review: Dave Zirin, Game Over: How Politics Has Turned the Sports World Upside Down",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3798\/tia.1937-0237.13024"
   },
   {
     "Title":"Mind-bending Braingames Torture Last Remaining Broomfield Survivors",
@@ -395,12 +323,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0063-4_14"
-  },
-  {
-    "Title":"Video Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781032615882-4"
   },
   {
     "Title":"FaReT 2.1: Anatomically precise manipulation of race in 3D face models and a pipeline to import real face scans",

@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jneb.2019.05.433"
   },
   {
-    "Title":"Sugar beets still in the game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/nbt1010-992b"
-  },
-  {
     "Title":"The Brazilian Sugar and Ethanol Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -65,12 +59,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9780203769157-25"
-  },
-  {
-    "Title":"Sugar: The Rules of the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59236\/emro.v7i1a2360"
   },
   {
     "Title":"New-Generation Glucokinase Activators: Potential Game-Changers in Type 2 Diabetes Treatment",
@@ -115,22 +103,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.47577\/biochemmed.v3i2.6916"
   },
   {
-    "Title":"Sharing Responsibility: Responsibility for Health Is Not a Zero-Sum Game",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/phe\/phz012"
-  },
-  {
     "Title":"Economy of design in metabolic pathways: Further remarks on the game of the pentose phosphate cycle",
     "Citations":35,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/s0022-5193(88)80193-0"
-  },
-  {
-    "Title":"Frequent video-game playing in young males is associated with central adiposity and high-sugar, low-fibre dietary consumption",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s40519-014-0128-1"
   },
   {
     "Title":"The effect of the \u2018Stable Sugar Winner\u2019 board game on dietary knowledge, attitudes, and behavioral self-efficacy in preventing diabetes among community-dwelling older adults",
@@ -153,14 +129,8 @@ const papers = {
   {
     "Title":"An educational game to learn type 1 diabetes management.",
     "Citations":20,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2407214747"
-  },
-  {
-    "Title":"Masquerades of Impairment: Charity as a Confidence Game",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1750-1849.2006.00004.x"
   },
   {
     "Title":"Blood Sugar Balance",
@@ -169,15 +139,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1525\/abt.2023.85.5.270"
   },
   {
-    "Title":"Equilibrium Principles: A Game for Students",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/ed076p502"
-  },
-  {
     "Title":"Effect of implementing a mobile game on improving dietary information in diabetic patients",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.47176\/mjiri.35.68"
   },
   {
@@ -211,18 +175,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/0305-7488(80)90083-3"
   },
   {
-    "Title":"Optimal policy design for the sugar tax",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1810.07243"
-  },
-  {
-    "Title":"Sugar transport in Trypanosoma brucei",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1042\/bst0151073"
-  },
-  {
     "Title":"Application of Game Theory to Field Crops in Khorasan-Razavi province",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -233,12 +185,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"FazGame",
     "Link":"https:\/\/doi.org\/10.1109\/icalt.2019.00017"
-  },
-  {
-    "Title":"Do Dietary Patterns Differ with Video Game Usage in College Men?",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/cdn\/nzaa059_051"
   },
   {
     "Title":"Facilitating adjustment to the sugar woes in Fiji",
@@ -273,7 +219,7 @@ const papers = {
   {
     "Title":"A \u201cTrivia\u201d game to teach nutrition",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/s0022-3182(86)80232-1"
   },
   {
@@ -283,28 +229,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/104687818301400412"
   },
   {
-    "Title":"El Beisbol: The Pleasures and Passions of the Latin American Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W631718211"
-  },
-  {
-    "Title":"The Optimal Season Length for a Sugar Mill in the Australian Sugar Industry",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22004\/ag.econ.123762"
-  },
-  {
     "Title":"Impacts of U.S. Sugar Policy and the North American Free Trade Agreement in North American Sugar Containing Products",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22004\/ag.econ.21084"
-  },
-  {
-    "Title":"PRODUCER BEHAVIOUR IN THE CHOICE OF SUGAR BEET VARIETIES: COMPARISONS OF GAME THEORETIC SOLUTIONS WITH ACTUAL SELECTIONS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1468-0084.1963.mp25002003.x"
   },
   {
     "Title":"Financial Fair Play at the bottom of the club game",
@@ -319,22 +247,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2380058926"
   },
   {
-    "Title":"Analyses of post- 90s college girls finding sugar daddies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2380817010"
-  },
-  {
     "Title":"Game and Supplement of Nutrition",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2391414175"
-  },
-  {
-    "Title":"Evaluation of a Type 1 Diabetes Game Board Prototype",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2429812939"
   },
   {
     "Title":"An Analysis of the Changes in Blood Sugar and Blood Lactate Concentration Before and After the Game in College Volleyball Players: Focused on the Changes by Position",
@@ -379,28 +295,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5962\/bhl.title.126380"
   },
   {
-    "Title":"Should we sugar coat the pill, Miss?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780203154618-18"
-  },
-  {
     "Title":"DEVELOPMENT OF KOKAI SUGAR LEARNING MEDIA \"GAME OF LADDER SNAKE AND MAGIC BOX\" FOR CLASS XI HIGH SCHOOL",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.35457\/josar.v5i1.1738"
-  },
-  {
-    "Title":"HOW CHANGINGING IN BLOOD SUGAR FROM PERSON TO PERSON IMPART INTEREST OF A PERSON FOR PLAYING BADMINTON GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46344\/jbino.2025.v14i03.08"
-  },
-  {
-    "Title":"Coherence of the Korean and English audio description of Squid Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003596196-5"
   },
   {
     "Title":"THE \u201cWISE GUT\u201d: A PEDAGOGICAL CARD GAME",

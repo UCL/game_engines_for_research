@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Analyzing maintainability factors in open-source game engines: implications for game developers",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"O3DE",
     "Link":"https:\/\/doi.org\/10.1007\/s11042-025-20899-8"
   },
   {
@@ -15,13 +15,13 @@ const papers = {
   {
     "Title":"The UoC Virtual Campus 3D Geospatial Data Infrastructure",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, O3DE, Three.js",
     "Link":"https:\/\/doi.org\/10.5194\/isprs-annals-xi-4-2026-349-2026"
   },
   {
     "Title":"Block-Offset Spatial Storage Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine, Unity, Godot, O3DE",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21303987"
   },
   {

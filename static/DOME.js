@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"Playhist: Play and Learn History. Learning with a Historical Game vs An Interactive Film",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-13695-0_54"
   },
   {
@@ -79,18 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.resourpol.2023.103862"
   },
   {
-    "Title":"Fresh Prince of Colonial Dome: Indigenous Players in the AFL",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2233664758"
-  },
-  {
-    "Title":"A study on strategies to revitalize professional baseball teams using social big data analysis : Focusing on the KT Wiz team",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35159\/kjss.2025.2.34.1.233"
-  },
-  {
     "Title":"Measuring Game-Play Performance and Perceived Immersion in a Domed Planetarium Projection Environment",
     "Citations":12,
     "Game Engine - Actual":"Not stated",
@@ -103,15 +91,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-16020-2_36"
   },
   {
-    "Title":"A comparison of the forces on dome and prism for straight and tornadic wind using CFD model",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12989\/was.2018.26.6.369"
-  },
-  {
     "Title":"Interactive dome experiences: designing astrosurf",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1145\/2994310.2994339"
   },
   {
@@ -129,7 +111,7 @@ const papers = {
   {
     "Title":"Digital Dome Versus Desktop Display: Learning Outcome Assessments by Domain Experts",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/jvple.2013070104"
   },
   {
@@ -141,7 +123,7 @@ const papers = {
   {
     "Title":"A fulldome interactive visitor experience: A novel approach to delivering interactive virtual heritage experiences to group audiences in fulldome projection spaces, evaluated through spatial awareness and emotional response",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/digitalheritage.2015.7413919"
   },
   {
@@ -159,20 +141,8 @@ const papers = {
   {
     "Title":"Interaction Design of Gesture-Controlled Dome Hologram Display for Traditional Game Batu Seremban",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/icecst66106.2025.11307281"
-  },
-  {
-    "Title":"Influence of initial geometrical imperfections on stability of a suspendome for badminton arena for 2008 Olympic Games",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2348404007"
-  },
-  {
-    "Title":"The Effects of the DEA Efficiency of Players on the Results of Keirin Competition",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15706\/jksms.2023.24.3.019"
   },
   {
     "Title":"Human-computer interaction experiments in an immersive virtual reality environment for e-learning applications",
@@ -193,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icegic.2010.5716880"
   },
   {
-    "Title":"The Planetarium As A Musical Instrument",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.1180566"
-  },
-  {
     "Title":"Digital Dome versus Desktop Display in an Educational Game: Gates of Horus",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
@@ -207,7 +171,7 @@ const papers = {
   {
     "Title":"Companion modelling to analyse the land\/water use and labour migration interactions in Lam Dome Yai watershed, lower Northeast Thailand",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.58837\/chula.the.2008.1004"
   },
   {
@@ -217,40 +181,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jasrep.2021.103334"
   },
   {
-    "Title":"Crossing the road while playing a mobile game app \u2013 effects of age, environmental load and game complexity",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1541931213601512"
-  },
-  {
     "Title":"A STUDY ON THE FIXTURE USAGE IN A LAVATORY OF THE MULTIPURPOSE STADIUM : Part 2 Investigation of the real fixture usage conditions of the pro-baseball audiences at a multi-purpose dome and a single-purpose baseball ground",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3130\/aija.62.69_4"
   },
   {
-    "Title":"A Study on the Foreign Baseball Stadium Dome Cases for Determining Critical Planning Factors - focused on the 6 international game scaled baseball stadium domes in Japan -",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2375421923"
-  },
-  {
-    "Title":"``Greenwich, 1 January 2000'': De-inventing the Law of Britain in a Tent",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1023\/a:1008972501482"
-  },
-  {
     "Title":"A Study on the Comparison Analysis of the Field Measurement and CFD Simulation in Dome Stadium",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1902448046"
-  },
-  {
-    "Title":"Modeling a Game Environment",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/b978-0-240-81194-9.50013-5"
   },
   {
     "Title":"Correct weight? Analysing Australian football through a derivative global or cultural cringe model",
@@ -283,28 +223,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W905875046"
   },
   {
-    "Title":"Vaal River drifts, Parys (Free State Province) 1834\u20131923",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54272\/sach.2021.v35n2a6"
-  },
-  {
-    "Title":"Game time environmental conditions and concussion rate in college football (884.28)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1096\/fasebj.28.1_supplement.884.28"
-  },
-  {
     "Title":"The Introduction of building a Cylindrical Multi Display System by Game Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14257\/ijmue.2014.9.7.13"
-  },
-  {
-    "Title":"@CSUN - January 31, 2005",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2312405740"
   },
   {
     "Title":"Death Dome for Android - Review",
@@ -315,7 +237,7 @@ const papers = {
   {
     "Title":"Adapting the OpenRelativity toolkit to multi-perspective dome projection",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenRelativity",
     "Link":"https:\/\/openalex.org\/W2567044008"
   },
   {
@@ -337,40 +259,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.23943\/princeton\/9780691171920.003.0015"
   },
   {
-    "Title":"The Influences of Korean Baseball Experiential Elements on Brand Identification, Brand Equity of Parent Company and Purchasing Behavior",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.51979\/kssls.2013.12.54.411"
-  },
-  {
-    "Title":"The 2010-2011 Playoffs and the Super Bowl",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3004704421"
-  },
-  {
-    "Title":"The 2012-2013 Playoffs and the Super Bowl",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3005040438"
-  },
-  {
-    "Title":"All just for fun nothing for fun. A bridge contest in Piazza Maggiore, Bologna",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3049681448"
-  },
-  {
     "Title":"Out of Bounds Injury Tests Stadium Liability Limits",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3144727136"
-  },
-  {
-    "Title":"A game change at Spindletop",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/b978-0-12-823813-4.00003-8"
   },
   {
     "Title":"Independent game development for immersive dome projection",
@@ -383,30 +275,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.2.29424.12804"
-  },
-  {
-    "Title":"The 2012-2013 Playoffs and the Super Bowl",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/9789813276505_0010"
-  },
-  {
-    "Title":"Irregular Levels",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9780429450556-9"
-  },
-  {
-    "Title":"Battle Dome map",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10220789"
-  },
-  {
-    "Title":"Modeling and analysis of the utilization of common gas resources between Iran and Qatar, considering various scenarios of resource distribution and extraction power: \u0430 game theory approach",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37493\/2307-910x.2024.1.1"
   },
   {
     "Title":"Beyond EPICA: The Game",
@@ -427,24 +295,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7132280604"
   },
   {
-    "Title":"Analysis on the Development of \u201cGolden Dome for America\u201d Program",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12132\/issn.1673-5048.2025.0156"
-  },
-  {
-    "Title":"Looking through a Glass Onion : Transparency and Digital Media in the COVID Era",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/sym.2025.a989264"
-  },
-  {
-    "Title":"Adolescents, Smartphones, and Environmental Factors: Assessing Road Crossing Safety Risks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.60687\/2026-0030"
-  },
-  {
     "Title":"\u4f4e\u30b3\u30b9\u30c8\u666e\u53ca\u578b\u3092\u6307\u5411\u3057\u305f\u533b\u7642\u753b\u50cf\u30b7\u30b9\u30c6\u30e0\u306e\u7814\u7a76",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -455,24 +305,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7210373357"
-  },
-  {
-    "Title":"The fragile equilibrium in the South Pars\/North Dome gas field assessed through the folk theorem",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jpolmod.2026.107136"
-  },
-  {
-    "Title":"Collaborative logistics in Short Food Supply Chains",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7250300923"
-  },
-  {
-    "Title":"1985 Football Game Program for Victory Bell Festival II",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7252806856"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

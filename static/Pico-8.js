@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Materiais complementares e dados de pesquisa do demake de Dandara para PICO-8",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PICO-8",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24176800"
   }
 ]}

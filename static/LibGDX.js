@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2781810165"
   },
   {
-    "Title":"Learning LibGDX Game Development - Second Edition",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2620443442"
-  },
-  {
     "Title":"Java Game Development with LibGDX",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -91,33 +85,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3324-5_2"
   },
   {
-    "Title":"PERANCANGAN APLIKASI GAME \\\"MERDEKA!\\\" BERBASIS ANDROID MENGGUNAKAN FRAMEWORK LIBGDX",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W216822697"
-  },
-  {
     "Title":"Software Development Based on the LibGDX Physics Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2350580681"
   },
   {
-    "Title":"Introduction to 3D Graphics",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-1500-5_8"
-  },
-  {
-    "Title":"Getting Started with Java and LibGDX",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-1500-5_1"
-  },
-  {
     "Title":"Rancang Bangun Game Mobile Matematika Menggunakan Algoritma Linear Congruential Generator",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W2564038389"
   },
   {
@@ -129,20 +105,8 @@ const papers = {
   {
     "Title":"Pembuatan game hello jogging berbasis android dengan menggunakan framework libgdx",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W2617291163"
-  },
-  {
-    "Title":"PENGACAKAN PETA PERMAINAN DORONG KOTAKDENGAN METODE FISHER-YATES SHUFFLE MENGGUNAKANLIBGDX",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2733612938"
-  },
-  {
-    "Title":"Development of 2D Java game using LibGDX and Overlap2D frameworks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2767951225"
   },
   {
     "Title":"Android aplikacija logi\u010dke igre stabla i \u0161atori",
@@ -163,28 +127,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1088\/1755-1315\/839\/3\/032032"
   },
   {
-    "Title":"Extending the Framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3324-5_3"
-  },
-  {
-    "Title":"Getting Started with Java and LibGDX",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3324-5_1"
-  },
-  {
     "Title":"Digitising a Turn-Based Strategy Board Game: Implementation of Spellcaster Using the Mini-Max Algorithm",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/doi.org\/10.62051\/ijcsit.v4n3.06"
-  },
-  {
-    "Title":"Application development for OS Android using OpenGL",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135654201"
   },
   {
     "Title":"\u0391\u03bd\u03ac\u03c0\u03c4\u03c5\u03be\u03b7 \u03c0\u03b1\u03b9\u03b3\u03bd\u03af\u03bf\u03c5 \u03bc\u03b5 \u03b5\u03b9\u03ba\u03cc\u03bd\u03b5\u03c2 (puzzle) \u03c0\u03c1\u03bf\u03b5\u03c1\u03c7\u03cc\u03bc\u03b5\u03bd\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf \u03ba\u03bf\u03b9\u03bd\u03c9\u03bd\u03b9\u03ba\u03cc \u03b4\u03af\u03ba\u03c4\u03c5\u03bf \u03a4witter \u03b3\u03b9\u03b1 \u03c4\u03bf \u03bb\u03b5\u03b9\u03c4\u03bf\u03c5\u03c1\u03b3\u03b9\u03ba\u03cc \u03c3\u03cd\u03c3\u03c4\u03b7\u03bc\u03b1 Android",
@@ -199,28 +145,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7169980523"
   },
   {
-    "Title":"Simulace klimatick\u00fdch jev\u016f a denn\u00edho cyklu ve virtu\u00e1ln\u00edm sv\u011bt\u011b projektu Other Kosmos",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7208016202"
-  },
-  {
-    "Title":"Nehr\u00e1\u010dsk\u00e9 postavy v projektu Other Kosmos",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7208344881"
-  },
-  {
     "Title":"Development of an AI-Powered Computer Game",
     "Citations":0,
     "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W7219274585"
-  },
-  {
-    "Title":"Development of the Uno computer game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219445344"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

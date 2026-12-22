@@ -19,24 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/neurosurgery\/53.3.799"
   },
   {
-    "Title":"Tree height and crown shape, as results of competitive games",
-    "Citations":156,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0022-5193(85)80288-5"
-  },
-  {
-    "Title":"A hybrid artificial intelligence algorithm for fault diagnosis of hot rolled strip crown imbalance",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.engappai.2023.107763"
-  },
-  {
-    "Title":"Direct C\u2013H Metalation with Chromium(II) and Iron(II): Transition\u2010Metal Host \/ Benzenediide Guest Magnetic Inverse\u2010Crown Complexes",
-    "Citations":72,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/anie.200805566"
-  },
-  {
     "Title":"Foresight in a Game of Leadership",
     "Citations":19,
     "Game Engine - Actual":"Unknown",
@@ -53,12 +35,6 @@ const papers = {
     "Citations":15,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-61520-845-6.ch016"
-  },
-  {
-    "Title":"Game of Crowns: Na+Is Coming! Red NIR-Emissive Hybrid Liquid Crystals Containing Discotic Crown Ethers and Na2Mo6X8iCl6(Xi= Cl or Br)",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/acsami.3c08441"
   },
   {
     "Title":"The Language Game: We Are Physicians, Not Providers",
@@ -79,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/15475441.2024.2429039"
   },
   {
-    "Title":"Corporate Autonomy and Institutional Control: The Crown Corporation as a Problem in Organization Design",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9780773563339"
-  },
-  {
     "Title":"Reconsidering Reconciliation: The Long Game",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -103,12 +73,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W13666739"
   },
   {
-    "Title":"The CROWN game peach-beach task for Singaporean variety of English (Open Sesame Python2.7 version)",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17605\/osf.io\/36rtx"
-  },
-  {
     "Title":"Can Nintendo get its crown back? : examining the dynamics of the U.S. video game console market",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -117,14 +81,8 @@ const papers = {
   {
     "Title":"THEORETICAL FOUNDATIONS OF THE YOUTH@WORK GAME",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2016.1114"
-  },
-  {
-    "Title":"Scotland v Wales in the inward investment game : Wales' triple crown?",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2309104454"
   },
   {
     "Title":"Three Dimensional Simulation and Visualization of Larix Crown Models",
@@ -139,12 +97,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W165844883"
   },
   {
-    "Title":"Why Doctors get Angry in Crown Courts",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/014107680109400823"
-  },
-  {
     "Title":"Crown-of-thorns Control as Exempt Action",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -155,12 +107,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W236464041"
-  },
-  {
-    "Title":"Beginners play a practice game together",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2737000434"
   },
   {
     "Title":"The Best Baseball Season Ever? A Triple Crown Perspective",
@@ -181,12 +127,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W290988977"
   },
   {
-    "Title":"CONCEPTUAL METAPHOR OF GAME AS A MEANS OF NEGATIVE CHARACTERIZATION IN LITERARY TEXT (ON THE MATERIALOF T. PRATCHETT\u2019S \u201cDISCWORLD\u201d NOVELS \u201cLORDS AND LADIES\u201d,\u201cTHE WEE FREE MEN\u201d AND \u201cTHE SHEPHERD\u2019S CROWN\u201d)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18384\/2310-712x-2019-3-37-44"
-  },
-  {
     "Title":"Fair game? Why Karl Bitar lobbying for Crown is undemocratic",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -197,12 +137,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W33056881"
-  },
-  {
-    "Title":"Upland game birds,",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.55921"
   },
   {
     "Title":"Win the Crown",
@@ -221,30 +155,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2991\/978-94-6463-256-9_94"
-  },
-  {
-    "Title":"Robb Stark's Crown (Game of Thrones)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10366182"
-  },
-  {
-    "Title":"6 Indomitable Countesses: Katherine Swynford, Alice de Lacy and Resistance to the Crown",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/9781805438359.006"
-  },
-  {
-    "Title":"The Crown Game: On Being Kings and Queens",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798216449522.ch85"
-  },
-  {
-    "Title":"History of the Nanaimo Fish and Game Club",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25316\/hstc-4j33"
   },
   {
     "Title":"\u201cPharos Night: Crown Pursuit\u201d: An AI-Native Deck-Building and Tactical Arena Game Design Based on Multi-Agent Systems",
@@ -275,12 +185,6 @@ const papers = {
     "Citations":29,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3390\/jtaer19020069"
-  },
-  {
-    "Title":"Changing the Rules of the Game (The India-Manila Trade: 1785\u20131809)",
-    "Citations":42,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s002246340002021x"
   },
   {
     "Title":"Henry Neville and English Republican Culture in the Seventeenth Century: Dreaming of Another Game",
@@ -325,12 +229,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5750\/jgbe.v3i1.541"
   },
   {
-    "Title":"The Basic Core of a Parallel Machines Scheduling Game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1287\/msom.2021.0337"
-  },
-  {
     "Title":"Synthesis and Structural Characterization of the Novel Compounds from the Reactions of Trimethylaluminum or Trimethylgallium with N,O-Donor Crown Ethers",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
@@ -355,12 +253,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1515\/9781805432821-005"
   },
   {
-    "Title":"Is Industry- Versus Government-Sponsored Research a Zero-Sum Game?",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.arth.2023.02.017"
-  },
-  {
     "Title":"The jewel in British Rail's crown : an account of the closure at Shildon Wagon Works",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -371,24 +263,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.19030\/ajbe.v3i3.393"
-  },
-  {
-    "Title":"[HBO's] Watch Game of Thrones Season 8 Episode 1 Online",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2938522690"
-  },
-  {
-    "Title":"Book of beasties: the mental wellness card game \u2013 a pilot study",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2956514886"
-  },
-  {
-    "Title":"Multidisciplinary Approach to the Treatment of an Unusual Crown Fracture after Trauma: Alternative Technique Proposal",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.53902\/sojdod.2021.01.000515"
   },
   {
     "Title":"Ancient and Medieval: Crown, Household and Parliament in Fifteenth\u2010Century England. By A.R. Myers",
@@ -409,22 +283,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7113190718"
   },
   {
-    "Title":"Functional node layout in Metroidvania game worlds: A complex network analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0354705"
-  },
-  {
     "Title":"Effect of different materials on marginal accuracy of crown coping fabricated by a CAD-CAM system",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7220339292"
-  },
-  {
-    "Title":"The Locked Sceptre Rigidity Paradoxes, Statutory Modernization, and a Dual-Language Model Organic Law for the Spanish Crown",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23677622"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

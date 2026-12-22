@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Learn Lua for iOS Game Development",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4663-3"
-  },
-  {
     "Title":"Chain-Wide Efficiency in Industrial and Supply Chains: A Review of Definitions, Efficiency\u2013Resilience Linkages, and Measurement Approaches",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

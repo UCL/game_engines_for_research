@@ -5,18 +5,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
-  },
-  {
-    "Title":"Efficient JavaScript Data Structures: Duncan Tebbs, Senior Software Engineer, Turbulenz Limited",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6698-3_4"
-  },
-  {
-    "Title":"Optimal Asset Loading: Ian Ballantyne, Software Engineer, Turbulenz Limited",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6698-3_2"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

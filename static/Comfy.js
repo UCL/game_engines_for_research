@@ -13,40 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14393\/ufu.di.2017.404"
   },
   {
-    "Title":"Perancangan Interior Re-Desain Kaza Bowling Center Di Surabaya",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3080081137"
-  },
-  {
-    "Title":"MacMost.com Guide to Switching to the Mac",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W101754004"
-  },
-  {
-    "Title":"No One Cares About Light - A Reflection on Lighting in the Smart Home Market",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2181740384"
-  },
-  {
     "Title":"Kill Your Darlings (a Holonovel)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-02242-6_22"
-  },
-  {
-    "Title":"Summer Reads: Explore this page-turning moment \u2014 Dive into summer with hot books on public health topics",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3047237192"
-  },
-  {
-    "Title":"Venues for Ludoliteracy: Arcades, Game Caf\u00e9s, and Street Pirates",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9789048561599.ch-002"
   },
   {
     "Title":"Let\u2019s get comfy! Preventing computer pain and strain",

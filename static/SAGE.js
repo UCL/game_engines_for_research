@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"SAGE: Semantic-aware gray-box game regression testing with large language models",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s10515-026-00635-8"
   },
   {
@@ -29,12 +29,6 @@ const papers = {
     "Citations":279,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/jwmg.267"
-  },
-  {
-    "Title":"Movement and Nesting of Sage Grouse Hens in Central Montana",
-    "Citations":198,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3800029"
   },
   {
     "Title":"The Impact of Online Game Addiction on Adolescent Mental Health: A Systematic Review and Meta-analysis",
@@ -61,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1525\/california\/9780520267114.001.0001"
   },
   {
-    "Title":"A Study of the Sage Grouse (Centrocercus urophasianus), With Special Reference to Life History, Habitat Requirements, and Numbers and Distribution",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26076\/b490-9d5a"
-  },
-  {
     "Title":"Sage Grouse Use of Nest Sites in Southeastern Idaho",
     "Citations":120,
     "Game Engine - Actual":"Unknown",
@@ -83,12 +71,6 @@ const papers = {
     "Citations":75,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/3809623"
-  },
-  {
-    "Title":"The SAGE Handbook of the Philosophy of Social Sciences",
-    "Citations":73,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4135\/9781473913868"
   },
   {
     "Title":"Disturbance factors influencing greater sage\u2010grouse lek abandonment in north\u2010central Wyoming",
@@ -181,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/17454832.2020.1713833"
   },
   {
-    "Title":"Greater sage\u2010grouse nest survival in Northwestern Wyoming",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/jwmg.21296"
-  },
-  {
     "Title":"A Review of Research Questions, Theories and Methodologies for Game-Based Learning",
     "Citations":15,
     "Game Engine - Actual":"Unknown",
@@ -205,28 +181,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0257198"
   },
   {
-    "Title":"Camerer, Colin. Behavioral game theory, experiments in strategic interaction. Russel Sage Foundation. Mew York & Princeton University Press. Princeton, New Jersey",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1558923613"
-  },
-  {
-    "Title":"Accuracy and reliability of Sage Analytics tracking system based on UWB technology for indoor team sports",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/24748668.2020.1788349"
-  },
-  {
     "Title":"The Hats game. On maximum degree and diameter",
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.disc.2022.112868"
-  },
-  {
-    "Title":"Our current understanding of West Nile virus in upland game birds",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/wsb.1269"
   },
   {
     "Title":"The Hats Game. the Power of Constructors",
@@ -239,30 +197,6 @@ const papers = {
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s10958-021-05349-8"
-  },
-  {
-    "Title":"Winter Habitat Use by Juvenile Greater Sage-Grouse on Parker Mountain, Utah: Implications for Sagebrush Management",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26077\/6c2v-0z21"
-  },
-  {
-    "Title":"Exploitation and greater sage-grouse Centrocercus urophasianus: a response to Sedinger and Rotella",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2981\/0909-6396(2005)11[377:eagscu]2.0.co;2"
-  },
-  {
-    "Title":"Non-cooperative game theory",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/3-540-28518-0_31"
-  },
-  {
-    "Title":"INTERSPECIFIC NEST PARASITISM BY CHUKAR ON GREATER SAGE-GROUSE",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21199\/wb45.3.8"
   },
   {
     "Title":"Finding Meaning in Abstract Games: A Deep Reading of Sage Solitaire",
@@ -279,20 +213,8 @@ const papers = {
   {
     "Title":"Game Genre Evolution for Educational Games",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1525425186"
-  },
-  {
-    "Title":"SAGE: A dataset for Smart Adaptive Gamified Education",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5753\/sbie.2023.233478"
-  },
-  {
-    "Title":"Ecology of Greater Sage-Grouse in the Bi-State Planning Area Final Report, September 2007",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3133\/ofr20091113"
   },
   {
     "Title":"Salvia (Sage) Species, a Game-Changer Bioactive Plant: Focus on Antioxidant Properties",
@@ -313,40 +235,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W147248016"
   },
   {
-    "Title":"A Comparison of Motivational Factors between Game Players",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1506288037"
-  },
-  {
-    "Title":"Some combinatorial applications of Sage, an open source program",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1611096727"
-  },
-  {
     "Title":"Book reviews : PASSIONATE SOCIOLOGY Ann Game and Andrew Metcalfe London, Sage, 1996, viii, 182 pp., \u00a335.00 (hardback)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1177\/144078339703300322"
   },
   {
-    "Title":"Book reviews and notices : ANN GAME and ANDREW METCALFE, Passionate sociology. London: Sage, 1996. viii + 182 pp. Refs., Index. \u00a335.00 (hardback)\/\u00a311.95 (paperback)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/006996679803200136"
-  },
-  {
     "Title":"Book Reviews : The Time Game: Two Views of a Prison, Anthony J. Manocchio, Jim- my Dunn. Pp. 272. Beverly Hills, California: Sage Publications, Incor porated, 1970. $8.95",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1177\/002242787100800111"
-  },
-  {
-    "Title":"Les sorties anticip\u00e9es de la maternit\u00e9 : le point de vue de la sage-femme lib\u00e9rale",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s12611-015-0320-1"
   },
   {
     "Title":"She got Game: Das Spiel der Frau in der F\u00fchrungsrolle",
@@ -361,28 +259,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1086\/516417"
   },
   {
-    "Title":"The Pig Who Went Back to the Cold: With Appreciation to the Sage of the Ozarks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/036215379602600210"
-  },
-  {
-    "Title":"Colin F. Camerer: Behavioral Game Theory. Experiments in Strategie Interaction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14712\/24647055.2018.28"
-  },
-  {
     "Title":"Mathematical Modeling of Zombie Infection for Mathematics Courses: Using ODE`s, Sage, and Video Games",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2801997885"
-  },
-  {
-    "Title":"THE POWER RELATION IN ONLINE GAME DOTA 2",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33822\/jicossh.v1i1.3"
   },
   {
     "Title":"Parathyroid Identification and Preservation: Is Autofluorescence a Game Changer?",
@@ -395,30 +275,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1525\/9780520948686-011"
-  },
-  {
-    "Title":"6. The Game Bag",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/000276425900200306"
-  },
-  {
-    "Title":"Museum Sage: An Interview with Laurie Phillips",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/19342039.2023.2258758"
-  },
-  {
-    "Title":"A game of golf",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W562311154"
-  },
-  {
-    "Title":"Sudoku Sage: Evaluating Correctness of LLM-Generated Moves as a Constraint Satisfaction Task",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32473\/flairs.39.1.141841"
   },
   {
     "Title":"A Sage-Entropy Critique of Human-Centered AI Toward a Dao Follows Nature Theory of AI Governance",

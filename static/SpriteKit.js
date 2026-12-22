@@ -13,15 +13,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2223-2_17"
   },
   {
-    "Title":"Simple Games Using SpriteKit",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3381-8_2"
-  },
-  {
     "Title":"Computer Science Education: A Game to Teach Children about Programming",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SpriteKit",
     "Link":"https:\/\/openalex.org\/W2626842522"
   },
   {
@@ -43,18 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2310-9_9"
   },
   {
-    "Title":"Game Physics",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0650-8_13"
-  },
-  {
-    "Title":"SpriteKit Scenes and SKNode Positioning",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2310-9_2"
-  },
-  {
     "Title":"Setting Up Your Game Scene and Adding Your First Sprites",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -69,7 +51,7 @@ const papers = {
   {
     "Title":"Gamified AR fitness & calorie tracking iOS application",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SpriteKit",
     "Link":"https:\/\/openalex.org\/W7162221650"
   }
 ]}

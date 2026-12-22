@@ -9,13 +9,13 @@ const papers = {
   {
     "Title":"Game engine for location-based services",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PunkMan",
     "Link":"https:\/\/doi.org\/10.34626\/1ctj-g914"
   },
   {
     "Title":"AI-integrated RPG game creation framework",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.70849\/ijsci03022605821"
   }
 ]}

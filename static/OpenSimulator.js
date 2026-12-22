@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Effects of game-based learning in an OpenSim-supported virtual environment on mathematical performance",
     "Citations":105,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.1080\/10494820.2016.1167744"
   },
   {
@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"Learning to Think and Practice Computationally via a 3D Simulation Game",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-75175-7_54"
   },
   {
@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"Hidden Room game data clustering in University of Cadiz (Spain) by DeutschUCA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.6194573"
   },
   {
@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"Virtual collaborative gaming as social skills training for high\u2010functioning autistic children",
     "Citations":92,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.1111\/bjet.12626"
   },
   {
@@ -99,7 +99,7 @@ const papers = {
   {
     "Title":"A Bilingual Immersive Environment for Kids Learning",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.33093\/jiwe.2024.3.2.8"
   },
   {
@@ -119,12 +119,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.5194\/egusphere-egu23-3979"
-  },
-  {
-    "Title":"Video Gaming and the Metaverse",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003397588-16"
   },
   {
     "Title":"Exploring XR Games in English Instruction: A Systematic Review of Empirical Studies",

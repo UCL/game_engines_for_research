@@ -13,40 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/3799549"
   },
   {
-    "Title":"The effect of a natural reduction of red fox Vulpes vulpes on small game hunting bags in Norway",
-    "Citations":133,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2981\/wlb.1999.020"
-  },
-  {
     "Title":"Effects of Cattle Grazing Methods on Ponderosa Pine-Bunchgrass Range in the Pacific Northwest",
     "Citations":66,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22004\/ag.econ.158102"
-  },
-  {
-    "Title":"Distribution and Fluctuations of the Pine Marten, Martes martes (L.), in Scotland",
-    "Citations":43,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/2635"
-  },
-  {
-    "Title":"DAMAGE TO VICTORIAN EXOTIC PINE PLANTATIONS BY NATIVE ANIMALS",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00049158.1955.10675831"
-  },
-  {
-    "Title":"Winter habitat use by red and roe deer in pine-dominated forest",
-    "Citations":64,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.foreco.2007.09.013"
-  },
-  {
-    "Title":"Determining potential wildlife benefits from wildfire in Arizona ponderosa pine forests",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W127024747"
   },
   {
     "Title":"USE OF DOGS TO REDUCE DAMAGE BY DEER TO A WHITE PINE PLANTATION",
@@ -71,12 +41,6 @@ const papers = {
     "Citations":17,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/1364574"
-  },
-  {
-    "Title":"Scots pine (Pinus sylvestris L.) demonstrates a high resistance against bark stripping damage",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.foreco.2022.120182"
   },
   {
     "Title":"Long-term scenarios of the invasive black cherry in pine-oak forest: Impact of regeneration success",
@@ -121,12 +85,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/wlb3.01451"
   },
   {
-    "Title":"Site Preparation Decreases Game Food Plants in Florida Sandhills",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3799884"
-  },
-  {
     "Title":"Wildlife Response to Wildfire in a Northern New York Jack Pine Barrens",
     "Citations":13,
     "Game Engine - Actual":"Unknown",
@@ -157,12 +115,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W789215384"
   },
   {
-    "Title":"Ecology of the Nesting Birds of the McCurtain Game Preserve, Oklahoma",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.15942134"
-  },
-  {
     "Title":"Birds of the Kluane Game Sanctuary, Yukon Territory, and Adjacent Areas",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
@@ -173,12 +125,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/1375821"
-  },
-  {
-    "Title":"An Assessment of Antelope Browse Damage in a Pine Plantation and an Evaluation of Some Chemical Repellents",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00382167.1981.9630217"
   },
   {
     "Title":"A simulation of predation by non-game birds on the mountain pine beetle (Dendroctonus ponderosae Hopkins)",
@@ -205,52 +151,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3389\/fenvs.2022.1041357"
   },
   {
-    "Title":"Moro Big Pine: Conservation and Collaboration in the Pine Flatwoods of Arkansas",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5849\/jof.13-083"
-  },
-  {
     "Title":"WHERE PALM AND PINE ARE BLOWING: CONVICT LABOR IN THE NORTH FLORIDA TURPENTINE INDUSTRY, 1877-1923",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2516818925"
   },
   {
-    "Title":"Energetic Return Rates from Limber Pine Seeds",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2963700752"
-  },
-  {
-    "Title":"Assessing changes in canopy fuels and potential fire behavior following ponderosa pine restoration",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2726963973"
-  },
-  {
-    "Title":"A game theoretic simulation model for quality oriented timber supply to sawmills.",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14214\/sf.a9198"
-  },
-  {
-    "Title":"VEGETAL RESPONSES AND BIG GAME VALUES AFTER THINNING REGENERATING LODGEPOLE PINE",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.16697136"
-  },
-  {
     "Title":"Lithic Scatters and Longleaf Pine: Limited Activity Areas in Pyrogenic Environments",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W816400343"
-  },
-  {
-    "Title":"A qualitative analysis of the southern pine beetle's wildlife impact.",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W836886128"
   },
   {
     "Title":"Caffeic acid: A game changer in pine wood nematode overwintering survival",
@@ -277,12 +187,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.35691\/jbm.0202.0124"
   },
   {
-    "Title":"Pine Regenerated Via Somatic Embryogenesis",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/nbt0287-104"
-  },
-  {
     "Title":"Analyzing the Relationship Between Game Factors and Psychological Pressure During a Penalty Kick",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -291,7 +195,7 @@ const papers = {
   {
     "Title":"Story Decorated Learning Activity Generation in a Context-Aware Mobile Role Playing Game",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3199284146"
   },
   {
@@ -313,12 +217,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.phrp.2011.11.035"
   },
   {
-    "Title":"Characterization of a North Carolina Lower Coastal Plain Wet Pine Savanna.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2509866592"
-  },
-  {
     "Title":"Simulation Studies of Quail Hunting Success Associated with Ecological Succession of Planted Pine Stands",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -337,12 +235,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W300829928"
   },
   {
-    "Title":"Wildlife Response to Wildfire at the Altona Flat Rock Pine Barren in Northern NY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3093241125"
-  },
-  {
     "Title":"Large Game Distribution Camera Study at Los Alamos National Laboratory",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -353,12 +245,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-63625-8_18"
-  },
-  {
-    "Title":"Differences in the content of chemical substances and elements in Norway spruce (Picea abies \/L.\/ Karst.) and Scotch pine (Pinus sylvestris L.) bark damaged by hoofed game.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W346196512"
   },
   {
     "Title":"Large Game Distribution Camera Study at Los Alamos National Laboratory [Poster]",
@@ -379,12 +265,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5194\/egusphere-egu25-3127"
   },
   {
-    "Title":"Gid gale's block game; or, Old silvertip's tie-up at tangled pine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7128576159"
-  },
-  {
     "Title":"Correction: Empathy in action: cultivating altruism through immersive game experiences",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -403,34 +283,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7201947569"
   },
   {
-    "Title":"Efficiency of fences in avoiding game damage in pine plantations",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217916102"
-  },
-  {
-    "Title":"Breeding Bird Community Effects of Big Game Habitat Enhancement in Lodgepole and Ponderosa Pine Forests",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220190345"
-  },
-  {
-    "Title":"Factors that influence the \u201ccarrying capacity\u201d of game species",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W9183172"
-  },
-  {
     "Title":"Plant Community Structure and Composition in Uneven-aged Stands of Loblolly-Shortleaf Pine at Four Basal Area Levels",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/sjaf\/19.2.84"
-  },
-  {
-    "Title":"Techniques for census of the pine marten (Martes martes) by the route method in large forested areas",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15407\/pts2019.17.104"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

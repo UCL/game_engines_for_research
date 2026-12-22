@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"The Role of Game Engines in Game Development and Teaching",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine, Irrlicht, Unreal Engine, Unity, Godot, OpenSceneGraph, OGRE",
     "Link":"https:\/\/doi.org\/10.5772\/intechopen.1002257"
   },
   {
@@ -41,12 +41,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1032265126"
-  },
-  {
-    "Title":"GAME 3D \u201cCHAMELEON CAPABILITY\u201d MENGGUNAKANIRRLICHT ENGINE Dan AUDIERE ENGINE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2610776156"
   },
   {
     "Title":"Generation of 3D autostereoscopic integral images using computer simulated imaging systems.",

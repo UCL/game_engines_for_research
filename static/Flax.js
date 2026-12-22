@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"When the sun shines",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7134533245"
-  },
-  {
-    "Title":"Advances in Plant Health Management in the Twentieth Century",
-    "Citations":278,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1146\/annurev.phyto.38.1.95"
-  },
-  {
     "Title":"Natural Fibre Polymer Composites - A game changer for the aviation sector?",
     "Citations":70,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.jclepro.2020.124986"
-  },
-  {
-    "Title":"Changing the Game: Using Integrative Genomics to Probe Virulence Mechanisms of the Stem Rust Pathogen Puccinia graminis f. sp. tritici",
-    "Citations":65,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fpls.2016.00205"
   },
   {
     "Title":"Fall Foods of Sharp-Tailed Grouse in Minnesota",
@@ -31,34 +13,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/3798143"
   },
   {
-    "Title":"Landscape Fragmentation and Grassland Patch Size Effects on Non-game Grassland Birds in Xeric Mixed-grass Prairies of Western South Dakota",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2276664895"
-  },
-  {
     "Title":"Learning collocations with FLAX apps",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2559685343"
   },
   {
-    "Title":"The Effect of Mobile-Assisted Teaching of Collocations on Reading Ability of Iranian EFL Learners",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22049\/jalda.2020.26827.1176"
-  },
-  {
     "Title":"A Procedure to Design Guide RNA, Assemble Fragments, and Detect Mutation for Genome Editing in Flax",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-0716-0616-2_11"
-  },
-  {
-    "Title":"Economic Development of Africa, 1880\u20131939",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W377806567"
   },
   {
     "Title":"Comparative analysis of the performance of the Flax engine and Unity",
@@ -69,20 +33,8 @@ const papers = {
   {
     "Title":"Learning English with FLAX apps",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2188721860"
-  },
-  {
-    "Title":"The Valley of Issa (Excerpt from the Novel)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/40134214"
-  },
-  {
-    "Title":"Medley of sport",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.28882"
   },
   {
     "Title":"Sandgrouse, A Review",
@@ -103,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003131533-5"
   },
   {
-    "Title":"[Baker, William George], 1864-1929 :Ruapehu from the Maori Pa at Patea. [ca 1900]",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3208847671"
-  },
-  {
     "Title":"A Review of Dragonsbane by Barbara Hambly",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -119,12 +65,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26226\/m.61f7bd47be545488cfaff301"
-  },
-  {
-    "Title":"Familiar Strategies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/acprof:oso\/9780198208136.003.0007"
   },
   {
     "Title":"Notes",
@@ -149,12 +89,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.21603\/2308-4057-2025-2-652"
-  },
-  {
-    "Title":"The numbers game - 50 - 5,000",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W69544764"
   },
   {
     "Title":"Evaluating Feature Extraction Model for Extracting Semantic Information from Game Engine Documentation",

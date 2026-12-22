@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0325-4"
   },
   {
-    "Title":"Python, PyGame, and Raspberry Pi Game Development",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4533-0"
-  },
-  {
     "Title":"Improving the Mental Health of Senior Citizens using Pygame",
     "Citations":15,
     "Game Engine - Actual":"Pygame",
@@ -45,19 +39,19 @@ const papers = {
   {
     "Title":"NFS: A Hand Gesture Recognition Based Game Using MediaPipe and PyGame",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2204.11119"
   },
   {
     "Title":"IMPLEMENTASI KOMPUTER VISION PADA GAME EDUKASI BANGUN RUANG UNTUK ANAK USIA DINI",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.59134\/jsk.v10i2.748"
   },
   {
     "Title":"Towards an Open Source Game Engine for Teaching and Research",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-31439-1_7"
   },
   {
@@ -69,7 +63,7 @@ const papers = {
   {
     "Title":"SNAKE GAME EDUCACIONAL: INTEGRA\u00c7\u00c3O DE \u00c1LGEBRA LINEAR PARA APRENDIZAGEM EM AMBIENTES VIRTUAIS",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.29327\/9786527211501.1017440"
   },
   {
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"A Review on Developing an Arcade Game Machine and an Arcade Game using Raspberry Pi and Pygame",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame, Easel",
     "Link":"https:\/\/doi.org\/10.5120\/21323-4353"
   },
   {
@@ -129,7 +123,7 @@ const papers = {
   {
     "Title":"GAME-BASED PROGRAMMING TRAINING FOR BEGINNERS IN THE PYGAME ZERO ENVIRONMENT - SAMPLE ASSIGNMENTS WITH PYTHON TURTLE GRAPHICS",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.53656\/math2023-2-6-gam"
   },
   {
@@ -141,7 +135,7 @@ const papers = {
   {
     "Title":"Using game design to enhance the learning motivation of programming courses",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.52731\/liir.v004.090"
   },
   {
@@ -159,7 +153,7 @@ const papers = {
   {
     "Title":"Using Incremental Worked Examples for Teaching Python and Game Programming Teaching Python with Tkinter and Pygame Modules",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.5176\/2251-2195_cseit11"
   },
   {
@@ -173,18 +167,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.36948\/ijfmr.2024.v06i02.17980"
-  },
-  {
-    "Title":"Project 5: Do-It-Yourself Arcade Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0196-9_24"
-  },
-  {
-    "Title":"Game Development Using Python",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9781683926269"
   },
   {
     "Title":"Study and Research on Raspberry PI 2 Model B Game Design and Development",
@@ -231,7 +213,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Edukasi Bahasa Pemrograman Java Menggunakan Pygame",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/openalex.org\/W7215809610"
   },
   {
@@ -251,12 +233,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0970-7_14"
-  },
-  {
-    "Title":"Beginning Python Games Development, Second Edition: With PyGame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2567348289"
   },
   {
     "Title":"The Zombie Game with a twist",
@@ -307,15 +283,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55041\/ijsrem17133"
   },
   {
-    "Title":"SPACE SHOOTER GAME USING PYTON",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.56726\/irjmets-ncascte202215"
-  },
-  {
     "Title":"Towards AI Robustness Multi-Agent Adversarial Planning in Game Play",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.1109\/wsc57314.2022.10015292"
   },
   {
@@ -337,45 +307,21 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.54254\/2755-2721\/31\/20230130"
   },
   {
-    "Title":"The application of Python game algorithm in Rouge games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54254\/2755-2721\/30\/20230071"
-  },
-  {
     "Title":"VIRTUAL GAME FOR ASTHMA PATIENTS",
     "Citations":0,
     "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.17148\/iarjset.2024.115100"
   },
   {
-    "Title":"Game Development with PyGame - Part 2",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-1142-5"
-  },
-  {
-    "Title":"Game Development with PyGame - Part 1",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-1143-2"
-  },
-  {
-    "Title":"Castle Defender: Design and Implementation of Game Based on Pygame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-97-9515-4_8"
-  },
-  {
     "Title":"Webcam-Driven Hand Tracking for Interactive Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.56726\/irjmets82193"
   },
   {
     "Title":"Computer Game\u2013Based Detection of ADHD in Adolescents",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.26821\/ijshre.13.10.2025.131002"
   },
   {
@@ -387,7 +333,7 @@ const papers = {
   {
     "Title":"Vintage Game Emulator",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/openalex.org\/W7110519735"
   },
   {
@@ -425,12 +371,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-13119-5_46"
-  },
-  {
-    "Title":"Software Development and Testing of a 2D Game Application Using the Python Programming Language",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7165827322"
   },
   {
     "Title":"Benchmarking Pygame vs. Tkinter: Performance and Code Complexity in Python GUI Development",
@@ -477,13 +417,13 @@ const papers = {
   {
     "Title":"Development of an educational game for learning Python through interactive puzzles",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/openalex.org\/W7223516466"
   },
   {
     "Title":"Design and development of an autonomous agent for the board game \u201cHive\u201d.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.26233\/heallink.tuc.106019"
   },
   {
@@ -501,7 +441,7 @@ const papers = {
   {
     "Title":"The Hydropower Game: An Interactive Learning Tool for the Future Hydropower Workforce",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.2172\/3009034"
   },
   {

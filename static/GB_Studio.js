@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cog52621.2021.9619109"
   },
   {
-    "Title":"World Design for 2D Action-Adventures",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003441984"
-  },
-  {
     "Title":"Introduction",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -27,13 +21,13 @@ const papers = {
   {
     "Title":"Fragmented Agency and Narrative Multiplicity: Crafting Existential Dread in Deadeus",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GB Studio",
     "Link":"https:\/\/openalex.org\/W7112638425"
   },
   {
     "Title":"Enmediating a platform, enabling fandom: Accessible creation tools and new methods of production for the Game Boy",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GB Studio",
     "Link":"https:\/\/doi.org\/10.3983\/twc.2026.2937"
   }
 ]}

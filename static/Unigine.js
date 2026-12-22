@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"On GPU Pass-Through Performance for Cloud Gaming: Experiments and Analysis",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unigine",
     "Link":"https:\/\/openalex.org\/W2005135370"
   },
   {
@@ -23,12 +23,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/2787626.2787660"
-  },
-  {
-    "Title":"Introduction to Shaders and Materials",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315733449-10"
   },
   {
     "Title":"REVIEW OF THE DOMESTIC GAME DEVELOPMENT PLATFORM UNIGINE, FEATURES AND FUNCTIONALITY. AS COMPARISON WITH EUROPEAN COUNTERPART",
@@ -45,7 +39,7 @@ const papers = {
   {
     "Title":"Problems, Solutions, and Prospects for Automated Transfer of Game Scenes between Game Engines",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine, Unigine",
     "Link":"https:\/\/doi.org\/10.3103\/s0005105525700748"
   }
 ]}

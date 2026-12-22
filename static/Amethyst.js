@@ -11,36 +11,6 @@ const papers = {
     "Citations":5,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-75251-4_5"
-  },
-  {
-    "Title":"Project Writeup on Amethyst: A 3D Adventure Game for Tablets",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W194229492"
-  },
-  {
-    "Title":"Courtside - Good Faith Efforts? - Part 1",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W324954147"
-  },
-  {
-    "Title":"PROJECT ISOLVE (INTEGERS SOLVED THROUGH VARIOUS EXERCISES): A GAMIFIED APPROACH TO ENHANCE GRADE 7 STUDENTS' MASTERY IN ADDING AND SUBTRACTING INTEGERS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36713\/epra22482"
-  },
-  {
-    "Title":"PAGPAPAHUSAY NG PHONEMIC AWARENESS NG MGA MAG-AARAL SA IKAPITONG BAITANG SA PAMAMAGITAN PLAY-BASED LEARNING (SOUND BLENDING GAME, SOUND BLASTER, AT SOUND IT OUT GAME) : ISANG AKSYONAL NA PANANALIKSIK",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36713\/epra22584"
-  },
-  {
-    "Title":"Amethyst: A 3D Adventure Game for Tablets",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W69550474"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

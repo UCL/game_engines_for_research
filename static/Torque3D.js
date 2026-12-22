@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"The raise the efficiency of game graphics design education using game engine : In focus of Unity3D and Torque",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Torque3D",
     "Link":"https:\/\/doi.org\/10.7230\/koscas.2012.29.151"
   }
 ]}

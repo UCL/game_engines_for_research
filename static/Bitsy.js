@@ -15,14 +15,8 @@ const papers = {
   {
     "Title":"Tiny online game engines",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine, PuzzleScript, Bitsy",
     "Link":"https:\/\/doi.org\/10.1109\/gem.2019.8901975"
-  },
-  {
-    "Title":"Effects of sex and birth order on sex-role development and intelligence among kindergarten children.",
-    "Citations":57,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1037\/h0032568"
   },
   {
     "Title":"Shortest bitsies : une microexploration de Bitsy et des jeux d\u2019une minute ou moins cr\u00e9\u00e9s \u00e0 l\u00e6 Pang Pang Club",
@@ -33,13 +27,13 @@ const papers = {
   {
     "Title":"16-bit dissensus: post-retro aesthetics, hauntology, and the emergency in video games",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/doi.org\/10.18778\/2391-8551.08.01"
   },
   {
     "Title":"Small, personal videogames about mental health: An informal survey of Bitsy games",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/doi.org\/10.1145\/3555858.3555917"
   },
   {
@@ -55,27 +49,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32782\/2412-9208-2024-3-333-344"
   },
   {
-    "Title":"500 five minute games : quick and easy activities for 3-6 year olds",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W369734072"
-  },
-  {
     "Title":"Engagement in Practice: Collaborating with University Extension on Game Jam Workshops to expose middle school aged learners to basic programming concepts",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/doi.org\/10.18260\/1-2--43288"
-  },
-  {
-    "Title":"Weite Wege, viele Spiele, volle G\u00e4nge: Ein p\u00e4dagogischer (R\u00fcck-)Blick auf die Gamescom 2023",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21240\/merz\/2023.5.17"
   },
   {
     "Title":"Research-Creation using Open Source Tools: Playing the Archive in Hawk & Puma",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/doi.org\/10.5070\/j9.50781"
   },
   {
@@ -97,18 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_2"
   },
   {
-    "Title":"Story Structure",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_7"
-  },
-  {
-    "Title":"Building Your Game World",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_5"
-  },
-  {
     "Title":"SACAR LA VOZ - INTERNATIONAL PERSPECTIVES ON CHILDREN'S VIDEO GAME DESIGN",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -117,7 +87,7 @@ const papers = {
   {
     "Title":"Bitsy Game Engine Tutorial for Gamifying Healthcare Narratives",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bitsy",
     "Link":"https:\/\/openalex.org\/W7159759307"
   },
   {

@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Implementation of Reconstruction Filter to Create Motion Blur Effect in Urho3D Game Engine",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Urho3D",
     "Link":"https:\/\/doi.org\/10.1109\/cenim.2018.8710947"
   },
   {

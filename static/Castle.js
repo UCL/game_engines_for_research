@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.19386867"
   },
   {
-    "Title":"Castle Defender: Design and Implementation of Game Based on Pygame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-97-9515-4_8"
-  },
-  {
     "Title":"Giant's Castle Game Reserve",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -39,20 +33,8 @@ const papers = {
   {
     "Title":"Enhancing grammar mastery through Climbing Castle app: A game-based learning for secondary students",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17509\/ctthnz26"
-  },
-  {
-    "Title":"The Castle of Otranto: A Gothic Story",
-    "Citations":109,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/owc\/9780198704447.001.0001"
-  },
-  {
-    "Title":"The time is out of joint: Atmosphere and hauntology at Bodiam Castle",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.emospa.2017.09.006"
   },
   {
     "Title":"Wu's castle: teaching arrays and loops in a game",
@@ -71,12 +53,6 @@ const papers = {
     "Citations":29,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4233\/uuid:29ae9dce-0320-49d6-b5de-281b7aed1b3f"
-  },
-  {
-    "Title":"A Cave at Giant's Castle Game Reserve",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3886965"
   },
   {
     "Title":"Wu's castle: teaching arrays and loops in a game",
@@ -123,7 +99,7 @@ const papers = {
   {
     "Title":"Medieval craftsmen at castle Waldenfels historical construction work as serious game",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/digitalheritage.2015.7419504"
   },
   {
@@ -135,14 +111,8 @@ const papers = {
   {
     "Title":"Interactive Projection on a Castle Ruin Model",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icce-taiwan66881.2025.11207756"
-  },
-  {
-    "Title":"DOCUMENTING THE EFFECTS OF VELD BURNING ON SOIL AND VEGETATION CHARACTERISTICS IN GIANT'S CASTLE GAME RESERVE, KWAZULU-NATAL DRAKENSBERG",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/03736245.2001.9713716"
   },
   {
     "Title":"Exploding the castle : rethinking how video games and game mechanics can shape the future of education",
@@ -183,7 +153,7 @@ const papers = {
   {
     "Title":"Escape the Castle: A Virtual Reality Game Utilizing L-Systems for Dynamic Level Generation",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/iaict59002.2023.10205947"
   },
   {
@@ -205,22 +175,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icgi60907.2023.10452716"
   },
   {
-    "Title":"The Chess Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/fr.1990.51"
-  },
-  {
     "Title":"Visits of Crown Prince Rudolf and Renovations of Vla\u0161im Castle and Game Preserve",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.56112\/psc.2022.1.06"
-  },
-  {
-    "Title":"On Lem\u2019s The High Castle",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1525\/sfs.13.3.0345"
   },
   {
     "Title":"Game of Thrones: Prima Official Game Guide",
@@ -235,15 +193,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1716000197"
   },
   {
-    "Title":"Key Elements of Rating Classification of Adult Arcade Games : Toward Golden Poker Castle, Adult Non-Amusement With Prize Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.6109\/jkiice.2014.18.6.1469"
-  },
-  {
     "Title":"Castle game engine: game engine using X3D as a scene graph",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Castle Game Engine",
     "Link":"https:\/\/doi.org\/10.1145\/2775292.2778296"
   },
   {
@@ -265,21 +217,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14507\/er.v25.2372"
   },
   {
-    "Title":"The Iconography of Stirling Castle Fa\u00e7ade: Barrow Award Report",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2893084571"
-  },
-  {
-    "Title":"Ordering the World: The Game of Trionfi and the Architectural Iconography of Stirling Castle, Scotland",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2939333873"
-  },
-  {
     "Title":"CASTLE : a video game for lateral thinking training",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3036699327"
   },
   {
@@ -287,18 +227,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3114088052"
-  },
-  {
-    "Title":"Watch Castle Freak (2020) Online",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3116100709"
-  },
-  {
-    "Title":"Watch Castle Freak (2020) Google.Drive Online",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3117863376"
   },
   {
     "Title":"Creating a First-person Shooter 3D Game with the Castle Game Engine",
@@ -325,46 +253,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.10340900"
   },
   {
-    "Title":"Board game case, Brettspiel",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10237449"
-  },
-  {
-    "Title":"Castle Low Poly",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10339965"
-  },
-  {
-    "Title":"UK Castle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10307665"
-  },
-  {
     "Title":"Foug\u00e8res Castle Square Tower Gate [France]",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.10268654"
-  },
-  {
-    "Title":"Low Poly Castle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10307371"
-  },
-  {
-    "Title":"Castle Wall B",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10334421"
-  },
-  {
-    "Title":"Video Game Review: Elsinore",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18274\/2ve2ks97"
   },
   {
     "Title":"The Use Of Android-Based Digital Game \u201cClimbing Castle\u201d To Enhance Grammar Mastery In Junior High School Students At JAYABAYA Learning Center Nganjuk",
@@ -379,22 +271,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W560358916"
   },
   {
-    "Title":"Pop-up spooky castle : a bone-rattling adventure",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W627271153"
-  },
-  {
     "Title":"Pastimes in the life of a castle. Archaeological evidences of the mill game in Southern Italy",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1344\/svmma2021.18.2"
-  },
-  {
-    "Title":"Destroy The Castle: A 3D Magic Carpet-like Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135551707"
   },
   {
     "Title":"Artificial Intelligence for a Castle Conquest Simulation Game",
@@ -423,19 +303,13 @@ const papers = {
   {
     "Title":"Experiencing a Serious Game for the Norman Castle of Aci Castello: A Pilot Project",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.3390\/heritage9030117"
-  },
-  {
-    "Title":"Case: Anna Sophie & The Castle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003626251-59"
   },
   {
     "Title":"Case: Castle Gillian",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.4324\/9781003626251-69"
   },
   {

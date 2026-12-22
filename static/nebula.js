@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7135512287"
   },
   {
-    "Title":"CCT-2013-11-18-Lectura 16: El joc de l\u2019Ender: un emblema de la ci\u00e8ncia-ficci\u00f3 (nom\u00e9s audio)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W655458534"
-  },
-  {
     "Title":"Nebula: Reliable Low-latency Video Transmission for Mobile Cloud Gaming",
     "Citations":54,
     "Game Engine - Actual":"Unknown",
@@ -31,15 +25,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5406\/21564795.44.1.03"
   },
   {
-    "Title":"Powie\u015b\u0107 SF uwalniaj\u0105ca si\u0119 od politycznych serwitut\u00f3w",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.11649\/ch.2012.013"
-  },
-  {
     "Title":"Implementation of DirectX 11 Rendering Engine in Nebula",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Nebula",
     "Link":"https:\/\/openalex.org\/W2890525474"
   },
   {
@@ -49,15 +37,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/chem.201290101"
   },
   {
-    "Title":"Ethic Issues in Ender's Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2365821673"
-  },
-  {
     "Title":"An Extendible Simulation Game to Promote Team Spirit on Mobile Computing Devices",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Nebula",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-4666-0011-9.ch313"
   },
   {
@@ -69,20 +51,14 @@ const papers = {
   {
     "Title":"Revitalizing classic art using real-time game technology",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Nebula",
     "Link":"https:\/\/openalex.org\/W2893277529"
   },
   {
     "Title":"An Extendible Simulation Game to Promote Team Spirit on Mobile Computing Devices",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Nebula",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-60960-613-8.ch008"
-  },
-  {
-    "Title":"Perspectives",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/9781846157059.002"
   },
   {
     "Title":"From How Do You Do, Dolores",

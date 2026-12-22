@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"\u017daidim\u0173 varikliai ir j\u0173 pasirinkimo kriterijai",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, Godot, GameMaker, Stencyl, CryEngine",
     "Link":"https:\/\/openalex.org\/W7132620715"
   },
   {
@@ -57,20 +57,14 @@ const papers = {
   {
     "Title":"Comparative Analysis of GameSalad and GameMaker",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad, GameMaker",
     "Link":"https:\/\/openalex.org\/W7110600976"
   },
   {
     "Title":"Seminar Generasi Muda Merancang Game untuk Pemula bagi Siswa SMK",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct, Unity, Unreal Engine, GameMaker, GDevelop",
     "Link":"https:\/\/doi.org\/10.37253\/madani.v3i3.10560"
-  },
-  {
-    "Title":"The Renaissance, Kickstarted",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781351273404-22"
   },
   {
     "Title":"High-Level Specification of Games",
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"Gamified Learning Environments: Designing AI- Enhanced Gamemaker Modules for Stem Education",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.1109\/ic4e69618.2026.11631351"
   },
   {
@@ -101,12 +95,6 @@ const papers = {
     "Citations":26,
     "Game Engine - Actual":"Construct 3, GameMaker, Unity, Godot, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.33407\/itlt.v78i4.3370"
-  },
-  {
-    "Title":"Game Development with GameMaker Studio 2: Make Your Own Games with GameMaker Language",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5010-5"
   },
   {
     "Title":"The playful and reflective game designer",
@@ -141,7 +129,7 @@ const papers = {
   {
     "Title":"Teaching programming concepts with GameMaker",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W1572923068"
   },
   {
@@ -159,7 +147,7 @@ const papers = {
   {
     "Title":"Augmenting introductory Computer Science Classes with GameMaker and Mobile Apps (Abstract Only)",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.1145\/2676723.2678307"
   },
   {
@@ -177,14 +165,8 @@ const papers = {
   {
     "Title":"Developing Game-based Learning on Unity in Diversity using GameMaker Studio",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W7221302456"
-  },
-  {
-    "Title":"Learn RPGs in GameMaker: Studio",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2946-0"
   },
   {
     "Title":"Pemanfaatan Microsoft Powerpoint Dalam Pembuatan Game Flappy Cursor",
@@ -211,12 +193,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.23939\/sisn2022.12.255"
   },
   {
-    "Title":"Penerapan Line of Sight dan Finite State Machine Pada Game Platformer \"RUN!\"",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3203904502"
-  },
-  {
     "Title":"Augmenting introductory computer science classes with GameMaker and mobile apps (abstract only)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -229,34 +205,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.16923\/reb.v13i2.579"
   },
   {
-    "Title":"MOLOCH: Developing a German Expressionist Puzzle Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2618415893"
-  },
-  {
     "Title":"Blueprints MSU: The Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W2699570870"
-  },
-  {
-    "Title":"The Design, Development, and Marketing of a Mobile Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2759207334"
   },
   {
     "Title":"Izrada ra\u010dunalne igre koriste\u0107i Gamemaker:Studio",
     "Citations":0,
     "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W2803678476"
-  },
-  {
-    "Title":"Primjena GameMaker Studio razvojnog okru\u017eenja za pravljenje ra\u010dunalnih igara",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2892528097"
   },
   {
     "Title":"Making Your First Game",
@@ -271,33 +229,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3861-5_6"
   },
   {
-    "Title":"Primjena GameMaker Studio razvojnog okru\u017eenja za pravljenje ra\u010dunalnih igara",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2912169396"
-  },
-  {
-    "Title":"Izrada ra\u010dunalne igre u okru\u017eenju GameMaker",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3045354036"
-  },
-  {
     "Title":"Rancang Bangun Game Tema Sejarah Perjuangan Indonesia",
     "Citations":0,
     "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.22441\/fifo.2022.v14i2.006"
   },
   {
-    "Title":"Teaching Coding through Game Creation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798216022879"
-  },
-  {
     "Title":"Comparing the Developmental Complexity of Different Game Engines by Creating the Same Game Using Two Different Engines",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker, Godot",
     "Link":"https:\/\/doi.org\/10.32493\/jtsi.v7i2.41654"
   },
   {
@@ -307,27 +247,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55905\/oelv23n12-077"
   },
   {
-    "Title":"Debugging and Sharing Your Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-1778-6_9"
-  },
-  {
-    "Title":"Game Logic with GML",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-1778-6_2"
-  },
-  {
-    "Title":"Physics in GameMaker",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-1778-6_7"
-  },
-  {
     "Title":"Function Finder: A Mathematical Education Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W7171340390"
   },
   {
@@ -357,7 +279,7 @@ const papers = {
   {
     "Title":"Teaching object oriented programming course using cooperative learning method based on game design and visual object oriented environment",
     "Citations":21,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.1109\/icetc.2010.5529368"
   },
   {
@@ -369,13 +291,13 @@ const papers = {
   {
     "Title":"Programming, PWNed: using digital game development to enhance learners' competency and self-efficacy in a high school computing science course",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.1145\/2157136.2157169"
   },
   {
     "Title":"Rancang Bangun Prototype Aplikasi Permainan Edukasi Bergenre Permainan Peran",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.12962\/j23373539.v9i2.56576"
   },
   {
@@ -405,7 +327,7 @@ const papers = {
   {
     "Title":"Making games and apps in introductory computer science (abstract only)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.1145\/2538862.2539000"
   },
   {
@@ -413,12 +335,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2373-4_14"
-  },
-  {
-    "Title":"Talking to Your Server",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3861-5_5"
   },
   {
     "Title":"An Introduction to Node.js",
@@ -435,19 +351,19 @@ const papers = {
   {
     "Title":"Queering the Field: Beyond Binary Engine Choices",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine, GameMaker",
     "Link":"https:\/\/doi.org\/10.4324\/9780429434242-8"
   },
   {
     "Title":"Game-based learning practices and students\u2019 discursive psychological production of meaning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W3028296933"
   },
   {
     "Title":"Attempting to diffract in-game factions : An analysis of the lack of innovation regarding conflict-driven coalitions.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W3047481240"
   },
   {
@@ -455,12 +371,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W3090538624"
-  },
-  {
-    "Title":"Objects and Events",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-8713-2_6"
   },
   {
     "Title":"Development of Spider Queen non-playable character in Miner Quest game using finite state machine.",
@@ -479,12 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.4018\/979-8-3373-4657-1.ch005"
-  },
-  {
-    "Title":"Small Tales",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7139192499"
   },
   {
     "Title":"Forest Cafe",

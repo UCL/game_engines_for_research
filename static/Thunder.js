@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/app9224866"
   },
   {
-    "Title":"Gifts from the Thunder Beings: Indigenous Archery and European Firearms in the Northern Plains and Central Subarctic, 1670-1870",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/j.ctt1d9nm8w"
-  },
-  {
     "Title":"Mansfield\u2019s \u2018Writing Game\u2019 and World War One",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -67,12 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/02773945.2021.1877802"
   },
   {
-    "Title":"Pessimism in T.S. Eliot's Poem \u201cThe Waste \u2013 Land\u201d",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5958\/2321-5771.2014.00006.4"
-  },
-  {
     "Title":"Valida\u00e7\u00e3o de uma estrutura de an\u00e1lise ofensiva no basquetebol baseada no sequenciamento de din\u00e2micas de cria\u00e7\u00e3o de espa\u00e7o",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -85,28 +73,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781315043869"
   },
   {
-    "Title":"Why the NBA Shut Down First: How Partisan Polarization Informs Sports and Public Health",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7223601724"
-  },
-  {
     "Title":"From Carlin's Seven to Bono's One: The Federal Communications Commission's Regulation of Those Words You Can Never Say on Broadcast Television",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1503180961"
-  },
-  {
-    "Title":"Science fiction : the Science Fiction Research Association anthology",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W608780510"
-  },
-  {
-    "Title":"The Beautiful Game: Sixteen Girls and the Soccer Season That Changed Everything",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W626964508"
   },
   {
     "Title":"Choose Your Arsenal",
@@ -115,27 +85,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6917-6_4"
   },
   {
-    "Title":": That Lonely Game: Melville, \"Mardi,\" and the Almanac. . Maxine Moore . ; The Method of Melville's Short Fiction. . R. Bruce Bickley, Jr. . ; Artful Thunder: Versions of the Romantic Tradition in American Literature in Honor of Howard P. Vincent. . Robert J. DeMott , Sanford E. Marovitz . ; Melville and the Art of Burlesque. . Joseph Flibbert .",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/2933583"
-  },
-  {
-    "Title":"No Minor Accomplishment: The Revival of New Jersey Professional Baseball",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36019\/9780813544694"
-  },
-  {
-    "Title":"The Waste Land by T.S. Eliot as a modern epic",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22161\/ijels.75.35"
-  },
-  {
     "Title":"Towards a User-Friendly System for Environmental Sound Synthesis in Games",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W3182142085"
   },
   {
@@ -149,12 +101,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1892665178"
-  },
-  {
-    "Title":"War thunder: battle is on",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2745234.2746993"
   },
   {
     "Title":"The Parade Square",
@@ -175,24 +121,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2383098979"
   },
   {
-    "Title":"NASCAR Thunder 2002: Prima's Official Strategy Guide",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2546242852"
-  },
-  {
-    "Title":"2008 Retrospective: Olympics in Taiwan",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2605996199"
-  },
-  {
-    "Title":"Marketing po\u010d\u00edta\u010dov\u00e9 hry z pohledu youtubera",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2785265683"
-  },
-  {
     "Title":"Days of Thunder (2010 Video Game)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -209,12 +137,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781351111119-7"
-  },
-  {
-    "Title":"The Sports Tsunami",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3126773841"
   },
   {
     "Title":"The Waste Land \uc5d0 \ub300\ud55c \ud504\ub85c\uc774\ub4dc\uc801 \uc811\uadfc: \ucd08-\uc790\uc544\uc758 \uc804\ubcf5",
@@ -235,12 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.20431\/2347-3134.0407014"
   },
   {
-    "Title":"Rolling Thunder and the Numbers Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/j.ctt2204rg1.8"
-  },
-  {
     "Title":"Chanting Cupcake",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -259,12 +175,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1017\/9781108973021.021"
   },
   {
-    "Title":"More on the IA Open-Access Text Archives",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.63485\/y81xy-3n353"
-  },
-  {
     "Title":"Seminole",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -277,34 +187,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7135543343"
   },
   {
-    "Title":"Desain dan Implementasi Wearable Vest Pendeteksi Pose Gerakan Menghindar Pada Game Boxing \u201cThunder Ray\u201d Berbasis Sensor MPU-6050 Menggunakan Metode Random Forest",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220781697"
-  },
-  {
     "Title":"Real-Time Procedural Audio for Immersive Gameplay with MetaSounds",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-33805-1_17"
-  },
-  {
-    "Title":"Liturgists and Dance in the Twelfth Century: The Witness of John Beleth and Sicard of Cremona",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0009640709990412"
-  },
-  {
-    "Title":"Back-of-the-envelope physics",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.41-2868"
-  },
-  {
-    "Title":"Imagin\u00e1rio e devo\u00e7\u00e3o no culto \u00e0 deusa mesopot\u00e2mica Inanna\/Ishtar (2112-1600)",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2982597491"
   },
   {
     "Title":"Artistic research and the \"Butterfly effect\"",
@@ -325,12 +211,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1506804125"
   },
   {
-    "Title":"What the Stars Meant",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/25304269"
-  },
-  {
     "Title":"The Historical Development of Sexual Assault Policy at the University of Saskatchewan: An Institutional Ethnography",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -341,18 +221,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14288\/1.0093153"
-  },
-  {
-    "Title":"\u0417\u0430\u0434\u0430\u0447\u0430 \u043e \u0425\u0430\u043d\u043e\u0439\u0441\u043a\u043e\u0439 \u0431\u0430\u0448\u043d\u0435",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2565300625"
-  },
-  {
-    "Title":"Book reviews",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/09523369708713977"
   },
   {
     "Title":"Takeshi Kitano",

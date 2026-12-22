@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/brain\/awx180"
   },
   {
-    "Title":"Voodoo Criminology and the Numbers Game",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2900488663"
-  },
-  {
     "Title":"Active voodoo dolls: a vision based input device for nonrigid control",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -59,12 +53,6 @@ const papers = {
     "Citations":17,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14325\/mississippi\/9781496804747.001.0001"
-  },
-  {
-    "Title":"Customary Law & Power in Internet Communities",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1083-6101.1996.tb00182.x"
   },
   {
     "Title":"The norwegian approach to peace : an analysis of the norwegian conflict preventive involvement between Haiti and the Dominican Republic",
@@ -123,14 +111,8 @@ const papers = {
   {
     "Title":"Illusion of Control in a Virtual Reality Setting",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1037\/e627782009-001"
-  },
-  {
-    "Title":"Introduction to Section II",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/cbo9781139031127.014"
   },
   {
     "Title":"Surviving the End of the World: A Mathematical Model of the Zombie Apocalypse",
@@ -145,28 +127,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3097222592"
   },
   {
-    "Title":"Flip Horizontal: Gaming as Redemption",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.1870"
-  },
-  {
     "Title":"Racing Simulacra? A Personal Prehistory of Racing Sims",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5204\/mcj.1728"
-  },
-  {
-    "Title":"Doran Hrothgar Ross Scholar, Trickster, Connoisseur",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/afar_a_00622"
-  },
-  {
-    "Title":"1 Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7551\/mitpress\/7935.003.0002"
   },
   {
     "Title":"SHAMAN\u2019S MELISMA IN KAZAKH STORIES",

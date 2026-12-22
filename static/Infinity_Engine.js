@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"The Renaissance, Kickstarted",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781351273404-22"
-  },
-  {
     "Title":"THE CARLO UNIFIED SUPERCHAIN ENGINE \u2014 Interactive Visualiser (COMPLETE THEORY)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

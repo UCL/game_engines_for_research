@@ -9,13 +9,13 @@ const papers = {
   {
     "Title":"2D Game Engine Design with GPU Optimization",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LWJGL",
     "Link":"https:\/\/doi.org\/10.1109\/icirca65293.2025.11089529"
   },
   {
     "Title":"Evaluation of instance-based feature subset selection algorithm for maintainability prediction",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LWJGL",
     "Link":"https:\/\/doi.org\/10.1109\/icacci.2017.8126050"
   },
   {
@@ -23,12 +23,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"LWJGL",
     "Link":"https:\/\/doi.org\/10.1117\/12.2000238"
-  },
-  {
-    "Title":"An Introduction to Game Design: Concepts, Multimedia, and Using Scene Builder",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0415-3_5"
   },
   {
     "Title":"Utveckling av terr\u00e4ng och partikeleffekter med Lightweight Java Game Library (LWJGL)",
@@ -41,12 +35,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2936685792"
-  },
-  {
-    "Title":"Racing Game in 3D",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135536389"
   },
   {
     "Title":"Hidden-line-surface-removal algorithms.",

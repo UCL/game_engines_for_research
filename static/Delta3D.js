@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"The Delta3D open source game engine.",
     "Citations":69,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.1109\/mcg.2005.67"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Designing and Developing Effective Training Games for the US Navy",
     "Citations":37,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/openalex.org\/W177797259"
   },
   {
@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"Enabling immersive simulation.",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.2172\/978913"
   },
   {
@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"Constructing virtual parallel system for offshore oil subsea production",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.1109\/soli.2012.6273568"
   },
   {
@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"Design of an Object Oriented and Modular Architecture for a Naval Tactical Simulator using Delta3D's Game Manager",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/openalex.org\/W291022939"
   },
   {

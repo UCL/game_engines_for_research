@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Gamified e-Commerce A New Paradigm on e-Media Business",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31937\/ti.v4i2.317"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

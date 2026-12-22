@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/jtaer21040117"
   },
   {
-    "Title":"The influential factors of business development among SMEs in the Food Industry of the GCC Region",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24052\/jbrmr\/v14is02\/art-09"
-  },
-  {
     "Title":"Puzzle-it: An HTML5 Serious Games Platform for Education",
     "Citations":7,
     "Game Engine - Actual":"Not stated",
@@ -45,7 +39,7 @@ const papers = {
   {
     "Title":"Design of SelfEngine: A Lightweight Game Engine",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SelfEngine",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-15-1465-4_23"
   },
   {
@@ -67,28 +61,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cw.2013.78"
   },
   {
-    "Title":"The Game Audio Tutorial: A Practical Guide to Sound and Music for Interactive Games (review)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1530895068"
-  },
-  {
     "Title":"Mathematics Game e-Library for Elementary School, Study Case: Mexico",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.13140\/2.1.3654.1125"
-  },
-  {
-    "Title":"Part III: Programming",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b10701-4"
-  },
-  {
-    "Title":"Implementing the 2D Physics Engine Core",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2583-7_2"
   },
   {
     "Title":"Isee-resistance : using in silico experimental evolution to sensitize providers on antibiotic resistance",
@@ -99,7 +75,7 @@ const papers = {
   {
     "Title":"Quantified Boolean Formulas: Call the Plumber!",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.29007\/g8g8"
   },
   {
@@ -113,18 +89,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.62051\/ijgem.v4n3.06"
-  },
-  {
-    "Title":"Research on Dynamic System Optimization Path of Carbon Emission Reduction in Cross Industry Alliance Based on Game Model",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5332832"
-  },
-  {
-    "Title":"Push or Resistance-A Game Analysis of Consumer Behavioral Decisions under Policy Stimulus",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54097\/cercvf28"
   },
   {
     "Title":"Enhancing Blockchain Systems in Higher Education and Corporate Management- A Scientific Overview",
@@ -153,7 +117,7 @@ const papers = {
   {
     "Title":"Commodity flight simulation: a SWOT analysis",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Microsoft Flight Simulator",
     "Link":"https:\/\/openalex.org\/W72802752"
   }
 ]}

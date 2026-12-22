@@ -3,14 +3,8 @@ const papers = {
   {
     "Title":"ENIGMA: An explainable digital twin security solution for cyber\u2013physical systems",
     "Citations":1161,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.compind.2023.103961"
-  },
-  {
-    "Title":"Cooperation in public goods games over uniform random hypergraphs with game transitions",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1098\/rsif.2025.1319"
   },
   {
     "Title":"Supplementary material from \"Cooperation in public goods games over uniform random hypergraphs with game transitions\"",
@@ -43,18 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7759\/cureus.85165"
   },
   {
-    "Title":"Master of the game",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1509344508"
-  },
-  {
-    "Title":"Alan Turing : the enigma : the book that inspired the film The Imitation Game",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W564330425"
-  },
-  {
     "Title":"Innovative Pedagogy in Engineering Ethics: Validating a Digital Role-Playing Game for Malaysian Pre-university Students",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -63,7 +45,7 @@ const papers = {
   {
     "Title":"Measuring Preferences in Game Mechanics: Towards Personalized Chocolate-Covered Broccoli",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-34644-7_2"
   },
   {
@@ -79,22 +61,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10588-008-9053-z"
   },
   {
-    "Title":"Game of the truel",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11229-011-9956-y"
-  },
-  {
     "Title":"Innovative Pedagogy in Engineering Ethics: A Digital Game-based Approach for Malaysian Pre-university Students",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.1109\/ieem62345.2024.10857174"
-  },
-  {
-    "Title":"ESTUDIO DE INTERVENCI\u00d3N CON ESCOLARES MEDIANTE EL JUEGO DE CARTAS \"EL ENIGMA DE LA PIR\u00c1MIDE\" SOBRE ALIMENTACI\u00d3N SALUDABLE",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5380\/ce.v27i0.81354"
   },
   {
     "Title":"The enduring enigma of Alan Turing",
@@ -139,34 +109,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7146\/hjlcb.v0i55.24611"
   },
   {
-    "Title":"The Play in the Game Utopians are Playing",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/17511321.2019.1602161"
-  },
-  {
     "Title":"An encryption system in assembly language: a game-like project for novice programmers",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/1709424.1709442"
   },
   {
-    "Title":"Understanding the globalisation mind game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/09700160308450093"
-  },
-  {
     "Title":"Game based learning and metacognition: working with quantitative metacognitive feed-back based on subjective probability without loosing the game play",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W849736933"
-  },
-  {
-    "Title":"Francis Younghusband and the great game",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/714041176"
   },
   {
     "Title":"Forms and Functions of Illocutionary Speech Acts in the Film The Imitation Game",
@@ -205,18 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.54690\/margallapapers.28.1.243"
   },
   {
-    "Title":"Discovering Dadu: A Ludemic Enigma from South Asia",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2478\/bgs-2024-0004"
-  },
-  {
-    "Title":"Service-led Growth in India: An Enigma to Inclusiveness",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/978-1-80455-554-520231018"
-  },
-  {
     "Title":"Energized Enigma [electrical engineering education]",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -233,18 +173,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1080\/0952398950320211"
-  },
-  {
-    "Title":"A Generative Game of Language,Being and Thought\u2014\u2014An Enigma of Heidegger\u2019s Later Thought",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2271287163"
-  },
-  {
-    "Title":"The imitation game : based on the true story of Alan Turing and the Enigma code",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2345370019"
   },
   {
     "Title":"The Imitation Game ( Descifrando Enigma): C\u00f3digos visuales",
@@ -301,15 +229,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1163\/9781848883277_008"
   },
   {
-    "Title":"The Enigma Game by Elizabeth Wein",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/bcc.2020.0354"
-  },
-  {
     "Title":"El enigma de la poes\u00eda desarrollo de un videojuego para motivar la lectura de poes\u00eda en adolescentes",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.24275\/uama.5812.9753"
   },
   {
@@ -317,12 +239,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.37736\/kjlr.2023.06.14.3.06.271"
-  },
-  {
-    "Title":"AI in the Classroom: An Educational Enigma",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7202\/1107537ar"
   },
   {
     "Title":"Playing the game",
@@ -343,28 +259,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7120495453"
   },
   {
-    "Title":"Enigma, USA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7142564595"
-  },
-  {
     "Title":"SUPPLEMENTARY MATERIAL 1 - Unraveling the Enigma of Digestion: A Digital Educational Activity as a tool for teaching digestive system physiology",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.32314650"
   },
   {
     "Title":"Unraveling the enigma of digestion: a digital educational activity as a tool for teaching digestive system physiology",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1152\/advan.00194.2025"
-  },
-  {
-    "Title":"The Signal as Enigma: Message, Remainder, and Subjectivation in a Lacanian Signaling Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13140\/rg.2.2.29110.66885"
   },
   {
     "Title":"Ultimatum Game: an Enigma for Mathematics, Psychology and Neurological Sciences",
@@ -383,12 +287,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames.2026.26452"
-  },
-  {
-    "Title":"De Game over a K.O.: gamificaci\u00f3n y error como aliados en la clase de ELE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29057\/lc.v8i15.18018"
   },
   {
     "Title":"Designing an Immersive Serious Game for Learning Historical Cryptography: Simulating Enigma K",
@@ -413,12 +311,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14288\/cl.v0i145.193413"
-  },
-  {
-    "Title":"\u2018Mother says I\u2019m just an odd duck\u2019: Alan Turing, The Imitation Game and the \u2018gay boffin\u2019",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1386\/jspc.2.1.21_1"
   },
   {
     "Title":"\u00ab Pi\u00e8ges \u00e0 l\u2019h\u00f4pital : gare au MHR \u00bb : cr\u00e9ation d\u2019un escape-game \u00e0 destination des soignants",

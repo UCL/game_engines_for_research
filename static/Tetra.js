@@ -25,22 +25,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/ejoc.202000223"
   },
   {
-    "Title":"Well-Defined N-Heterocyclic Carbenes\u2212Palladium(II) Precatalysts for Cross-Coupling Reactions",
-    "Citations":1202,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/ar800020y"
-  },
-  {
     "Title":"Beer foam: achieving a suitable head",
     "Citations":61,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/b978-0-12-669201-3.00001-4"
-  },
-  {
-    "Title":"STRoe deer: A validated forensic STR profiling system for the European roe deer (Capreolus capreolus)",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.fsiae.2021.100023"
   },
   {
     "Title":"Syntheses and Crystal Structures of Intramolecularly Stabilized Organo Aluminum, Gallium, and Indium Compounds Containing the C,P-Chelating o-Carboranylphosphino Ligand [o-C2B10H10(CH2PMe2)-C,P]- (CabC,P). X-ray Structure of Pentacoordinated Group 13 Metal Complexes (CabC,P)2MX (M = Ga, In; X = Cl)",
@@ -49,28 +37,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1021\/om050496z"
   },
   {
-    "Title":"Have recent changes to the rugby union laws of scrummage reduced serious cervical spine injuries?",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1534822861"
-  },
-  {
-    "Title":"Predatory Pricing Policy under EC and US Law",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1732353295"
-  },
-  {
     "Title":"Forecasting fish biomasses, densities, productions, and bioaccumulation potentials of mid-atlantic wadeable streams",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/ieam.1644"
-  },
-  {
-    "Title":"Afrocyberpunk Cinema",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315161372-15"
   },
   {
     "Title":"Dealing with Change: Recreating Missouri River Backwater Habitat",
@@ -79,28 +49,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1061\/40737(2004)401"
   },
   {
-    "Title":"The Study of Children's Song as the Base of the Japanese Traditional Music Study",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2724227154"
-  },
-  {
-    "Title":"Structural studies in the polysaccharide group",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2770364865"
-  },
-  {
     "Title":"PROCESI I PRODHIMIT T\u00cb QUM\u00cbSHTIT T\u00cb KONDENSUAR T\u00cb \u00cbMB\u00cbLSUAR",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.59858\/bshr10000145"
-  },
-  {
-    "Title":"Disseny i prototip d'un videojoc t\u00e0ctic Rogue-like",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7113675122"
   },
   {
     "Title":"Saving Bambi: Whole genome sequencing of Dama dama (fallow deer) and an investigation into their profound lack of genetic diversity.",

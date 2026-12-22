@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Tiny online game engines",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine, PuzzleScript, Bitsy",
     "Link":"https:\/\/doi.org\/10.1109\/gem.2019.8901975"
   },
   {

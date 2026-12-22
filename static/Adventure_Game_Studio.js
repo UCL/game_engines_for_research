@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Mapping the Unmappable: Reimagining Visual Representations of Interactive Narrative",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-05214-9_11"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Videojuego educativo sobre introducci\u00f3n a la programaci\u00f3n",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Adventure Game Studio",
     "Link":"https:\/\/openalex.org\/W144497768"
   },
   {

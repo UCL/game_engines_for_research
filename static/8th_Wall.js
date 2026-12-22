@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"The use of augmented reality in the marketing environment",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"8th Wall",
     "Link":"https:\/\/openalex.org\/W7135798526"
   }
 ]}

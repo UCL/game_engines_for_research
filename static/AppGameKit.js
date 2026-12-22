@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Game Edukasi Untuk Menghafal Al-Quran Secara Sederhana Menggunakan Game Development Kit",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"AppGameKit",
     "Link":"https:\/\/doi.org\/10.31294\/jinsan.v2i2.1732"
   }
 ]}

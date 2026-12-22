@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"A Progressive Web App for Virtual Campus Tour",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Babylon.js",
     "Link":"https:\/\/doi.org\/10.1109\/ccge50943.2021.9776419"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"A prototype architecture for interactive 3D maps on the web",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Babylon.js",
     "Link":"https:\/\/openalex.org\/W7199464729"
   },
   {
@@ -27,13 +27,13 @@ const papers = {
   {
     "Title":"ORBITAL DEBRIS REMEDIATION: ANALYZING LASER-INDUCED VELOCITY VARIATIONS FOR SPACE DEBRIS REMOVAL",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Babylon.js",
     "Link":"https:\/\/openalex.org\/W7134871383"
   },
   {
     "Title":"Snell Laser: A Hyper-Casual Geometric Optics Puzzle Game and Interactive Simulation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Babylon.js",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.19261558"
   },
   {

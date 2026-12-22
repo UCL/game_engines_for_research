@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Perancangan Media Pembelajaran Algoritma Sorting dan Queue menggunakan Pixel Game Maker MV",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pixel Game Maker MV",
     "Link":"https:\/\/doi.org\/10.33365\/jtk.v18i1.3888"
   },
   {

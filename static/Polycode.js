@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Video game stream as an Internet speech genre",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18500\/2311-0740-2025-20-4-48-456-465"
-  },
-  {
     "Title":"Sociocultural Aspects of the Perception of Language Game Polycode Texts in the Space of a Modern City",
     "Citations":9,
     "Game Engine - Actual":"Unknown",
@@ -19,22 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.22363\/2313-2299-2021-12-3-774-788"
   },
   {
-    "Title":"Demotivator in media discourse: Boundaries and properties of the genre",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21638\/spbu22.2020.103"
-  },
-  {
     "Title":"Reading the Signs\u201d: Aspects of Perception of a Game Polycode Text in Space of a Modern City",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.24224\/2227-1295-2022-11-8-166-184"
-  },
-  {
-    "Title":"\u041a\u0430\u0440\u0442\u0443\u0448\u0438\u043d\u0430 \u0415.\u0410. \u0421\u0435\u043c\u0430\u043d\u0442\u0438\u043a\u0430 \u0430\u043d\u0433\u043b\u0438\u0446\u0438\u0437\u043c\u043e\u0432 \u0432 \u0440\u0443\u0441\u0441\u043a\u043e\u043c \u044f\u0437\u044b\u043a\u0435 \u0432 \u0430\u0441\u043f\u0435\u043a\u0442\u0435 \u044f\u0437\u044b\u043a\u043e\u0432\u043e\u0439 \u0438\u0433\u0440\u044b",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7256\/2454-0749.2018.3.26654"
   },
   {
     "Title":"Polycode Essence of Postmodern Comic Literary Text",
@@ -59,12 +41,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.15405\/epsbs.2020.12.03.18"
-  },
-  {
-    "Title":"TEXT IN NEW MEDIA: SPECIFICITY OF THE VERBAL COMPONENT",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47475\/2070-0695-2023-49-3-88-93"
   },
   {
     "Title":"\u0424\u0443\u043d\u043a\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u044b\u0439 \u0430\u0441\u043f\u0435\u043a\u0442 \u0438\u043d\u0442\u0435\u0440\u0442\u0435\u043a\u0441\u0442\u0443\u0430\u043b\u044c\u043d\u043e\u0439 \u0438\u0433\u0440\u044b \u0432 \u0441\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u043e\u043c \u043c\u0435\u0434\u0438\u0430\u0442\u0435\u043a\u0441\u0442\u0435",
@@ -115,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21453\/2311-3065-2025-13-4-209-224"
   },
   {
-    "Title":"Memes as an element of game discourse: mechanisms of cross-cultural spread and adaptation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7256\/2454-0749.2026.3.74164"
-  },
-  {
     "Title":"Creative use of the German language in the polycode text of the festive discourse",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -137,36 +107,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.33910\/2686-830x-2026-8-1-6-13"
-  },
-  {
-    "Title":"\u0422\u0435\u043e\u0440\u0435\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u044b \u043c\u0430\u0440\u043a\u0435\u0442\u0438\u043d\u0433\u043e\u0432\u043e\u0439 \u043b\u0438\u043d\u0433\u0432\u043e\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u043e\u043b\u043e\u0433\u0438\u0438",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7223508655"
-  },
-  {
-    "Title":"Language Game in Political Media Discourse (As Exemplified by Political Cartoons of Donald Trump and Karl Nehammer)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7225022424"
-  },
-  {
-    "Title":"The Linguocreative Potential of Russian Personal Pronouns in Polycode Internet Content: A Communicative-Pragmatic Analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12737\/2587-9103-2026-15-5-94-103"
-  },
-  {
-    "Title":"The Linguocreative Potential of Russian Personal Pronouns in Polycode Internet Content: A Communicative-Pragmatic Analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12737\/2587-9103-2026-15-5-86-95"
-  },
-  {
-    "Title":"Television Propaganda Infotainment: Conceptual and Pragmastylistic Dominants",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35785\/2072-9464-2026-74-2-97-117"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

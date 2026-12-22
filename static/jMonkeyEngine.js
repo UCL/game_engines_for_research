@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-40846-5_5"
   },
   {
-    "Title":"Jmonkeyengine 3.0 Game Development : A Practical Guide",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2575288298"
-  },
-  {
     "Title":"An experience report and analysis of Java technologies in undergraduate game programming courses",
     "Citations":5,
     "Game Engine - Actual":"Slick, LWJGL, jMonkeyEngine",
@@ -27,26 +21,14 @@ const papers = {
   {
     "Title":"ajME: making game engines autonomic",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"jMonkeyEngine",
     "Link":"https:\/\/doi.org\/10.1145\/1823818.1823823"
-  },
-  {
-    "Title":"jMonkeyEngine 3.0 Cookbook",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W17050989"
   },
   {
     "Title":"Design and Development of Novel Android 3D 3rd Person Shooting Game",
     "Citations":2,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-10-8276-4_29"
-  },
-  {
-    "Title":"APLIKASI \"XIVARIA EDITOR\" DAN GAME ACTION TACTICAL TURN BASED 3D \"XIVARIA WAR\" DENGAN PENDEKATAN ARTIFICIAL INTELLIGENCE MENGGUNAKAN JMONKEYENGINE 2.0",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W159922813"
   },
   {
     "Title":"Tvorba 3D her pomoc\u00ed jMonkeyEngine 3.0",

@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Portable Game Based Instruction of American Sign Language",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Kivy",
     "Link":"https:\/\/openalex.org\/W8815801"
   },
   {
@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Quantum Tic Tac Toe",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Kivy",
     "Link":"https:\/\/doi.org\/10.55041\/isjem04948"
   },
   {

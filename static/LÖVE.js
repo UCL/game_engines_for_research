@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Finding love in online games: Social interaction, parasocial phenomenon, and in-game purchase intention of female game players",
-    "Citations":102,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.chb.2023.107681"
-  },
-  {
-    "Title":"For the Love of the Game: Game- Versus Lecture-Based Learning With Generation Z Patients",
-    "Citations":38,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3928\/02793695-20171027-03"
-  },
-  {
     "Title":"Game Love: Essays on Play and Affection",
     "Citations":38,
     "Game Engine - Actual":"Unknown",
@@ -37,28 +25,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/1771179"
   },
   {
-    "Title":"The game of love",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2798387028"
-  },
-  {
-    "Title":"The Game of Love and Chance",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/25007841"
-  },
-  {
     "Title":"Love Is Not a Game",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2599220071"
-  },
-  {
-    "Title":"Alternatives to the Love Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/002216787201200211"
   },
   {
     "Title":"Metaphor: Love Is a Game",
@@ -91,18 +61,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1002009157"
   },
   {
-    "Title":"I love this game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2152533879"
-  },
-  {
-    "Title":"Love letters \u2013 the notification game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1136\/sextrans-2015-052126.50"
-  },
-  {
     "Title":"The Game Of Love",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -127,12 +85,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2798496721"
   },
   {
-    "Title":"I Love This Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2798762574"
-  },
-  {
     "Title":"The Game of Love",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -145,22 +97,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2804763839"
   },
   {
-    "Title":"The Game Can't Love You Back",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2911790489"
-  },
-  {
     "Title":"The Game of Love",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2966289936"
-  },
-  {
-    "Title":"Love is not a Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2966474781"
   },
   {
     "Title":"Love Is Not a Game",
@@ -181,12 +121,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3004817852"
   },
   {
-    "Title":"Love \u2013 Jane\u2019s GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3043062912"
-  },
-  {
     "Title":"The Game of Love",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -203,24 +137,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/j.ctvcb5bnj.23"
-  },
-  {
-    "Title":"For the love of the game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1037\/e517642009-031"
-  },
-  {
-    "Title":"4. The Game of Love",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9783111343822-006"
-  },
-  {
-    "Title":"The Game of Love: Troubadour Wordplay",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3732244"
   },
   {
     "Title":"Love Game: Tennis",
@@ -251,12 +167,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1515\/9780791478622-007"
-  },
-  {
-    "Title":"For Love of the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798216407485.ch-5"
   },
   {
     "Title":"A game to love",
@@ -301,12 +211,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7206805874"
   },
   {
-    "Title":"For the Love of the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7207308646"
-  },
-  {
     "Title":"Good game \/ i love you",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -323,12 +227,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W909518949"
-  },
-  {
-    "Title":"The Game of Love",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W98184748"
   },
   {
     "Title":"The Game of Love: Troubadour Wordplay (review)",
@@ -379,28 +277,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14325\/mississippi\/9781496825384.003.0003"
   },
   {
-    "Title":"Chapter 5 FOR LOVE OF THE GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5771\/9781538156971-105"
-  },
-  {
-    "Title":"Chapter Two: A Love of the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5771\/9781442238978-19"
-  },
-  {
     "Title":"9 \u201cThe Everlasting Love of the Game\u201d",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5876\/9781607320111.c011"
-  },
-  {
-    "Title":"\u738b\u680e\u946b I Love This Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W855086287"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

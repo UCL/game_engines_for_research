@@ -39,14 +39,8 @@ const papers = {
   {
     "Title":"A Case Study on One-Source Multi-Platform Mobile Game Development Using Cocos2d-x",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/openalex.org\/W3119621030"
-  },
-  {
-    "Title":"Building a Game with the Cocos2d-html5 Library: Shun Lin, Founder, Cocos2d-html5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6698-3_24"
   },
   {
     "Title":"Rancang Bangun Game Metamorph Menggunakan Cocos2d-x Framework Berbasis Android",
@@ -75,14 +69,8 @@ const papers = {
   {
     "Title":"COMPARISON OF MODERN GAME ENGINES WITH A CUSTOM CORE FOR NATIVE GAME DEVELOPMENT ON THE ANDROID PLATFORM",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, Godot, Defold, Cocos2d-x",
     "Link":"https:\/\/doi.org\/10.20998\/2079-0023.2025.01.13"
-  },
-  {
-    "Title":"Game Programming Algorithms and Techniques: A Platform-Agnostic Approach - Game Design",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2291679741"
   },
   {
     "Title":"Jogos educacionais: uma contribui\u00e7\u00e3o para o ensino de teste de software",
@@ -129,7 +117,7 @@ const papers = {
   {
     "Title":"ARgo: animate everyday object in augmented reality",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/doi.org\/10.1145\/2663806.2663865"
   },
   {
@@ -151,12 +139,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1953598422"
   },
   {
-    "Title":"Applikationsutveckling i spr\u00e5ket Objective-C f\u00f6r iOS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1493831729"
-  },
-  {
     "Title":"Your First Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -169,12 +151,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1595394620"
   },
   {
-    "Title":"Development of a Racing Game Based on iOS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4028\/www.scientific.net\/amr.905.673"
-  },
-  {
     "Title":"Out of the Ordinary",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -183,7 +159,7 @@ const papers = {
   {
     "Title":"Virtual Orienteering Game For Smartphones",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/openalex.org\/W2205549447"
   },
   {
@@ -193,34 +169,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2286715280"
   },
   {
-    "Title":"Building a cocos2D AR Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3913-0_8"
-  },
-  {
-    "Title":"The Development of Mobile Phone Game Based on Cocos2d-android",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2354471868"
-  },
-  {
     "Title":"Design and Implementation of Interactive Maze Game Based on Cocos2D Framework",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2356195301"
-  },
-  {
-    "Title":"The Design and Implementation of Tower and Defense Game Based IOS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2393969460"
-  },
-  {
-    "Title":"PEMBUATAN GAME ANDROID \"JURAGAN ANGKRINGAN\" MENGGUNAKAN COCOS2D-JS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2396931642"
   },
   {
     "Title":"Getting Started with SpriteKit",
@@ -233,12 +185,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2223-2_17"
-  },
-  {
-    "Title":"Fun with Animation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_6"
   },
   {
     "Title":"Handling Inputs and Events",
@@ -285,7 +231,7 @@ const papers = {
   {
     "Title":"THE USE AND DEVELOPMENT OF VIDEO GAMES IN THE CLASSROOM: YOU SHOULD CONSIDER IT",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2020.0690"
   },
   {
@@ -295,46 +241,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3166490596"
   },
   {
-    "Title":"Game Building Blocks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_5"
-  },
-  {
     "Title":"Getting Started",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_2"
   },
   {
-    "Title":"Game Building Blocks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4417-2_5"
-  },
-  {
-    "Title":"Essentials",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4417-2_3"
-  },
-  {
     "Title":"Introduction",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_1"
-  },
-  {
-    "Title":"Essentials",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3304-6_3"
-  },
-  {
-    "Title":"Getting Started",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_1"
   },
   {
     "Title":"Kobold2D Introduction",
@@ -347,18 +263,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3304-6_4"
-  },
-  {
-    "Title":"Getting Started",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4417-2_2"
-  },
-  {
-    "Title":"Simple Games Using SpriteKit",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3381-8_2"
   },
   {
     "Title":"Kobold2D Introduction",
@@ -381,7 +285,7 @@ const papers = {
   {
     "Title":"Optimisation of Rendering Performance of Adobe After Effects Film Effects Based on GPU Acceleration and Task Scheduling Algorithm",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-js",
     "Link":"https:\/\/doi.org\/10.61091\/jcmcc127a-015"
   },
   {
@@ -399,14 +303,8 @@ const papers = {
   {
     "Title":"RANCANG BANGUN GAME PEMBELAJARAN PENGENALAN WARNA, BENTUK DAN HURUF MENGGUNAKAN COCOS2DX FRAMEWORK",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/openalex.org\/W7250690884"
-  },
-  {
-    "Title":"Cocos2d \uc5d4\uc9c4\uc744 \uc0ac\uc6a9\ud55c \uc544\uc774\ud31f \uac8c\uc784\uc758 \uac1c\ubc1c",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W791989024"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

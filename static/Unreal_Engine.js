@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Integration with Unreal Engine 4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5899-6_18"
-  },
-  {
     "Title":"PENGARUH UNREAL ENGINE DALAM PERKEMBANGAN DUNIA GAME",
     "Citations":8,
     "Game Engine - Actual":"Unreal Engine",
@@ -15,14 +9,8 @@ const papers = {
   {
     "Title":"Simulating visual impairments using the Unreal Engine 3 game engine",
     "Citations":70,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1109\/segah.2011.6165430"
-  },
-  {
-    "Title":"Unreal Engine 4 Game Development Essentials",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2345158722"
   },
   {
     "Title":"Unreal Engine, A 3D Game Engine",
@@ -39,7 +27,7 @@ const papers = {
   {
     "Title":"Unreal Engine, a 3D Game Engine",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-23161-2_537"
   },
   {
@@ -69,14 +57,8 @@ const papers = {
   {
     "Title":"UnrealCV: Connecting Computer Vision to Unreal Engine",
     "Citations":339,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-49409-8_75"
-  },
-  {
-    "Title":"An Introduction to Unreal Engine 4",
-    "Citations":164,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781315382555"
   },
   {
     "Title":"Potentials of game engines for wind power digital twin development: an investigation of the Unreal Engine",
@@ -87,7 +69,7 @@ const papers = {
   {
     "Title":"Game Engines for Immersive Visualization: Using Unreal Engine Beyond Entertainment",
     "Citations":30,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1162\/pres_a_00416"
   },
   {
@@ -99,14 +81,8 @@ const papers = {
   {
     "Title":"Unreal Engine 5: Analysis for Third-Person Game Development",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18327926"
-  },
-  {
-    "Title":"Blueprints Visual Scripting for Unreal Engine",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2975445838"
   },
   {
     "Title":"Research and development of virtual reality game based on unreal engine 4",
@@ -159,7 +135,7 @@ const papers = {
   {
     "Title":"FEATURES OF GAME DEVELOPMENT ON UNREAL ENGINE 5",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.58168\/cismp2024_431-436"
   },
   {
@@ -181,34 +157,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icitee59582.2023.10317764"
   },
   {
-    "Title":"Getting Started with Unreal Engine 5",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-9824-4_1"
-  },
-  {
     "Title":"Virtual Fieldwork in Unreal Engine (software)",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3289\/sw_6_2024"
   },
   {
-    "Title":"Design and Development of \u201cFright Hour\u201d A Horror Game Utilizing Unreal Engine 5",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icet56879.2022.9990769"
-  },
-  {
     "Title":"Multi-Agents System for Game Development Through Unreal Engine",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.3233\/faia230239"
-  },
-  {
-    "Title":"Interaktif 3d Level Design Game dengan Tema Nusantara pada Blueprint Unreal Engine 4",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24821\/jags.v9i2.8830"
   },
   {
     "Title":"Design and Implementation of a Game Session Plugin based on Unreal Engine",
@@ -265,12 +223,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2984416423"
   },
   {
-    "Title":"Virtuaalreaalsuse m\u00e4ngu loomine Unreal Engine 4 m\u00e4ngumootoris.Creation of a Virtual Reality Game using Unreal Engine 4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2990435895"
-  },
-  {
     "Title":"Jumping AI for Unreal Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -293,18 +245,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3202949428"
-  },
-  {
-    "Title":"PENERAPAN EVENTGRAPH PADA GAME FIRST PERSON SHOOTER \u201cCOVID HUNTER\u201d (3D UNREAL ENGINE)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46510\/jami.v3i1.50"
-  },
-  {
-    "Title":"UNIVERSAL REAL-TIME STRATEGY GAME IN UNREAL ENGINE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33564\/ijeast.2022.v06i09.035"
   },
   {
     "Title":"Game Development Using Unreal Engine A Case Study of ToonTanks",
@@ -337,18 +277,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18068723"
   },
   {
-    "Title":"Creaci\u00f3 d'un escenari 3D game-ready Soft-Apocal\u00edptic amb Unreal Engine 5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7124127168"
-  },
-  {
-    "Title":"The amazing runner : a first \u2013 person role-playing game in unreal engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7127255930"
-  },
-  {
     "Title":"Game development in Unreal Engine 5 using Voronoi diagram",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -359,18 +287,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26258\/heal.hua.7467"
-  },
-  {
-    "Title":"Development of 3D iscometric action-adventure game in Unreal engine 5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7162346796"
-  },
-  {
-    "Title":"Unreal Engine for Narrative Designers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003648215-16"
   },
   {
     "Title":"Simul\u00e1tor hokeje v Unreal Engine",
@@ -405,7 +321,7 @@ const papers = {
   {
     "Title":"Research on the performance of Unity and Unreal Engine game engines",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7219535003"
   },
   {
@@ -435,7 +351,7 @@ const papers = {
   {
     "Title":"Unreal Engine 4 environment workflow",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.19279\/tvz.pd.2018-6-4-15"
   },
   {
@@ -443,12 +359,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7245622823"
-  },
-  {
-    "Title":"Features of developing a Role-Playing Game using the Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7252369701"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

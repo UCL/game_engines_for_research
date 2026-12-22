@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Mobile App Development to Increase Student Engagement and Problem Solving Skills",
     "Citations":63,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/openalex.org\/W798171134"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Android Berbantuan Software Gamesalad untuk Siswa SMP Materi Perbandingan",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.30736\/vj.v1i2.131"
   },
   {
@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14710\/jtsiskom.3.1.2015.26-35"
   },
   {
-    "Title":"Learn GameSalad for iOS: Game Development for iPhone, iPad, and HTML5",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4357-1"
-  },
-  {
     "Title":"Why and How Do Members Provide Help For Others Within Online Communities?",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -73,15 +67,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.1.1558.6165"
   },
   {
-    "Title":"The official GameSalad guide to game development",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W637350670"
-  },
-  {
     "Title":"A tecnologia no aux\u00edlia \u00e0 inser\u00e7\u00e3o dos temas tranversais aos conte\u00fados das disciplinas do Ensino Fundamental: Uma experi\u00eancia na Regi\u00e3o Norte",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.5753\/cbie.wcbie.2015.703"
   },
   {
@@ -93,7 +81,7 @@ const papers = {
   {
     "Title":"A Study of the Game Application development through usability assessment of a Game engine on domestic and international - Focusing on the development process using the Gamesalad engine -",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.17280\/jdd.2015.15.1.066"
   },
   {
@@ -103,22 +91,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2571197214"
   },
   {
-    "Title":"Your First Game from Scratch: The Pong Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4357-1_2"
-  },
-  {
     "Title":"Interactive English Vocabulary Mobile Games for Uitm Pre-Diploma Students",
     "Citations":0,
     "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.24191\/jcrinn.v3i2.92"
-  },
-  {
-    "Title":"Finishing Pong: Scoring and Game Interaction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4357-1_3"
   },
   {
     "Title":"Device Internal Clock and Cyclic Movement: Non-Game Apps",
@@ -129,7 +105,7 @@ const papers = {
   {
     "Title":"Comparative Analysis of GameSalad and GameMaker",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad, GameMaker",
     "Link":"https:\/\/openalex.org\/W7110600976"
   }
 ]}

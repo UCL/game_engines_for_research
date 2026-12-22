@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Visualizing quantum mechanics in an interactive simulation \u2013 Virtual Lab by Quantum Flytrap",
     "Citations":56,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1117\/1.oe.61.8.081808"
   },
   {
@@ -41,12 +41,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/ase63991.2025.00254"
-  },
-  {
-    "Title":"Finding the Move Is Not Winning the Game: XiangqiBench for Closed-Loop Evaluation of LLM Agents",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2610.02425"
   },
   {
     "Title":"Accessibility evaluation system for site layout planning \u2013 a tractor trailer example",
@@ -69,7 +63,7 @@ const papers = {
   {
     "Title":"Teachers\u2019 Pedagogical Approaches to Teaching with Minecraft",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/openalex.org\/W2563524723"
   },
   {
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"Artefacts: Minecraft meets collaborative interactive evolution",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cig.2016.7860434"
   },
   {
@@ -141,7 +135,7 @@ const papers = {
   {
     "Title":"ChemXP AR Edition, A Serious Game",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-51452-4_23"
   },
   {
@@ -199,12 +193,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.9790\/7388-0702026770"
   },
   {
-    "Title":"Minecraft Economics: A Study of Wealth Inequality in a Virtual World",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.3185048"
-  },
-  {
     "Title":"Practice of Sandbox Game in Higher Education Based on Graphic and Game Programming Environment",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
@@ -223,15 +211,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2383643616"
   },
   {
-    "Title":"The effect of `Optimal Solution` factor in utility of online sandbox game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7583\/jkgs.2017.17.3.107"
-  },
-  {
     "Title":"Implementacija dinami\u010dkog klijentskog su\u010delja za umre\u017eene igre u oblaku na operacijskom sustavu Android",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3137077049"
   },
   {
@@ -239,12 +221,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-80091-8_20"
-  },
-  {
-    "Title":"The Sandbox Rules for Plastic Surgery",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.prs.0000794852.49296.eb"
   },
   {
     "Title":"An exploration on stimulating game developers' engagement using sandbox game development environment in higher education design courses",
@@ -259,33 +235,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2018556"
   },
   {
-    "Title":"King of the Sandbox",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003404590-3"
-  },
-  {
     "Title":"A Concise 3D Voxel Engine: Data Structures & Algorithms",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7315\/cde.2024.165"
-  },
-  {
-    "Title":"Digital Game Playing Profiles of Gifted Students",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14686\/buefad.1429392"
-  },
-  {
-    "Title":"Minecraft",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003498506-20"
   },
   {
     "Title":"Effectiveness Analysis of Game Asset Production in Web3-Based Metaverse Game Production",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"The Sandbox",
     "Link":"https:\/\/doi.org\/10.46248\/kidrs.2025.3.202"
   },
   {
@@ -297,26 +255,8 @@ const papers = {
   {
     "Title":"Design and Implementation of Reinforcement Learning Environments in Sandbox Games with Proximal Policy Optimization",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.9717\/kmms.2025.28.7.893"
-  },
-  {
-    "Title":"Beyond the sandbox: Autonomy, trust, and social capital in the high-stakes universe of EVE Online",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5210\/fm.v31i3.14147"
-  },
-  {
-    "Title":"Games: The Sandbox",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003567004-3"
-  },
-  {
-    "Title":"Video game based on artificial ecosystem simulation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135652526"
   },
   {
     "Title":"From Sand Table to Sandbox: The War Game Origins of Every Game You've Ever Played",
@@ -343,12 +283,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7221404487"
   },
   {
-    "Title":"The Sandbox, Info burrito, Sandbox investigates, Maura Johnston, MRTPQ, The memory game and The WTF line",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221425246"
-  },
-  {
     "Title":"Exclusive franchise license to use the 'Sandbox VR' trademarks, processes and system to operate a business which operates facilities, game rooms and holodecks to offer live-action, hyperreality experiences, including virtual reality and physical adventures with a full body tracking system.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -359,18 +293,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7242038606"
-  },
-  {
-    "Title":"PENERAPAN SOCIAL NETWORK ANALYSIS PADA KEYWORD NON-FUNGIBLE TOKEN DAN METAVERSE UNTUK DETEKSI KOMUNITAS PADA PROJECT THE SANDBOX",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7250673767"
-  },
-  {
-    "Title":"Governing Online Goods: Maturity and Formalization in Minecraft, Reddit, and World of Warcraft Communities",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3555191"
   },
   {
     "Title":"Comparison of Text-Based and Visual-Based Programming Input Methods for First-Time Learners",
@@ -409,18 +331,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-5091-1_12"
   },
   {
-    "Title":"Experi\u00eancia de ser-crian\u00e7a com TDAH: compreens\u00e3o hermen\u00eautico heideggeriana",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7120684366"
-  },
-  {
-    "Title":"F\u00f6rskoleg\u00e5rdens utformning och dess p\u00e5verkan p\u00e5 barns lek",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W115752814"
-  },
-  {
     "Title":"The Games they Play (At Siesta Time): Juegos a la hora de siesta",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -429,7 +339,7 @@ const papers = {
   {
     "Title":"Participant Gaming Experience Predicts Mental Model Formation, Task Performance, and Teaming Behavior in Simulated Search and Rescue",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.54941\/ahfe1003569"
   },
   {
@@ -437,12 +347,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/9781394319725.ch49"
-  },
-  {
-    "Title":"Exploring the Morphological Aesthetics of Sound: Insights From Cymatics and Sandboxes",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22492\/issn.2435-9475.2024.2"
   },
   {
     "Title":"Building Belonging: An Ethnographic Exploration of Autistic Communication and Community in Minecraft",
@@ -457,22 +361,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21228134"
   },
   {
-    "Title":"Analysis of Young People's Attitudes Towards the Digital Modeling of Traditional Culture: A Case Study of Bilibili Video Comments and Danmaku",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13266\/j.issn.2095-5472.2025.034"
-  },
-  {
     "Title":"Applied Identity Physics: Palworld Co-Play as HRIS Recognition Protocol",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21925769"
-  },
-  {
-    "Title":"RTFKT Co-founder Steven Vasilev on CloneX Before It Launched | NFTS.WTF Interview",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23930780"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

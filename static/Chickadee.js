@@ -7,52 +7,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W405015660"
   },
   {
-    "Title":"Red River Wildlife Management Area HEP Report, Habitat Evaluation Procedures, Technical Report 2004.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2172\/941548"
-  },
-  {
-    "Title":"Habitat Evaluation Procedure (HEP) Report for the Pend Oreille Wetlands Wildlife II Project, Technical Report 2002.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2172\/947113"
-  },
-  {
     "Title":"Habitat Evaluation Procedure (HEP) Report for the Pend Oreille Wetlands Wildlife Project, Technical Report 2002.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2172\/947114"
   },
   {
-    "Title":"American Birds Summer Guide July-october 1993",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209089751"
-  },
-  {
     "Title":"Studying Native North American Literature: Nature\/Land Relationships and Native (Ojibwe) Ecologue in Louise Erdrich's Birchbark House Series",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3021354994"
-  },
-  {
-    "Title":"Habitat Evaluation Procedures (HEP) Report; Precious Lands Wildlife Management Area, Technical Report 2000-2003.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2172\/942120"
-  },
-  {
-    "Title":"Birds of California; an introduction to more than three hundred common birds of the state and adjacent islands, with a supplementary list of rare migrants, accidental visitants, and hypothetical subspecies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.54102"
-  },
-  {
-    "Title":"Proceedings of the South Dakota Academy of Science, 1992, Volume 71.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7211476693"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

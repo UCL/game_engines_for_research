@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"JGOMAS: New Approach to AI Teaching",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/te.2008.925764"
   },
   {
@@ -31,15 +31,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/769953.769970"
   },
   {
-    "Title":"Neuroevolution based multi-agent system for micromanagement in real-time strategy games",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2371316.2371324"
-  },
-  {
     "Title":"JGOMAS: game-oriented multi-agent system based on jade",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1178823.1178844"
   },
   {
@@ -47,18 +41,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22260\/isarc2021\/0126"
-  },
-  {
-    "Title":"Neuroevolution Based Multi-Agent System with Ontology Based Template Creation for Micromanagement in Real-Time Strategy Games",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5755\/j01.itc.43.1.4600"
-  },
-  {
-    "Title":"Multi-agents based distributed-energy-resource management for intelligent microgrid with potential game algorithm",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/iecon.2017.8217366"
   },
   {
     "Title":"Understanding BIM through a Simulation Game - Case study of Indian Students subjected to this course",
@@ -91,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.15837\/ijccc.2015.5.803"
   },
   {
-    "Title":"Realizing ubiquitous multi-user games with JADE",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W193317258"
-  },
-  {
     "Title":"ADAPTIVE LEARNING OF ASSIMILATION AND ACCOMMODATION FOR INTELLIGENT AGENT SYSTEM",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -113,12 +89,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3660515.3661330"
-  },
-  {
-    "Title":"How Does Jade Dynasty Become a Big IP? Mapping Digital Media Ecology in Contemporary China",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/jcfs-2024-0007"
   },
   {
     "Title":"Jade Seal of Good Omen\u2014\u2014An Analysis of the State Seal Event in Zhezong Reign of Song Dynasty",
@@ -151,18 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3650104.3652906"
   },
   {
-    "Title":"Where Kings and Commoners Meet: The Global Cultural History Behind the Judaica Suite\u2019s Chess Sets",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32473\/sourceuf.6.1.136578"
-  },
-  {
-    "Title":"\u2018It\u2019s (Not) Only a Game\u2019\u2026 some Game-Changing Potentials of Game-Based Theatre",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14361\/9783839471739-004"
-  },
-  {
     "Title":"A Cultural-Linguistic Perspective on the Semantics of Chinese \u201cYu\u201d (Jade)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -171,7 +129,7 @@ const papers = {
   {
     "Title":"title.alternative",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7119334633"
   },
   {
@@ -203,12 +161,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2312\/egs.20011043"
-  },
-  {
-    "Title":"Uneven Futures: Strategies for Community Survival from Speculative Fiction",
-    "Citations":62,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7551\/mitpress\/14093.001.0001"
   },
   {
     "Title":"A Secure Trust Method for Multi-Agent System in Smart Grids Using Blockchain",
@@ -255,14 +207,8 @@ const papers = {
   {
     "Title":"Survey: Development and Analysis of a Games-Based Crisis Scenario Generation System",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-40259-8_8"
-  },
-  {
-    "Title":"Web-based multi-agent system architecture in a dynamic environment",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3233\/kes-2010-0203"
   },
   {
     "Title":"A Framework for Developing Multi-Agent Systems in Ambient Intelligence Scenarios",
@@ -275,12 +221,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1632\/pmla.2010.125.2.382"
-  },
-  {
-    "Title":"Building Languages, Building Worlds: An Interview with Jessica Sams",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5250\/resilience.4.1.0150"
   },
   {
     "Title":"A Framework for Developing Multi-Agent Systems in Ambient Intelligence Scenarios",
@@ -319,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5860\/choice.42-1403"
   },
   {
-    "Title":"Christina Bueno. The Pursuit of Ruins: Archaeology, History, and the Making of Modern Mexico.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/ahr\/122.4.1270"
-  },
-  {
     "Title":"i-Mode: A Primer",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -337,24 +271,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7215015300"
   },
   {
-    "Title":"Liu Sung-nien (1174\u20131224), Sung Dynasty. Lohan (1207)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3201\/eid1002.ac1002"
-  },
-  {
-    "Title":"A simulation-based model for dynamic traffic assignment on guided vehicles",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1063\/1.4912742"
-  },
-  {
-    "Title":"The presenter role monitoring capability in a multi-agent environment.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W201061115"
-  },
-  {
     "Title":"Trends in real-time rendering: an interview with bioware's Ben Earhart",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -365,12 +281,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2188148862"
-  },
-  {
-    "Title":"Sane Intrepid Forgeries",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/litimag\/imr094"
   },
   {
     "Title":"Modeling the Impact of Jamming Attacks on Time-Critical Traffic with Applications to Smart Grid",
@@ -391,12 +301,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2734408198"
   },
   {
-    "Title":"Micro-grid Power Market Bidding System Based on Multi-agent Technology",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/ccis.2018.8691317"
-  },
-  {
     "Title":"Binaural Dinner Date [Live Performance]",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -407,12 +311,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3032849380"
-  },
-  {
-    "Title":"The Edinburgh Companion to the Prose Poem. Edited by Mary Ann Caws and Michel Delville The Edinburgh Companion to the Prose Poem. Edited by CawsMary Ann and DelvilleMichel. (Edinburgh Companions to Literature and the Humanities.) Edinburgh: Edinburgh University Press, 2021. 360 pp., ill.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/fs\/knac102"
   },
   {
     "Title":"New PS Plus Tiers Won't Include Day One Sony Games",
@@ -443,18 +341,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"GUSU",
     "Link":"https:\/\/doi.org\/10.3390\/software5040048"
-  },
-  {
-    "Title":"Chapter 12",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2478\/9788368412123-012"
-  },
-  {
-    "Title":"Perancangan dan Implementasi Fitur Kalkulator Prediksi pada Web Top Up Digital (Studi Kasus: Honkai Star Rail)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31004\/riggs.v5i2.13639"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

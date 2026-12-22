@@ -25,40 +25,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1086\/ahr\/99.5.1657-a"
   },
   {
-    "Title":"On First Understanding Plato's Republic",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/ejil\/chr085"
-  },
-  {
-    "Title":"Adaptive Enemies. Achieving Victory by Avoiding Defeat",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W337430856"
-  },
-  {
     "Title":"Essays in national defence",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2882979552"
   },
   {
-    "Title":"Strategy in Politics: Plotting Victory in a Democracy",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780197644836.001.0001"
-  },
-  {
     "Title":"Privatisering av Forsvaret: hvor g\u00e5r grensen?",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2465936822"
-  },
-  {
-    "Title":"Deception discovery and employment with linguistic geometry",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1117\/12.609726"
   },
   {
     "Title":"Cooperation and Conflict in International Relations",
@@ -89,12 +65,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3726\/b13977"
-  },
-  {
-    "Title":"Introduction",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003429098-1"
   },
   {
     "Title":"War games: a history of war on paper",
@@ -139,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32855\/1930-014x.1218"
   },
   {
-    "Title":"Clausewitz: On Poker (Clausewitz was a TA). How Today's Leaders Can Use Poker to Better Prepare Tomorrow's Warriors",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W337130706"
-  },
-  {
     "Title":"Introduction",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -157,12 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/07075332.1992.9640634"
   },
   {
-    "Title":"\u201cEven now, now, very now\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14321\/contagion.30.0047"
-  },
-  {
     "Title":"Clausewitz e os Modernos Jogos de Guerra: perder pode ser melhor do que ganhar",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -173,24 +131,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7111939828"
-  },
-  {
-    "Title":"A Game of War",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7125575136"
-  },
-  {
-    "Title":"GEOPOLITICA E PENSAMENTO COLECTIVO. ESTUDO DE CASO DOS JOGOS DE XADREZ E DE GO ENQUANTO MANIFESTA\u00c7\u00d5ES DAS CONCEP\u00c7\u00d5ES ESTRATEGICAS DAS CIVILIZA\u00c7\u00d5ES ORIENTAIS E OCIDENTAIS. APONTAMENTOS PARA O ESTUDO DO PENSAMENTO ESTRAT\u00c9GICO",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26619\/1647-7251.17.1.2"
-  },
-  {
-    "Title":"O Comandante Diante do Espelho: T\u00e1tica Militar e Intersubjetividade",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15210\/cedepem.v4i1.30956"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

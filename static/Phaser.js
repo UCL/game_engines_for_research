@@ -21,13 +21,13 @@ const papers = {
   {
     "Title":"Game-Creation-Agents: Autonomous Game Production",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2610.16776"
   },
   {
     "Title":"PENGEMBANGAN GAME KUIS ARITMATIKA \u201cMATH DUNGEON\u201d BERBASISKAN METODE MULTIMEDIA DEVELOPMENT LIFE CYCLE",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.51351\/jtm.15.1.2026929"
   },
   {
@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"Motivating Programming Learners through Game Development",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W2969623227"
   },
   {
@@ -75,25 +75,25 @@ const papers = {
   {
     "Title":"Realizaci\u00f3n de un entorno de desarrollo para programas 2D basado en Phaser",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W3026900330"
   },
   {
     "Title":"Implementation and Analysis of Reusability Framework Design for Event User Interface Component in Phaser 3",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.1109\/icoict52021.2021.9527441"
   },
   {
     "Title":"Octocube, Prototyp eines Web-Basierten Simulations-Spiel",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W2161523601"
   },
   {
     "Title":"Letters Learning Game for Young Low Skilled People",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.14257\/ijel.2015.4.2.06"
   },
   {
@@ -115,18 +115,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2728508368"
   },
   {
-    "Title":"Orchestrating Our Domain Model",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4249-0_3"
-  },
-  {
-    "Title":"Correction to: Let\u2019s Build a Multiplayer Phaser Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4249-0_11"
-  },
-  {
     "Title":"Dru\u0161tvena web usluga za u\u010denje matematike zasnovana na konceptu igre: studijski slu\u010daj u\u010denja ra\u010dunanja s brojevima",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -141,7 +129,7 @@ const papers = {
   {
     "Title":"Cooperative game with Clojure and ClojureScript",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W3036190613"
   },
   {
@@ -155,12 +143,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Phaser, L\u00d6VE",
     "Link":"https:\/\/openalex.org\/W3204877230"
-  },
-  {
-    "Title":"Let\u2019s Build a Multiplayer Phaser Game: With TypeScript, Socket.IO, and Phaser",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4249-0"
   },
   {
     "Title":"Desenvolvimento de um jogo multijogador com tecnologias web",
@@ -179,12 +161,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7128336863"
-  },
-  {
-    "Title":"Development of 2D games using HTML5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135878714"
   },
   {
     "Title":"Game Programming in Phaser An in depth look at how frameworks are used",
@@ -207,7 +183,7 @@ const papers = {
   {
     "Title":"ThuyHuong Digital 2026 \u2014 Games: C\u1ed5ng Tr\u00f2 Ch\u01a1i S\u1eed Vi\u1ec7t (Vietnamese History Game Portal)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21850564"
   },
   {
@@ -225,19 +201,13 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME TOWER DEFENSE BERBASIS PHASER ENGINE DENGAN IMPLEMENTASI Q-LEARNING UNTUK MUSUH ADAPTIF",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W7220873993"
-  },
-  {
-    "Title":"FBR 2:1 Lock Vortex Engine v1.3-Commercial",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23224405"
   },
   {
     "Title":"Pengembangan Game Tower Defense Berbasis Phaser Engine dengan Implementasi Q-Learning untuk Musuh Adaptif",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.62712\/juktisi.v5i2.1494"
   },
   {
@@ -257,12 +227,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7248296762"
-  },
-  {
-    "Title":"Real-time multiplayer game development with phaser framework.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7248543213"
   },
   {
     "Title":"Emotion engines for games in practice: Two case studies using Gamygdala",

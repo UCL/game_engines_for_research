@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"PeTh computer system as a therapeutic aid in physiotherapy of children with cerebral palsy",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2995829658"
   }
 ]}

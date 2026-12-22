@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Kitty Cat: A Platformer Game Design using Makecode Arcade",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55041\/isjem07847"
-  },
-  {
     "Title":"MINECRAFT AND MAKECODE ENVIRONMENT",
     "Citations":5,
     "Game Engine - Actual":"Microsoft MakeCode",

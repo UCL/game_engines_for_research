@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Ordinal Regression for Difficulty Prediction of StepMania Levels",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"StepMania",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-43427-3_30"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Cognitive-motor interventions: A novel approach to improve physical functioning in older adults",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"StepMania",
     "Link":"https:\/\/doi.org\/10.3929\/ethz-a-010104076"
   },
   {

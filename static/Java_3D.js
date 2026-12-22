@@ -43,22 +43,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1543990911"
   },
   {
-    "Title":"JavaFX Script: Dynamic Java Scripting for Rich Internet\/Client-side Applications",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2474434189"
-  },
-  {
     "Title":"Penerapan heutagogi gamifikasi terhadap evaluasi pembelajaran geografi di sekolah menengah pertama",
     "Citations":4,
     "Game Engine - Actual":"Java 3D",
     "Link":"https:\/\/doi.org\/10.17977\/um034v29i2p190-197"
-  },
-  {
-    "Title":"The 3D Computer Game Design Using Java 3D",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4028\/www.scientific.net\/aef.6-7.1041"
   },
   {
     "Title":"Game design and development",
@@ -93,7 +81,7 @@ const papers = {
   {
     "Title":"CWT - \u8de8\u5e73\u53f0Java\u904a\u6232\u958b\u767c\u4e4bAWT\/Swing\u67b6\u69cb",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.6842\/nctu.2009.00524"
   }
 ]}

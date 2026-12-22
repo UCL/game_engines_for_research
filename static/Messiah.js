@@ -25,40 +25,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/jpcu.12355"
   },
   {
-    "Title":"Hype-eschatology or the \u201cCOVID-19 game\u201d: transformation of religious conscience",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25136\/2409-8728.2021.1.34768"
-  },
-  {
     "Title":"After the Messianic Idea",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/acprof:oso\/9780190255022.003.0001"
   },
   {
-    "Title":"\u201cWhither Now and Why\u201d: Blackness and a Critical Thinking of Religious Studies in the 21st Century",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/rsr.17063"
-  },
-  {
-    "Title":"So Then They Are No More Twain, But One: An Exploration of Liminality",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/15549399.56.2.27"
-  },
-  {
     "Title":"America\u2019s Digital Messiah(s) of Detroit: Become Human (2018)",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17951\/nh.2019.4.158-172"
-  },
-  {
-    "Title":"Exploring the Explorer",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1488465828"
   },
   {
     "Title":"The Death of Christianity",
@@ -91,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.11588\/rel.2015.0.18516"
   },
   {
-    "Title":"Lebensalter und Religion",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4414\/sanp.2005.01590"
-  },
-  {
     "Title":"Introduction: Solidarity and Utopia",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -113,12 +83,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2953093909"
-  },
-  {
-    "Title":"Topos, ethos and aesthesis of national-state myth in modern culture",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17721\/ucs.2018.2(3).07"
   },
   {
     "Title":"Children of \u201cToxic Parents\u201d: An Attempt of Interpretation of \u201cThe Unconsoled\u201d by Kazuo Ishiguro",
@@ -139,76 +103,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/j.0022-3840.1977.1101_128.x"
   },
   {
-    "Title":"Making of a Primitive Bandit Criminal: Trial of Jadonang in the British Colonial Court",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/03769836221105964"
-  },
-  {
-    "Title":"Dispatches from Kolob",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/15549399.55.4.11"
-  },
-  {
-    "Title":"Cinema\u2019s Cosmic Shifts",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1525\/fq.2023.76.3.5"
-  },
-  {
-    "Title":"Orozco\u2019s American Epic: Myth, History and the Melancholy of Race",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/leon_r_02160"
-  },
-  {
-    "Title":"Teasing Out Clues, Not Kooks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/reception.5.1.0009"
-  },
-  {
-    "Title":"Demonology of the Digital Age: Representation of the Infernal in the DOOM Video Game Series",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24158\/fik.2026.1.4"
-  },
-  {
-    "Title":"When the sun shines",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7134533245"
-  },
-  {
-    "Title":"Akarsz-e j\u00e1tszani? A gyermekj\u00e1t\u00e9k megjelen\u00edt\u00e9se Kosztol\u00e1nyi Dezs\u0151 k\u00f6lt\u00e9szet\u00e9ben \u00e9s a huszadik sz\u00e1zadi magyar irodalomban",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17846\/pa.2019.20.1.21-56"
-  },
-  {
     "Title":"Vers un nouveau comparatisme",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7202015773"
-  },
-  {
-    "Title":"Theology, Psychoanalysis, and Trauma",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17613\/fsms4-ws671"
-  },
-  {
-    "Title":"Inscape, Vol. XXXVII, Issue 10",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209178829"
-  },
-  {
-    "Title":"Barriers of entry for black people from owning game reserves in the Eastern Cape",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220789538"
   },
   {
     "Title":"Representation of Sectarian Thinking and Power in Far Cry 5",

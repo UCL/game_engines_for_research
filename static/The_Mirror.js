@@ -25,40 +25,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/14616734.2015.1109677"
   },
   {
-    "Title":"Transformative paroemias in the mirror of linguistic consciousness: genesis and pragmatics",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21331897"
-  },
-  {
-    "Title":"Design of a Virtual Player for Joint Improvisation with Humans in the Mirror Game",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0154361"
-  },
-  {
-    "Title":"The robot in the mirror",
-    "Citations":52,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/09540090802413186"
-  },
-  {
-    "Title":"Smooth leader or sharp follower? Playing the mirror game with a robot",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3233\/rnn-170756"
-  },
-  {
     "Title":"Virtual reality for pediatric neuro-rehabilitation: Adaptive visual feedback of movement to engage the mirror neuron system",
     "Citations":37,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/embc.2016.7592058"
-  },
-  {
-    "Title":"Three Game Changing Discoveries: A Simpler Fusion Concept?",
-    "Citations":34,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10894-015-0017-2"
   },
   {
     "Title":"A novel cognitive architecture for a human-like virtual player in the mirror game",
@@ -79,22 +49,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tcyb.2017.2671456"
   },
   {
-    "Title":"Adaptive tracking control of a virtual player in the mirror game",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/cdc.2014.7040490"
-  },
-  {
     "Title":"Kinematic characteristics of motion in the mirror game",
     "Citations":20,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/smc.2014.6974000"
-  },
-  {
-    "Title":"A model predictive approach to control the motion of a virtual player in the mirror game",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/cdc.2015.7402695"
   },
   {
     "Title":"Comparing different control approaches to implement a human-like virtual player in the mirror game",
@@ -107,12 +65,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/s41598-022-25197-z"
-  },
-  {
-    "Title":"Other-Adjustment and Beyond: Role-Specific Resources for Achieving Movement Synchrony During the \u201cMirror Game\u201d",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7146\/si.v8i1.148690"
   },
   {
     "Title":"Serious Games for Reflective Learning: Experiences from the MIRROR Project",
@@ -157,28 +109,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3029798.3038356"
   },
   {
-    "Title":"Music and mirroring : how music affects the mirror game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2890799592"
-  },
-  {
     "Title":"SynchroMouse: A Game of Improvised Joint Action",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/3311957.3359482"
-  },
-  {
-    "Title":"The Mirror Strategy of Nanoparticles against the Coronavirus",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20944\/preprints202007.0443.v1"
-  },
-  {
-    "Title":"The Face in the Mirror - Faust as a Self-Deceived Actor",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W221746748"
   },
   {
     "Title":"Man in the Mirror",
@@ -205,18 +139,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/17432979.2019.1694071"
   },
   {
-    "Title":"In The Mirror Game: Ubuntu Philosophy and Umbundu",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47191\/ijmra\/v3-i12-18"
-  },
-  {
-    "Title":"The Mirror Game: Reflections on a Classic Acting Exercise.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W119095626"
-  },
-  {
     "Title":"UT PICTURA AUTO-POESIS? II. (MARINO'S NARCISSUS POEMS IN THE MIRROR\/GAME OF DECONSTRUCTION)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -235,28 +157,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2747414032"
   },
   {
-    "Title":"Big Bad & My Favorite Martyr Waves from the Mirror",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13110\/fairtalerevi.17.1.0035"
-  },
-  {
-    "Title":"It is the Time to Depart from the Mirror Game in the Rhetoric of Economics \u0644\u0642\u062f\u0652 \u0622\u0646\u064e \u0627\u0644\u0623\u0648\u0627\u0646\u064f \u0644\u0644\u062a\u0651\u064e\u062e\u0644\u0651\u064f\u0635\u0650 \u0645\u0646 \u0644\u064f\u0639\u0628\u0629\u0650 \u0627\u0644\u0645\u0631\u0622\u0629\u0650 \u0641\u064a \u0627\u0644\u062e\u0637\u0627\u0628\u0629 \u0639\u0646 \u0639\u0644\u0645\u0650 \u0627\u0644\u0627\u0642\u062a\u0635\u0627\u062f",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3186933842"
-  },
-  {
     "Title":"Cyborg in the \u201cmirror\u201d of philosophical reflection (using the example of the game \u201cCyberpunk 2077\u201d)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31857\/s023620070019078-2"
-  },
-  {
-    "Title":"Bioshock: Infinite as the Mirror of America?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14712\/25704893.2021.2"
   },
   {
     "Title":"Me behind the mirror: a video game reflecting school bullying",
@@ -319,12 +223,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18828436"
   },
   {
-    "Title":"The Game of Power from Innocence to Deception a Critical Study of Hamid Al-Aqabi's The Mirror",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.66157\/japll.1.3.28"
-  },
-  {
     "Title":"MSYNC: Can playing the mirror game increase interpersonal synchrony in a conversation?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -341,12 +239,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7236939968"
-  },
-  {
-    "Title":"The Mirror Image of Evil in Atwood\u2019s Cat\u2019s Eye Byatt\u2019s Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7238610867"
   },
   {
     "Title":"Brain\u2013computer interface game applications for combined neurofeedback and biofeedback treatment for children on the autism spectrum",
@@ -385,24 +277,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/wnr.0b013e32832d2d36"
   },
   {
-    "Title":"\u201cThe Devil in the Mirror: Projections of Desire from Folk Tales to Witcher 3: The Wild Hunt \u201d",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/15554120241255417"
-  },
-  {
-    "Title":"Distributed inertial online game algorithm for tracking generalized Nash equilibria",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1063\/5.0155863"
-  },
-  {
-    "Title":"An interactive control architecture for interpersonal coordination in mirror game",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.conengprac.2018.08.012"
-  },
-  {
     "Title":"IMAGE OF THE WEST IN THE MIRROR OF THE RUSSIAN PRESS: SPHERES-SOURCES OF METAPHORICAL EXPANSION",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -415,12 +289,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W909687944"
   },
   {
-    "Title":"Combination of simple mirrors \u2013 childish game or useful tool?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2973469339"
-  },
-  {
     "Title":"Dying Game: Unrepentant Outlaws in Christie and Doyle",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -429,19 +297,19 @@ const papers = {
   {
     "Title":"Design and research of VR interactive game based on mirror elements",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1117\/12.2671432"
   },
   {
     "Title":"3D Avatar Customizer for Multiplayer Endless Runner Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.11113\/ijic.v15n1.496"
   },
   {
     "Title":"Cognitive Game Experiments ; 1 : Mirror Image Tracing",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7145556223"
   },
   {

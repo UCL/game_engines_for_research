@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Rancangan Membuat Game RPG Maker Menggunakan RPG Maker MV",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.33395\/jmp.v13i2.14376"
   },
   {
@@ -73,22 +73,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.31598\/bahasarupa.v2i1.240"
   },
   {
-    "Title":"PEMBUATAN GAME RPG \u201c RORO JONGGRANG\u201d DENGAN RPG MAKER MV",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2552921650"
-  },
-  {
     "Title":"PENERAPAN METODE FINITE STATE MACHINE PADA GAME EDUKASI SEJARAH \u201cLEGACY OF SISINGAMANGARAJA XII\u201d MENGGUNAKAN RPG MAKER MV",
     "Citations":4,
     "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.36080\/skanika.v8i1.3285"
-  },
-  {
-    "Title":"Beginning RPG Maker MV",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-1967-6"
   },
   {
     "Title":"Pengembangan Game Math Story Problems Menggunakan RPG Maker MZ untuk Anak 4-7 Tahun",
@@ -99,13 +87,13 @@ const papers = {
   {
     "Title":"Pengembangan Game Literasi Numerasi berbasis RPG Maker MV",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.28926\/briliant.v10i1.1879"
   },
   {
     "Title":"Pengembangan game \u201cPADUKA.exe\u201d berbasis RPG Maker MV sebagai media belajar mandiri pada materi Fungsi Komposisi",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/openalex.org\/W2884929103"
   },
   {
@@ -129,7 +117,7 @@ const papers = {
   {
     "Title":"Social videogame creation: lessons from RPG Maker",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/doi.org\/10.1108\/10748121111107708"
   },
   {
@@ -153,7 +141,7 @@ const papers = {
   {
     "Title":"Efektivitas Game RPG Maker MV dalam Edukasi Lingkungan pada Siswa Sekolah Dasar",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.35889\/progresif.v21i2.2913"
   },
   {
@@ -183,14 +171,8 @@ const papers = {
   {
     "Title":"Implementasi Game Edukasi \"BaCovi\" Basmi Covid Berbasis Android dengan RPG Maker Engine",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/openalex.org\/W3214724706"
-  },
-  {
-    "Title":"Game RPG \"True Destiny\" Menggunakan Aplikasi RPG Maker VX",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2344205590"
   },
   {
     "Title":"PERANCANGAN GAME EDUKASI BAHASA INGGRIS DENGAN RPG MAKER MV MENGGUNAKAN ALGORITMA RULE BASED",
@@ -213,19 +195,19 @@ const papers = {
   {
     "Title":"GAME EDUKASI DENGAN ROLE PLAYING GAME(RPG)MAKER UNTUK KELAS 2 SD",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/openalex.org\/W2999808905"
   },
   {
     "Title":"PENGEMBANGAN GAME EDUKASI MENGGUNAKAN SOFTWARE RPG MAKER VX ACE PADA MATERI HUKUM ARCHIMEDES",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker VX Ace",
     "Link":"https:\/\/openalex.org\/W2336972557"
   },
   {
     "Title":"Rancang Bangun Game Edukasi Reog Ponorogo Berbasis Android Dengan RPG Maker Engine",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/openalex.org\/W7220485256"
   },
   {
@@ -243,7 +225,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Media Pembelajaran Berbasis Game menggunakan RPG Maker MV",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.52620\/sainsdata.v1i1.8"
   },
   {
@@ -279,14 +261,8 @@ const papers = {
   {
     "Title":"SOCIAL ADVENTURE GAMES BERBASIS ROLE PLAYING GAME (RPG) MAKER XP SEBAGAI SUMBER BELAJAR IPS SMP KELAS VII MATERI MANUSIA, TEMPAT, DAN LINGKUNGAN SOCIAL ADVENTURE GAMES BASED ON ROLE PLAYING GAME (RPG) MAKER XP AS A SOCIAL",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker XP",
     "Link":"https:\/\/openalex.org\/W3133470326"
-  },
-  {
-    "Title":"Pengembangan Software Game Menggunakan RPG Maker VX",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2198993816"
   },
   {
     "Title":"Development of a Game-Based Test Instrument Using RPG Maker MZ Software on Exponential Functional Materials",
@@ -301,15 +277,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.33633\/joins.v6i1.4405"
   },
   {
-    "Title":"RANCANG BANGUN GAME COLLEGE STORY MENGGUNAKAN PERANGKAT LUNAK RPG MAKER VX",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2910839113"
-  },
-  {
     "Title":"Pengembangan Media Game Berbasis RPG Maker MV untuk Meningkatkan Pengetahuan Flora dan Fauna Siswa SMP",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.38101\/ajcsr.v5i2.8701"
   },
   {
@@ -317,12 +287,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.58578\/masaliq.v3i6.1728"
-  },
-  {
-    "Title":"Pengembangan Game Multiplayer Wibu Quest Dengan Menggunakan RPG Maker Mz",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36309\/goi.v29i1.204"
   },
   {
     "Title":"Role Playing Game (RPG) \u201cLegenda Ular Kepala Tujuh\u201d Dengan Editor RPG Maker VX",
@@ -339,7 +303,7 @@ const papers = {
   {
     "Title":"Game development \"GETAK\" based on RPG maker MV on statistics material",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.1063\/5.0183698"
   },
   {
@@ -357,7 +321,7 @@ const papers = {
   {
     "Title":"PEMBUATAN GAME \u201cTEMPO DOELOE \u201cMENGGUNAKAN SOFTWARE ROLE PLAYING GAME ( RPG ) MAKER VXACE",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker VX Ace",
     "Link":"https:\/\/openalex.org\/W2884279720"
   },
   {
@@ -369,7 +333,7 @@ const papers = {
   {
     "Title":"Perancangan Game Kenangan Balikpapan Dengan RPG Maker Menggunakan Metode Game Development Life Cycle",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/doi.org\/10.31961\/porosteknik.v15i1.1953"
   },
   {
@@ -381,7 +345,7 @@ const papers = {
   {
     "Title":"IMPLEMENTASI APLIKASI RPG MAKER VX ACE SEBAGAI SARANA GAME EDUKASI TIGA RAGAM BAHASA DI SMP NEGERI 2 PURBALINGGA",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker VX Ace",
     "Link":"https:\/\/openalex.org\/W3126870186"
   },
   {
@@ -403,12 +367,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W18260798"
   },
   {
-    "Title":"\"Southern Elite\" Game Event Produce Based On RPG Maker XP",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2351007573"
-  },
-  {
     "Title":"PEMBUATAN GAME ADVENTURE \u201cCLASS HERO\u201d MENGGUNAKAN SOFTWARE RPG MAKER XP PADA ANDROID BERSIFAT MOBILE",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -421,27 +379,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2572097970"
   },
   {
-    "Title":"Pembuatan game rpg \u201cthe march exodus\u201d menggunakan engine rpg maker vx ace",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2613101997"
-  },
-  {
     "Title":"Workshop To Create A Game Using RPG Maker MV",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2934968388"
   },
   {
-    "Title":"PEMBUATAN GAME RPG DENGAN RPG MAKER VX ACE MENGGUNAKAN ALGORITMA RULE BASED",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2950551165"
-  },
-  {
     "Title":"Game Animasi Interaktif Petualangan Sejarah Kabupaten Sambas Menggunakan RPG Maker MV Berbasis Edukasi",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/openalex.org\/W2967239892"
   },
   {
@@ -453,13 +399,13 @@ const papers = {
   {
     "Title":"Pembuatan Game Petualangan Napak Tilas Pangeran Abdurrrahman Nuralam Karar Berbasis Mobile Menggunakan RPG maker MV",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/openalex.org\/W2984545292"
   },
   {
     "Title":"Exploring french RPG Maker games : the case of A\u00ebdemphia",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/openalex.org\/W3048492636"
   },
   {
@@ -467,12 +413,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3132032835"
-  },
-  {
-    "Title":"Pengembangan aplikasi game Alien Goes to Campus berbasis android menggunakan rpg maker",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3162069000"
   },
   {
     "Title":"Educational Game Development RPG (Role-Playing Game) Introduction of Department for Prospective Students Using RPG Maker MV",
@@ -483,13 +423,13 @@ const papers = {
   {
     "Title":"Mountaineering Educational Game Using RPG Maker XP",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker XP",
     "Link":"https:\/\/doi.org\/10.2991\/978-94-6463-618-5_24"
   },
   {
     "Title":"Model Game Survival Legenda Lokal Menggunakan RPG Maker MV",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.35889\/jutisi.v14i2.2792"
   },
   {
@@ -501,7 +441,7 @@ const papers = {
   {
     "Title":"Comparison presentation of Multimedia Fusion 2, Game Maker and RPG Maker",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Multimedia Fusion 2, GameMaker, RPG Maker",
     "Link":"https:\/\/openalex.org\/W7114823749"
   },
   {
@@ -513,7 +453,7 @@ const papers = {
   {
     "Title":"Against the Grain: Felvidek, RPG Maker, and Cinematic Game Development Practices",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/doi.org\/10.65272\/978-88-6977-566-6_6"
   },
   {

@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2884010831"
   },
   {
-    "Title":"Portmanteau word-play for vocabulary enhancement with humanoid robot support",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/s2529737618500065"
-  },
-  {
     "Title":"Mastering Unreal Engine: A Beginner's Guide",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -83,12 +77,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7209012320"
-  },
-  {
-    "Title":"Free Instagram followers Free Instagram followers no survey no download 2014",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209379019"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

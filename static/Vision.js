@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Vision Based Game Development Using Human Computer Interaction",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1002.2191"
   },
   {
@@ -25,15 +25,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-3608-3_36"
   },
   {
-    "Title":"Action-Video-Game Experience Alters the Spatial Resolution of Vision",
-    "Citations":1107,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1467-9280.2007.01853.x"
-  },
-  {
     "Title":"Touch-less interactive augmented reality game on vision-based wearable device",
     "Citations":327,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s00779-015-0844-1"
   },
   {
@@ -91,12 +85,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2501.11782"
   },
   {
-    "Title":"Recurrent Vision Language Models Solve the Shell Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.25210"
-  },
-  {
     "Title":"Automated game testing using computer vision methods",
     "Citations":33,
     "Game Engine - Actual":"Unknown",
@@ -145,12 +133,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2030031.2030037"
   },
   {
-    "Title":"Computer vision system for the chess game reconstruction",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5167\/uzh-206576"
-  },
-  {
     "Title":"A Vision Based Game Control Method",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -165,7 +147,7 @@ const papers = {
   {
     "Title":"Vision-based real-time game interface",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icegic.2009.5293605"
   },
   {
@@ -173,12 +155,6 @@ const papers = {
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1707.09661"
-  },
-  {
-    "Title":"Recognizing football game events: Handball based on Computer Vision",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/ro-man57019.2023.10309564"
   },
   {
     "Title":"Space Vision: Developing a Game for Vision Screening and Home-Based Monitoring",
@@ -205,15 +181,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1117\/12.832628"
   },
   {
-    "Title":"Game Vision in Soccer: Theory and Practice to Improve Game Sense",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W658389050"
-  },
-  {
     "Title":"Vision Based Pose Recognition in Video Game",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-69736-7_42"
   },
   {
@@ -249,7 +219,7 @@ const papers = {
   {
     "Title":"Vision-based Korean Manual Alphabet recognition game for beginners",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1501750.1501867"
   },
   {
@@ -363,7 +333,7 @@ const papers = {
   {
     "Title":"Accessible game for individuals with vision impairments",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7212349295"
   },
   {
@@ -403,33 +373,21 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2556288.2557334"
   },
   {
-    "Title":"Computer vision and pursuit\u2013evasion game theoretical controls for ground robots",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1687814019872911"
-  },
-  {
     "Title":"LOST: A Serious Game to Develop a Comprehensive Vision of Logistics",
     "Citations":13,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.34190\/gbl.19.036"
   },
   {
-    "Title":"Volleyball game tactical data prediction system using computer vision technology",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icmiii62623.2024.00116"
-  },
-  {
     "Title":"Design of a machine vision applied to educational board game",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.18178\/wcse.2016.06.146"
   },
   {
     "Title":"Testing the Usability of Serious Game for Low Vision Children",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.14569\/ijacsa.2023.0140834"
   },
   {
@@ -451,28 +409,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2019.2326"
   },
   {
-    "Title":"Game Theory and Its Applications in Imaging and Vision",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-98661-2_102"
-  },
-  {
     "Title":"From vision to sense: When TV becomes a game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1530849168"
-  },
-  {
-    "Title":"Communicate your vision to stay ahead of the game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12968\/eyed.2004.6.6.16008"
-  },
-  {
-    "Title":"Game development - From the vision to the final product",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2467185397"
   },
   {
     "Title":"Crystal Vision: An Interactive Video Game for Engineering Materials",
@@ -483,7 +423,7 @@ const papers = {
   {
     "Title":"Sustainable Explainable Vision-Language Fusion for Adaptive Game Narratives",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1051\/epjconf\/202639101026"
   },
   {

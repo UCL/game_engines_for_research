@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Development and implementation of an interactive interface as a means of solving cognitive problems and making decisions",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ursina Engine",
     "Link":"https:\/\/openalex.org\/W7245334117"
   }
 ]}

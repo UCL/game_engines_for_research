@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"PENGEMBANGAN GAME 2 DIMENSI DENGAN JUDUL \u201cTHE BUGS HUNTER\u201d MENGGUNAKAN FLASHDEVELOP BERBASIS OPEN SOURCE FLIXEL LIBRARY UNTUK PERSONAL KOMPUTER DAN APLIKASI ANDROID",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2285918634"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

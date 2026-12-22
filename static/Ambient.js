@@ -21,38 +21,14 @@ const papers = {
   {
     "Title":"Impact of Ambient Lighting and 3D Game Content on Depth Perception",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/iisec69317.2026.11418507"
   },
   {
     "Title":"Decentralized recommender system for ambient intelligence of tourism destinations serious game using known and unknown rating approach",
     "Citations":34,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.heliyon.2023.e14267"
-  },
-  {
-    "Title":"Decentralized, Game-Theoretic Reflection Control in Battery-Free Ambient Backscatter Communication Internet of Things Networks",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tnse.2026.3660982"
-  },
-  {
-    "Title":"Game sound: an introduction to the history, theory, and practice of video game music and sound design",
-    "Citations":58,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.46-3749"
-  },
-  {
-    "Title":"Efficient ambient WiFi energy harvesting technology and its applications",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/aps.2012.6349384"
-  },
-  {
-    "Title":"Visible Light Communications (VLC) for Ambient Assisted Living",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11277-014-1901-1"
   },
   {
     "Title":"Persuading older adults to socialize and exercise through ambient games",
@@ -65,12 +41,6 @@ const papers = {
     "Citations":32,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/3003715.3005412"
-  },
-  {
-    "Title":"Optimal configuration of cooperative stationary and mobile energy storage considering ambient temperature: A case for Winter Olympic Game",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.apenergy.2022.119889"
   },
   {
     "Title":"Math-VR: Mathematics Serious Game for Madrasah Students using Combination of Virtual Reality and Ambient Intelligence",
@@ -111,7 +81,7 @@ const papers = {
   {
     "Title":"Ambient Adventures: Teaching ChatGPT on Developing Complex Stories",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2308.01734"
   },
   {
@@ -243,25 +213,13 @@ const papers = {
   {
     "Title":"NuSense: A Sensor-Based Framework for Ambient Awareness applied in Game Therapy Monitoring",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.18293\/seke2016-211"
-  },
-  {
-    "Title":"Sources and risk assessment of heavy metals in ambient PM2.5 during Youth Asian Game period in Nanjing.",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2567292065"
-  },
-  {
-    "Title":"Emotional Ambient Media",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/978-1-60566-354-8.ch022"
   },
   {
     "Title":"Simple Touch Sensor-based Game as Ambient Assistive Device for Mild Autism Spectrum Disorder Children",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/iecbes48179.2021.9398802"
   },
   {
@@ -273,7 +231,7 @@ const papers = {
   {
     "Title":"Escape!: An Indoor Location-based Horror Game Using Indirect Ambient Cues",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2548368596"
   },
   {
@@ -325,12 +283,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18898\/0002000844"
   },
   {
-    "Title":"Ambient Play and Background Gaming",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780429242816-27"
-  },
-  {
     "Title":"Understanding the use of game elements for persuasion in ambient intelligent environments",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -347,12 +299,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4156\/jnit.vol4.issue2.8"
-  },
-  {
-    "Title":"Context-Aware Tuples for the Ambient",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3044025829"
   },
   {
     "Title":"Emotional Ambient Media",
@@ -379,18 +325,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.36253\/979-12-215-0289-3.13"
   },
   {
-    "Title":"Ambient Ecologies: Environmental Music in Video Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oxfordhb\/9780197556160.013.25"
-  },
-  {
-    "Title":"Ambient Backscatter Communication System Empowered by Matching Game and Machine Learning for Enabling Massive Iot Over 6g Hetnets",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5089266"
-  },
-  {
     "Title":"Stackelberg Game for Cognitive Ambient Backscatter Network With Perfect and Imperfect Spectrum Sensing",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -405,7 +339,7 @@ const papers = {
   {
     "Title":"MENJELAJAHI PENGALAMAN PEMAIN DALAM GAME HOROR AMBIENT SUREALISME DENGAN METODE GDLC DAN EKSPERIMEN",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.36080\/skanika.v9i1.3653"
   },
   {
@@ -425,24 +359,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.21125\/iceri.2026.2096"
-  },
-  {
-    "Title":"Per- and polyfluoroalkyl substances (PFAS) in livestock and game species: A review",
-    "Citations":288,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.scitotenv.2020.144795"
-  },
-  {
-    "Title":"Climate change: The game changer in the Gulf Cooperation Council Region",
-    "Citations":207,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.rser.2017.03.048"
-  },
-  {
-    "Title":"Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-72897-6_16"
   },
   {
     "Title":"Distributed Resource Allocation in RF-Powered Cognitive Ambient Backscatter Networks",
@@ -471,7 +387,7 @@ const papers = {
   {
     "Title":"Ambient role playing games: towards a grammar of endlessness",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1575842398"
   },
   {
@@ -495,14 +411,8 @@ const papers = {
   {
     "Title":"Efficient Ambient Occlusion Computation in Point Clouds",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.9708\/jksci.2025.30.12.167"
-  },
-  {
-    "Title":"Something Fragile: Ambient Listening Between Sonic Epistemologies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22501\/jss.4300077"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

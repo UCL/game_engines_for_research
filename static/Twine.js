@@ -3,13 +3,13 @@ const papers = {
   {
     "Title":"Twine virtual patient games as an online resource for undergraduate diabetes acute care education.",
     "Citations":17,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1186\/s12909-023-04231-2"
   },
   {
     "Title":"The Persona in Autobiographical Game-Making as a Playful Performance of the Self",
     "Citations":26,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine, Ren'Py",
     "Link":"https:\/\/doi.org\/10.21153\/ps2017vol3no1art650"
   },
   {
@@ -17,12 +17,6 @@ const papers = {
     "Citations":22,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4920-8"
-  },
-  {
-    "Title":"Three Little Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4920-8_7"
   },
   {
     "Title":"Twine and Generative AI in Interactive Learning Ecosystems: A Framework for AI-Assisted Narrative Game Design in Higher Education",
@@ -45,25 +39,25 @@ const papers = {
   {
     "Title":"Jamming the assessment: The viability of a Twine game jam as a learning evaluation tool in higher education",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.5920\/jpa.846"
   },
   {
     "Title":"Dal Libro-Game alle storie digitali. Una didattica con Twine",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.12977\/nov313"
   },
   {
     "Title":"Language, Thinking, Code: Interactive Essays with Twine (Abstract Only)",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1145\/3159450.3162296"
   },
   {
     "Title":"Playful Lenses: Using Twine to Facilitate Open Social Scholarship through Game-based Inquiry, Research, and Scholarly Communication",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.5334\/kula.11"
   },
   {
@@ -81,7 +75,7 @@ const papers = {
   {
     "Title":"En(Twine)d",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.4324\/9780367855055-6"
   },
   {
@@ -117,7 +111,7 @@ const papers = {
   {
     "Title":"Versions of Edwards Aquifer Case Study Twine Interface",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.2009091"
   },
   {
@@ -171,7 +165,7 @@ const papers = {
   {
     "Title":"Prototyping Tools for Game Writers",
     "Citations":26,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1007\/s40869-018-0062-y"
   },
   {
@@ -201,13 +195,13 @@ const papers = {
   {
     "Title":"(Re)Born Digital\u2013Trans-Affirming Research, Curriculum, and Pedagogy: An Interactive Multimodal Story Using Twine",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.5406\/visuartsrese.43.1.0043"
   },
   {
     "Title":"Tiny online game engines",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine, PuzzleScript, Bitsy",
     "Link":"https:\/\/doi.org\/10.1109\/gem.2019.8901975"
   },
   {
@@ -339,7 +333,7 @@ const papers = {
   {
     "Title":"Building the spear: A demonstration in faking and remaking real feelings for an imaginary work",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.3983\/twc.2024.2623"
   },
   {
@@ -351,7 +345,7 @@ const papers = {
   {
     "Title":"A Body Without End: The Trans Twine Games of Porpentine Charity Heartscape",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2024i2.2281"
   },
   {
@@ -393,14 +387,8 @@ const papers = {
   {
     "Title":"Figuera: Traversals of Gender in Interactive Fiction",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.11575\/prism\/5230"
-  },
-  {
-    "Title":"Fortuna's Fortune",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2799375167"
   },
   {
     "Title":"Proceedings of the CUNY Games Conference 4.0: The Interactive Course",
@@ -417,7 +405,7 @@ const papers = {
   {
     "Title":"Using Twine Open-Source Software to Create Serious and Entertaining Digital Games - Enhancing Doctor and Patient Management of Diabetes",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W2943174960"
   },
   {
@@ -447,13 +435,13 @@ const papers = {
   {
     "Title":"Research Placement with the National Justice Museum",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.21028711"
   },
   {
     "Title":"Justice for Sephiroth: exploring the unique relationship between queerness and monstrosity in video games for practical application in the original speculative fiction game day shift",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.17918\/00010561"
   },
   {
@@ -465,7 +453,7 @@ const papers = {
   {
     "Title":"Queers in Love at the End of the World",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.4324\/9781003498506-28"
   },
   {
@@ -477,13 +465,13 @@ const papers = {
   {
     "Title":"The design of an evaluation tool for training tools to assist in the application of Game Design Based Learning in Education",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch, Kodu Game Lab, Twine",
     "Link":"https:\/\/openalex.org\/W7113128173"
   },
   {
     "Title":"Cybertext, annotator prose and exquisite corpse in the narrative interactive game: Le h\u00e9ros dont vous \u00eates le livre by Yakkafo",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.5507\/ro.2025.024"
   },
   {
@@ -495,7 +483,7 @@ const papers = {
   {
     "Title":"Dirty Pretty Romans: Teaching Catullus as Interactive Fiction using Twine and StoryMaps",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2023i2.1956"
   },
   {
@@ -507,13 +495,13 @@ const papers = {
   {
     "Title":"Learning Ecological Justice and Game Design by Creating Culturally Relevant Digital Transformational Games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1145\/3772318.3790789"
   },
   {
     "Title":"Development of a procedural storytelling game with dynamic dialogues",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W7162348626"
   },
   {
@@ -537,7 +525,7 @@ const papers = {
   {
     "Title":"Who Gets to Make Games? Rethinking Tools for Community-Based Game Jams",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1145\/3833089.3833097"
   },
   {
@@ -561,7 +549,7 @@ const papers = {
   {
     "Title":"Supplementary Material of \u2018Designing an Educational Video Game for Shakespeare\u2019s Hamlet\u2019",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Twine",
     "Link":"https:\/\/doi.org\/10.25547\/vrsa-qs88"
   },
   {

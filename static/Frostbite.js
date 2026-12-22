@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Two-Screen Virtual Board Game Didactic for Teaching Wilderness and Environmental Medicine Topics to Emergency Medicine Residents.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21980\/J8J343"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Game Engines and Architecture: A Review of Key Platforms and Comparative Analysis for Novice and Professional Developers",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, CryEngine, Frostbite, Godot",
     "Link":"https:\/\/doi.org\/10.55041\/ijsrem61370"
   },
   {
@@ -63,14 +63,8 @@ const papers = {
   {
     "Title":"Automatic LOD selection",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/openalex.org\/W2767585730"
-  },
-  {
-    "Title":"from the field... the bird that sounds like a Jaguar",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2603519891"
   },
   {
     "Title":"\u201dHustle by Day, Risk it all at Night\u201d: The Lighting of Need for Speed Heat in Frostbite",

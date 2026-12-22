@@ -7,18 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.actpsy.2023.104047"
   },
   {
-    "Title":"Continual Harness: Online Adaptation for Self-Improving Foundation Agents",
-    "Citations":101,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2605.09998"
-  },
-  {
-    "Title":"Gamification as an alternative to increase students\u2019 motivation: a scoping review",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.11591\/edulearn.v19i2.21771"
-  },
-  {
     "Title":"A Comprehensive Review on Cybersecurity Issues and Their Mitigation Measures in FinTech",
     "Citations":78,
     "Game Engine - Actual":"Unknown",
@@ -35,12 +23,6 @@ const papers = {
     "Citations":16,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003633273"
-  },
-  {
-    "Title":"Gamification in entrepreneurship education: A systematic literature review and future research agenda",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14211\/regepe.esbj.e2389"
   },
   {
     "Title":"The Influence of Critical Thinking Implementation in Education: A Systematic Literature Review",
@@ -65,12 +47,6 @@ const papers = {
     "Citations":27,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17977\/um001v8i12023p33-46"
-  },
-  {
-    "Title":"Public policy for management of forest pests within an ownership mosaic",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ecolecon.2025.108602"
   },
   {
     "Title":"An Interpretable Ensemble Heuristic for Principal-Agent Games with Machine Learning",
@@ -99,20 +75,8 @@ const papers = {
   {
     "Title":"Participatory Design Method to Unfold Educational Game Design Issues: A Systematic Review of Trends and Outcome",
     "Citations":27,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/infoman.2019.8714678"
-  },
-  {
-    "Title":"Gene therapy, angiogenesis, Sonic Hedgehog: Sonic The Hedgehog to the rescue?",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/sj.gt.3302748"
-  },
-  {
-    "Title":"A game-theoretic approach to incentivize landowners to mitigate an emerald ash borer outbreak",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/24725854.2023.2247466"
   },
   {
     "Title":"\u2018Gaming the System?\u2019 The Merits, Myths and Realities in Understanding Prison Architect: Security, Rehabilitation and Violence as Represented in the World's Bestselling Carceral Video Game",
@@ -125,24 +89,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1590\/2447-536x.v26i4.2212"
-  },
-  {
-    "Title":"Leveraging AI for Employee Engagement",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-96-4496-4_7"
-  },
-  {
-    "Title":"Organizing for Sustainable Effectiveness",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s2045-0605(2011)0000001016"
-  },
-  {
-    "Title":"Enhancing the Inference Skills of Selected AP (Araling Panlipunan)-Grade 7 Students at OCABIS (Old Cabalan Integrated School): A Study Utilizing the Snake and Ladder Board Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31098\/jess.v2i2.2476"
   },
   {
     "Title":"Fringe Nations in World Soccer",
@@ -163,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1353\/cht.2018.0011"
   },
   {
-    "Title":"Frontiers of Economics and Globalization",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1574-8715(08)04030-x"
-  },
-  {
     "Title":"STRIKE ONE! ALUMINUM. STRIKE TWO! MAPLE. WILL EAB BE STRIKE THREE?",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -181,12 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.16995\/intransition.11414"
   },
   {
-    "Title":"Role of consumers\u2019 perception and attitude in car buying behaviour: A review",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3203172343"
-  },
-  {
     "Title":"Characterization of Ash (Fraxinus spp.) in a Riparian Forest in Southeastern Michigan Using Spectral and Physical Variable Models",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -195,7 +129,7 @@ const papers = {
   {
     "Title":"Emerald City: A Roleplaying Sustainability Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7135\/upo9780857284006.017"
   },
   {
@@ -211,30 +145,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/s1876-0562(2012)0000006020"
   },
   {
-    "Title":"Magnificent South Africa Ed. 1",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3162012058"
-  },
-  {
-    "Title":"\u0414\u0418\u0422\u042f\u0427\u0418\u0419 \u0425\u041e\u0420 \u042f\u041a \u0412\u0418\u041a\u041e\u041d\u0410\u0412\u0421\u042c\u041a\u0418\u0419 \u0424\u0415\u041d\u041e\u041c\u0415\u041d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3162100308"
-  },
-  {
-    "Title":"The Originality of the Comic in the Prose of Venedict Marth",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25205\/2410-7883-2020-2-407-416"
-  },
-  {
-    "Title":"Kingpin",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12987\/yale\/9780300240344.003.0014"
-  },
-  {
     "Title":"Volume Editors",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -245,12 +155,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/s1574-8715(08)05020-3"
-  },
-  {
-    "Title":"\u00abMultigenre Convention\u00bb Through a Prism of US Popular Culture",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17721\/2518-1270.2022.67.18"
   },
   {
     "Title":"Advances in Medical Sociology",
@@ -319,22 +223,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7204020881"
   },
   {
-    "Title":"JRPG.WORLD Emerald Live v0.1.8.1",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.22646898"
-  },
-  {
     "Title":"Antioxidant Telange Coffee Drink: Blue brew, Better you",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7216784819"
-  },
-  {
-    "Title":"Pok\u00e9Agent: minimal imitation in RL agents for Pok\u00e9mon Emerald.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221377959"
   },
   {
     "Title":"Claude plays Pok\u00e9mon Emerald (and Emerald Kaizo): working paper, harness, design documents and data",
@@ -355,28 +247,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.22059\/mmr.2026.411273.1250"
   },
   {
-    "Title":"Pok\u00e9World: Training Video World Models for an Hours-Long Role-Playing Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2612.07628"
-  },
-  {
     "Title":"Literature profiling on tourism, impairment and disability issues: A future directional guide",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4102\/ajod.v11i0.862"
-  },
-  {
-    "Title":"The Authentic Voice: The Best Reporting on Race and Ethnicity",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W588580594"
-  },
-  {
-    "Title":"The Hardwood Ecosystem Experiment: Overview And Early Results",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1575529617"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

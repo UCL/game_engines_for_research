@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"replayr: Read Input Recordings of Video Games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GoldSrc",
     "Link":"https:\/\/doi.org\/10.32614\/cran.package.replayr"
   }
 ]}

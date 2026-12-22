@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Une nature prot\u00e9g\u00e9e sans les peuples autochtones ? L\u2019exemple des San dans la r\u00e9serve du \u00ab Central Kalahari \u00bb (Bostwana)",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4000\/eps.4879"
-  },
-  {
-    "Title":"The Status of the Blue-winged Teal in California",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3175397931"
-  },
-  {
     "Title":"L\u2019Antiquit\u00e9 dans Game of Thrones (HBO, 2011\u2011) : une pr\u00e9sence polys\u00e9mique",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -35,12 +23,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W59264927"
-  },
-  {
-    "Title":"CCT-2013-11-18-Lectura 16: El joc de l\u2019Ender: un emblema de la ci\u00e8ncia-ficci\u00f3 (nom\u00e9s audio)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W655458534"
   },
   {
     "Title":"Enjeux professionnels des technologies et applications ludiques",

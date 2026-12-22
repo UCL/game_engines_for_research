@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s00182-026-01003-2"
   },
   {
-    "Title":"Cryptanalysis, Reverse-Engineering and Design of Symmetric Cryptographic Algorithms",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2615663251"
-  },
-  {
     "Title":"Analisis Permutasi Pola Transposisi dengan Game Sudoku dalam Rancangan Kriptografi Block Cipher",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -31,28 +25,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2911188663"
   },
   {
-    "Title":"in brief",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1049\/el.2019.3740"
-  },
-  {
-    "Title":"S-Box Generation through Chaotic Maps",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/epei63510.2024.10758123"
-  },
-  {
     "Title":"HRC v0.3.1 \u2014 Hexagonal Resonance Cipher: A Blockwise AEAD with MILP-Verified Wide-Trail Bounds",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21446246"
-  },
-  {
-    "Title":"Hybrid FPGA-Based Random Number Generator Using Linear Feedback Shift Registers, Thermal Noise Injection, Von Neumann Correction, and Nonlinear Post-Processing for Conway's Game of Life Visual Displays",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.6818538"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

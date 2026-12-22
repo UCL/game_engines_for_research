@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"The Delta3D open source game engine.",
     "Citations":69,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.1109\/mcg.2005.67"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Open source for video games: a shortlist of game engines",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/doi.org\/10.1145\/3548570.3548579"
   },
   {
@@ -39,38 +39,20 @@ const papers = {
   {
     "Title":"Analyzing maintainability factors in open-source game engines: implications for game developers",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"O3DE",
     "Link":"https:\/\/doi.org\/10.1007\/s11042-025-20899-8"
   },
   {
     "Title":"Towards an Open Source Game Engine for Teaching and Research",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-31439-1_7"
-  },
-  {
-    "Title":"Acing the IOC Game: Toward Automatic Discovery and Analysis of Open-Source Cyber Threat Intelligence",
-    "Citations":438,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2976749.2978315"
   },
   {
     "Title":"Matrix-game 2.0: An open-source, real-time, and streaming interactive world model",
     "Citations":324,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2508.13009"
-  },
-  {
-    "Title":"The right game: Use game theory to shape strategy",
-    "Citations":346,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0024-6301(95)90326-7"
-  },
-  {
-    "Title":"Source models of network game traffic",
-    "Citations":171,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0140-3664(99)00197-8"
   },
   {
     "Title":"Physical Layer Security Game: Interaction between Source, Eavesdropper, and Friendly Jammer",
@@ -91,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1103\/physreva.63.020302"
   },
   {
-    "Title":"Infection Spreading and Source Identification: A Hide and Seek Game",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tsp.2016.2558168"
-  },
-  {
     "Title":"When AI Hides the Source: A Game-Theoretical Analysis of Open-Source Disclosure",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -105,7 +81,7 @@ const papers = {
   {
     "Title":"Information visualisation utilising 3D computer game engines case study: a source code comprehension tool",
     "Citations":61,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Quake 3 engine",
     "Link":"https:\/\/doi.org\/10.1145\/1073943.1073954"
   },
   {
@@ -129,7 +105,7 @@ const papers = {
   {
     "Title":"Developing an Open-Source Lightweight Game Engine with DNN Support",
     "Citations":28,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3390\/electronics9091421"
   },
   {
@@ -143,12 +119,6 @@ const papers = {
     "Citations":21,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2785799112"
-  },
-  {
-    "Title":"Understanding the Potential of Hydrogen as a Game\u2010Changing Energy Source",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/ceat.202300051"
   },
   {
     "Title":"Adversarial Source Identification Game With Corrupted Training",
@@ -169,22 +139,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/10919392.2016.1228360"
   },
   {
-    "Title":"Robust noiseless source coding through a game theoretical approach",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tit.1983.1056704"
-  },
-  {
     "Title":"Modding as an Open Source Approach to Extending Computer Game Systems",
     "Citations":18,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4018\/jossp.2011070103"
-  },
-  {
-    "Title":"A game theoretic approach to source identification with known statistics",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icassp.2012.6288236"
   },
   {
     "Title":"A Reliability Game for Source Factors and Situational Awareness Experimentation",
@@ -207,43 +165,19 @@ const papers = {
   {
     "Title":"Open-Source Game Engine & Framework for 2D Game Development",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/eircon56026.2022.9934816"
-  },
-  {
-    "Title":"A Feel for the Game: Bourdieu, Source Study, and the Legend",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/sac.2006.0035"
   },
   {
     "Title":"Quantum Penny Flip: an open source serious game for quantum computingassessment",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3014259915"
-  },
-  {
-    "Title":"Game-theory strategies for open-source Infrastructure-as-Code",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icsa-c57050.2023.00075"
-  },
-  {
-    "Title":"Mixed-strategy Nash equilibrium in the camera source identification game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icip.2013.6738921"
-  },
-  {
-    "Title":"Open-Source Software - A Game Changer in Automotive Engineering?",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s38314-024-1964-z"
   },
   {
     "Title":"Open-Source Game Development: A Systematic Literature Review",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.28945\/5563"
   },
   {
@@ -253,21 +187,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.9781\/ijimai.2020.10.003"
   },
   {
-    "Title":"The Source Coding Game With a Cheating Switcher",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tit.2011.2145730"
-  },
-  {
-    "Title":"The community game: learning open source development through participatory exercise",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/1930488.1930500"
-  },
-  {
     "Title":"GE526: A Dataset of Open-Source Game Engines",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/doi.org\/10.1109\/msr52588.2021.00083"
   },
   {
@@ -397,12 +319,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2523615918"
   },
   {
-    "Title":"Open Source Game Programming: QT Games For KDE, PDAs, And Windows (Game Development Series)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2545592193"
-  },
-  {
     "Title":"The everchanging game of receiving hungarian-source income",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -451,15 +367,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7112933273"
   },
   {
-    "Title":"Open Source: Game Changer for Digitalization",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7163465967"
-  },
-  {
     "Title":"A Survey on the Open Source Game Development Environment",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7208549746"
   },
   {
@@ -483,7 +393,7 @@ const papers = {
   {
     "Title":"Source Code for the Museum Narrative Augmented Reality Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.25004075"
   },
   {

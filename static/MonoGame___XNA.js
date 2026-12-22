@@ -3,14 +3,8 @@ const papers = {
   {
     "Title":"Teaching game programming using XNA",
     "Citations":27,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.1145\/1384271.1384338"
-  },
-  {
-    "Title":"Microsoft XNA Unleashed: Graphics and Game Programming for Xbox 360 and Windows",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W126700965"
   },
   {
     "Title":"Beginning XNA 3.0 Game Programming",
@@ -25,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/iedec.2013.6526760"
   },
   {
-    "Title":"Learning XNA 4.0",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W22562869"
-  },
-  {
     "Title":"Game Programming and XNA in Software Engineering Education",
     "Citations":9,
     "Game Engine - Actual":"XNA",
@@ -41,12 +29,6 @@ const papers = {
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/fie.2010.5673665"
-  },
-  {
-    "Title":"Microsoft XNA Game Studio Creator's Guide",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2464322040"
   },
   {
     "Title":"The Periodic Table of Elements via an XNA-Powered Serious Game",
@@ -63,7 +45,7 @@ const papers = {
   {
     "Title":"Teaching game programming using XNA: what works and what doesn't",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W199693311"
   },
   {
@@ -71,18 +53,6 @@ const papers = {
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2359207590"
-  },
-  {
-    "Title":"Microsoft XNA Game Studio 2.0 : Learn Programming Now!",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2793262280"
-  },
-  {
-    "Title":"Microsoft XNA game studio creator's guide: an introduction to XNA game programming",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W186835452"
   },
   {
     "Title":"Teaching game development using microsoft XNA game studio",
@@ -109,12 +79,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W64987994"
   },
   {
-    "Title":"Professional XNA game programming",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2409906489"
-  },
-  {
     "Title":"MonoGame Mastery: Build a Multi-Platform 2D Game and Reusable Game Engine",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -139,12 +103,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2173997553"
   },
   {
-    "Title":"XNA Game Development for Beginners - Volume 1",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2744716632"
-  },
-  {
     "Title":"PENGEMBANGAN GAME BERBASIS PENGETIKAN DENGAN MENGGUNAKAN XNA GAME STUDIO",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -153,14 +111,8 @@ const papers = {
   {
     "Title":"XNA : A journey into game development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W142397073"
-  },
-  {
-    "Title":"Pembangunan Game Pc Berbasis 3d Dengan Teknologi Xna Dan Wiimote",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21512\/comtech.v1i2.2557"
   },
   {
     "Title":"Pembuatan Game \"The Conqueror\" Menggunakan XNA 4.0",
@@ -213,13 +165,13 @@ const papers = {
   {
     "Title":"Collision Checking Algorithm and Implementation in 3D Game Based on XNA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W2350528917"
   },
   {
     "Title":"Pembuatan Framework Game Grid-Tile Sandbox Menggunakan Microsoft XNA 4.0",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W2472669772"
   },
   {
@@ -241,12 +193,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2911770656"
   },
   {
-    "Title":"Video game development with 3D Studio Max and the XNA framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2971620607"
-  },
-  {
     "Title":"WiiPlay: A XNA Third Person Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -265,12 +211,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1862-3_2"
   },
   {
-    "Title":"UTVECKLING AV SPEL I XNA TILL SWEDISH GAME AWARDS 2009",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W572758366"
-  },
-  {
     "Title":"\u306f\u3058\u3081\u3066\u306eXNA Game Studio",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -285,13 +225,13 @@ const papers = {
   {
     "Title":"Technologie XNA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W7113732213"
   },
   {
     "Title":"RANCANG BANGUN GAME EDUKASI MATEMATIKA MENGGUNAKAN MONOGAME FRAMEWORK",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"MonoGame",
     "Link":"https:\/\/openalex.org\/W7250454625"
   },
   {
@@ -303,14 +243,8 @@ const papers = {
   {
     "Title":"Teaching graphics for games using Microsoft XNA",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.1109\/cgames.2013.6632601"
-  },
-  {
-    "Title":"XNA Game Studio 4.0 Programming: Developing for Windows Phone 7 and Xbox 360",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2503882419"
   },
   {
     "Title":"Multi-agent Pathfinding System Implemented on XNA",
@@ -349,12 +283,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2157136.2157232"
   },
   {
-    "Title":"XNA Game Studio Express: Developing Games for Windows and the Xbox 360",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2226424710"
-  },
-  {
     "Title":"Incrementally incorporating video games into instruction using XNA game-themed assignments: tutorial presentation",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -373,15 +301,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W217482138"
   },
   {
-    "Title":"XNA 4.0 Game Development by Example Beginner's Guide by Kurt Jaegers Programming",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3199527551"
-  },
-  {
     "Title":"CS Masters' Thesis Defense Title: NeevEngine: Using XNA Game Studio for Serious Game Design and Development",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W2181582634"
   },
   {
@@ -403,12 +325,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3220-9_7"
   },
   {
-    "Title":"Introdu\u00e7\u00e3o ao XNA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22456\/2175-2745.6012"
-  },
-  {
     "Title":"XNA - based collision detection of camera",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -417,7 +333,7 @@ const papers = {
   {
     "Title":"Visualization of the deformation of planet due to tidal forces using XNA game programming network",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W2177845309"
   },
   {
@@ -431,12 +347,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1856-2_7"
-  },
-  {
-    "Title":"Networking in XNA 3.0",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1856-2_8"
   },
   {
     "Title":"Koncepce a pou\u017eit\u00ed frameworku Monogame a knihovny Farseer Physics Engine",
@@ -457,12 +367,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2916998032"
   },
   {
-    "Title":"Networking in XNA 2.0",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0514-2_8"
-  },
-  {
     "Title":"Adding Sounds to Your XNA 2.0 Project",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -479,12 +383,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W629791072"
-  },
-  {
-    "Title":"Application programming using XNA Framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7128337557"
   },
   {
     "Title":"Moteur 3D,Systeme de navigation dans une sc\u00e8ne 3D avec XNA Game studio.",

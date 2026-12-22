@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"PandaEPL: a library for programming spatial navigation experiments.",
     "Citations":17,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Panda3D",
     "Link":"https:\/\/doi.org\/10.3758\/s13428-013-0322-5"
   },
   {
@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/ir-01-2015-0017"
   },
   {
-    "Title":"Panda3D 1.6 Game Engine Beginner's Guide",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2338207193"
-  },
-  {
     "Title":"High-Level Specification of Games",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
@@ -63,7 +57,7 @@ const papers = {
   {
     "Title":"A comparison of game engines and languages",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA, Panda3D, Adobe Flash",
     "Link":"https:\/\/openalex.org\/W1488981289"
   },
   {
@@ -81,7 +75,7 @@ const papers = {
   {
     "Title":"retrobench",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Panda3D",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24686840"
   }
 ]}

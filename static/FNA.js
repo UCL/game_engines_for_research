@@ -7,30 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/00150517.1976.12430540"
   },
   {
-    "Title":"EUS is trending!",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4103\/eus.eus_22_18"
-  },
-  {
-    "Title":"Abstracts of Papers Submitted to the 47th Meeting of the American Pancreatic Association, October 26\u201329, 2016, Boston, Massachusetts",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/mpa.0000000000000714"
-  },
-  {
-    "Title":"Gawain's Passive Quest",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2765753729"
-  },
-  {
-    "Title":"Indeterminate Thyroid Cancer: Molecular Testing Changing Game, but Specific Rules Unclear",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.cot.0000457032.72466.a1"
-  },
-  {
     "Title":"The Game Changing Utility of EUS-FNA for Pancreatic Evaluation: Not All Pancreas Masses on CT Are Pancreas Tumors!",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

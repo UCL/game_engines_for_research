@@ -21,14 +21,8 @@ const papers = {
   {
     "Title":"Using Empirical Learning Curve Analysis to Inform Design in an Educational Game",
     "Citations":39,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2793107.2793128"
-  },
-  {
-    "Title":"What makes a good game? Using reviews to inform design",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14236\/ewic\/hci2009.52"
   },
   {
     "Title":"Seizing the Moment: Can Game Sense Further Inform Sport Teaching in Australian Physical Education?",
@@ -75,7 +69,7 @@ const papers = {
   {
     "Title":"Identification of Knowledge Gaps to Inform a Serious Game for Tsunami Risk Communication",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/hsi52170.2021.9538748"
   },
   {
@@ -87,14 +81,8 @@ const papers = {
   {
     "Title":"Health-game: a serious game to inform about coronavirus and combat false information",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17765\/2176-9206.2023v16n1.e11194"
-  },
-  {
-    "Title":"How Does Match-Fixing Inform Computer Game Security?",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-03251-7_19"
   },
   {
     "Title":"Introducing a new design tool to inform serious game behaviour change interventions",
@@ -123,7 +111,7 @@ const papers = {
   {
     "Title":"Engaging by design: How engagement strategies in popular computer and video games can inform instructional design",
     "Citations":861,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/bf02504866"
   },
   {
@@ -141,7 +129,7 @@ const papers = {
   {
     "Title":"SIDES: a cooperative tabletop computer game for social skills development",
     "Citations":429,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1180875.1180877"
   },
   {
@@ -173,12 +161,6 @@ const papers = {
     "Citations":72,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/tg.2021.3072241"
-  },
-  {
-    "Title":"Optimizing the future: how mathematical models inform treatment schedules for cancer",
-    "Citations":62,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.trecan.2022.02.005"
   },
   {
     "Title":"Using Game Design to Inform a Plastics Treaty: Fostering Collaboration between Science, Machine Learning, and Policymaking",
@@ -241,12 +223,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.agsy.2009.10.002"
   },
   {
-    "Title":"A Game of Numbers",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/bs.pmbts.2014.10.005"
-  },
-  {
     "Title":"Research into effective gamification features to inform e-learning design",
     "Citations":43,
     "Game Engine - Actual":"Unknown",
@@ -273,7 +249,7 @@ const papers = {
   {
     "Title":"How Co-design and Personas can Inform Game Implementation for Robot-assisted Speech Therapy in Clinical Settings",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/ro-man63969.2025.11217571"
   },
   {
@@ -285,13 +261,13 @@ const papers = {
   {
     "Title":"Using Serious Game Analytics to Inform Digital Curricular Sequencing: What Math Objective Should Students Play Next?",
     "Citations":19,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3116595.3116620"
   },
   {
     "Title":"Analysis, Design, Development, Implementation, and Evaluation of a Serious Game Designed to Inform Users on Environmental Issues",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.25147\/ijcsr.2017.001.1.01"
   },
   {
@@ -301,34 +277,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2196\/16003"
   },
   {
-    "Title":"The PAX Good Behavior Game: A Scoping Review of Implementation and Dissemination Strategies and Outcomes to Inform Expansion Efforts in Educational Contexts",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s12310-025-09785-8"
-  },
-  {
-    "Title":"Monitoring Eurasian Woodcock (Scolopax rusticola) with Pointing Dogs in Italy to Inform Evidence-Based Management of a Migratory Game Species",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/d15050598"
-  },
-  {
-    "Title":"Linking ecological processes and animal movements to inform timing of long\u2010term surveys of a migratory game bird",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/ecs2.4298"
-  },
-  {
     "Title":"Exploring the Potential of Using a Text-Based Game to Inform Simulation Models of Risky Migration Decisions",
     "Citations":4,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/10468781241242925"
-  },
-  {
-    "Title":"Learning from Ludemes: An Inventory of Common Player Actions within Tabletop Role-Playing Games (TTRPGs) to Inform Principled Design of Game-Based Learning Experiences",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33063\/ijrp.vi15.325"
   },
   {
     "Title":"Beyond Human-Centric Play: A Review of Commercial Video Games to Inform More-than-Human Serious Game Design",
@@ -345,7 +297,7 @@ const papers = {
   {
     "Title":"Utilizing Cognitive Load Theory and Evidence-Centered Design to Inform the Design of Game-Based Learning Environments",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/1071181320641192"
   },
   {
@@ -355,15 +307,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2188215682"
   },
   {
-    "Title":"Utilisation of transitional clusters exhibited within soccer game play to inform training design: Are we meeting the required demands?",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55860\/zurn6735"
-  },
-  {
     "Title":"Using a Multi-step Research Approach to Inform the Development of a Graph Literacy Game",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-92182-8_8"
   },
   {
@@ -391,12 +337,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4135\/9781526421036838862"
   },
   {
-    "Title":"Using Notions of \u201cPlay\u201d Over the Life Course to Inform Game Design for Older Populations",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/978-1-6684-5295-0.ch069"
-  },
-  {
     "Title":"Introduction to Game Design, Development, and Criticism (GAME 201T)",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -421,22 +361,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2557084595"
   },
   {
-    "Title":"Using Notions of \u201cPlay\u201d Over the Life Course to Inform Game Design for Older Populations",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/978-1-5225-7461-3.ch009"
-  },
-  {
     "Title":"Can seasonal hydrological forecasts inform local decisions and actions? A decision-making game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2989687695"
-  },
-  {
-    "Title":"Game Over, New Game: An ecological perspective of video game industry resilience in Liverpool",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3157979910"
   },
   {
     "Title":"Game Theory",
@@ -451,15 +379,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3102\/1577021"
   },
   {
-    "Title":"The Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7139276253"
-  },
-  {
     "Title":"\"Exploring the Potential of Existing Games on Microaggressions to Inform Healthcare-Based Serious Game Design\" (Preprint)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/preprints.96669"
   },
   {

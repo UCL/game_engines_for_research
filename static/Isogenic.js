@@ -23,30 +23,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0103569"
-  },
-  {
-    "Title":"Histological features of knee joint meniscus injuries of the professional athletes practicing various types of sports activities.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7752\/jpes.2018.s4265"
-  },
-  {
-    "Title":"Modeling the probability distribution of the bacterial burst size via a game-theoretic approach",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/s0219720018500129"
-  },
-  {
-    "Title":"Abstract PO-044: Exploiting a radiotherapy induced immunologic double bind in advanced prostate cancer",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1158\/1557-3265.radsci21-po-044"
-  },
-  {
-    "Title":"Adaptive Therapy As Novel Treatment Strategy in Medical Oncology",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.cot.0000874884.65110.b3"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

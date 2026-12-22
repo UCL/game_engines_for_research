@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"A Novel 3D Game Design Method Based on Virtools Platform",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.4028\/www.scientific.net\/kem.480-481.956"
   },
   {
@@ -55,12 +55,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2363702967"
   },
   {
-    "Title":"Design and Realization of Game Based on the 3D and Virtools",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2374619028"
-  },
-  {
     "Title":"An Implementation Approach for Interoperation Between Virtools and HLA\/RTI in Distributed Virtual Reality System",
     "Citations":1,
     "Game Engine - Actual":"Virtools",
@@ -69,7 +63,7 @@ const papers = {
   {
     "Title":"Design and implementation of a 3D game based on C8051 and Virtools",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.1109\/ccdc.2008.4597513"
   },
   {
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"Research of Dual User Online Cooperation System Based on Virtools",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2393132598"
   },
   {
@@ -105,7 +99,7 @@ const papers = {
   {
     "Title":"Out of the box: exploring the richness of children's use of an interactive table",
     "Citations":22,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.1145\/1551788.1551800"
   },
   {
@@ -123,7 +117,7 @@ const papers = {
   {
     "Title":"Development of an augmented reality game by extendinga 3D authoring system",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.1145\/1255047.1255099"
   },
   {
@@ -159,7 +153,7 @@ const papers = {
   {
     "Title":"Review and Case Study of The Impact of VR Technology on Internet 3D Game Design",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Virtools",
     "Link":"https:\/\/doi.org\/10.1109\/icitbs53129.2021.00089"
   },
   {
@@ -221,12 +215,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2388914970"
-  },
-  {
-    "Title":"unity3d zhi fen nu de xiao niao dan gong de shi xian",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2615839458"
   },
   {
     "Title":"Collaborative Financial Feasibility With CAAD For Residential Development",

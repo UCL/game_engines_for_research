@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10691-022-09509-2"
   },
   {
-    "Title":"Developing Leaders in Anesthesiology: A Practical Framework",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/aln.0b013e3182632358"
-  },
-  {
     "Title":"Water for life",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -35,12 +29,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W222242553"
-  },
-  {
-    "Title":"A Simple Method to Show the Economic and Educational Value of Wildlife and Wildlands",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/bes2.1363"
   },
   {
     "Title":"Game of Patience: Is Complete Denuclearisation of North Korea Possible?",

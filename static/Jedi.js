@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"\"STAR WARS: The first Jedi\" Gamification Program: Use of a Mobile App to Improve Body Composition in College Students.",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1089\/g4h.2022.0046"
-  },
-  {
-    "Title":"Beginning Game Level Design",
-    "Citations":94,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W152767362"
-  },
-  {
     "Title":"JEDi - a digital educational game to support student training in identifying portuguese-written fake news: Case studies in high school, undergraduate and graduate scenarios",
     "Citations":16,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s10639-023-12309-z"
-  },
-  {
-    "Title":"The Force Is Strong with This One (but Not That One): What Makes a Successful Star Wars Video Game Adaptation?",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/arts9040131"
   },
   {
     "Title":"Star Wars Jedi Knight \u2013 Jedi Academy: a jornada do her\u00f3i no video game",
@@ -67,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1969-9_4"
   },
   {
-    "Title":"Kahoot Trivia: Comic Books and Films",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7160471082"
-  },
-  {
     "Title":"Escape game : du casse-t\u00eate \u00e0 l\u2019immersif",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -83,12 +59,6 @@ const papers = {
     "Citations":245,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1583953270"
-  },
-  {
-    "Title":"Videogame spatial cinematics: A theoretical framework for cinematic architecture of videogame spaces",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/13548565261439275"
   },
   {
     "Title":"Physically Interactive Robogames: Definition and design guidelines",
@@ -109,22 +79,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/mspec.2018.8241733"
   },
   {
-    "Title":"Video Games, Crime, and Control: Getting Played",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003346869"
-  },
-  {
     "Title":"Modern Death: How Medicine Changed the End of Life",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1097\/aln.0000000000001716"
-  },
-  {
-    "Title":"Star Wars Episode 1: The Phantom Menace: Prima's Official Strategy Guide",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2749012565"
   },
   {
     "Title":"Infinite Information, Worlds Without End: The Internet, Religion, and Virtual Realities",
@@ -151,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.15688\/lp.jvolsu.2021.3.2"
   },
   {
-    "Title":"The Sith Empire mimics a lot on the ideals",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.5074255"
-  },
-  {
     "Title":"The following currencies will likely be used",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -167,12 +119,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-02268-5_7"
-  },
-  {
-    "Title":"Infinite Information, Worlds Without End: The Internet, Religion, and Virtual Realities",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003384588-10"
   },
   {
     "Title":"Video Games and the Immersion into Narrative Worlds",
@@ -187,22 +133,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-98241-5_7"
   },
   {
-    "Title":"Introducing the Narrative as the Brand",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003616047-1"
-  },
-  {
     "Title":"AI Detectives 101: A Digital Room Workshop for Critical AI Literacies, Co-Creation, and Ethical AI Design",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.56198\/qyqs8b64"
-  },
-  {
-    "Title":"AI-Powered Grocery Delivery App: The Future of Smart Grocery Shopping",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21259535"
   },
   {
     "Title":"Feel the Force Around You: Haptic Narratology and the Problem of Focalization",
@@ -215,12 +149,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7236985693"
-  },
-  {
-    "Title":"Ethik und Moral in digitalen, narrativen Bildschirmspielen und deren Beeinflussung auf Entscheidungen und Motivation der User\/innen",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3239\/9783656560296"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

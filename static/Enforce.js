@@ -1,22 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Vertical decentralization, environmental regulation, and enterprise pollution: An evolutionary game analysis.",
-    "Citations":101,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jenvman.2023.119449"
-  },
-  {
     "Title":"Children across societies enforce conventional norms but in culturally variable ways.",
     "Citations":48,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1073\/pnas.2112521118"
-  },
-  {
-    "Title":"Preschoolers agree to and enforce prosocial, but not selfish, sharing norms.",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jecp.2021.105303"
   },
   {
     "Title":"Zero-Determinant Strategies in Iterated Public Goods Game",
@@ -73,18 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/1328202.1328210"
   },
   {
-    "Title":"Strategies that enforce linear payoff relationships under observation errors in Repeated Prisoner\u2019s Dilemma game",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jtbi.2019.06.009"
-  },
-  {
-    "Title":"Game of Wardens and Poachers",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2186655395"
-  },
-  {
     "Title":"Stochastic game logic",
     "Citations":20,
     "Game Engine - Actual":"Unknown",
@@ -103,28 +79,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.1934136"
   },
   {
-    "Title":"Incentive mechanisms to enforce sustainable forest exploitation",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10666-005-9033-3"
-  },
-  {
-    "Title":"The European Road Pricing Game: How to Enforce Optimal Pricing in High-transit Countries under Asymmetric Information",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3828\/jtep.2013.47.3.399"
-  },
-  {
     "Title":"Young children enforce self-created norms promiscuously",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.jecp.2025.106396"
-  },
-  {
-    "Title":"Markov Decision Process to Enforce Moving Target Defence Policies",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1905.09222"
   },
   {
     "Title":"The access control double bind: How everyday interfaces regulate access and privacy, enable surveillance, and enforce identity",
@@ -137,12 +95,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.36227\/techrxiv.172668503.39089769\/v1"
-  },
-  {
-    "Title":"The Need for Permission, the Power to Enforce, and Duality in Cooperative Games with a Hierarchy",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/s0219198916500158"
   },
   {
     "Title":"Towards Coordination Game Formulation in Game-Theoretic Rough Sets",
@@ -161,18 +113,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1557495038"
-  },
-  {
-    "Title":"Footnotes to the patent game: how does homo ludens enforce patent rights in Hungary?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jiplp\/jpr110"
-  },
-  {
-    "Title":"Three essays on government decision-making to implement and enforce environmental policies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W24678410"
   },
   {
     "Title":"The Treaty Participation Game",
@@ -211,36 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.5405043"
   },
   {
-    "Title":"People are willing to enforce inaccessible rules despite recognizing them as unfair",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31234\/osf.io\/7vw8e"
-  },
-  {
-    "Title":"Diversity of reproduction rate supports cooperation in the prisoner's dilemma game on complex networks",
-    "Citations":194,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1140\/epjb\/e2008-00099-7"
-  },
-  {
-    "Title":"Evolutionary Game Model between Governments and Core Enterprises in Greening Supply Chains",
-    "Citations":132,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1874-8651(08)60075-7"
-  },
-  {
-    "Title":"Agricultural land fragmentation in Iran: Application of game theory",
-    "Citations":60,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.landusepol.2020.105049"
-  },
-  {
-    "Title":"Zero-determinant strategy: An underway revolution in game theory",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1088\/1674-1056\/23\/7\/078905"
-  },
-  {
     "Title":"Co-creative Game Design as Participatory Alternative Media",
     "Citations":28,
     "Game Engine - Actual":"Unknown",
@@ -261,13 +171,13 @@ const papers = {
   {
     "Title":"Conceptual Priming for In-game BCI Training",
     "Citations":20,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2808228"
   },
   {
     "Title":"Teaching Objectives of a Simulation Game for Computer Security",
     "Citations":27,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21236\/ada435221"
   },
   {
@@ -291,7 +201,7 @@ const papers = {
   {
     "Title":"Homogeneous accelerometer-based sensor networks for game interaction",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1953005.1953006"
   },
   {
@@ -299,12 +209,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.28945\/2666"
-  },
-  {
-    "Title":"A Game- Theoretic Hyper-Graph Matching Algorithm",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icpr.2018.8545827"
   },
   {
     "Title":"Corruption and intermediaries A game theoretical approach",
@@ -319,34 +223,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3616195.3616222"
   },
   {
-    "Title":"Uganda Game Department Report, 1951",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s003060530003595x"
-  },
-  {
     "Title":"Game Theory for International Accords",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-27601-9_4"
   },
   {
-    "Title":"Secure Programming as a Parity Game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2900071717"
-  },
-  {
     "Title":"Game equilibrium analysis framework for auditing collusion",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2382641996"
-  },
-  {
-    "Title":"The name game: tradition and change",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0002-9343(00)00729-4"
   },
   {
     "Title":"Survival Game Assisted Tactical Helmets",
@@ -367,18 +253,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W141648738"
   },
   {
-    "Title":"Pryor Transgressions: An analysis of whether the NFL\u2019s Personal Conduct Policy can be used to enforce NCAA sanctions",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W18409123"
-  },
-  {
-    "Title":"Game analysis on securities supervision",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2361324146"
-  },
-  {
     "Title":"Game Analysis on China Dairy Industry Actors",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -395,12 +269,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7217340369"
-  },
-  {
-    "Title":"Learning monotone game-theoretic linear MPC",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.17504"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

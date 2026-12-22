@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"The Role of Game Engines in Game Development and Teaching",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine, Irrlicht, Unreal Engine, Unity, Godot, OpenSceneGraph, OGRE",
     "Link":"https:\/\/doi.org\/10.5772\/intechopen.1002257"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Investigating the Influence of a Gamified Resource on Healthcare Students\u2019 Attitudes, Confidence, and Knowledge Regarding Research Concepts: A Mixed-Method Study",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3390\/educsci15020112"
   },
   {
@@ -27,13 +27,13 @@ const papers = {
   {
     "Title":"Design and Implementation of OGRE-Based Game Scene Editor Software",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.1109\/cise.2010.5676829"
   },
   {
     "Title":"Research on the Application of Motion Capture of Kinect Technology in the Sport Training",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.4028\/www.scientific.net\/amr.926-930.2714"
   },
   {
@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"A Serious Game Development for Historical Education Using OGRE Engine",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W623871659"
   },
   {
@@ -63,13 +63,13 @@ const papers = {
   {
     "Title":"Flocking Implementation for NPC AI",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.5762\/kais.2010.11.12.5083"
   },
   {
     "Title":"Using OGRE as a means of teaching C++ programming",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.1145\/2016039.2016042"
   },
   {
@@ -81,7 +81,7 @@ const papers = {
   {
     "Title":"Driving OGRE skeleton animation based on BVH",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2359378465"
   },
   {
@@ -89,12 +89,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2362137386"
-  },
-  {
-    "Title":"Video games bring new aspects to medical education and training",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1503\/cmaj.1095784"
   },
   {
     "Title":"The Design and Realization of Online Game Interface Module Based on Object-oriented Graphics Rendering Engine (OGRE)",
@@ -105,26 +99,14 @@ const papers = {
   {
     "Title":"A Motion-Capture-Based Digital Database and Demonstration System of Choreographic Intangible Cultural Heritage",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.1166\/asl.2012.2622"
   },
   {
     "Title":"Implementation on mocap system based on Kinect",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2386436783"
-  },
-  {
-    "Title":"Australia's Pacific Mindset: Historical Foundations",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/ajph.12910"
-  },
-  {
-    "Title":"Becoming an Ogre: Identity Work as a Postmodern Leisure Subculture Activity",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s0163-239620220000054009"
   },
   {
     "Title":"Virtual reality simulation using stereoscopic vision and motion tracking",
@@ -133,15 +115,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1172963018"
   },
   {
-    "Title":"The Game Changer: Stewardship\u2014Taming the Land Grabbers, Passive Aggressors, and the Mighty Ogre",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781118819548.ch7"
-  },
-  {
     "Title":"Research and Implement of Rigid Body Fracturing Simulation Based on Ogre and Newton Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.2991\/iccasm.2012.340"
   },
   {
@@ -195,7 +171,7 @@ const papers = {
   {
     "Title":"SahinSim: a flight simulator for end-game simulations",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W272355800"
   },
   {
@@ -243,7 +219,7 @@ const papers = {
   {
     "Title":"A Flight Simulation Tool For End-game Simulations",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W7139872226"
   },
   {

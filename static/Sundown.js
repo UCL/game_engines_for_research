@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/ahr\/118.3.738"
   },
   {
-    "Title":"Possible Limiting Factors of the Ringneck Pheasant Population in Southern Rhode Island",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23860\/thesis-anderson-joan-1956"
-  },
-  {
     "Title":"Soccer game continues after sundown",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -41,12 +35,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1038\/157328c0"
-  },
-  {
-    "Title":"Even Odds",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1525\/california\/9780520267718.003.0003"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
