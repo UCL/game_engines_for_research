@@ -175,12 +175,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/001088048602700315"
   },
   {
-    "Title":"Using Statistical Population Reconstruction to Estimate Demographic Trends in Small Game Populations",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2193\/2008-469"
-  },
-  {
     "Title":"Movements and Radionuclide Concentrations of Sage Grouse in Southeastern Idaho",
     "Citations":46,
     "Game Engine - Actual":"Unknown",
@@ -313,12 +307,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.26077\/6c2v-0z21"
   },
   {
-    "Title":"Game Science: A Retrospect and a Prospect",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-96-4325-7_4"
-  },
-  {
     "Title":"Exploitation and greater sage-grouse Centrocercus urophasianus: a response to Sedinger and Rotella",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
@@ -371,12 +359,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1553946817"
-  },
-  {
-    "Title":"History of Sage-Grouse (Centrocercus spp.) In New Mexico",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1894\/mcg-14.1"
   },
   {
     "Title":"Game theory and planning: some perspectives",
@@ -481,12 +463,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2123910939"
   },
   {
-    "Title":"Wyoming Greater Sage Grouse Lek Locations 2015",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.31836"
-  },
-  {
     "Title":"She got Game: Das Spiel der Frau in der F\u00fchrungsrolle",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -527,12 +503,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1089\/ve.2020.0190"
-  },
-  {
-    "Title":"Sonic sage in Little Africa: A report from Tulsa",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1386\/ghhs_00015_5"
   },
   {
     "Title":"CHAPTER SEVEN. Harvest Management for Greater Sage-Grouse: A CHANGING PARADIGM FOR GAME BIRD MANAGEMENT",

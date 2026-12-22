@@ -85,12 +85,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/1751-7915.12715"
   },
   {
-    "Title":"The Geopolitics of South Asia: From Early Empires to the Nuclear Age",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1495284796"
-  },
-  {
     "Title":"Toxoplasma gondii Antibodies in Wild White-Lipped Peccary (Tayassu pecari) From Peru",
     "Citations":14,
     "Game Engine - Actual":"Unknown",
@@ -167,12 +161,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26577\/jh.2022.v105.i2.01"
-  },
-  {
-    "Title":"Manu National Park (Birds and Other Creatures)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2567316250"
   },
   {
     "Title":"A critical edition of the full text of Heinrich von Beringen's \"Schachbuch\" with introduction, notes and appendices",

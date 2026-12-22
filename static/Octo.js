@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2752\/175174310x12549254318944"
   },
   {
-    "Title":"OCTO: light your game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2922246315"
-  },
-  {
     "Title":"PeTh computer system as a therapeutic aid in physiotherapy of children with cerebral palsy",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

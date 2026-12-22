@@ -67,12 +67,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W627734744"
   },
   {
-    "Title":"Ego-Depletion Promotes Altruistic Punishment",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4236\/jss.2015.311009"
-  },
-  {
     "Title":"The Love Game as Expressed in Ego-Documents: The Culture of Emotions in Late Nineteenth Century Iceland",
     "Citations":14,
     "Game Engine - Actual":"Unknown",
@@ -173,12 +167,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2585067338"
-  },
-  {
-    "Title":"Scientific Method and Ego Psychology",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781351312127-1"
   },
   {
     "Title":"The Disparity of Reality Ego-identity and Cyber Ego-identity in Adolescent's Internet Game Addiction",
@@ -301,12 +289,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icra40945.2020.9196757"
   },
   {
-    "Title":"Multi-Hypothesis Interactions in Game-Theoretic Motion Planning",
-    "Citations":47,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icra48506.2021.9561695"
-  },
-  {
     "Title":"Game play : therapeutic use of childhood games",
     "Citations":53,
     "Game Engine - Actual":"Unknown",
@@ -317,12 +299,6 @@ const papers = {
     "Citations":22,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.appet.2014.05.023"
-  },
-  {
-    "Title":"Encoding Defensive Driving as a Dynamic Nash Game",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icra48506.2021.9560788"
   },
   {
     "Title":"EGO\u2010TRAP: A Mobile Augmented Reality Tool for Science Learning in a Semi\u2010formal Setting",
@@ -483,7 +459,7 @@ const papers = {
   {
     "Title":"Incisive Real-Time Biosafety Decision-Making Under Societal Reopening: An Ego-Level Decision-Tree Understructure for a Serious Game (in the COVID-19 Pandemic Era)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-7998-4087-9.ch005"
   },
   {

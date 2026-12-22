@@ -145,12 +145,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2308.01734"
   },
   {
-    "Title":"Ambient-NeRF: light train enhancing neural radiance fields in low-light conditions with ambient-illumination",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11042-024-19699-3"
-  },
-  {
     "Title":"Single Step Solution Processed GaAs Thin Films from GaMe 3 and t BuAsH 2 under Ambient Pressure",
     "Citations":16,
     "Game Engine - Actual":"Unknown",
@@ -255,7 +249,7 @@ const papers = {
   {
     "Title":"Playing and Cheating in Ambient Entertainment",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-74873-1_51"
   },
   {
@@ -415,12 +409,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3044025829"
   },
   {
-    "Title":"LightPlay: An Ambient Light System for Video Game Indicators and Notifications",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3095785799"
-  },
-  {
     "Title":"Emotional Ambient Media",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -429,7 +417,7 @@ const papers = {
   {
     "Title":"Accounting for Non-Uniform Ambient Lighting in Ray Traced Ambient Occlusion",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3311\/ppee.20209"
   },
   {
@@ -515,12 +503,6 @@ const papers = {
     "Citations":30,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-72897-6_16"
-  },
-  {
-    "Title":"Introduction to 3D Game Programming with DirectX 12",
-    "Citations":57,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9781683922902"
   },
   {
     "Title":"Distributed Resource Allocation in RF-Powered Cognitive Ambient Backscatter Networks",

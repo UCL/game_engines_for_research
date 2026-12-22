@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"Virtual reality for pediatric neuro-rehabilitation: Adaptive visual feedback of movement to engage the mirror neuron system",
     "Citations":37,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/embc.2016.7592058"
   },
   {
@@ -183,7 +183,7 @@ const papers = {
   {
     "Title":"\"Diana frente al espejo\": Una propuesta de videojuego para la prevenci\u00f3n de la violencia de pareja entre j\u00f3venes",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3109145707"
   },
   {
@@ -263,12 +263,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.47191\/ijmra\/v3-i12-18"
-  },
-  {
-    "Title":"US popular culture in the mirror of video game industry conventions",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17721\/2518-1270.2021.64.13"
   },
   {
     "Title":"The Mirror Game: Reflections on a Classic Acting Exercise.",
@@ -427,12 +421,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.66157\/japll.1.3.28"
   },
   {
-    "Title":"Motives of Mirroring in Andrei Tarkovsky\u2019s Film The Mirror",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7215169560"
-  },
-  {
     "Title":"MSYNC: Can playing the mirror game increase interpersonal synchrony in a conversation?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -453,7 +441,7 @@ const papers = {
   {
     "Title":"Through the Mirror: A Narrative-Driven Serious Game for Visual Accessibility Education",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7236939968"
   },
   {
@@ -517,12 +505,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.conengprac.2018.08.012"
   },
   {
-    "Title":"A mirror has no effect on giving in the dictator game",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5178\/lebs.2011.13"
-  },
-  {
     "Title":"IMAGE OF THE WEST IN THE MIRROR OF THE RUSSIAN PRESS: SPHERES-SOURCES OF METAPHORICAL EXPANSION",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -533,12 +515,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/00085006.2009.11092613"
-  },
-  {
-    "Title":"The (American) Way of Experiencing Video Game Violence",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14361\/9783839450512-005"
   },
   {
     "Title":"Making mirrors: sensorimotor experience directs activation of the mirror system (Commentary on Catmur et al.)",

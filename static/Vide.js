@@ -373,12 +373,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/ffj.70156"
   },
   {
-    "Title":"Say not to say.New perspectives on miscommunication",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7245838234"
-  },
-  {
     "Title":"The effects of online interaction on trust: An experimental study with Facebook primes",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

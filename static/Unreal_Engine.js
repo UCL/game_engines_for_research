@@ -67,12 +67,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3188480161"
   },
   {
-    "Title":"Shooting Game Using Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22214\/ijraset.2023.49425"
-  },
-  {
     "Title":"Game Development Using Unreal Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -83,12 +77,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.36948\/ijfmr.2025.v07i03.41000"
-  },
-  {
-    "Title":"Game project on the game engine Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7113133633"
   },
   {
     "Title":"UnrealCV: Connecting Computer Vision to Unreal Engine",
@@ -257,12 +245,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icet56879.2022.9990769"
-  },
-  {
-    "Title":"3D First-Person Shooter Game Development Using Unreal Engine 5",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22214\/ijraset.2023.51039"
   },
   {
     "Title":"Multi-Agents System for Game Development Through Unreal Engine",
@@ -485,12 +467,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7166489673"
-  },
-  {
-    "Title":"Development of a Computer Game on the Unreal Engine 5 Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7167384999"
   },
   {
     "Title":"Comparative Analysis of Modern Game Engines: Unity and Unreal Engine",

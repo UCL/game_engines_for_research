@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Google Sketchup for Game Design: Beginner's Guide",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2235784797"
-  },
-  {
     "Title":"Analyzing Strengths and Weaknesses of Modern Game Engines",
     "Citations":35,
     "Game Engine - Actual":"Unknown",

@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2186852301"
   },
   {
-    "Title":"Psychedelic Citizenship and Re-Enchantment: Affective Aesthetics as Political Instantiation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-15318-2_6"
-  },
-  {
     "Title":"Black Picket Fence",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

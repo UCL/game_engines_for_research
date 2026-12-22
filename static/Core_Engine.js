@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/jtaer21040117"
   },
   {
-    "Title":"Digital Transformation and Sustainable Land Systems: The Non-Linear Impact of Information Infrastructure on Air Quality and Carbon Mitigation",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/land15040687"
-  },
-  {
     "Title":"A Game-Theory-Based Negotiation Model for Data-Driven Vendor Engagement and Profit Growth",
     "Citations":39,
     "Game Engine - Actual":"Unknown",

@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/3665544"
   },
   {
-    "Title":"The zero-rate spread-spectrum watermarking game",
-    "Citations":79,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tsp.2003.809370"
-  },
-  {
     "Title":"Zero-sum game",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -65,18 +59,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3109307404"
-  },
-  {
-    "Title":"Zero Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3186805879"
-  },
-  {
-    "Title":"Zero-sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/1-4020-0611-x_1137"
   },
   {
     "Title":"Zero\u2010Sum Game",
@@ -211,12 +193,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5040\/9798216418221.ch-002"
   },
   {
-    "Title":"The Single Woman's Choice as a Zero-Sum Game",
-    "Citations":51,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/09502386.2013.798341"
-  },
-  {
     "Title":"Evolution as a zero-sum game for energy",
     "Citations":50,
     "Game Engine - Actual":"Unknown",
@@ -233,12 +209,6 @@ const papers = {
     "Citations":45,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.1808080"
-  },
-  {
-    "Title":"ARRIVAL: A Zero-Player Graph Game in NP \u2229 coNP",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-44479-6_14"
   },
   {
     "Title":"\"Skin in the Game\": Zero Downpayment Mortgage Default",
@@ -421,12 +391,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2899582439"
   },
   {
-    "Title":"The Zero-Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781315365398-16"
-  },
-  {
     "Title":"Zero Sum Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -517,12 +481,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/0-387-28154-1_12"
   },
   {
-    "Title":"On zero-sum game formulation of non zero-sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1809.02984"
-  },
-  {
     "Title":"Money: A Zero-Sum Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -581,12 +539,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21947440"
-  },
-  {
-    "Title":"Is Democracy a Zero-Sum Game?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798216496854.ch-4"
   },
   {
     "Title":"Non-zero sum game with priority as Dynkin's game",

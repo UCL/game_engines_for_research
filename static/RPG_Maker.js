@@ -177,7 +177,7 @@ const papers = {
   {
     "Title":"Game Sejarah Terbentuknya Kota Samarinda Menggunakan Role Playing Game (RPG) Maker VX Ace",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker VX Ace",
     "Link":"https:\/\/doi.org\/10.20895\/infotel.v8i1.52"
   },
   {
@@ -399,7 +399,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME RPG MAKER MV UNTUK MENUNJANG KREATIFITAS SISWA DALAM BELAJAR MATEMATIKA",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/openalex.org\/W3113045807"
   },
   {
@@ -417,7 +417,7 @@ const papers = {
   {
     "Title":"PEMBANGUNAN ROLE PLAYING GAME KESATRIA ASTINA BERDASARKAN PEWAYANGAN JAWA MENGGUNAKAN RPG MAKER VX ACE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker VX Ace",
     "Link":"https:\/\/openalex.org\/W1534912953"
   },
   {
@@ -509,12 +509,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3162069000"
-  },
-  {
-    "Title":"IMPLEMENTASI RPG MAKER MV PADA GAME RPG TOWER OF ETERNITY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.56127\/jts.v2i3.983"
   },
   {
     "Title":"Educational Game Development RPG (Role-Playing Game) Introduction of Department for Prospective Students Using RPG Maker MV",

@@ -87,13 +87,13 @@ const papers = {
   {
     "Title":"Pengembangan Media Pembelajaran Berbasis Game Ular Tangga Digital Pada Materi Asmaul Husna Kelas VII di SMP NU Palangka Raya",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7218164187"
   },
   {
     "Title":"Pengembangan Media Game Edukasi berbasis Macromedia flash Mata Pelajaran Matematika Materi Pecahan Di Kelas IV SD NU Sleman",
     "Citations":19,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.31603\/edukasi.v12i2.4227"
   },
   {
@@ -401,12 +401,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2890124680"
-  },
-  {
-    "Title":"PENGGUNAAN METODE SMART GAME DAN PEMBELAJARAN KOOPERATIF TIPE MAKE A MATCH UNTUK MENINGKATKAN KEMAMPUAN MENYEBUTKAN NAMA-NAMA DAN TUGAS-TUGAS MALAIKAT ALLAH DI KELAS VII A SMP NU SHOFIYATUL HUDA CIANJUR",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15575\/ath.v3i1.4200"
   },
   {
     "Title":"THE PROBLEMS FACED BY ENGLISH TEACHER IN TEACHING LISTENING AT SMP NU BULULAWANG",

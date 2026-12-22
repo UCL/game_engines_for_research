@@ -543,7 +543,7 @@ const papers = {
   {
     "Title":"CAVE Challenges and Use Cases: A Case Study of the X-SITE CAVE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.1109\/vrw70859.2026.00042"
   },
   {

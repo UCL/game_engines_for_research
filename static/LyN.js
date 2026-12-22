@@ -121,12 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/0168-8510(88)90030-9"
   },
   {
-    "Title":"Clinical Case Slide - Hip and Pelvis I",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1249\/01.mss.0000433715.02235.33"
-  },
-  {
     "Title":"NANOS News",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

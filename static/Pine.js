@@ -67,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.envpol.2019.113159"
   },
   {
-    "Title":"Landscape factors influencing predation on capercaillie nests by two competing mesopredators: pine marten and red fox",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/wlb3.01445"
-  },
-  {
     "Title":"Large game shooting in Thibet, the Himalayas, and northern India",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -445,12 +439,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W120883751"
   },
   {
-    "Title":"The Fort Valley Experimental Forest, ponderosa pine, and wildlife habitat research",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2112355422"
-  },
-  {
     "Title":"Tending Spruce and Pine stands barked by game.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -521,12 +509,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W346196512"
-  },
-  {
-    "Title":"Siricid Parasitoids (Hymenoptera: Ichneumonidae) From Eastern White Pine and Associated Pine Species in Southern Appalachia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18474\/jes21-08"
   },
   {
     "Title":"Large Game Distribution Camera Study at Los Alamos National Laboratory [Poster]",

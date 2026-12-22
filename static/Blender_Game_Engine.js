@@ -81,14 +81,8 @@ const papers = {
   {
     "Title":"Real-Time Particle Systems in the Blender Game Engine",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W108336113"
-  },
-  {
-    "Title":"Google Sketchup for Game Design: Beginner's Guide",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2235784797"
   },
   {
     "Title":"Immersive Gaming in a Hemispherical Dome Case study: Blender Game Engine",
@@ -214,12 +208,6 @@ const papers = {
     "Title":"The Blender Game Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b19734-27"
-  },
-  {
-    "Title":"The Blender Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/b11922-23"
   },
   {
@@ -267,7 +255,7 @@ const papers = {
   {
     "Title":"Design and Development of a Real-Time, Low-Cost IMU Based Human Motion Capture System",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-10-3935-5_17"
   },
   {

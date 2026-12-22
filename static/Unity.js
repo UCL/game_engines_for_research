@@ -111,7 +111,7 @@ const papers = {
   {
     "Title":"Detecting Video Game-Specific Bad Smells in Unity Projects",
     "Citations":45,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1145\/3379597.3387454"
   },
   {
@@ -175,12 +175,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.23919\/mipro.2017.7973661"
   },
   {
-    "Title":"Game Character Creation with Blender and Unity",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3212377751"
-  },
-  {
     "Title":"Adaptive artificial intelligence in RPG-game on the Unity game engine",
     "Citations":22,
     "Game Engine - Actual":"Unknown",
@@ -225,14 +219,8 @@ const papers = {
   {
     "Title":"Zetcil: Game Mechanic Framework for Unity Game Engine",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.25124\/ijait.v3i02.2779"
-  },
-  {
-    "Title":"Mastering Unity 2D Game Development",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2758702730"
   },
   {
     "Title":"Learn Unity for 2D Game Development",
@@ -275,12 +263,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.51211\/biict.v7i2.1406"
-  },
-  {
-    "Title":"Unity 3.x Game Development Essentials",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W651244046"
   },
   {
     "Title":"Game Development with Unity",
@@ -371,12 +353,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2286165500"
-  },
-  {
-    "Title":"Membuat Game Android dengan Unity 3D",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2469812377"
   },
   {
     "Title":"Unity, Difference and the 'National Game'",
@@ -581,12 +557,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5040\/9781350866096"
-  },
-  {
-    "Title":"Learn Unity Game Development - Build Six Games with Unity 2023",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350865914"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

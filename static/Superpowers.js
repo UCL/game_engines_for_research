@@ -373,12 +373,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18778\/1641-4233.22.04"
   },
   {
-    "Title":"Why do superpowers stomp in the mud: incentives for third party interventions in intrastate conflicts",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217601218"
-  },
-  {
     "Title":"Game Theory and the Metaphor of Chess in the late Cold War Period",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -449,12 +443,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5604\/01.3001.0013.6425"
-  },
-  {
-    "Title":"A coming age of micro game of power: History and reality",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37458\/ssj.1.1.7"
   },
   {
     "Title":"World Domination Games and its Impact on the 21st Century",

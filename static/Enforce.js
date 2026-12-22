@@ -259,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.31234\/osf.io\/7vw8e"
   },
   {
-    "Title":"A machine learning framework for solving high-dimensional mean field game and mean field control problems",
-    "Citations":338,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1073\/pnas.1922204117"
-  },
-  {
     "Title":"Diversity of reproduction rate supports cooperation in the prisoner's dilemma game on complex networks",
     "Citations":194,
     "Game Engine - Actual":"Unknown",
@@ -293,12 +287,6 @@ const papers = {
     "Citations":60,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.landusepol.2020.105049"
-  },
-  {
-    "Title":"Rewarding Policemen Increases Crime. Another Surprising Result from the Inspection Game",
-    "Citations":89,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11127-004-6166-x"
   },
   {
     "Title":"Game theoretic analysis of security in mobile ad hoc networks",
@@ -391,12 +379,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/1953005.1953006"
   },
   {
-    "Title":"Game-theoretic hypergraph matching with density enhancement",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.patcog.2022.109035"
-  },
-  {
     "Title":"Teaching Objectives of a Simulation Game for Computer Security",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
@@ -457,12 +439,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2382641996"
   },
   {
-    "Title":"Payoff control in game theory",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1360\/ssi-2022-0263"
-  },
-  {
     "Title":"The name game: tradition and change",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -485,12 +461,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/csci62032.2023.00084"
-  },
-  {
-    "Title":"Zero-Determinant Strategies in Winner Takes All Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23919\/chicc.2019.8866010"
   },
   {
     "Title":"Pre-2004 real burdens - the end game",

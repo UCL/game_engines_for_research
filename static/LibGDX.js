@@ -205,12 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3324-5_3"
   },
   {
-    "Title":"Alternative Sources of User Input",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3324-5_13"
-  },
-  {
     "Title":"Getting Started with Java and LibGDX",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

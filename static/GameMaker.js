@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"High-Level Specification of Games",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-03737-5_22"
   },
   {
@@ -105,7 +105,7 @@ const papers = {
   {
     "Title":"GAME DEVELOPMENT SOFTWARE TOOLS IN HIGHER EDUCATIONAL INSTITUTIONS: EXPERIENCE OF UKRAINE, TURKEY AND BULGARIA",
     "Citations":26,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3, GameMaker, Unity, Godot, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.33407\/itlt.v78i4.3370"
   },
   {
@@ -313,12 +313,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2912169396"
   },
   {
-    "Title":"The 3D Game Maker Entry Level 3D Game Creation: Practical Tips & Techniques",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2915041415"
-  },
-  {
     "Title":"Izrada ra\u010dunalne igre u okru\u017eenju GameMaker",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -411,7 +405,7 @@ const papers = {
   {
     "Title":"Supporting the Development of Interactive Storytelling Skills in Teenagers",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/11736639_46"
   },
   {

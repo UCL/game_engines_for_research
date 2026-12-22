@@ -17,12 +17,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.70849\/ijsci03022605821"
-  },
-  {
-    "Title":"Free TikTok followers 50 free tiktok followers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209202503"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

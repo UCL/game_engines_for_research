@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"GaDeVi - Game Development Integrating Tracking and Visualization Devices into Virtools",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.5220\/0001755003130321"
   },
   {
@@ -75,13 +75,13 @@ const papers = {
   {
     "Title":"Design and development of educational game based on Virtools",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2351616060"
   },
   {
     "Title":"Design and Implementation of Educational and Intrudes Game Based on Virtools",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2354826936"
   },
   {
@@ -135,7 +135,7 @@ const papers = {
   {
     "Title":"Computer game technology, collaborative software environments and participatory design",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W1546077347"
   },
   {
@@ -195,7 +195,7 @@ const papers = {
   {
     "Title":"3D modelling and programming of multiplayer virtual technical support game environment in Art, Design & Architecture",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W190681250"
   },
   {
@@ -225,7 +225,7 @@ const papers = {
   {
     "Title":"Application of embedded technology in 3D video game based on single chip",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2388914970"
   },
   {

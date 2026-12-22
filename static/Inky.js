@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/catl.31201"
   },
   {
-    "Title":"Dead Dog",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/00265667-11047030"
-  },
-  {
     "Title":"Analysing dialog systems in story-driven games",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

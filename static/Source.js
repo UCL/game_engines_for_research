@@ -61,12 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2508.13009"
   },
   {
-    "Title":"Source-Load Coordinated Optimization Framework for Distributed Energy Systems Using Quasi-Potential Game Method",
-    "Citations":83,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23919\/pcmp.2024.000161"
-  },
-  {
     "Title":"The right game: Use game theory to shape strategy",
     "Citations":346,
     "Game Engine - Actual":"Unknown",
@@ -89,12 +83,6 @@ const papers = {
     "Citations":115,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1155\/2009\/452907"
-  },
-  {
-    "Title":"How is video game development different from software development in open source?",
-    "Citations":106,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3196398.3196418"
   },
   {
     "Title":"The Source Identification Game: An Information-Theoretic Perspective",
@@ -229,12 +217,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icassp.2012.6288236"
   },
   {
-    "Title":"Free\/Open Source Software Development Practices in the Computer Game Community",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2115569934"
-  },
-  {
     "Title":"A Reliability Game for Source Factors and Situational Awareness Experimentation",
     "Citations":15,
     "Game Engine - Actual":"Unknown",
@@ -269,12 +251,6 @@ const papers = {
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3014259915"
-  },
-  {
-    "Title":"Stream-A-Game: An open-source mobile Cloud Gaming platform",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/netgames.2015.7383002"
   },
   {
     "Title":"An Information Source Selection Model Based on Evolutionary Game Theory",
@@ -413,12 +389,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3030868368"
-  },
-  {
-    "Title":"A NEW SOURCE FOR MIDDLETON'S A GAME AT CHESS",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/nq\/27-2-157"
   },
   {
     "Title":"On improving the performance of an open-source oriental game",

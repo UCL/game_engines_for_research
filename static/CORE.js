@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1090\/s0002-9947-1961-0127437-2"
   },
   {
-    "Title":"Bounds for the core of a game and the t-value",
-    "Citations":258,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2121652797"
-  },
-  {
     "Title":"The epsilon core of a large replica game",
     "Citations":132,
     "Game Engine - Actual":"Unknown",
@@ -95,12 +89,6 @@ const papers = {
     "Citations":70,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/0899-8256(90)90017-o"
-  },
-  {
-    "Title":"A natural selection from the core of a TU game: the core-center",
-    "Citations":68,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s00182-007-0074-5"
   },
   {
     "Title":"The core of an m-sided assignment game",
@@ -173,12 +161,6 @@ const papers = {
     "Citations":24,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.24963\/ijcai.2020\/480"
-  },
-  {
-    "Title":"The irreducible Core of a minimum cost spanning tree game",
-    "Citations":36,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf01414212"
   },
   {
     "Title":"Characterization of the extreme core allocations of the assignment game",
@@ -295,28 +277,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7249\/r0874"
   },
   {
-    "Title":"Game Solutions, Probability Transformations and the Core.",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2731724583"
-  },
-  {
-    "Title":"The core of a strategic game",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/bejte-2017-0155"
-  },
-  {
     "Title":"Core implementation via dynamic game forms",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/bf00295860"
-  },
-  {
-    "Title":"On the core of a land trading game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0166-0462(91)90054-q"
   },
   {
     "Title":"ON THE CORE OF THE NETWORK DESIGN GAME",
@@ -449,12 +413,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3033376477"
-  },
-  {
-    "Title":"A cardinally convex game with empty core",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3122488569"
   },
   {
     "Title":"Transferable-utility \u03b2-core of discontinuous game",

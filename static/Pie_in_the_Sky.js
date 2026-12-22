@@ -19,18 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10691-022-09509-2"
   },
   {
-    "Title":"The promise of perennials: Working through the challenges of perennial grain crop development",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2134\/csa2016-61-11-1"
-  },
-  {
-    "Title":"Disco Knights: Hidden Heroes of the New York Dance Music Underground",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/466679"
-  },
-  {
     "Title":"Developing Leaders in Anesthesiology: A Practical Framework",
     "Citations":12,
     "Game Engine - Actual":"Unknown",
@@ -41,12 +29,6 @@ const papers = {
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1890\/1540-9295-7.2.63"
-  },
-  {
-    "Title":"Book of the Month: The 21st Century Brain",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/014107680509800817"
   },
   {
     "Title":"Falling Off a Tightrope: Compromise and Accomodation in The War Between Creationism and Evolution",

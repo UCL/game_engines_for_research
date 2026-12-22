@@ -55,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/fie.2010.5673665"
   },
   {
-    "Title":"Beginning XNA 2.0 Game Programming: From Novice to Professional",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W206365910"
-  },
-  {
     "Title":"Microsoft XNA Game Studio Creator's Guide",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -107,12 +101,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2067142615"
-  },
-  {
-    "Title":"Learning XNA 3.0: XNA 3.0 Game Development for the PC, Xbox 360, and Zune",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2413865824"
   },
   {
     "Title":"Teaching game programming using XNA",
@@ -355,12 +343,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7250454625"
   },
   {
-    "Title":"APLIKASI XNA GAME STUDIO 3.0 DALAM GAME ROLE PLAYING GAME (RPG) DUA DIMENSI MENGGUNAKAN METODE TURN BASED SYSTEM",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7250689123"
-  },
-  {
     "Title":"XNA Fundamental Game Programming Concepts",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -443,12 +425,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3199527551"
-  },
-  {
-    "Title":"A Crash Course in XNA: Pong: The Hello World of Game Development",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0980-5_2"
   },
   {
     "Title":"CS Masters' Thesis Defense Title: NeevEngine: Using XNA Game Studio for Serious Game Design and Development",

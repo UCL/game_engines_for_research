@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2789263800"
   },
   {
-    "Title":"Jessica Taylor at the 2014 Homecoming Football Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2791704184"
-  },
-  {
     "Title":"Taylor, Elizabeth: A Game of Hide and Seek",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -137,12 +131,6 @@ const papers = {
     "Citations":24,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/3799195"
-  },
-  {
-    "Title":"A Collar for Identification of Big Game",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3797601"
   },
   {
     "Title":"Mathematics for 3D Game Programming and Computer Graphics, Second Edition",

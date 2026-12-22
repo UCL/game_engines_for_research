@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0028-5_29"
   },
   {
-    "Title":"Project 10: Do-It-Yourself Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0634-7_29"
-  },
-  {
     "Title":"Arcade-style Game Using the Unity Game Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -93,7 +87,7 @@ const papers = {
   {
     "Title":"Hacc-Man: An Arcade Game for Jailbreaking LLMs",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3656156.3665432"
   },
   {

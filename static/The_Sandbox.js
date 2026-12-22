@@ -97,22 +97,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0237870"
   },
   {
-    "Title":"Data Mining Algorithm Testing For SAND Metaverse Forecasting",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33633\/jais.v7i3.7155"
-  },
-  {
     "Title":"Artefacts: Minecraft meets collaborative interactive evolution",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/cig.2016.7860434"
-  },
-  {
-    "Title":"Minecraft as a Creative Tool: A Case Study",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/978-1-4666-8200-9.ch047"
   },
   {
     "Title":"MineLoC: A Rapid Production of Lab-on-a-Chip Biosensors Using 3D Printer and the Sandbox Game, Minecraft",
@@ -131,12 +119,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W67215084"
-  },
-  {
-    "Title":"Teachers\u2019 framing and dialogic facilitation of Minecraft in the L1 classroom",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21248\/l1esll.2022.22.2.364"
   },
   {
     "Title":"Development of algebra learning game media by integrating metaverse technology for interactive mathematics learning",
@@ -307,12 +289,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3137077049"
   },
   {
-    "Title":"El rinc\u00f3n del arenero para el desarrollo psicomotor en los ni\u00f1os del subnivel inicial en la Unidad Educativa \" Alejandro D\u00e1valos Calle\".",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3161528594"
-  },
-  {
     "Title":"Evaluating User Experience in Sandbox Game\u2019s Development Environment in Higher Education",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -469,12 +445,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5194\/gc-4-475-2021"
   },
   {
-    "Title":"Descriptive Statistics and Demographic Evolution of the Minecraft Player Base (2011\u20132026)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17615\/8bmf-mw86"
-  },
-  {
     "Title":"Governing Online Goods: Maturity and Formalization in Minecraft, Reddit, and World of Warcraft Communities",
     "Citations":27,
     "Game Engine - Actual":"Unknown",
@@ -489,7 +459,7 @@ const papers = {
   {
     "Title":"Immersive Brand Experiences in The Metaverse: A Qualitative Study of Consumer-Brand Interactions in Virtual Space",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox, The Sandbox",
     "Link":"https:\/\/doi.org\/10.70764\/gdpu-jmb.2025.1(1)-03"
   },
   {

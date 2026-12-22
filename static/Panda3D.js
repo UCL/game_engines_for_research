@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3758\/s13428-013-0322-5"
   },
   {
-    "Title":"Google Sketchup for Game Design: Beginner's Guide",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2235784797"
-  },
-  {
     "Title":"Analyzing Strengths and Weaknesses of Modern Game Engines",
     "Citations":35,
     "Game Engine - Actual":"Unknown",
@@ -27,7 +21,7 @@ const papers = {
   {
     "Title":"Design of a Low Cost Multiple User Virtual Environment for Rehabilitation (MUVER) of Patients with Stroke",
     "Citations":21,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Panda3D",
     "Link":"https:\/\/doi.org\/10.3233\/978-1-58603-964-6-319"
   },
   {
@@ -57,7 +51,7 @@ const papers = {
   {
     "Title":"High-Level Specification of Games",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-03737-5_22"
   },
   {
@@ -75,13 +69,13 @@ const papers = {
   {
     "Title":"Roadwork Site 3D Virtual Visualization Using Open Source Game Engine and Open Information Transfer",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Panda3D",
     "Link":"https:\/\/doi.org\/10.22260\/isarc2014\/0094"
   },
   {
     "Title":"PyBatchRender: A Python Library for Batched 3D Rendering at Up to One Million FPS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Panda3D",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2601.01288"
   },
   {

@@ -135,7 +135,7 @@ const papers = {
   {
     "Title":"Perceptual learning of prosthetic vision using video game training",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1167\/jov.25.12.12"
   },
   {
@@ -409,12 +409,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1063\/5.0299041"
   },
   {
-    "Title":"Homo Ludens, Game, Competition, Random, Poetic Vision.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7133458982"
-  },
-  {
     "Title":"3D Escape Game on Chicken Vision - Playthrough",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -431,12 +425,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.22752297"
-  },
-  {
-    "Title":"Gesture Flow: Vision-Based Game Control",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22214\/ijraset.2026.85917"
   },
   {
     "Title":"Use of game sports to improve students 'vision",

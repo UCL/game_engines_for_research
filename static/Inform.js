@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2793107.2793128"
   },
   {
-    "Title":"What makes a good game?: using reviews to inform design",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W154557853"
-  },
-  {
     "Title":"What makes a good game? Using reviews to inform design",
     "Citations":31,
     "Game Engine - Actual":"Unknown",
@@ -69,7 +63,7 @@ const papers = {
   {
     "Title":"A Character in Your Hand: Puppetry to Inform Game Controls",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2018i1.953"
   },
   {
@@ -141,7 +135,7 @@ const papers = {
   {
     "Title":"COVID-Game: A Serious Game to Inform About Coronavirus",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-6684-4291-3.ch011"
   },
   {

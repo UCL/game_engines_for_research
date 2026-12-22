@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3109\/14639239709089835"
   },
   {
-    "Title":"Brain Training Game Improves Executive Functions and Processing Speed in the Elderly: A Randomized Controlled Trial",
-    "Citations":440,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0029676"
-  },
-  {
     "Title":"An open trial assessment of \"The Number Race\", an adaptive computer game for remediation of dyscalculia.",
     "Citations":413,
     "Game Engine - Actual":"Unknown",
@@ -199,12 +193,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1186\/1471-244x-6-48"
   },
   {
-    "Title":"Trial under the game laws",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/nq\/s7-iii.64.221"
-  },
-  {
     "Title":"Psychological paradox of game software trial",
     "Citations":14,
     "Game Engine - Actual":"Unknown",
@@ -361,12 +349,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32388\/bqpnhr"
   },
   {
-    "Title":"Review of: \"A trial-dependent N-player game\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/7472xs"
-  },
-  {
     "Title":"Review of: \"A trial-dependent game with N-player\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -395,12 +377,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.32388\/lx8saa"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent game with N-player\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/l8aj9h"
   },
   {
     "Title":"Review of: \"A trial-dependent N-player game\"",
@@ -567,7 +543,7 @@ const papers = {
   {
     "Title":"Simulation Review : TRIAL LAWYER, THE JURISPRUDENCE GAME (1977). Trial Lawyer, P.O. Box 1903, Chicago, Illinois 60690",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/104687818001100309"
   },
   {

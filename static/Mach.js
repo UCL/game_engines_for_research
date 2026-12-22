@@ -103,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/j.1467-8659.2011.01991.x"
   },
   {
-    "Title":"Optimal shape design and transition uncertainty analysis of transonic axisymmetric natural laminar flow nacelle at high Reynolds number",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ast.2022.107345"
-  },
-  {
     "Title":"Robust Failure Detection for Reentry Vehicle Attitude Control Systems",
     "Citations":24,
     "Game Engine - Actual":"Unknown",
@@ -137,12 +131,6 @@ const papers = {
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/09500340701633113"
-  },
-  {
-    "Title":"Antisocial personality disorder evaluation with the prisoner's dilemma",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W97835134"
   },
   {
     "Title":"A Fast and Robust Adaptive Methodology for Airfoil Design Under Uncertainties based on Game Theory and Self-Organising-Map Theory",
@@ -303,7 +291,7 @@ const papers = {
   {
     "Title":"Atomix for Microsoft Kinect for Windows",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W7135599380"
   },
   {
@@ -373,12 +361,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1588762622"
   },
   {
-    "Title":"\u2018Real-time\u2019 virtual reality and the limits of immersion",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/screen\/hjaa058"
-  },
-  {
     "Title":"Active Boattailing and Aerodynamic Control Fins for Maneuvering Weapons",
     "Citations":15,
     "Game Engine - Actual":"Unknown",
@@ -427,12 +409,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.ast.2020.106449"
   },
   {
-    "Title":"Trajectory Coupled Aerothermodynamics Modeling for Atmospheric Entry Probes at Hypersonic Velocities",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2514\/6.2006-1034"
-  },
-  {
     "Title":"Aero-Optical Demonstration Test in the AEDC Hypervelocity Wind Tunnel 9,",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -479,12 +455,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/s003181910004599x"
-  },
-  {
-    "Title":"Parallel Hierarchical Evolutionary Algorithms for Multicriteria Design Optimization Problems in Aerospace Engineering",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2514\/6.2003-1697"
   },
   {
     "Title":"An\u00e0lisi i quantificaci\u00f3 de les accions i el temps de joc en l'hoquei sobre patins en equips de l'OK Lliga",

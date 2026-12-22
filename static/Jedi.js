@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003298298-20"
   },
   {
-    "Title":"Padawan to Jedi: Using Reinforcement Learning to Train an Agent to Play Mancala",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2956510159"
-  },
-  {
     "Title":"Star Wars Jedi Knight \u2013 Jedi Academy: a jornada do her\u00f3i no video game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -127,12 +121,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7221406865"
   },
   {
-    "Title":"Friends, Foes, Servants, or Subordinates?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13173\/9783447126656.105"
-  },
-  {
     "Title":"Level of Detail for 3D Graphics",
     "Citations":245,
     "Game Engine - Actual":"Unknown",
@@ -173,18 +161,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1097\/aln.0000000000001716"
-  },
-  {
-    "Title":"A Red Light Sabre to Go, and Other Histories of the Present: Tara Brabazon",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.1761"
-  },
-  {
-    "Title":"From arcades to apps",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/igic.2012.6329829"
   },
   {
     "Title":"Star Wars Episode 1: The Phantom Menace: Prima's Official Strategy Guide",

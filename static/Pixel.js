@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2467696.2467747"
   },
   {
-    "Title":"Generating Pixel Art Character Sprites using GANs",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/sbgames56371.2022.9961120"
-  },
-  {
     "Title":"From Paper to Pixel: The Digitalization of a Serious Game",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -311,12 +305,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003147893-23"
-  },
-  {
-    "Title":"Perancangan Arcade Shooter Video Game Bertema Mecha Dan Gaya Visual Pixel Art Kontemporer",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12962\/j23373520.v10i1.59942"
   },
   {
     "Title":"Pixel art for game developers",
@@ -531,7 +519,7 @@ const papers = {
   {
     "Title":"The Design and Visual Assets Two-dimension Educational Game \u201cInfinity Of Kuku\u201d By Using Pixel Art Style: Design and Visual Assets Two-dimension Educational Game \u201cInfinity Of Kuku\u201d By Using Pixel Art Style",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W7219340986"
   },
   {

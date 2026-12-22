@@ -103,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/02640414.2015.1057210"
   },
   {
-    "Title":"STRIDE: A Tool-Assisted LLM Agent Framework for Strategic and Interactive Decision-Making",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2405.16376"
-  },
-  {
     "Title":"Comparison of Training and Game Demands of National Level Cricketers",
     "Citations":64,
     "Game Engine - Actual":"Unknown",
@@ -353,12 +347,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.15547\/tjs.2019.s.01.122"
-  },
-  {
-    "Title":"Picturing the Beautiful Game: A History of Soccer in Visual Culture and Art",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/jsporthistory.47.2.0175"
   },
   {
     "Title":"Dominique Braga\u2019s Literary Stride",

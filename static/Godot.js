@@ -237,7 +237,7 @@ const papers = {
   {
     "Title":"Vergleichende Analyse der Spiele-Engines Unity und Godot hinsichtlich ihrer Benutzbarkeit",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Godot",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.19496390"
   },
   {
@@ -319,12 +319,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.30604\/jti.v7i2.665"
   },
   {
-    "Title":"Game development based on GODOT ENGINE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217692626"
-  },
-  {
     "Title":"Educational Materials for Game Development in the Godot Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -345,14 +339,8 @@ const papers = {
   {
     "Title":"DESENVOLVIMENTO DE JOGOS UTILIZANDO A PLATAFORMA GODOT",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.47820\/recima21.v7i11.9462"
-  },
-  {
-    "Title":"Development of a strategy game using the godot engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7242552985"
   },
   {
     "Title":"GDExtAbility: game ability system for Godot",

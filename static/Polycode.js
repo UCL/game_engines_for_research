@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.24224\/2227-1295-2022-11-8-166-184"
   },
   {
-    "Title":"LINGUOCREATIVE ASPECT OF MEMETIC POLYCODE UNITS ON THE INTERNET",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18522\/1995-0640-2022-4-25-36"
-  },
-  {
     "Title":"VISUAL AND VERBAL PRECEDENCE AS AN AESTHETIC-EVALUATION MARKER IN USER GENERATED CONTENT",
     "Citations":1,
     "Game Engine - Actual":"Unknown",

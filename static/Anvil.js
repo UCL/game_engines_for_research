@@ -61,12 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.31119\/pe.2019.6.2.1"
   },
   {
-    "Title":"What birds have done with me",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.58389"
-  },
-  {
     "Title":"PADDED HEADGEAR IN CONTACT FOOTBALL \u2013 INERTIA OR MOMENTUM?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

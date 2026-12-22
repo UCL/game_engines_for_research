@@ -109,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1515\/9780773563339"
   },
   {
-    "Title":"The Shapley Value, a Crown Jewel of Cooperative Game Theory",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781351241410-1"
-  },
-  {
     "Title":"Reconsidering Reconciliation: The Long Game",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -163,12 +157,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2309104454"
   },
   {
-    "Title":"Height of dental crown used to determine the age of Eneolithic large deer game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W148992569"
-  },
-  {
     "Title":"Three Dimensional Simulation and Visualization of Larix Crown Models",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -197,12 +185,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W236464041"
-  },
-  {
-    "Title":"The Period of the Great Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9780230380080_3"
   },
   {
     "Title":"Beginners play a practice game together",
@@ -421,12 +403,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1287\/msom.2021.0337"
   },
   {
-    "Title":"Long Game: A Decade of Survival After Intracanal Repair of ECR",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22037\/iej.v21i1.52855"
-  },
-  {
     "Title":"Synthesis and Structural Characterization of the Novel Compounds from the Reactions of Trimethylaluminum or Trimethylgallium with N,O-Donor Crown Ethers",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
@@ -581,12 +557,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.23677622"
-  },
-  {
-    "Title":"Fair game? Sport and the right to privacy at the Leveson Inquiry",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W868046506"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

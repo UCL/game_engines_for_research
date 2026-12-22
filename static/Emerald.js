@@ -163,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-96-4496-4_7"
   },
   {
-    "Title":"The Impact of the Global Financial Crisis on Emerging Financial Markets",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s1569-3759(2011)0000093028"
-  },
-  {
     "Title":"Organizing for Sustainable Effectiveness",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -227,12 +221,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1353\/cht.2018.0011"
-  },
-  {
-    "Title":"Risk-based remedial planning for the abandoned Emerald Glacier Mill and Tailings Site",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14288\/1.0042677"
   },
   {
     "Title":"Frontiers of Economics and Globalization",
@@ -427,12 +415,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/s1057-6290(2012)0000014016"
   },
   {
-    "Title":"Frontiers of Peace Economics and Peace Science",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s1572-8323(2011)0000016020"
-  },
-  {
     "Title":"Blue-Ribbon Papers: Behind the Professional Mask: The Autobiographies of Leading Symbolic Interactionists",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -467,12 +449,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1108\/s1041-7060(2010)0000015014"
-  },
-  {
-    "Title":"An emerald odyssey : in search of the gods of golf and Ireland",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W628315487"
   },
   {
     "Title":"Conflict and Peace in South Asia",
@@ -533,12 +509,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7216784819"
-  },
-  {
-    "Title":"\u0422\u041e\u041f\u0406\u041a\u0410 \u00ab\u0415\u041c\u0406\u0413\u0420\u0410\u0426\u0406\u0419\u041d\u041e\u0413\u041e\u00bb \u0422\u0415\u041a\u0421\u0422\u0423 \u0406\u0412\u0410\u041d\u0410 \u0424\u0420\u0410\u041d\u041a\u0410",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219733746"
   },
   {
     "Title":"Pok\u00e9Agent: minimal imitation in RL agents for Pok\u00e9mon Emerald.",

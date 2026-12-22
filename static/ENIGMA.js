@@ -55,18 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0199328"
   },
   {
-    "Title":"The Enigma of Minor Standstills",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1558\/jsa.v2i1.30213"
-  },
-  {
-    "Title":"The Enigma of Square and Triangular Halophilic Archaea",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-94-011-4838-2_27"
-  },
-  {
     "Title":"Deeply Infiltrating Endometriosis (DIE) No More: Dienogest as a Game Changer in Rectovaginal Endometriosis",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -241,12 +229,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/714041176"
   },
   {
-    "Title":"Astarte's Game: Variations in John Fowles's \"The Enigma\"",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/441680"
-  },
-  {
     "Title":"Forms and Functions of Illocutionary Speech Acts in the Film The Imitation Game",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -257,12 +239,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2905180392"
-  },
-  {
-    "Title":"Enigma: A Board Game As A Potential Tool For Biochemistry And Microbiology Learning And Integration",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.16923\/reb.v7i2.191"
   },
   {
     "Title":"Hunting, shooting and fishing: the enigma of field sports and wildlife",
@@ -287,12 +263,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/gecost60902.2024.10474684"
-  },
-  {
-    "Title":"Enigma, Audience, Locale: The Ruin as Riddle",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/1945662x.123.2.01"
   },
   {
     "Title":"THE ENIGMA OF PAKISTAN'S NUCLEAR DETERRENCE: AN ALTERNATE PERSPECTIVE",
@@ -505,12 +475,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1152\/advan.00194.2025"
   },
   {
-    "Title":"\"Vozes do Tempo\": O Enigma de Bertha Lutz no Escape Room e a Representatividade em STEAM",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14210\/cotb.v17.p842-844"
-  },
-  {
     "Title":"The Signal as Enigma: Message, Remainder, and Subjectivation in a Lacanian Signaling Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -591,7 +555,7 @@ const papers = {
   {
     "Title":"\u00ab Pi\u00e8ges \u00e0 l\u2019h\u00f4pital : gare au MHR \u00bb : cr\u00e9ation d\u2019un escape-game \u00e0 destination des soignants",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.phacli.2025.09.194"
   }
 ]}

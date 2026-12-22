@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"GRAF: graph-based runtime adaptation framework",
     "Citations":22,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Jake2",
     "Link":"https:\/\/doi.org\/10.1145\/1988008.1988026"
   },
   {
@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Analysis Of Aspect Oriented Programming Based Profiling Of Real Time Java Applicatons",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Jake2",
     "Link":"https:\/\/openalex.org\/W7139564443"
   }
 ]}

@@ -81,7 +81,7 @@ const papers = {
   {
     "Title":"GAME DEVELOPMENT SOFTWARE TOOLS IN HIGHER EDUCATIONAL INSTITUTIONS: EXPERIENCE OF UKRAINE, TURKEY AND BULGARIA",
     "Citations":26,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3, GameMaker, Unity, Godot, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.33407\/itlt.v78i4.3370"
   },
   {
@@ -99,13 +99,13 @@ const papers = {
   {
     "Title":"PERANCANGAN MEDIA PEMBELAJARAN BERBASIS GAME EDUKASI PADA MATERI BANGUN DATAR MENGGUNAKAN CONSTRUCT 3 KELAS VII SMP KARTIKA XX-6 KENDARI",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.51878\/science.v5i3.7031"
   },
   {
     "Title":"Pengembangan aplikasi nanoworld berbasis game based learning menggunakan construct 3: perkembangan teori, struktur atom, dan nanoteknologi",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.59923\/sendja.v4i2.943"
   },
   {
@@ -219,7 +219,7 @@ const papers = {
   {
     "Title":"Permainan Pemilahan Sampah Menggunakan Construct 3 Di SDN 184 Buahbatu",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.61132\/merkurius.v2i3.107"
   },
   {
@@ -291,7 +291,7 @@ const papers = {
   {
     "Title":"\u201cBasic English\u201d: An Android-Based Teaching Media for Students Grade 7th Built-in Construct 3",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.37339\/e-komtek.v7i2.1432"
   },
   {
@@ -585,7 +585,7 @@ const papers = {
   {
     "Title":"Foundations of reading - learning Malay syllable for primary school using game-based learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7116590717"
   },
   {

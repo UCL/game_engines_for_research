@@ -169,12 +169,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5070\/lr891027020"
   },
   {
-    "Title":"Ninja Catchers and Chivalrous Eagles: Taiwan Baseball and a Globalized Taiwan Identity",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W172847393"
-  },
-  {
     "Title":"No Minor Accomplishment: The Revival of New Jersey Professional Baseball",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -259,12 +253,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2605996199"
   },
   {
-    "Title":"Bel the Weather Girl: A Party for Clouds: Thunderstorms",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2744320441"
-  },
-  {
     "Title":"Marketing po\u010d\u00edta\u010dov\u00e9 hry z pohledu youtubera",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -333,7 +321,7 @@ const papers = {
   {
     "Title":"Chanting Cupcake",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-16466-8_3"
   },
   {
@@ -359,12 +347,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.63485\/y81xy-3n353"
-  },
-  {
-    "Title":"Mary Dooley oral history interview by Deborah Anderson Silvers, November 14, 2007",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W44223040"
   },
   {
     "Title":"The Football Programme a History and Guide",
@@ -401,24 +383,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7145836016"
-  },
-  {
-    "Title":"The video game as a narrative medium, a form of learning, and the consolidation of the historical narrative",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7160970993"
-  },
-  {
-    "Title":"Thunder Rolls! The World of Blind Baseball",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59236\/emro.v27i7a419"
-  },
-  {
-    "Title":"8-bit Magic in the Air: Double Diegesis and Existential Authenticity in Adventures in the Magic Kingdom",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7162159859"
   },
   {
     "Title":"GAMERS' MOTIVATION FOR MAKING MICROTRANSACTIONS IN THE GAMES THEY PLAY: A CASE STUDY OF THE SMALL DISCORD WAR THUNDER COMMUNITY IN INDONESIA",
@@ -473,12 +437,6 @@ const papers = {
     "Citations":32,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/s0009640709990412"
-  },
-  {
-    "Title":"Optymalizacja Treningu Sportowego W Pi\u0142ce No\u017cnej Na Przyk\u0142adzie Pi\u0142karzy Iv Ligowego Zespo\u0142u \u201eGrom Osie\u201d = Optimization Of Sports Training In Football For Example Iv Football League Team, \"Grom Osie\"",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.188112"
   },
   {
     "Title":"Back-of-the-envelope physics",

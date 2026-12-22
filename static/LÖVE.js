@@ -121,12 +121,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1002009157"
   },
   {
-    "Title":"The Love-Game Comedy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3717991"
-  },
-  {
     "Title":"I love this game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -533,12 +527,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14325\/mississippi\/9781496825384.003.0003"
-  },
-  {
-    "Title":"When love is a game of improvisation ...",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4298283968"
   },
   {
     "Title":"5. Love Game and Masquerade: Dal\u00ed\/Lorca",

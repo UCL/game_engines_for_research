@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Haptic hardware support in a 3D game engine",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Crystal Space",
     "Link":"https:\/\/openalex.org\/W2116908379"
   },
   {
@@ -23,12 +23,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2373898786"
-  },
-  {
-    "Title":"MAC Game Programming",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2409731681"
   },
   {
     "Title":"Design and implementation custom plug-in based on Crystal Space",

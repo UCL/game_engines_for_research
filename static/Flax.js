@@ -209,18 +209,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icsintesa68165.2025.11413671"
-  },
-  {
-    "Title":"30 Years Later. Unjustly Forgotten Discovery: The Snap Point in the Stem of Flax",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26855\/ppe.2025.06.004"
-  },
-  {
-    "Title":"Scalability and Commercialization of 3D\/4D\u2010Printed Biocomposites",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781394440399.ch8"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -267,7 +267,7 @@ const papers = {
   {
     "Title":"Roblox Studio: Proposal for an educational game on the Roblox platform as a tool for teaching computer networks",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7120656310"
   },
   {
@@ -423,7 +423,7 @@ const papers = {
   {
     "Title":"Perancangan Game Parkour 3D Sebagai Media Pembelajaran Edukatif Berhitung Berbasis Roblox Studio",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox, Unity",
     "Link":"https:\/\/doi.org\/10.61306\/jnastek.v6i2.427"
   },
   {
@@ -591,7 +591,7 @@ const papers = {
   {
     "Title":"Analysis of User Behavior Toward Virtual Item Purchases in the Roblox Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.26740\/jeisbi.v7i4.82172"
   },
   {

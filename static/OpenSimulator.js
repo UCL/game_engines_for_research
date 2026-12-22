@@ -105,13 +105,13 @@ const papers = {
   {
     "Title":"TEACHING SUSTAINABILITY AND AGENDA 2030 TOPICS IN VIRTUAL WORLDS",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2021.1060"
   },
   {
     "Title":"Enhancing trustability in MMOGs environments",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/openalex.org\/W2621853822"
   },
   {

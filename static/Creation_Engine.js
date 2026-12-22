@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1119\/1.5080224"
   },
   {
-    "Title":"A Social Humanoid Robot as a Playfellow for Vocabulary Enhancement",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/irc.2018.00044"
-  },
-  {
     "Title":"Investigating the Usability of the Leap Motion Controller: Gesture-Based Interaction with a 3D Virtual Environment",
     "Citations":13,
     "Game Engine - Actual":"Unknown",

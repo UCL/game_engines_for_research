@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jclepro.2021.129916"
   },
   {
-    "Title":"Sensor importance-aware dual-branch cGAN: High-fidelity synchronous prediction of flame-schlieren images for scramjet flow fields",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ast.2026.111661"
-  },
-  {
     "Title":"Ludo game-based metaheuristics for global and engineering optimization",
     "Citations":58,
     "Game Engine - Actual":"Unknown",
@@ -83,12 +77,6 @@ const papers = {
     "Citations":33,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/3290605.3300567"
-  },
-  {
-    "Title":"Lignin as a flame retardant for biopolymers",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/b978-0-12-823702-1.00006-2"
   },
   {
     "Title":"Controllable Self\u2010Assembly of Carbon Nanotubes on Ammonium Polyphosphate as a Game\u2010Changer for Flame Retardancy and Thermal Conductivity in Epoxy Resin",
@@ -183,7 +171,7 @@ const papers = {
   {
     "Title":"A Study on the Development of a VR Game to Experience the Fire Evacuation and its Effect Analysis",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7583\/jkgs.2020.20.2.153"
   },
   {
@@ -275,12 +263,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0063-4_3"
-  },
-  {
-    "Title":"Flame Game Development: Your Guide to Creating Cross-Platform Games in 2D Using Flame Engine in Flutter 3",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0063-4"
   },
   {
     "Title":"The game Flame in attraction to raising children and the young",

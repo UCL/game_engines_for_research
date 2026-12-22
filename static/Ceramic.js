@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2377792028"
   },
   {
-    "Title":"Game On: Ceramic Discoidals from the Lamar Site",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2805312091"
-  },
-  {
     "Title":"Evolutionary game modeling of carbon emission reduction governance in the ceramic industry",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -255,7 +249,7 @@ const papers = {
   {
     "Title":"Translating Laboratory Research of BIOCERAMIC Material, Application on Computer Mouse and Bracelet, to Ameliorate Computer Work-Related Musculoskeletal Disorders",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4172\/2161-1025.1000122"
   },
   {

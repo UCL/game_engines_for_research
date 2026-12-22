@@ -47,12 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2802063684"
-  },
-  {
-    "Title":"Level 10: \u201cSilly Human \u2026\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315886794-11"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

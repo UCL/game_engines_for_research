@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1098\/rsbl.2003.0083"
   },
   {
-    "Title":"Evolutionary Double-Bind Treatment Using Radiation Therapy and Natural Killer Cell-Based Immunotherapy in Prostate Cancer",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ijrobp.2025.09.034"
-  },
-  {
     "Title":"Genomic localization of the maize cross-incompatibility gene, Gametophyte factor 1 (ga1)",
     "Citations":23,
     "Game Engine - Actual":"Unknown",

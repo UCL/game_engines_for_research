@@ -67,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.1.3411.8488"
   },
   {
-    "Title":"What\u2019s in a frame? Goal framing, trust and reciprocity",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.joep.2016.09.005"
-  },
-  {
     "Title":"Mitigating bullwhip effect in an agent-based supply chain through a fuzzy reverse ultimatum game negotiation module",
     "Citations":29,
     "Game Engine - Actual":"Unknown",
@@ -201,7 +195,7 @@ const papers = {
   {
     "Title":"Energy Profiling in Games: Introducing a Frame-Based Power Consumption Metric",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/ms.2025.3646195"
   },
   {
@@ -339,7 +333,7 @@ const papers = {
   {
     "Title":"Creating a Homemade Mobile Augmented Reality Game in a Community College Library: An Open Source Approach",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"A-Frame",
     "Link":"https:\/\/doi.org\/10.1080\/19322909.2024.2431735"
   },
   {

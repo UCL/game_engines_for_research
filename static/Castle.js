@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W157565085"
   },
   {
-    "Title":"Castle Clash Game Guide",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2558869924"
-  },
-  {
     "Title":"Our Princess Is in Another Castle: A Review of Trends in Serious Gaming for Education",
     "Citations":1113,
     "Game Engine - Actual":"Unknown",
@@ -53,12 +47,6 @@ const papers = {
     "Citations":109,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/owc\/9780198704447.001.0001"
-  },
-  {
-    "Title":"Sundanese Traditional Game \u2018Bebentengan\u2019 (Castle): Development of Learning Method Based On Sundanese Local Wisdom",
-    "Citations":77,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12973\/eu-jer.10.1.199"
   },
   {
     "Title":"The time is out of joint: Atmosphere and hauntology at Bodiam Castle",
@@ -243,7 +231,7 @@ const papers = {
   {
     "Title":"Defend Your Castle \u2013 A Mobile Augmented Reality Multiplayer Game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icgi60907.2023.10452716"
   },
   {
@@ -337,12 +325,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781315748825-4"
   },
   {
-    "Title":"The Castle of Solitude",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780429280580-17"
-  },
-  {
     "Title":"CASTLE : a video game for lateral thinking training",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -401,12 +383,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781003300465-15"
-  },
-  {
-    "Title":"Wall relief Konopi\u0161t\u011b castle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10218373"
   },
   {
     "Title":"Medieval castle.",

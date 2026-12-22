@@ -69,7 +69,7 @@ const papers = {
   {
     "Title":"Serious Games for Lean Manufacturing: The 5S Game",
     "Citations":63,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/rita.2013.2284955"
   },
   {
@@ -193,12 +193,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/266180.266350"
   },
   {
-    "Title":"Dense Overload Subgraph Induced by Cyber\u2013Physical Attacks in Smart Grid",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcsii.2022.3177460"
-  },
-  {
     "Title":"Research on the Highway Freight Overload Supervision Based on Game Theory",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -233,12 +227,6 @@ const papers = {
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7752\/jpes.2021.s6431"
-  },
-  {
-    "Title":"Against Game Theory",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781118900772.etrds0004"
   },
   {
     "Title":"Coalition Game-Based Clustering Strategy for Crossroads in VANETs",
@@ -301,12 +289,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003042709-4"
   },
   {
-    "Title":"Video Game Audio in the Metaverse and Beyond",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3593242"
-  },
-  {
     "Title":"Collaborative Intrusion Detection System in SDN Using Game Theory",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -315,7 +297,7 @@ const papers = {
   {
     "Title":"Exercise intensity during interactive video game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/s1569-1993(14)60311-8"
   },
   {
@@ -385,15 +367,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2374013901"
   },
   {
-    "Title":"Container terminals game among a port area under overload operation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2380266755"
-  },
-  {
     "Title":"Using a Serious Game to Illustrate Supervisory Control Technology",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-40030-3_34"
   },
   {

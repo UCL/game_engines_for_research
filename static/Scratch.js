@@ -159,7 +159,7 @@ const papers = {
   {
     "Title":"Virtual\/Mixed Reality Control of a Game Through Scratch",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/iv51561.2020.00119"
   },
   {
@@ -213,7 +213,7 @@ const papers = {
   {
     "Title":"2D Platformer Game Prototype on Indonesian History Using Scratch",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.35870\/ijsecs.v4i3.3070"
   },
   {

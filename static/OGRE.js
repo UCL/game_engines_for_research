@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Google Sketchup for Game Design: Beginner's Guide",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2235784797"
-  },
-  {
     "Title":"The Role of Game Engines in Game Development and Teaching",
     "Citations":25,
     "Game Engine - Actual":"Unknown",
@@ -157,12 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2991\/iccasm.2012.340"
   },
   {
-    "Title":"Overcoming Stigma: Advocacy That Counts",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1176\/pn.46.15.psychnews_46_15_7"
-  },
-  {
     "Title":"Tabula ex-cambio",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -171,13 +159,13 @@ const papers = {
   {
     "Title":"Existential Waters: On Employing a Game Engine for Artistic Expression within a Theater Play, and on the Implications of This towards Existential Games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-34292-9_31"
   },
   {
     "Title":"Mo\u017enosti 3D enginu OGRE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2258296059"
   },
   {
@@ -263,12 +251,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2991\/978-94-6463-370-2_44"
-  },
-  {
-    "Title":"The Spider Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135436809"
   },
   {
     "Title":"A Flight Simulation Tool For End-game Simulations",

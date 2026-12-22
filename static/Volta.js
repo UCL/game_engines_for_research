@@ -211,12 +211,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55738\/alaic.v22i44.1073"
   },
   {
-    "Title":"Food function and status : analysis of faunal remains from the Maya site of Pusilh\u00e1 , Belize",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W245756075"
-  },
-  {
     "Title":"Rete e gioco",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -233,12 +227,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.13128\/opus-25306"
-  },
-  {
-    "Title":"Jogos, lazer e rep\u00fadio: conex\u00f5es e identidades em Mo\u00e7ambique (1960-1984)",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3173483926"
   },
   {
     "Title":"Interac\u00e7\u00e3o e colabora\u00e7\u00e3o no contexto dos jogos : the Sims Carnival Game Creator",
@@ -285,7 +273,7 @@ const papers = {
   {
     "Title":"Violent dad in child shoes: a moment before : ViDaCS serious game in a multi-dimensional action research promoting awareness about gender-based violence perpetrators",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.6093\/978-88-6887-094-2"
   },
   {
@@ -327,7 +315,7 @@ const papers = {
   {
     "Title":"Battleship : sistema di controlli gerarchici per entit\u00e0 di gioco NPC complesse",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2567302110"
   },
   {
@@ -385,22 +373,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3018661054"
   },
   {
-    "Title":"MARKETING ESPORTIVO NO FUTEBOL: O Clube como uma Marca",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.64892\/et.v11i1.2124"
-  },
-  {
     "Title":"L\u2019Avatar come altro da s\u00e9",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3111534968"
-  },
-  {
-    "Title":"Guarigioni di Asclepio",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/20546647"
   },
   {
     "Title":"WONDER DESIGN",
@@ -577,12 +553,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7245873908"
   },
   {
-    "Title":"SISTEMI INTENZIONALI, ISTITUZIONI E CONCETTO DI DIRITTO. PER UNA RILETTURA CRITICA DELL'ISTITUZIONALISMO GIURIDICO",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7247513384"
-  },
-  {
     "Title":"Matera Citta\u0300 Narrata",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -593,12 +563,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7250783990"
-  },
-  {
-    "Title":"9 Degrees North: The ABCs of North Ghana",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20361\/g2bg6v"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -271,12 +271,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.17613\/fsms4-ws671"
   },
   {
-    "Title":"Prospectus, September 25,1984",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209107623"
-  },
-  {
     "Title":"Inscape, Vol. XXXVII, Issue 10",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

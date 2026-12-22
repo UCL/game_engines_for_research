@@ -109,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.landusepol.2021.105495"
   },
   {
-    "Title":"Birdcraft : a field book of two hundred song, game, and water birds",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.13260"
-  },
-  {
     "Title":"Road fugitive dust emission characteristics in Beijing during Olympics Game 2008 in Beijing, China",
     "Citations":32,
     "Game Engine - Actual":"Unknown",
@@ -143,12 +137,6 @@ const papers = {
     "Citations":14,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0289164"
-  },
-  {
-    "Title":"Multi-stakeholder decision analysis and comparative risk assessment for reuse\u2013recycle oriented e-waste management strategies: a game theoretic approach",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0734242x13490983"
   },
   {
     "Title":"Two-dimensional mineral dust radiative effect calculations from CALIPSO observations over Europe",
@@ -347,12 +335,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2740334231"
-  },
-  {
-    "Title":"An Overview of Dust Deposition Effect on Photovoltaic Performance in the Built Environment",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-97-8348-9_11"
   },
   {
     "Title":"Dreams and dust",

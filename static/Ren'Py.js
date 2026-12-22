@@ -405,7 +405,7 @@ const papers = {
   {
     "Title":"Digitalization through the use of Ren\u2019Py-Based interactive learning experiences in physiotherapy and rehabilitation education: a randomised, controlled, single-blind study",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.c.8397723"
   },
   {
@@ -471,7 +471,7 @@ const papers = {
   {
     "Title":"\u0418\u041d\u0422\u0415\u0413\u0420\u0410\u0426\u0418\u042f \u0418\u0413\u0420\u041e\u0412\u042b\u0425 \u0422\u0415\u0425\u041d\u041e\u041b\u041e\u0413\u0418\u0419 \u0412 \u041e\u0411\u0423\u0427\u0415\u041d\u0418\u0415 \u0414\u0415\u0422\u0415\u0419 \u041f\u0420\u0410\u0412\u0418\u041b\u0410\u041c \u0411\u0415\u0417\u041e\u041f\u0410\u0421\u041d\u041e\u0413\u041e \u041f\u041e\u0412\u0415\u0414\u0415\u041d\u0418\u042f \u0412 \u0421\u0415\u0422\u0418 \u0418\u041d\u0422\u0415\u0420\u041d\u0415\u0422: \u041e\u041f\u042b\u0422 \u0420\u0410\u0417\u0420\u0410\u0411\u041e\u0422\u041a\u0418 \u041a\u041e\u041c\u041f\u042c\u042e\u0422\u0415\u0420\u041d\u041e\u0419 \u0418\u0413\u0420\u042b",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7222371341"
   },
   {
@@ -533,12 +533,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7245700844"
-  },
-  {
-    "Title":"Izrada ra\u010dunalne igre u \u017eanru vizualne novele koriste\u0107i Ren'Py",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7245719851"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

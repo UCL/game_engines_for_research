@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1021\/ar800020y"
   },
   {
-    "Title":"Status, biology, and conservation priorities for North America's eastern Golden Eagle (Aquila chrysaetos) population",
-    "Citations":76,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1525\/auk.2011.11078"
-  },
-  {
     "Title":"Formulation of nanostructured V2O5 based screen printable ink: Toward fabrication of micro-supercapacitors",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
@@ -107,12 +101,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1061\/40737(2004)401"
-  },
-  {
-    "Title":"Network-driven Multicast Synchronization with TopoSync-SFC",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/nof50125.2020.9249138"
   },
   {
     "Title":"The Study of Children's Song as the Base of the Japanese Traditional Music Study",

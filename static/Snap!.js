@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.indcrop.2023.117979"
   },
   {
-    "Title":"30 Years Later. Unjustly Forgotten Discovery: The Snap Point in the Stem of Flax",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26855\/ppe.2025.06.004"
-  },
-  {
     "Title":"Promptable Game Models: Text-guided Game Simulation via Masked Diffusion Models",
     "Citations":39,
     "Game Engine - Actual":"Unknown",
@@ -149,12 +143,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7124180700"
-  },
-  {
-    "Title":"SNAP: A Professional American Football Database",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25066722"
   },
   {
     "Title":"NFL Game Length 2025-2026: 465 Games Timed from Kickoff to Last Snap",
@@ -501,7 +489,7 @@ const papers = {
   {
     "Title":"Efficacy of a Digital Game-Based Intervention for Children With Clinical and Subclinical Attention-Deficit\/Hyperactivity Disorder: An 8-Week Randomized Controlled Trial (Preprint)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/preprints.92767"
   },
   {
@@ -529,12 +517,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.32975741"
   },
   {
-    "Title":"Game exposure shapes intensity and performance in Division I college football",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/02640414.2026.2705698"
-  },
-  {
     "Title":"Designing A Board Game For Early Detection Of Attention Deficit Hyperactivity Disorder (ADHD) Symptoms Among Kindergarten Students At Eka Dharma Surabaya",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -551,18 +533,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7216131619"
-  },
-  {
-    "Title":"Decomposing Capillary Hysteresis: A Topology-Aware Dynamic Graphical Game for Multiphase Displacement in Pore Networks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11242-026-02362-w"
-  },
-  {
-    "Title":"IPTV Sunday Football | Best IPTV for Game-Day Sundays",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23988794"
   },
   {
     "Title":"STEM Learning with Solar Kits and Snap Circuits to Improve Elementary Students\u2019 Understanding of Electricity",

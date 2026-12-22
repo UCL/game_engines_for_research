@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"Pembuatan Permainan Lompat Karung Berbasis iOS Menggunakan GameSalad",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.14710\/jtsiskom.4.2.2016.414-424"
   },
   {

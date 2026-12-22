@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-17594-7_21"
   },
   {
-    "Title":"Peer Influences in Early Childhood Painting.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W210755066"
-  },
-  {
     "Title":"CONTEMPORARY ASPECTS IN THE FORMING OF THE ARCHITECTURAL AND ART ENVIRONMENT OF THE CITY",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

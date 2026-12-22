@@ -157,12 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.2208836"
   },
   {
-    "Title":"Conflict as a part of the Bargaining Process: Theory and Evidence",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2280414048"
-  },
-  {
     "Title":"Vem vann, egentligen? Quid Pro Quo? Analys av Andra Libanonkriget 2006",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/te.2008.925764"
   },
   {
-    "Title":"Optimization Operation Strategy for Shared Energy Storage and Regional Integrated Energy Systems Based on Multi-Level Game",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/en17071770"
-  },
-  {
     "Title":"An innovative design approach to build virtual environment systems",
     "Citations":28,
     "Game Engine - Actual":"Unknown",
@@ -211,12 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14361\/9783839471739-004"
   },
   {
-    "Title":"Who Speaks Tho Fan? Deconstructing the Constructed Language of Jade Empire",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/cyo2.45"
-  },
-  {
     "Title":"A Cultural-Linguistic Perspective on the Semantics of Chinese \u201cYu\u201d (Jade)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -363,7 +351,7 @@ const papers = {
   {
     "Title":"A Framework for Developing Multi-Agent Systems in Ambient Intelligence Scenarios",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2271116565"
   },
   {
@@ -413,12 +401,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/ahr\/122.4.1270"
-  },
-  {
-    "Title":"The Tlingit Indians",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2011537776"
   },
   {
     "Title":"i-Mode: A Primer",
@@ -561,7 +543,7 @@ const papers = {
   {
     "Title":"RADIO GHOST",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7127215513"
   },
   {

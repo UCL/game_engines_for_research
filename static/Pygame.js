@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"Improving the Mental Health of Senior Citizens using Pygame",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.1109\/iciccs51141.2021.9432276"
   },
   {
@@ -179,12 +179,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5176\/2251-2195_cseit11"
-  },
-  {
-    "Title":"Game Development with Python Using Pygame",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4108\/eai.17-6-2022.2322877"
   },
   {
     "Title":"Instant Pygame for Python Game Development How-to",
@@ -405,7 +399,7 @@ const papers = {
   {
     "Title":"VIRTUAL GAME FOR ASTHMA PATIENTS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.17148\/iarjset.2024.115100"
   },
   {
@@ -569,12 +563,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7244999010"
-  },
-  {
-    "Title":"Project 10: Do-It-Yourself Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0634-7_29"
   },
   {
     "Title":"Development of Hand Gesture Detection Application for Slap Mosquito Game Based on Image Processing",

@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"The Juba Sugar Estate Game",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/bf01112807"
   },
   {
@@ -95,12 +95,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.59236\/emro.v7i1a2360"
-  },
-  {
-    "Title":"The end game(s) of photosynthetic carbon metabolism",
-    "Citations":95,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/plphys\/kiad601"
   },
   {
     "Title":"Families, food, and pester power: beyond the blame game?",
@@ -493,12 +487,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1038\/sj.bdj.2017.1117"
   },
   {
-    "Title":"OTT Content Netflix Series  Work Content Analysis and Social Meaning",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24826\/kscs.11.4.16"
-  },
-  {
     "Title":"High risk pesticides in sugar beet protection",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -509,18 +497,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.35457\/josar.v5i1.1738"
-  },
-  {
-    "Title":"Use of Minecraft in spatial planning (an example of a former sugar factory in Pruszcz Gda\u0144ski)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26881\/jpgs.2024.2.05"
-  },
-  {
-    "Title":"Type 2 Diabetes Prediction Using Machine Learning: A Game-Changer for Healthcare",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-80839-5_3"
   },
   {
     "Title":"Differences in Blood Sugar Response After Giving Cane Sugar and Palm Sugar on Submaximal Physical Activity: a Literature Study",

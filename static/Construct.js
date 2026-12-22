@@ -201,7 +201,7 @@ const papers = {
   {
     "Title":"Pengembangan Game edukasi Matematika Berbasis Android Menggunakan Software Construct 2 terhadap Kemampuan Pemahaman Matematis",
     "Citations":35,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.53299\/jagomipa.v3i1.257"
   },
   {
@@ -451,12 +451,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3189003893"
   },
   {
-    "Title":"DEVELOPING MULTIPLAYER WEB GAME APPLICATION USING CONSTRUCT 2",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1037480451"
-  },
-  {
     "Title":"Using Freeware to Construct a Game-Based Learning System",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -543,7 +537,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN APLIKASI GAME PENGENALAN HURUF DAN ANGKA MENGGUNAKAN CONSTRUCT 2",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W3132833119"
   },
   {

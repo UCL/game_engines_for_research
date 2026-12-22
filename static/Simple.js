@@ -199,12 +199,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/3440527"
   },
   {
-    "Title":"Simple Majority Voting, Game Theory, and Resource Use",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/139591"
-  },
-  {
     "Title":"Loss of monetary discretion in a simple dynamic policy game",
     "Citations":51,
     "Game Engine - Actual":"Unknown",
@@ -251,12 +245,6 @@ const papers = {
     "Citations":28,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s11276-006-6534-1"
-  },
-  {
-    "Title":"The Counting Vector of a Simple Game",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1090\/s0002-9939-1972-0287916-7"
   },
   {
     "Title":"Stabilization of an uncertain simple fishery management game",

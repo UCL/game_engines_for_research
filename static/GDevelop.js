@@ -87,7 +87,7 @@ const papers = {
   {
     "Title":"Digital Escape Room for computer network mechanic students",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.1109\/iceta57911.2022.9974737"
   },
   {
@@ -201,7 +201,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN MEDIA PEMBELAJARAN GAME EDUKASI PADA MATERI PERANGKAT KERAS JARINGAN KOMPUTER DI UNIVERSITAS IVET",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7225367414"
   },
   {
@@ -213,7 +213,7 @@ const papers = {
   {
     "Title":"Propuesta instrumental de acceso libre para el estudio del aprendizaje espacial: Dembo-E",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.5514\/rmac.v52.i2.97558"
   },
   {

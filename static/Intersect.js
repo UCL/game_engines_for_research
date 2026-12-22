@@ -343,12 +343,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/978-1-5225-0477-1.ch012"
   },
   {
-    "Title":"The Place of Culture, Society, and Politics in Video Game World-Building",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780429242861-7"
-  },
-  {
     "Title":"Exploring the Use of Machine Learning as Game Mechanic \u2013 Demonstrative Learning Multiplayer Game Prototype",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -375,7 +369,7 @@ const papers = {
   {
     "Title":"EEMOTIONAL INTELLIGENCE IN GAME ELEMENTS FOR FORMING HIGHER FEELINGS IN ACTIVE AND DEEPER LEARNING",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.28925\/2414-0325.2024.162"
   },
   {

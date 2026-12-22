@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.24123\/meraki.v3i01.6988"
   },
   {
-    "Title":"Reprsentasi Masalah Sosial dalam Game A Space For The Unbound Kajian Analisis Wacana A Teun Vand Dijk",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30872\/jbssb.v9i1.18521"
-  },
-  {
     "Title":"Raya\u2019s Psychological Individuation in A Space for the Unbound: A Jungian Analysis",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -413,12 +407,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-17632-1_1"
-  },
-  {
-    "Title":"Transcriptional Gene Regulation in Microbes: A Game of Positioning and Induction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7936\/k7tb152g"
   },
   {
     "Title":"Do birds differentially distribute antimicrobial proteins within clutches of eggs?",

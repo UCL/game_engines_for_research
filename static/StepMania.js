@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Energy cost and game flow of 5 exer-games in trained players.",
     "Citations":31,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"StepMania",
     "Link":"https:\/\/doi.org\/10.5993\/AJHB.37.3.10"
   },
   {

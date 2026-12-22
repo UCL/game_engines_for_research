@@ -223,12 +223,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1508978200"
   },
   {
-    "Title":"Learning of Go Board State Evaluation Function by Artificial Neural Network",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-10677-4_68"
-  },
-  {
     "Title":"Tenet: An Architecture for Tiered Sensor Networks - eScholarship",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

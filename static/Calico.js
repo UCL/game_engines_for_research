@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7218246099"
   },
   {
-    "Title":"Piggery and Predictability: An Exploration of the Hog in Football\u2019s Limelight",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.291"
-  },
-  {
     "Title":"\u0393\u03b5\u03ce\u03c1\u03b3\u03b9\u03bf\u03c2 \u039a\u03bf\u03c1\u03ad\u03c3\u03c3\u03b9\u03bf\u03c2 (1570 ci - 1659\/60)",
     "Citations":1,
     "Game Engine - Actual":"Unknown",

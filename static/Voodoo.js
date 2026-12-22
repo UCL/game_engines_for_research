@@ -211,12 +211,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18154\/rwth-2026-03787"
   },
   {
-    "Title":"\u2018Voodoo\u2019 and the Eurocentric lens: Why we must rethink African football",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7204607838"
-  },
-  {
     "Title":"The Hard Question of Squishy Machines",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

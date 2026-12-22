@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"RSIGame: Autonomous Agentic Game Development with Recursive Self-improvement",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot, Phaser",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2609.39045"
   },
   {
@@ -237,7 +237,7 @@ const papers = {
   {
     "Title":"LAPORAN KERJA PRAKTIK PERANCANGAN GAME EDUKASI \u201cMENGHITUNG JUMLAH BIJI\u201d HTML5 DENGAN PHASER",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W7219279257"
   },
   {

@@ -55,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5204\/mcj.718"
   },
   {
-    "Title":"Disruptive innovation strategies in higher education through learning through entrepreneurship projects",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3446590.3446603"
-  },
-  {
     "Title":"Notes on Hilbert's 16th: experiencing Viro's theory",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -173,12 +167,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7120367533"
-  },
-  {
-    "Title":"Astronomy teaching using a board game of trail for the study of star evolution in high school",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7120622190"
   },
   {
     "Title":"Wave Pools in France: Controversies Within Localised Political Fields",

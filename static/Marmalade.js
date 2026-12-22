@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3138\/flor.11.003"
   },
   {
-    "Title":"Pylorospasm in the Adult, Complicated by Uraemia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1136\/bmj.2.4617.18-a"
-  },
-  {
     "Title":"Cross-platform mobile application testing",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

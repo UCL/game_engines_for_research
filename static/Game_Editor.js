@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Building a Community of Audio Game Designers - Towards an Online Audio Game Editor",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3197391.3205431"
   },
   {
@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"Revamp and redesign of game editor (Maze works)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2607798143"
   },
   {
@@ -195,7 +195,7 @@ const papers = {
   {
     "Title":"JOGOS DIGITAIS EDUCACIONAIS: O QUE AS DISSERTA\u00c7\u00d5ES E TESES DIZEM?",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Game Editor",
     "Link":"https:\/\/doi.org\/10.31692\/2595-2498.v7i2.332"
   },
   {
@@ -255,7 +255,7 @@ const papers = {
   {
     "Title":"Designing a Visual Programming Language for the Creation of Multiplayer Embodied Games",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2914344946"
   },
   {
@@ -273,7 +273,7 @@ const papers = {
   {
     "Title":"AWWWARE: a \u201cgame for teaching\u201d to improve children\u2019s internet literacy",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2980936487"
   },
   {
@@ -311,12 +311,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W107505848"
-  },
-  {
-    "Title":"A Fast and Robust Optimistic Total Order Broadcast for Online Video Games",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/waina.2012.105"
   },
   {
     "Title":"Usability and learnability improvements for the TaleBlazer game editor",
@@ -405,7 +399,7 @@ const papers = {
   {
     "Title":"RESPONSIBLE RESEARCH AND INNOVATION WITH AND FOR STUDENTS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21125\/iceri.2016.1395"
   },
   {

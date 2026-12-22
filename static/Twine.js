@@ -111,7 +111,7 @@ const papers = {
   {
     "Title":"An interactive research dilemma using Twine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.53962\/k93r-w4zs"
   },
   {
@@ -255,7 +255,7 @@ const papers = {
   {
     "Title":"Digital Storytelling with Twine and Teaching Ottoman History: The Hajj Trail Historical Simulation",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.2979\/tur.2022.a902160"
   },
   {
@@ -327,7 +327,7 @@ const papers = {
   {
     "Title":"8-bit nostalgia and the uncanny: Horror as critique in Twine games",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1386\/host.9.2.213_1"
   },
   {
@@ -365,12 +365,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2024i2.2281"
-  },
-  {
-    "Title":"Get It into the Game: Writing and Implementation",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003648215-3"
   },
   {
     "Title":"Designing a Serious Game \u201cEvents\u201d and Investigating the Effectiveness in Modifying Confirmation Bias: A Single Subject Study",
@@ -429,7 +423,7 @@ const papers = {
   {
     "Title":"Twine Open-Source Software as a Tool for Creating Serious Digital Games with Virtual Patient\u2019s - Enhancing Undergraduate and Postgraduate Diabetes Education",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W2941973354"
   },
   {
@@ -453,7 +447,7 @@ const papers = {
   {
     "Title":"Narrative Games in BioAnalytic Forensics",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.34190\/ecgbl.16.1.601"
   },
   {
@@ -479,12 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-72325-4_50"
-  },
-  {
-    "Title":"Up Your Teaching Game: Creating Story-Based Games to Engage K-12 Students",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003584308"
   },
   {
     "Title":"Queers in Love at the End of the World",
