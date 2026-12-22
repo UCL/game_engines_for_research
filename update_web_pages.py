@@ -51,6 +51,7 @@ def update_game_engine_page(engine: pd.Series, publications: pd.DataFrame) -> in
         papers_df = papers_df[papers_df["Relevant"]]
         papers_df = papers_df.drop(
             [
+                "OpenAlex ID",
                 "PMID",
                 "Relevant",
                 "Comment",
@@ -58,6 +59,7 @@ def update_game_engine_page(engine: pd.Series, publications: pd.DataFrame) -> in
                 "Cited Relevant Papers",
             ],
             axis=1,
+            errors="ignore",
         )
         papers = papers_df.to_json(None, indent=2, orient="records")
         with open("src/script_papers.js", "r") as filein:

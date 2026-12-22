@@ -95,3 +95,25 @@ def get_openalex_citations_and_url(
 
     paper_ids = [work["id"].rsplit("/", 1)[-1] for work in body["results"]]
     return human_url, body["meta"]["count"], paper_ids[:max_citations]
+
+
+def get_openalex_works(paper_ids: list[str], oa_key: str | None = None) -> list[dict]:
+    """Gets the details of works from their openalex ids.
+
+    :param paper_ids: openalex ids, like W2057644126
+    :param oa_key: openalex api key
+    :returns: a list of works, without any that openalex no longer has
+    :raises IOError: if a query fails
+    """
+    works = []
+    for start in range(0, len(paper_ids), MAX_PER_PAGE):
+        batch = paper_ids[start : start + MAX_PER_PAGE]
+        params = {
+            "filter": "ids.openalex:" + "|".join(batch),
+            "select": "id,doi,ids,display_name,cited_by_count",
+            "per_page": MAX_PER_PAGE,
+        }
+        works.extend(_get_works(params, oa_key)["results"])
+        print(f"Fetched {start + len(batch)}/{len(paper_ids)} papers")
+
+    return works

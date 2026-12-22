@@ -1,123 +1,114 @@
-import pandas as pd
+import json
 import os
-import time
-from typing import Tuple
 
-from game_engine_software.common import get_url_as_json
+import pandas as pd
+
+from game_engine_software.openalex import get_openalex_works
+
+PAPERS_FILE = "data/game_engine_papers.db"
+NO_DOI = "doi not found"
 
 
-def get_publication_summary(pmid: str, pm_key: str | None):
-    """Returns summary paper data and url from pubmed.
+def get_engines_by_paper(game_engines: list[dict]) -> dict[str, list[str]]:
+    """Returns the names of the engines that found each paper, keyed by
+    openalex id."""
+    engines_by_paper: dict[str, list[str]] = {}
+    for engine in game_engines:
+        for paper_id in engine.get("OpenAlex Paper IDs") or []:
+            engines_by_paper.setdefault(paper_id, []).append(engine["Name"])
+    return engines_by_paper
 
-    :param pmid: the pubmed id
+
+def work_to_paper(work: dict) -> dict:
+    """Converts an openalex work to an unreviewed entry for our database."""
+    pmid = work["ids"].get("pmid")
+    return {
+        "OpenAlex ID": work["id"].rsplit("/", 1)[-1],
+        "PMID": pmid.rsplit("/", 1)[-1] if pmid else None,
+        "DOI": (work["doi"] or NO_DOI).removeprefix("https://doi.org/"),
+        "Title": work["display_name"] or "Title not found",
+        "Citations": work["cited_by_count"],
+        "Relevant": True,  # all relevant until checked otherwise
+        "Comment": "Not reviewed yet",  # Free text comment
+        "Game Engines - Search": [],
+        "Game Engine - Actual": "Unknown",  # Update this after review
+        "Cited Relevant Papers": None,
+    }
+
+
+def get_paper_keys(paper: dict) -> list[tuple[str, str]]:
+    """Returns the ids that a paper can be recognised by, best first."""
+    keys = []
+    if paper.get("OpenAlex ID"):
+        keys.append(("openalex", paper["OpenAlex ID"]))
+    if paper["DOI"] and paper["DOI"] != NO_DOI:
+        keys.append(("doi", paper["DOI"].lower()))
+    if paper["PMID"]:
+        keys.append(("pmid", str(paper["PMID"])))
+    return keys
+
+
+def update_papers(
+    papers: list[dict], works: list[dict], engines_by_paper: dict[str, list[str]]
+) -> int:
+    """Adds works to papers, or updates the paper if it is already there.
+
+    Only ids, citations and the engines searched for are updated, so
+    reviews are not lost.
+
+    :returns: the number of papers added
     """
-    url = (
-        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id="
-        + pmid
-        + "&retmode=json"
-    )
+    known: dict[tuple[str, str], dict] = {}
+    for paper in papers:
+        paper.setdefault("OpenAlex ID", None)
+        for key in get_paper_keys(paper):
+            known.setdefault(key, paper)
 
-    # without API key we can do 3 queries a second. With we can do 10.
-    if pm_key is not None:
-        url = url + "&api_key" + pm_key
+    added = 0
+    for work in works:
+        new_paper = work_to_paper(work)
+        keys = get_paper_keys(new_paper)
+        matches = [known[key] for key in keys if key in known]
+        paper = matches[0] if matches else new_paper
 
-    human_url = "https://pubmed.ncbi.nlm.nih.gov/" + pmid
+        if not matches:
+            papers.append(paper)
+            added += 1
+            print("Found new " + paper["Title"])
+        elif paper["OpenAlex ID"] in (None, new_paper["OpenAlex ID"]):
+            paper["OpenAlex ID"] = new_paper["OpenAlex ID"]
+            paper["Citations"] = new_paper["Citations"]
 
-    body = get_url_as_json(url)
+        for engine_name in engines_by_paper[new_paper["OpenAlex ID"]]:
+            if engine_name not in paper["Game Engines - Search"]:
+                paper["Game Engines - Search"].append(engine_name)
 
-    result = body.get("result", None)
-    if result is None:
-        if body.get("error", "") == "API rate limit exceeded":
-            raise IOError
-        raise ValueError("Result not found" + body)
+        for key in keys:
+            known.setdefault(key, paper)
 
-    if len(result.get("uids", [])) != 1:
-        raise ValueError("Unexpected number of query results:" + body)
-    return human_url, result.get(pmid)
-
-
-def check_if_paper_already_present(
-    doi: str, game_engine_name: str, papers_df: pd.DataFrame
-) -> Tuple[bool, pd.DataFrame]:
-    """Checks if a paper is already in the data frame and for which search
-    engines."""
-    if len(papers_df) == 0:
-        return False, papers_df
-
-    paper_df = papers_df[papers_df["DOI"] == doi]
-    if len(paper_df) == 0:  # if no entries return false
-        return False, papers_df
-
-    if len(paper_df) == 1:
-        game_engine_names = paper_df.iloc[0]["Game Engines - Search"]
-        # we should always update the citation count
-        papers_df[papers_df["DOI"] == doi].iloc[0]["Citations"] = paper_df.iloc[0][
-            "Citations"
-        ]
-        if game_engine_name not in game_engine_names:
-            game_engine_names.append(game_engine_name)
-            papers_df[papers_df["DOI"] == doi].iloc[0]["Game Engines - Search"] = (
-                game_engine_names
-            )
-        return True, papers_df
-
-    raise ValueError("There appear to be multiple occurences of DOI " + doi)
+    return added
 
 
 if __name__ == "__main__":
-    pubmed_key = os.environ.get("PUBMED_API_KEY", None)
-    if pubmed_key is None:
-        print("PUBMED_API_KEY not found, performance will be reduced.")
-    game_engines_df = pd.read_json("data/game_engine.db")
+    oa_key = os.environ.get("OA_API_KEY", None)
+    if oa_key is None:
+        print("OA_API_KEY not found, the daily limit will be lower.")
+
+    with open("data/game_engine.db") as f:
+        engines_by_paper = get_engines_by_paper(json.load(f))
+    if not engines_by_paper:
+        raise SystemExit("No OpenAlex papers, run update_openalex_citations.py first.")
+
     try:
-        papers_df = pd.read_json("data/game_engine_papers.db")
-    except ValueError:
-        papers_df = pd.DataFrame()
+        with open(PAPERS_FILE) as f:
+            papers = json.load(f)
+    except FileNotFoundError:
+        papers = []
 
-    # TODO should we use apply instead of iterating?
-    # https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html
-    for index, game_engine in game_engines_df.iterrows():
-        api_throttle = 0.0
-        for pmid in game_engine.loc["Paper IDs"][0][0]:
-            try:
-                url, summary = get_publication_summary(pmid, pubmed_key)
-            except IOError:
-                print("Hit api limit, pause and try again")
-                time.sleep(1)
-                url, summary = get_publication_summary(pmid, pubmed_key)
-                api_throttle += 0.020
-            time.sleep(api_throttle)
+    works = get_openalex_works(list(engines_by_paper), oa_key)
+    if len(works) < len(engines_by_paper):
+        print(f"{len(engines_by_paper) - len(works)} papers not found on OpenAlex")
 
-            title = summary.get("title", "Title not found")
-            citations = summary.get("pmcrefcount", -1)
-
-            article_ids = summary.get("articleids", [])
-            doi = "doi not found"
-            for art_id in article_ids:
-                if art_id.get("idtype", "") == "doi":
-                    doi = art_id.get("value")
-
-            already_present, papers_df = check_if_paper_already_present(
-                doi, game_engine.loc["Name"], papers_df
-            )
-            if not already_present:
-                new_paper = pd.DataFrame(
-                    {
-                        "PMID": pmid,
-                        "DOI": doi,
-                        "Title": title,
-                        "Citations": citations,
-                        "Relevant": True,  # all relevant until checked otherwise
-                        "Comment": "Not reviewed yet",  # Free text comment
-                        "Game Engines - Search": [[game_engine.loc["Name"]]],
-                        "Game Engine - Actual": "Unknown",  # Update this after review
-                    }
-                )
-
-                papers_df = pd.concat([papers_df, new_paper])
-                papers_df.to_json(
-                    "data/game_engine_papers.db", indent=2, orient="records"
-                )
-
-                print("Found new " + title)
-                print("https://doi.org/" + doi)
+    added = update_papers(papers, works, engines_by_paper)
+    pd.DataFrame(papers).to_json(PAPERS_FILE, indent=2, orient="records")
+    print(f"Added {added} papers, there are now {len(papers)}")
