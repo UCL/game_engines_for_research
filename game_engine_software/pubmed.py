@@ -1,4 +1,4 @@
-from game_engine_software.common import get_url
+from game_engine_software.common import get_url_as_json
 
 
 def get_pubmed_citations_and_url(
@@ -38,7 +38,7 @@ def get_pubmed_citations_and_url(
     count = "-"
     paperIDs = []
     if not skip_search:
-        body = get_url(url)
+        body = get_url_as_json(url)
         result = body.get("esearchresult")
         if result is None:
             if body.get("error", "") == "API rate limit exceeded":

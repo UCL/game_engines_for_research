@@ -13,3 +13,7 @@ papers/
 # API Secrets
 pubmedapi.key
 user_agent.key
+openalexapi.key
+
+# caches
+data/ged_cache.json

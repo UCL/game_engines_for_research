@@ -449,14 +449,6 @@ const game_engines = {
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Game-Editor\"+and+\"game\""
   },
   {
-    "Name":"GameMaker Studio",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GameMaker-Studio\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GameMaker-Studio\"+and+\"game\""
-  },
-  {
     "Name":"GameSalad",
     "PubMed citations":0,
     "PubMed game citations":"-",
@@ -537,38 +529,6 @@ const game_engines = {
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"HPL-Engine\"+and+\"game\""
   },
   {
-    "Name":"id Tech 0Wolfenstein 3D engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-0Wolfenstein-3D-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-0Wolfenstein-3D-engine\"+and+\"game\""
-  },
-  {
-    "Name":"id Tech 1Doom engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-1Doom-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-1Doom-engine\"+and+\"game\""
-  },
-  {
-    "Name":"id Tech 2Quake engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-2Quake-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-2Quake-engine\"+and+\"game\""
-  },
-  {
-    "Name":"id Tech 2.5Quake II engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-2.5Quake-II-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-2.5Quake-II-engine\"+and+\"game\""
-  },
-  {
     "Name":"id Tech 3Quake III Arena engine",
     "PubMed citations":0,
     "PubMed game citations":"-",
@@ -615,14 +575,6 @@ const game_engines = {
     "Relevancy and read papers.":"-",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-6\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-6\"+and+\"game\""
-  },
-  {
-    "Name":"id Tech 7Motor",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-7Motor\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-7Motor\"+and+\"game\""
   },
   {
     "Name":"iMUSE",
@@ -1385,14 +1337,6 @@ const game_engines = {
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Zillions-of-Games\"+and+\"game\""
   },
   {
-    "Name":"Zero[15]",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Zero[15]\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Zero[15]\"+and+\"game\""
-  },
-  {
     "Name":"S&box",
     "PubMed citations":14838943,
     "PubMed game citations":"14838943",
@@ -1407,14 +1351,6 @@ const game_engines = {
     "Relevancy and read papers.":"-",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Slipspace\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Slipspace\"+and+\"game\""
-  },
-  {
-    "Name":"Anvil\n(Scimitar)\n(AnvilNext)",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Anvil\n(Scimitar)\n(AnvilNext)\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Anvil\n(Scimitar)\n(AnvilNext)\"+and+\"game\""
   },
   {
     "Name":"Cobra Engine",
@@ -1447,14 +1383,6 @@ const game_engines = {
     "Relevancy and read papers.":"nan% of 0",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GameMaker\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GameMaker\"+and+\"game\""
-  },
-  {
-    "Name":"GoldSrcHalf-Life engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GoldSrcHalf-Life-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GoldSrcHalf-Life-engine\"+and+\"game\""
   },
   {
     "Name":"id Tech 8",
@@ -1535,6 +1463,2086 @@ const game_engines = {
     "Relevancy and read papers.":"-",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Telltale-Engine-and\nToolset\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Telltale-Engine-and\nToolset\"+and+\"game\""
+  },
+  {
+    "Name":"001 Game Creator",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"8th Wall",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Abare Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"AllBinary Platform",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Allegro",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Ambient",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Amethyst",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"anitya",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Anki 3D Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Arc80",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Arcade",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Armory3D",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Atlas Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Axarion Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Axmol Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"BennuGD",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Bevy",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Bgfx",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Bitsy",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Bitty Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Blazium Game Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Blitz3D",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Butano",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Byond",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Calico",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Capsule VN Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Carimbo",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Castle",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Cave",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Ceramic",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Chickadee",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Clickteam Fusion 2.5",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Cocos Creator",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Comfy",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Construct 3",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"CopperCube",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"CORE",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Core Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Crown",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"CT.js",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Cute Framework",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Dagon",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Dark Basic",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Decker",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"DevKitSMS",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"DOME",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Doriax",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Drag[en]gine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"DragonRuby 2D Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Dummy Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"DungeonScript",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Dust",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Easel",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Easy FPS Editor CE",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Easy RPG",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Ebitengine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Echo Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Eldiron",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Emerald",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"EngineLol",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"ENIGMA",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Esenthel",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Evergine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Excalibur.js",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"EZ Engine\/Editor",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Falco Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"FlatRedBall",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Flax",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Flecs",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Flickgame",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Flowlab",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"FNA",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"FTEQW",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"FWK",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Fyrox",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Game Creation Framework",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Game Guru MAX",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"GBDK 2020",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"GB Studio",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"GGEZ",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Gideros",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Gondwana Game Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Gosu",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Harfang",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"HaxeFlixel",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Hazel Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Heaps.io",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Hology Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Hotham",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Hot Soup Processor",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Ikemen GO",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Imperial Game Engine 2",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Indigo Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Inform",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Inky",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Intersect",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Isogenic",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"JoEngine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"KaboomJS",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Kaiju Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"KAPLAY",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Kirikiri Z",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"KNI",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Kohi",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Kool",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"KorGE Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Libdragon",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Liko12",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"limon Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Lisien",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"LittleJS",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"L\u00d6VR",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Luanti",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Luminoveau",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Luna Visual Novel Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Luna Visual Novel Engine 2",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"luxe",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"LWJGL",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Mach",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Macroquad",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"MANU",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Maratis",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Matali Physics",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"MD Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"MEG-4",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"MelonJS",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Microsoft MakeCode",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"microStudio",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Mikoto",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"MiniGDX",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"MiniGL",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Mini Micro",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"modd.io",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Modoki Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"mote",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"MSXgl",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Murder Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Narrat Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Nazara Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"NcEngine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"nCine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"nebula",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"NeoAxis",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"NESkit",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"NES Maker",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Next2D",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Nu",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"\u00d6bEngine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Octo",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"openFrameworks",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"openspace3D",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Orbem Studio",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Overload",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Oxygengine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"p5play",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"PCA 3D Adventure Studio",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Pine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Pixel",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Pixelbox.js",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"PixelPerfectEngine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"PixiJS",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Pixi\u2019VN",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Planimeter",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Playscii",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Polycode",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Polygonjs",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Pragma Game Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Project Mammut",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Prowl Game Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"psxsplash",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Puzzlescript",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"PVSnesLib",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"PX8",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Pygame CE",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"pyglet",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Pyrite64",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Pyxel",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Quadplay",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"QX82",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Range Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RavEngine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RayLib",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"R-Cade",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RealityKit",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Rebel Fork (rbfx)",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RecoilEngine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Redot Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Rendercore",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Retro Puzzle Maker",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RICO-16",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Robust Toolbox",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Rogue Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Rootex",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"rot.js",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RouteVN",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RPG Architect",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RPG Developer Bakin",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Rpg in a Box",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RPG Maker MZ",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"RPG Paper Maker",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Ruby2D",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Scorpion engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"SDL Simple DirectMedia Layer",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"seccia.dev",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"SGDK",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Shape Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"SHMUP Studio",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Silk",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Simple",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Simple Game Maker",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"SimulationFramework",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"skylicht Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Snap!",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"SnaX",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"SNES Maker",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Solarus",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Spartan Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"SpriteKit",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Sritewidget",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Storm Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"SUGAR",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Sundown",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Superpowers",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Surge Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Taylor",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"T-Engine4",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Tetra",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"The Mirror",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"The Sandbox",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Thunder",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"TilBuci",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Tinychoice",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Tofu Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Tomb Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"traktor",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Tramway SDK",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Trial",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Turbo Rascal Syntax Error",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Turso3D",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Ultra Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Unbound",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"UPBGE",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Urho3D",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Ursina Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"USAGI",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"VCS Game Maker",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Vectarine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Verge3D",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Vide",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Volta",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Voodoo",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"WASM-4",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Welder Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Wicked Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Wick Editor",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Wonderland Engine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Yahaha",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"Yami RPG Editor",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"ZeroEngine",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
+  },
+  {
+    "Name":"ZGB",
+    "PubMed citations":"-",
+    "PubMed game citations":"-",
+    "Relevancy and read papers.":"-",
+    "PubMed Link":"",
+    "PubMed Game Link":""
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
