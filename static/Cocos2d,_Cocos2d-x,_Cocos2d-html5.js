@@ -57,13 +57,13 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Metamorph Menggunakan Cocos2d-x Framework Berbasis Android",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/openalex.org\/W7250464228"
   },
   {
     "Title":"Analyzing Strengths and Weaknesses of Modern Game Engines",
     "Citations":35,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x, CryEngine, GDevelop, Godot, Panda3D, Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.7763\/ijcte.2023.v15.1330"
   },
   {
@@ -145,12 +145,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_2"
   },
   {
-    "Title":"Implementation of Multiplatform Game Application for Decorating The Lab",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.9728\/dcs.2014.15.2.197"
-  },
-  {
     "Title":"ARgo: animate everyday object in augmented reality",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -179,12 +173,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1493831729"
-  },
-  {
-    "Title":"Scrolling with Joy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_7"
   },
   {
     "Title":"Your First Game",

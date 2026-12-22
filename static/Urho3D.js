@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Implementasi Filter Rekonstruksi untuk Menghasilkan Efek Motion Blur pada Game Engine Urho3D",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Urho3D",
     "Link":"https:\/\/openalex.org\/W2765138535"
   }
 ]}

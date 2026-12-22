@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7219562613"
   },
   {
-    "Title":"Virtual Post-apocalypses between Flame-hair Saviours and Useless Heroes. Analysing the Future of Humanity and Nature in the Video Game Series Horizon and The Last of Us",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220036556"
-  },
-  {
     "Title":"Evaluation of a Digital Game-Based Learning Program for Enhancing Youth Mental Health: A Structural Equation Modeling of the Program Effectiveness",
     "Citations":42,
     "Game Engine - Actual":"Unknown",
@@ -229,12 +223,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2526468169"
   },
   {
-    "Title":"From Console Wars to Flame Wars: The Evolution of Masculinity in Video Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2786609597"
-  },
-  {
     "Title":"Watch True to the Game 2: Gena's Story (2020) Online",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -281,12 +269,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14279\/depositonce-26397"
-  },
-  {
-    "Title":"Representasi Visual Antihero Karakter Phainon dalam Game Honkai Star Rail Melalui Pendekatan Semiotika",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7215776574"
   },
   {
     "Title":"The Olympic Flame: Can a short computer game teach Olympic values to elementary school children? An exploratory pre-post study with embedded value dilemmas",
@@ -343,12 +325,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/acroset62108.2024.10743701"
   },
   {
-    "Title":"New correlation for vapor cloud explosion overpressure calculation at congested configurations",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jlp.2014.05.013"
-  },
-  {
     "Title":"Jaya Hunger Game Search Enabled Energy Efficient Optimal Resource Allocation in Internet of Things and Energy Prediction Using Deep Long Short Term Memory",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -377,12 +353,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s12220-023-01523-3"
-  },
-  {
-    "Title":"1 + 1 > 2 : The combined impact of immersive technologies and gamification on the sustainability of users\u2019 sports event tourism behaviours",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/jhtt-10-2024-0701"
   },
   {
     "Title":"Front Quenching in the G-equation Model Induced by Straining of Cellular Flow",

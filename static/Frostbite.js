@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55041\/ijsrem61370"
   },
   {
-    "Title":"Investigating Simple Object Representations in Model-Free Deep Reinforcement Learning",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2002.06703"
-  },
-  {
     "Title":"PENGARUH UNREAL ENGINE DALAM PERKEMBANGAN DUNIA GAME",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -43,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3377929.3389961"
   },
   {
-    "Title":"The Drinking Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W149108726"
-  },
-  {
     "Title":"A Ride to Khiva: Travels and Adventures in Central Asia",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -61,15 +49,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2531356153"
   },
   {
-    "Title":"Unreal Limbs: Erin Ball and the Extended Body in Contemporary Circus",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-43298-0_3"
-  },
-  {
     "Title":"Example Based Procedural Distribution Tool",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/openalex.org\/W630623903"
   },
   {
@@ -125,12 +107,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1542\/peo_document551"
-  },
-  {
-    "Title":"Battlefield Teases Expectant Fans With Weird Tweet",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.4642943"
   },
   {
     "Title":"Frozen in: Studying overwintering fish in an Arctic river",

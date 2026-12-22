@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"GeoQuesting: Mobile adventure game and web-based game editor",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/sisy.2014.6923565"
   },
   {
@@ -87,7 +87,7 @@ const papers = {
   {
     "Title":"A Cloud Game-Based Educative Platform Architecture: The CyberScratch Project",
     "Citations":42,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3390\/app11020807"
   },
   {
@@ -267,7 +267,7 @@ const papers = {
   {
     "Title":"LOCATION BASED MOBILE GAMES FOR LEARNING AND DECISION MAKING",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"7scenes, Crysis Wars",
     "Link":"https:\/\/openalex.org\/W2184427020"
   },
   {
@@ -435,7 +435,7 @@ const papers = {
   {
     "Title":"2D Game Editor On-line: A Cloud Computing Perspective on Game Edition",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2963441441"
   },
   {
@@ -483,7 +483,7 @@ const papers = {
   {
     "Title":"GAME SEJARAH UMRI SEBAGAI MEDIA PENGENALAN UMRI BERBASIS ANDROID",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.37859\/seis.v1i1.1912"
   },
   {

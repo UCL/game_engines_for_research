@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5194\/ica-proc-7-4-2025"
   },
   {
-    "Title":"Among Us: A Sandbox for Measuring and Detecting Agentic Deception",
-    "Citations":51,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.52202\/085713-0370"
-  },
-  {
     "Title":"A serious game model for cultural heritage",
     "Citations":249,
     "Game Engine - Actual":"Unknown",
@@ -385,12 +379,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.12677\/jc.2026.147183"
   },
   {
-    "Title":"1989-01-23 Campus update, Vol. 09, No. 19",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7210568197"
-  },
-  {
     "Title":"The Sandbox, Fletcher's never heard or seen reviews, Andrew Ference, Rap game, Third Eye Blind and The WTF line",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -419,12 +407,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7250673767"
-  },
-  {
-    "Title":"Pandemic Minecrafting: an analysis of the perceptions of and lessons learned from a gamified virtual geology field camp",
-    "Citations":58,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5194\/gc-4-475-2021"
   },
   {
     "Title":"Governing Online Goods: Maturity and Formalization in Minecraft, Reddit, and World of Warcraft Communities",
@@ -459,7 +441,7 @@ const papers = {
   {
     "Title":"Research on the International Communication under Metaverse",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.54254\/2753-7048\/4\/2022146"
   },
   {
@@ -509,12 +491,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7113629373"
-  },
-  {
-    "Title":"The Nouns That Behave As Verbs: A Unified Theory of Time, Consciousness, Feeling, and Why the Alien Loses",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.18834176"
   },
   {
     "Title":"Theta-Star Governed AGI: The Lock, the Door, and the Horizon",

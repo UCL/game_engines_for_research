@@ -225,13 +225,13 @@ const papers = {
   {
     "Title":"New Approaches to Exciting Exergame-Experiences for People with Motor Function Impairments",
     "Citations":43,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.3390\/s17020354"
   },
   {
     "Title":"Perancangan Aplikasi Panduan Belajar Pengenalan Ortodonsia Menggunakan Animasi 3D",
     "Citations":30,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.35793\/jti.8.1.2016.12299"
   },
   {
@@ -285,7 +285,7 @@ const papers = {
   {
     "Title":"Development of Wimba 3 Dimension Interactive Animation Media on Plant Anatomy",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1088\/1742-6596\/1233\/1\/012002"
   },
   {
@@ -327,7 +327,7 @@ const papers = {
   {
     "Title":"Effectiveness of commodity BCI devices as means to control an immersive virtual environment",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1145\/2491367.2491403"
   },
   {
@@ -345,7 +345,7 @@ const papers = {
   {
     "Title":"Blexer-med: A Medical Web Platform for Administrating Full Play Therapeutic Exergames",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-76111-4_29"
   },
   {

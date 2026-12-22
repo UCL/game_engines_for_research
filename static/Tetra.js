@@ -43,22 +43,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1021\/ar800020y"
   },
   {
-    "Title":"Formulation of nanostructured V2O5 based screen printable ink: Toward fabrication of micro-supercapacitors",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.est.2025.117177"
-  },
-  {
     "Title":"Beer foam: achieving a suitable head",
     "Citations":61,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/b978-0-12-669201-3.00001-4"
-  },
-  {
-    "Title":"Dicarbollylamine Ligand as a Tunable Template for \u03c3,\u03c3- and \u03c0,\u03c3-Bonding Modes: Syntheses, Structures, and Theoretical Studies of \u03b75:\u03b71-Coordinated Constrained-Geometry Group 13 Metal Complexes",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/ja802163q"
   },
   {
     "Title":"STRoe deer: A validated forensic STR profiling system for the European roe deer (Capreolus capreolus)",

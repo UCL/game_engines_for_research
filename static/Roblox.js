@@ -9,19 +9,19 @@ const papers = {
   {
     "Title":"Menganalisis Informasi Metaverse Pada Game Online Roblox Secara Garis Besar",
     "Citations":38,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.36232\/jurnalpetisi.v3i1.2021"
   },
   {
     "Title":"Komodifikasi Users pada Platform Game Online Roblox",
     "Citations":30,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.25170\/interact.v11i2.3748"
   },
   {
     "Title":"Roblox MOOC-opintojakson laatuarviointi: Case \"Make a Roblox Game\"",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7111920589"
   },
   {
@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"ANALISIS SENTIMEN ULASAN PENGGUNA PADA GAME ROBLOX DENGAN METODE SUPPORT VECTOR MACHINE DAN NAIVE BAYES",
     "Citations":20,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.33330\/j-com.v4i2.3319"
   },
   {
@@ -351,7 +351,7 @@ const papers = {
   {
     "Title":"Inclusion and diversity in education: polliville, an educational game on roblox",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7171604822"
   },
   {
@@ -459,7 +459,7 @@ const papers = {
   {
     "Title":"Proses Pembentukan Identitas Digital Gen Z Melalui Komunikasi Virtual Pada Chat Game Roblox",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7219303773"
   },
   {
@@ -477,13 +477,13 @@ const papers = {
   {
     "Title":"Representasi Visual Gunung Rinjani sebagai Destinasi Wisata dalam Platform Game Roblox",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7219998845"
   },
   {
     "Title":"Pengaruh game Online terhadap motivasi belajar murid: Studi kasus pada pengguna Roblox",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7220532237"
   },
   {

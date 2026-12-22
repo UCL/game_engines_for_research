@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"Game Programming and XNA in Software Engineering Education",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.5176\/978-981-08-8227-3_cgat08-18"
   },
   {
@@ -69,7 +69,7 @@ const papers = {
   {
     "Title":"Video game development using XNA game studio and C#.Net",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W108222674"
   },
   {
@@ -105,7 +105,7 @@ const papers = {
   {
     "Title":"Teaching game programming using XNA",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.1145\/1597849.1384338"
   },
   {
@@ -127,12 +127,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2409906489"
   },
   {
-    "Title":"RPG Programming with XNA Game Studio 3.0",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W69691905"
-  },
-  {
     "Title":"MonoGame Mastery: Build a Multi-Platform 2D Game and Reusable Game Engine",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -143,12 +137,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2184841446"
-  },
-  {
-    "Title":"Building XNA 2.0 Games: A Practical Guide for Independent Game Development",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0980-5"
   },
   {
     "Title":"Microsoft XNA Game Development for Multiplayer On One Screen Entertainment System: Game development and evaluation",
@@ -231,7 +219,7 @@ const papers = {
   {
     "Title":"Virtual reality game, game engine and XNA framework",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W2277113570"
   },
   {
@@ -331,12 +319,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7113732213"
   },
   {
-    "Title":"Development of a video game in MonoGame framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7222907259"
-  },
-  {
     "Title":"RANCANG BANGUN GAME EDUKASI MATEMATIKA MENGGUNAKAN MONOGAME FRAMEWORK",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -363,7 +345,7 @@ const papers = {
   {
     "Title":"Multi-agent Pathfinding System Implemented on XNA",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.1109\/cicn.2012.150"
   },
   {
@@ -431,12 +413,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2181582634"
-  },
-  {
-    "Title":"APLIKASI PERMAINAN INTERAKTIF \"REBEL HEART\" BERGENRE ROLE-PLAYING GAME MENGGUNAKAN XNA FRAMEWORK DENGAN PENDEKATAN METODOLOGI SCRUM",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W105034976"
   },
   {
     "Title":"PEMBUATAN STRATEGY ROLE PLAYING GAME \\\"VIDDAR LEIT\\\" MENGGUNAKAN XNA STUDIO 4.O UNTUK PLATFORM XBOX 360",
@@ -507,7 +483,7 @@ const papers = {
   {
     "Title":"PRIMERJAVA RAZVOJA APLIKACIJ ZA WINDOWS PHONE 7 S SILVERLEIGHT IN Z XNA GAME STUDIO",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W2916998032"
   },
   {

@@ -73,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/1467-6419.00084"
   },
   {
-    "Title":"Why not lie? Costs enforce honesty in an experimental signalling game",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1098\/rspb.2013.2457"
-  },
-  {
     "Title":"Do people prefer leaders who enforce norms? Reputational effects of reward and punishment decisions in noisy social dilemmas",
     "Citations":32,
     "Game Engine - Actual":"Unknown",
@@ -295,12 +289,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10270-011-0198-8"
   },
   {
-    "Title":"Wireless Access Network Selection Game with Negative Network Externality",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/twc.2013.090513.122033"
-  },
-  {
     "Title":"Co-creative Game Design as Participatory Alternative Media",
     "Citations":28,
     "Game Engine - Actual":"Unknown",
@@ -317,12 +305,6 @@ const papers = {
     "Citations":20,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/access.2022.3181186"
-  },
-  {
-    "Title":"A Simple Game-Theoretic Approach to Checkonly QVT Relations",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-02408-5_12"
   },
   {
     "Title":"Conceptual Priming for In-game BCI Training",
@@ -463,12 +445,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W18409123"
   },
   {
-    "Title":"Dental practice: Get in the game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ajodo.2010.04.007"
-  },
-  {
     "Title":"Game analysis on securities supervision",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -491,24 +467,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781351311649-36"
-  },
-  {
-    "Title":"Save That Game: 1915\u2013 1919",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780199965038.003.0012"
-  },
-  {
-    "Title":"Indonesia's Effort to Enforce the Sovereign Right in the North Natuna Sea amid the South China Sea Conflict",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.7740670"
-  },
-  {
-    "Title":"Playing the Game of International Law",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-27601-9_7"
   },
   {
     "Title":"Regulatory Capacity in a Game of Asymmetric Regulation",

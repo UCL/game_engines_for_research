@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/jsac.2020.3020645"
   },
   {
-    "Title":"Game-Based Task Offloading and Resource Allocation for Vehicular Edge Computing With Edge-Edge Cooperation",
-    "Citations":110,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tvt.2023.3241286"
-  },
-  {
     "Title":"Beyond Performance: Cognitive Overload and Related Cognitive, Psychophysiological, and Performance States in Competitive Esports\u2014A Scoping Review",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -95,18 +89,6 @@ const papers = {
     "Citations":43,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icalt.2010.153"
-  },
-  {
-    "Title":"Stackelberg-Game-Based Mechanism for Opportunistic Data Offloading Using Moving Vehicles",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/access.2019.2952664"
-  },
-  {
-    "Title":"A Game-Based Incentive-Driven Offloading Framework for Dispersed Computing",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcomm.2023.3266833"
   },
   {
     "Title":"Math Learning Environment with Game-Like Elements: An Experimental Framework",
@@ -261,7 +243,7 @@ const papers = {
   {
     "Title":"Coordinate Geometry Learning Environment with Game-Like Properties",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-13437-1_36"
   },
   {
@@ -337,12 +319,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2209701115"
   },
   {
-    "Title":"System Overload and System Utilization \u2014 Myths and Realities",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4757-5920-4_2"
-  },
-  {
     "Title":"The Game Analysis of Overload Transportation and Regulation",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -365,12 +341,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-40030-3_34"
-  },
-  {
-    "Title":"Advergaming \u2013 How Does Cognitive Overload Effect Brand Recall? Differences between In-Game Advertising (IGA) and Advergames",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/978-1-5225-1793-1.ch073"
   },
   {
     "Title":"The Influence of Child and Game Characteristics on the Learning Progress of a Serious Game Stimulating Number Sense",
@@ -513,7 +483,7 @@ const papers = {
   {
     "Title":"Game-Based Language Learning: Supporting Students with ADHD",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7236917988"
   },
   {

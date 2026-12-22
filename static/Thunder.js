@@ -79,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18778\/2391-8551.08.07"
   },
   {
-    "Title":"Basketball in America : from the playgrounds to Jordan's game and beyond",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1542230301"
-  },
-  {
     "Title":"Threatening Whiteness: \u201cAngry Russell\u201d and the Rhetoricity of Race",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -379,12 +373,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.25772\/x2ps-hx20"
   },
   {
-    "Title":"Tangweera: Life and Adventures Among Gentle Savages",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/2843054"
-  },
-  {
     "Title":"The Young Man Betrothed to a Statue: Additional Note",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -467,12 +455,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2767951495"
-  },
-  {
-    "Title":"The child sexual abuse scandal at Pennsylvania State University: Coach Joe Paterno, from idolatry to shame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780429298431-18"
   },
   {
     "Title":"Book reviews",

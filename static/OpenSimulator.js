@@ -117,7 +117,7 @@ const papers = {
   {
     "Title":"SUSTAINABILITY HUB: a virtual world island to teach Agenda 2030 and Sustainability",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.5194\/egusphere-egu23-3979"
   },
   {

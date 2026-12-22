@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10639-023-12309-z"
   },
   {
-    "Title":"\u201cSTAR WARS\u2122: The First Jedi\u201d Gamification Program: Improvement of Fitness Among College Students",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1123\/jtpe.2021-0309"
-  },
-  {
     "Title":"The Force Is Strong with This One (but Not That One): What Makes a Successful Star Wars Video Game Adaptation?",
     "Citations":5,
     "Game Engine - Actual":"Unknown",

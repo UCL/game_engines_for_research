@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7198668329"
   },
   {
-    "Title":"Game Arcade Adaptive Menggunakan Unreal Engine 4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219159719"
-  },
-  {
     "Title":"Coin-Operated Americans: Rebooting Boyhood at the Video Game Arcade",
     "Citations":188,
     "Game Engine - Actual":"Unknown",
@@ -145,22 +139,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2647908.2655962"
   },
   {
-    "Title":"Masculinity at the video game arcade : 1972-1983",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2119724911"
-  },
-  {
     "Title":"Selected Correlates of Computer Arcade Game Play",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2466\/pms.1985.61.3f.1123"
-  },
-  {
-    "Title":"Clustering Algorithms Analysis Based on Arcade Game Player Behavior",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/aike55402.2022.00026"
   },
   {
     "Title":"ELECTRONIC LEISURE AND YOUTH: KITCHENER ARCADE VIDEO GAME PLAYERS",
@@ -215,12 +197,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2945118746"
-  },
-  {
-    "Title":"A brief history of arcade video game display technologies",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5571\/syntheng.6.94"
   },
   {
     "Title":"Arcade Game Maker Product Line Architecture Evaluation Report",
@@ -379,18 +355,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/0026-2692(95)90039-x"
   },
   {
-    "Title":"Project 10: Do\u2013It\u2013Yourself Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0072-7_29"
-  },
-  {
-    "Title":"Brief history of arcade video game display technologies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5571\/synth.6.93"
-  },
-  {
     "Title":"\u25fe Moon Wolf, a Space Arcade Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -411,7 +375,7 @@ const papers = {
   {
     "Title":"The Arcade Game Machine (and Beyond)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7551\/mitpress\/15194.003.0006"
   },
   {
@@ -419,12 +383,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.47904\/ijskit.14.2.2024.20-24"
-  },
-  {
-    "Title":"REINVENTING THE CLASSIC BRICK-BREAKING ARCADE GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.62431\/qa1n9x25"
   },
   {
     "Title":"Understanding Social Dynamics on Arcade Racing Game",
@@ -455,12 +413,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-95-9857-1_5"
-  },
-  {
-    "Title":"Arcade game for Android with monetization",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7216915197"
   },
   {
     "Title":"Game Avoid Viruses: Pengembangan Game Edukasi 3D Unity Berbasis Arcade",
@@ -539,12 +491,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.52985\/insyst.v1i2.82"
-  },
-  {
-    "Title":"Android Arcade-Style Racing Game \u201cCarsTime\u201d With Antigravitation Theme",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1088\/1757-899x\/1007\/1\/012133"
   },
   {
     "Title":"Arcade Amusement Fishing Game Machine and 98% Can Winning",

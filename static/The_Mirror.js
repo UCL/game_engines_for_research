@@ -163,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/14788810.2023.2208989"
   },
   {
-    "Title":"A randomized strategy in the mirror game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1901.07809"
-  },
-  {
     "Title":"Dyadic body competence predicts movement synchrony during the mirror game",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -241,12 +235,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32725\/det.2014.018"
   },
   {
-    "Title":"The Mirror Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00366579.1974.10616952"
-  },
-  {
     "Title":"Quitting the Game Auden's The Sea and the Mirror",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -275,12 +263,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1489970427"
-  },
-  {
-    "Title":"The Shuanglu Game as Seen in \"Flowers in the Mirror\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2753\/csh0009-4633220445"
   },
   {
     "Title":"Bridging the Gap between Individuality and Joint Improvisation in the Mirror Game",
@@ -387,7 +369,7 @@ const papers = {
   {
     "Title":"Through the Mirror: A Serious Game for Interspecies Amiable Cohabitation and Urban Reimagining",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.56177\/eon.6.4.2025.art.11"
   },
   {

@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Cosmopoiesis: To Code the Drawing",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W2979201267"
   },
   {
@@ -151,12 +151,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1572923068"
   },
   {
-    "Title":"GameMaker: Studio For Dummies",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2592366390"
-  },
-  {
     "Title":"GameMath! Embedding Secondary Mathematics into a Game-making Curriculum",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -181,22 +175,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2913897538"
   },
   {
-    "Title":"GameMaker: Studio 100 Programming Challenges",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2644-5"
-  },
-  {
     "Title":"GAMEMAKER AS AN INSTRUMENT TO CREATE EDUCATIONAL RESOURCES BASED ON GAME ELEMENTS",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2020.1114"
-  },
-  {
-    "Title":"Practical GameMaker: Studio",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2373-4"
   },
   {
     "Title":"Developing Game-based Learning on Unity in Diversity using GameMaker Studio",
@@ -355,12 +337,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-1778-6_2"
   },
   {
-    "Title":"GameMaker Programming Challenges: Programming Challenges to Improve Your GML Knowledge",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-2129-5"
-  },
-  {
     "Title":"Physics in GameMaker",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -477,7 +453,7 @@ const papers = {
   {
     "Title":"Effect of Game Development-Based Learning on the Ability of Information Technology Undergraduates to Learn Computer and Object-Oriented Programming.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W2914579328"
   },
   {
@@ -503,12 +479,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W3090538624"
-  },
-  {
-    "Title":"Backgrounds",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2373-4_13"
   },
   {
     "Title":"Objects and Events",
@@ -573,7 +543,7 @@ const papers = {
   {
     "Title":"Rapid Prototyping : An In-depth Analysis",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W7252752573"
   },
   {

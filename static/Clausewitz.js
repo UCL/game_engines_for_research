@@ -91,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.37055\/sbn\/135246"
   },
   {
-    "Title":"Beyond Clausewitz: Better ways of thinking strategically",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/01495933.2017.1379840"
-  },
-  {
     "Title":"Defense Suppression: Building Some Operational Concepts",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -143,12 +137,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1818452439"
-  },
-  {
-    "Title":"[\ud2b9\uc9d1] \ubd81\ud55c \uad70\uc0ac\uc804\ub7b5\uc758 \uc5ed\uc0ac\uc801 \uace0\ucc30-\ud2b8\ub85c\uc774 \u6728\u99ac\uc5d0\uc11c \ub7ec\uc2dc\uc544 \ub8f0\ub81b\uc73c\ub85c?-",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2099080901"
   },
   {
     "Title":"The Strategy Project",

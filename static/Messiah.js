@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W593262923"
   },
   {
-    "Title":"The Grammar of Messianism",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/acprof:oso\/9780190255022.001.0001"
-  },
-  {
     "Title":"\u201cTo condemn the Revolution is to condemn Christ\u201d: Radicalization, Moral Redemption, and the Sacrifice of Civil Society in Cuba, 1960",
     "Citations":15,
     "Game Engine - Actual":"Unknown",
@@ -35,12 +29,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.25136\/2409-8728.2021.1.34768"
-  },
-  {
-    "Title":"SEMANTICS, GENERAL SEMANTICS, AND ECOLOGY IN FRANK HERBERT'S DUNE",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.66774\/etc_5503_317"
   },
   {
     "Title":"After the Messianic Idea",
@@ -125,12 +113,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.11588\/rel.2015.0.18516"
-  },
-  {
-    "Title":"Sherman Alexie's Reservation Blues: The Recovery of Native American Culture through Blues Music",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15839\/eacs.10.3.201012.129"
   },
   {
     "Title":"Lebensalter und Religion",

@@ -103,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cig.2015.7317956"
   },
   {
-    "Title":"BOARD GAME RPG SEBAGAI MEDIA PENGENALAN CERITA WAYANG MAHABHARATA VERSI JAWA UNTUK REMAJA",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24114\/gr.v12i1.43689"
-  },
-  {
     "Title":"IMERSI DAN NOSTALGIA DALAM GAME A SPACE FOR THE UNBOUND",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -313,12 +307,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.51698\/tripodos.2026.59.08"
   },
   {
-    "Title":"Machine and AI translation for English-to-Korean game translation: A comparative analysis of Papago, Google Translate, DeepL, and ChatGPT",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1075\/dt.25012.kim"
-  },
-  {
     "Title":"The Horror of a Monstrous Cradle. Gothic Maternities in Frankenstein, Macbeth and Game of Thrones",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -341,12 +329,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.29313\/jrjmd.v6i1.9289"
-  },
-  {
-    "Title":"Trauma representation in A Space for the Unbound video game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7225920766"
   },
   {
     "Title":"Deiksis pada Cerita dalam Gim Video Buatan Indonesia A Space for the Unbound",
@@ -415,22 +397,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1031999735"
   },
   {
-    "Title":"A new awakening for accelerator cavities",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1007066282"
-  },
-  {
     "Title":"6. the Net and Its Discontents",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W226525786"
-  },
-  {
-    "Title":"Wild scenes of a hunter's life : or, The hunting and hunters of all nations, including Cumming's and Girard's adventures",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.20110"
   },
   {
     "Title":"Christian Globalism at Home: Child Sponsorship in the United States,",
@@ -457,12 +427,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5325\/resoamerlitestud.43.1-2.0277"
   },
   {
-    "Title":"Tumor-Matrix Targeted Interleukin-12 Turns Cold Tumors Hot",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.cot.0001005124.73238.20"
-  },
-  {
     "Title":"An Expansive View",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -473,12 +437,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.22736832"
-  },
-  {
-    "Title":"Now What? the Stimulus Bill Has Put School Districts in an Unfamiliar Quandary: How to Spend a Surplus of Ed Tech Money. A Broad Section of Educators Offer Their Views on Where a Big Surge of Technology Funds Would Do the Most Good",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W836834930"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

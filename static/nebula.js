@@ -31,22 +31,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1086\/184701"
   },
   {
-    "Title":"Comparing Social and Print Media News Headlines: A Critical Discourse Analysis",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54692\/jelle.2025.0702271"
-  },
-  {
     "Title":"O RPG Digital como forma de Divulgar o Patrim\u00f4nio Hist\u00f3rico-Cultural do Munic\u00edpio de Quixad\u00e1",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames.2024.240343"
-  },
-  {
-    "Title":"Cyborg Agency and Individual Trauma: What Ender's Game Teaches Us about Killing in the Age of Drone Warfare",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.718"
   },
   {
     "Title":"American Gods: Debunking the Symbolic Dimension of Early American Naturalism",
@@ -99,7 +87,7 @@ const papers = {
   {
     "Title":"Pipeline-verktyg och Integrering av grafiskt anv\u00e4ndargr\u00e4nssnitt i Nebula 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Nebula 3",
     "Link":"https:\/\/openalex.org\/W2884325789"
   },
   {

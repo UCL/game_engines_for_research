@@ -79,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/00006324-200109000-00002"
   },
   {
-    "Title":"Reliance",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/fge.2011.0046"
-  },
-  {
     "Title":"HJ Report",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

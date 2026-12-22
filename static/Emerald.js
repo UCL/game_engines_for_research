@@ -99,7 +99,7 @@ const papers = {
   {
     "Title":"Preparing for Multidisciplinary Decision-Making Using Role-Playing Games on Sustainability in Virtual Exchanges",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-76418-9_7"
   },
   {
@@ -119,12 +119,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/24725854.2023.2247466"
-  },
-  {
-    "Title":"School Shootings: Mediatized Violence in a Global Age",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s2050-2060(2012)0000007022"
   },
   {
     "Title":"\u2018Gaming the System?\u2019 The Merits, Myths and Realities in Understanding Prison Architect: Security, Rehabilitation and Violence as Represented in the World's Bestselling Carceral Video Game",
@@ -169,22 +163,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.31866\/2616-7581.2.2018.153380"
   },
   {
-    "Title":"How the Gamification Loyalty Program Affects Customer Behavior: A Literature Review",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2991\/978-94-6463-234-7_83"
-  },
-  {
     "Title":"Enhancing the Inference Skills of Selected AP (Araling Panlipunan)-Grade 7 Students at OCABIS (Old Cabalan Integrated School): A Study Utilizing the Snake and Ladder Board Game",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31098\/jess.v2i2.2476"
-  },
-  {
-    "Title":"Removing the Taiwan Stone from Asia\u2019s Great \u201cGo\u201d Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9781137011053_11"
   },
   {
     "Title":"Fringe Nations in World Soccer",
@@ -241,12 +223,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W134926726"
   },
   {
-    "Title":"JulieNetherland (eds) Critical Perspectives on Addiction. Advances in Medical Sociology Vol. 14. Bingley: Emerald. 2012. v + 243pp \u00a364.73 ISBN: 978\u20131\u201078052\u2013930\u20131",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/1467-9566.12142"
-  },
-  {
     "Title":"Emerald City: A Roleplaying Sustainability Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -259,22 +235,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2413406314"
   },
   {
-    "Title":"Advances in International Management Emerald Book Chapter: Towards a Theoretical Framework for Examining Societal-Level Institutional Change",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2741715486"
-  },
-  {
     "Title":"Library and Information Science",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1108\/s1876-0562(2012)0000006020"
-  },
-  {
-    "Title":"SIR GAWAIN AND THE GREEN KNIGHT \u2014 Selections",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/9781942401223.020"
   },
   {
     "Title":"Magnificent South Africa Ed. 1",
@@ -317,12 +281,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1108\/s1057-6290(2012)0000014015"
-  },
-  {
-    "Title":"Volume Editors",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0573-8555(08)00215-0"
   },
   {
     "Title":"Kingpin",
@@ -383,12 +341,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/s1572-8323(08)05023-6"
-  },
-  {
-    "Title":"Advances in Medical Sociology",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s1057-6290(2012)0000014016"
   },
   {
     "Title":"Blue-Ribbon Papers: Behind the Professional Mask: The Autobiographies of Leading Symbolic Interactionists",
@@ -463,12 +415,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7204020881"
   },
   {
-    "Title":"Prospectus, April 6, 2011",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7210116625"
-  },
-  {
     "Title":"JRPG.WORLD Emerald Live v0.1.8.1",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -491,12 +437,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7221377959"
-  },
-  {
-    "Title":"Seeing, performing, resisting : female heroes and the power of adaptation in transmedia fantasy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7224038644"
   },
   {
     "Title":"Claude plays Pok\u00e9mon Emerald (and Emerald Kaizo): working paper, harness, design documents and data",
@@ -539,12 +479,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1575529617"
-  },
-  {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780192806024.003.0008"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

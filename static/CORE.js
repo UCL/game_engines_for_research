@@ -127,12 +127,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/bfgp\/elz016"
   },
   {
-    "Title":"The nonemptiness of thef-core of a game without side payments",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf01247105"
-  },
-  {
     "Title":"Core HTML5 Canvas: Graphics, Animation, and Game Development",
     "Citations":32,
     "Game Engine - Actual":"Unknown",
@@ -209,24 +203,6 @@ const papers = {
     "Citations":15,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7873\/date.2013.305"
-  },
-  {
-    "Title":"The core of a repeated n-person cooperative game",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0377-2217(99)00335-5"
-  },
-  {
-    "Title":"The core of a cooperative game without side payments",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf00939435"
-  },
-  {
-    "Title":"On The Core Of The Assignment Game",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780195057294.003.0019"
   },
   {
     "Title":"K-Core Minimization: A Game Theoretic Approach",
@@ -343,12 +319,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2528989183"
   },
   {
-    "Title":"The Game, Part 1: Core Game Code",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-5069-2_5"
-  },
-  {
     "Title":"A cardinal convex game with empty core",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -371,12 +341,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9780429317132-3"
-  },
-  {
-    "Title":"Armored Core: Nexus (Prima Official Game Guide)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2528160445"
   },
   {
     "Title":"The Core in a Normal Form Game",
@@ -409,12 +373,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3033376477"
   },
   {
-    "Title":"Transferable-utility \u03b2-core of discontinuous game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3205577246"
-  },
-  {
     "Title":"4. THE CORE OF A STRATEGIC GAME",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -437,12 +395,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781003584308-6"
-  },
-  {
-    "Title":"Unity Cookbook: Core Recipes for Game Developers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0853-1"
   },
   {
     "Title":"The Assignment Game I: The Core",
@@ -481,12 +433,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7237321456"
   },
   {
-    "Title":"Symmetric core of cooperative side payments game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7249241083"
-  },
-  {
     "Title":"On the Core of the $b$-Matching Game",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -523,12 +469,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21236\/ada198445"
   },
   {
-    "Title":"On the core of a patent licensing game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.econlet.2023.111374"
-  },
-  {
     "Title":"The extreme core allocations of the assignment game",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -539,12 +479,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.474201"
-  },
-  {
-    "Title":"Mechanisms in the Core of a Fee Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-662-12433-8_31"
   },
   {
     "Title":"Game-to-Game Increases in Core TemperatureDuring Rugby 7\u2019s World Series Tournaments",

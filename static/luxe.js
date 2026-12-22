@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5406\/19452349.40.1.04"
   },
   {
-    "Title":"\"The Most Fatal of All Faults\": Samuel Johnson on Prior's Solomon and the Need for Variety; Matthew Prior's \"Solomon on the Vanity of the World.\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W166771845"
-  },
-  {
     "Title":"Infringement is the New Black: Why Fast Fashion Has Taken Over and What Designers Can Do about It",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

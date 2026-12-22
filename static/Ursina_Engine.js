@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Using Python in developing video games",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ursina Engine",
     "Link":"https:\/\/doi.org\/10.31926\/but.mif.2022.2.64.2.16"
   },
   {

@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/ahr\/118.5.1376"
   },
   {
-    "Title":"Wildlife Hazards from Furadan 3G Applications to Rice in Texas",
-    "Citations":62,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3808365"
-  },
-  {
     "Title":"Introduction: Histories of the Future and the Futures of History",
     "Citations":47,
     "Game Engine - Actual":"Unknown",
@@ -95,12 +89,6 @@ const papers = {
     "Citations":12,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1876528228"
-  },
-  {
-    "Title":"Rationalizing the Irrational Other: \"Orientalism\" and the Laws of Manu",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/469156"
   },
   {
     "Title":"Diet and Phylogeny in Primate Communities",
@@ -155,12 +143,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2460899782"
-  },
-  {
-    "Title":"STUDY OF WOMEN ROLE IN INDIA UNDER MANU LAW",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26577\/jh.2022.v105.i2.01"
   },
   {
     "Title":"A critical edition of the full text of Heinrich von Beringen's \"Schachbuch\" with introduction, notes and appendices",

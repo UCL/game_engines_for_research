@@ -219,7 +219,7 @@ const papers = {
   {
     "Title":"PENENTUAN DAN SIMULASI GERHANA BULAN DENGAN PEMODELAN 3D MENGGUNAKAN OGRE 3D",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2809383802"
   },
   {

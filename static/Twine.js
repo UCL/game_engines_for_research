@@ -199,12 +199,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7577\/seminar.3074"
   },
   {
-    "Title":"Cricket balls: Construction, non\u2010linear visco\u2010elastic properties, quality control and implications for the game",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/19346182.2008.9648450"
-  },
-  {
     "Title":"(Re)Born Digital\u2013Trans-Affirming Research, Curriculum, and Pedagogy: An Interactive Multimodal Story Using Twine",
     "Citations":14,
     "Game Engine - Actual":"Unknown",
@@ -237,7 +231,7 @@ const papers = {
   {
     "Title":"Make Good Choices: Exploring Narrative Game Design with Young People in Prison",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1145\/2930674.2930707"
   },
   {

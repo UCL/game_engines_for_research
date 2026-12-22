@@ -19,15 +19,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s42411-022-0497-9"
   },
   {
-    "Title":"Changing the Game: Ceramic Coatings",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W86373147"
-  },
-  {
     "Title":"Enhancing Children\u2019s Cultural Empowerment Through Participatory Game Design Based on Hometown Ceramic Culture",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-35979-8_8"
   },
   {
@@ -47,12 +41,6 @@ const papers = {
     "Citations":252,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/40035906"
-  },
-  {
-    "Title":"Harnessing High\u2010Throughput Computational Methods to Accelerate the Discovery of Optimal Proton Conductors for High\u2010Performance and Durable Protonic Ceramic Electrochemical Cells",
-    "Citations":65,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/adma.202311159"
   },
   {
     "Title":"Extrusion-Based 3D Printing of Ceramic Pastes: Mathematical Modeling and In Situ Shaping Retention Approach",
@@ -133,12 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1515\/etst.2004.10.1.47"
   },
   {
-    "Title":"Report on excavations at Penge, a first-millennium Doornkop settlement",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1909453055"
-  },
-  {
     "Title":"Comments on Amerindian Hunting Practices in Trinidad (West Indies): Tetrapods From the Manzanilla Site (Late Ceramic Age 300\u2013900 AD)",
     "Citations":12,
     "Game Engine - Actual":"Unknown",
@@ -167,12 +149,6 @@ const papers = {
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W175003180"
-  },
-  {
-    "Title":"Demonstration of polycrystalline thin film coatings on glass for spin Seebeck energy harvesting",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/pssr.201600128"
   },
   {
     "Title":"\u039a\u03bf\u03c4\u03c4\u03b1\u03b2\u03bf\u03c2. Recherches iconographiques. C\u00e9ramique italiote. 440-300 av. J.-C.",
@@ -253,22 +229,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21747\/09714290\/port44a5"
   },
   {
-    "Title":"A Playful Coroplast? A New Look at the Terracotta Group of the Early Roman Board-Game Players NAM 4200 and Related Finds",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2478\/bgs-2022-0011"
-  },
-  {
     "Title":"The Art of Fine Enameling",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W656076502"
-  },
-  {
-    "Title":"Pottery, social memory, and household cooperation in the Woodland-period Southeast U.S.",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003109365-3"
   },
   {
     "Title":"Time for a game-changing nuclear technology",
@@ -425,12 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W340074016"
-  },
-  {
-    "Title":"CONSUMING PRACTICES:",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/j.ctvx1hsg6.16"
   },
   {
     "Title":"Game-changing restorative solutions",

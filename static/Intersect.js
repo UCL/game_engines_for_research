@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1017\/cbo9781107280137.004"
   },
   {
-    "Title":"Gamifying reality: How should history intersect with fantasy",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1386\/tear.14.3.197_1"
-  },
-  {
     "Title":"Introduction to Game Design, Development, and Criticism (GAME 201T)",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -85,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-12771-8_57"
   },
   {
-    "Title":"How Psychology and Game design intersect for transformation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32870\/recibe.v14i3.484"
-  },
-  {
     "Title":"Fixing Intersect Regions in Racetrack Generation",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -115,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/1461444819831653"
   },
   {
-    "Title":"Examining the intersection of race and gender in video game advertising",
-    "Citations":108,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/13527266.2014.914562"
-  },
-  {
     "Title":"Reclaiming the game: Challenges and opportunities to address mental health in youth sport",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -143,12 +125,6 @@ const papers = {
     "Citations":40,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W65342536"
-  },
-  {
-    "Title":"How Does Games Critique Impact Game Design Decisions? A Case Study of Monetization and Loot Boxes",
-    "Citations":38,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1555412019865848"
   },
   {
     "Title":"Reflexive water governance and efficiency in tourism hospitality operations in Dinokeng game reserve South Africa",
@@ -283,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2512.18468"
   },
   {
-    "Title":"6. Game Development Live on Twitch : Observations of Practice and Educational Synergies",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5117\/9789463725439_ch06"
-  },
-  {
     "Title":"Dimensions of Game Music History",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -319,12 +289,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1480931896"
   },
   {
-    "Title":"Matryoshka: Design of NDN Multiplayer Online Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2182174868"
-  },
-  {
     "Title":"Weaving Nature Mage: Collective Intertextuality in the Design of a Book-to-Game Adaptation",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -347,12 +311,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4230\/lipics.fun.2018.12"
-  },
-  {
-    "Title":"\u2018It\u2019s all just a game, you know, a stupid power game\u2019: Memoir as a practice in self-surveillance",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2562106564"
   },
   {
     "Title":"EEMOTIONAL INTELLIGENCE IN GAME ELEMENTS FOR FORMING HIGHER FEELINGS IN ACTIVE AND DEEPER LEARNING",
@@ -433,12 +391,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1163\/9789004447820_010"
   },
   {
-    "Title":"Game Theoretic Approach to Multi-Agent Transportation Problems on Network",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21638\/11701\/spbu31.2022.01"
-  },
-  {
     "Title":"The Remaking of The Slum: Strategies for Adapting Alu\u00edsio Azevedo\u2019s Novel to a Board Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -461,12 +413,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.25969\/mediarep\/24442"
-  },
-  {
-    "Title":"Video Games and Mental Health: Perspectives of Psychology and Game Design",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14361\/9783839468562"
   },
   {
     "Title":"Research Runway to Level Up Your Money Game",

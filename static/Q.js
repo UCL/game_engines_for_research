@@ -37,22 +37,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tcsii.2022.3161655"
   },
   {
-    "Title":"Interaction state Q-learning promotes cooperation in the spatial prisoner's dilemma game",
-    "Citations":75,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.amc.2023.128364"
-  },
-  {
     "Title":"Evolution of cooperation in the public goods game with Q-learning",
     "Citations":57,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.chaos.2024.115568"
-  },
-  {
-    "Title":"The Role of Structural Characteristics in Video-Game Play Motivation: A Q-Methodology Study",
-    "Citations":119,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1089\/cyber.2009.0361"
   },
   {
     "Title":"Deep transfer Q-learning with virtual leader-follower for supply-demand Stackelberg game of smart grid",
@@ -183,7 +171,7 @@ const papers = {
   {
     "Title":"Improving decision-making efficiency of image game based on deep Q-learning",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s00500-020-04820-z"
   },
   {
@@ -233,12 +221,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.23919\/ccc55666.2022.9902778"
-  },
-  {
-    "Title":"The improvement of Q-learning applied to imperfect information game",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icsmc.2009.5346316"
   },
   {
     "Title":"Q-Learning for a Simple Board Game",
@@ -379,12 +361,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14257\/ajmahs.2017.08.28"
   },
   {
-    "Title":"Q is for duck : an alphabet guessing game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W591396481"
-  },
-  {
     "Title":"WMat algorithm based on Q-Learning algorithm in taxi-v2 game",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -501,7 +477,7 @@ const papers = {
   {
     "Title":"Q+blind: A Game Adaptation for the Blind",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-12660-3_13"
   },
   {

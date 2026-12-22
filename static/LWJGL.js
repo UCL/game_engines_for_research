@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"An experience report and analysis of Java technologies in undergraduate game programming courses",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Slick, LWJGL, jMonkeyEngine",
     "Link":"https:\/\/openalex.org\/W2806277864"
   },
   {
@@ -19,15 +19,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icacci.2017.8126050"
   },
   {
-    "Title":"Using openGL in Java with JOGL",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W80941913"
-  },
-  {
     "Title":"Modeling intelligent agent beliefs in a card game scenario",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LWJGL",
     "Link":"https:\/\/doi.org\/10.1117\/12.2000238"
   },
   {
@@ -69,7 +63,7 @@ const papers = {
   {
     "Title":"Hidden-line-surface-removal algorithms.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LWJGL",
     "Link":"https:\/\/openalex.org\/W7248335145"
   }
 ]}

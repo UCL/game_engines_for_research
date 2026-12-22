@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1519\/jsc.0b013e3181d82cfd"
   },
   {
-    "Title":"Big game shooting",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.25394"
-  },
-  {
     "Title":"A Security Enforcement Framework for SDN Controller Using Game Theoretic Approach",
     "Citations":27,
     "Game Engine - Actual":"Unknown",
@@ -231,7 +225,7 @@ const papers = {
   {
     "Title":"Interactive Game Carpet with Gait Analysis for Children's Lower Limb Training",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3628516.3659401"
   },
   {
@@ -245,12 +239,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.13089\/jkiisc.2018.28.2.437"
-  },
-  {
-    "Title":"AIRLINE ALLIANCES ANALYSED: COMPETITION GAME IS CHANGING AS CARRIERS SEEK STRENGTH IN NUMBERS",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W576591507"
   },
   {
     "Title":"BASEBALL PITCHING BIOMECHANICS, PITCH VELOCITY, AND BODY POSITION DURING AN INTRASQUAD GAME",
@@ -313,12 +301,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2936828403"
   },
   {
-    "Title":"Development Of Hadang Traditional Game Through Plyometric Exercise Method",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29322\/ijsrp.9.08.2019.p9242"
-  },
-  {
     "Title":"DEVELOPING OF HADANG TRADITIONAL GAME THROUGH PLYOMETRIC TRAINING ON FIFTH GRADE STUDENTS OF SD NEGERI 98 NORTH BENGKULU",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -343,12 +325,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2196\/preprints.34457"
   },
   {
-    "Title":"An Introduction to Game Audio",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780080928074-7"
-  },
-  {
     "Title":"End-Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -369,7 +345,7 @@ const papers = {
   {
     "Title":"Echoes of Change: Game Driven Urban Regeneration",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.26686\/wgtn.25472191"
   },
   {

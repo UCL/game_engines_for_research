@@ -169,12 +169,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3204877230"
   },
   {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4249-0_1"
-  },
-  {
     "Title":"Let\u2019s Build a Multiplayer Phaser Game: With TypeScript, Socket.IO, and Phaser",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -259,12 +253,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.62712\/juktisi.v5i2.1494"
   },
   {
-    "Title":"FBR Vortex Core Engine v1.1.0-Commercial",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23311078"
-  },
-  {
     "Title":"River Manatee Dash",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -297,7 +285,7 @@ const papers = {
   {
     "Title":"Emotion engines for games in practice: Two case studies using Gamygdala",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W7250194465"
   },
   {

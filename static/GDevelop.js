@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Analyzing Strengths and Weaknesses of Modern Game Engines",
     "Citations":35,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x, CryEngine, GDevelop, Godot, Panda3D, Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.7763\/ijcte.2023.v15.1330"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"The Effectiveness Of Implementing Gdevelop-Based Educational Games In Learning Science With The Theme Of Light And Sound Waves In Elementary Schools",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.24252\/jpf.v11i2.33615"
   },
   {
@@ -117,13 +117,13 @@ const papers = {
   {
     "Title":"\u201cMangue Runner: Bora Gueja!\u201d: Divulga\u00e7\u00e3o Cient\u00edfica por um jogo aplicado, seus m\u00e9todos e processos",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames.2025.10157"
   },
   {
     "Title":"Development of Android-Based Educational Game Learning Media on History Class XI TKJ SMK Islam 1 Durenan",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.29100\/bicone.v1i1.43"
   },
   {

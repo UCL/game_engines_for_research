@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Measuring Game Engagement: Multiple Methods and Construct Complexity",
     "Citations":90,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/1046878114553575"
   },
   {
@@ -153,7 +153,7 @@ const papers = {
   {
     "Title":"GAME PEMBELAJARAN ILMJU TAJWID MENGGUNAKAN CONSTRUCT 2",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W3199838094"
   },
   {
@@ -177,7 +177,7 @@ const papers = {
   {
     "Title":"Pengaruh Media Pembelajaran Game Edukasi Berbasis Construct terhadap Kemampuan Pemecahan Masalah dan Hasil Belajar Siswa",
     "Citations":50,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct",
     "Link":"https:\/\/doi.org\/10.31980\/mosharafa.v10i1.647"
   },
   {
@@ -189,7 +189,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME PETUALANGAN EDUKASI PENGENALAN SATWA DILINDUNGI DI INDONESIA MENGGUNAKAN CONSTRUCT 2",
     "Citations":41,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.33365\/jatika.v3i3.2035"
   },
   {
@@ -255,7 +255,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Edukasi Berbasis Web Untuk Anak Usia Dini Dengan Construct 2",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.32672\/jnkti.v6i3.6213"
   },
   {
@@ -289,12 +289,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.59697\/jik.v4i2.324"
   },
   {
-    "Title":"HTML5 Game Development from the Ground Up with Construct 2",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b16727"
-  },
-  {
     "Title":"Pengembangan Game Android Berbantuan Software Construct 2 Pada Materi Pola Bilangan",
     "Citations":12,
     "Game Engine - Actual":"Unknown",
@@ -321,7 +315,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Sebagai Media Pengenalan Hewan Dengan Metode Game Development Life Cycle Menggunakan Construct 2",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.37859\/jf.v13i3.6108"
   },
   {
@@ -345,7 +339,7 @@ const papers = {
   {
     "Title":"Perancangan Media Pembelajaran Berbasis Game Edukasi Menggunakan Construct 2",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W7221161634"
   },
   {
@@ -419,18 +413,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31949\/stima.v7i0.863"
-  },
-  {
-    "Title":"PERANCANGAN APLIKASI GAME ADVENTURE BERBASIS ANDROID MENGGUNAKAN CONSTRUCT 2",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31000\/jika.v6i1.5135"
-  },
-  {
-    "Title":"Aplikasi Game Memasak Kue Tradisional Bugis Menggunakan Construct 2 Berbasis Android",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31850\/jsilog.v2i2.1113"
   },
   {
     "Title":"PERANCANGAN GAME MULTIPLAYER ONLINE ULAR TANGGA BERGENRE STRATEGI MENGGUNAKAN CONSTRUCT 2",

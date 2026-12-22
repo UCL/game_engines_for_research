@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Luanti Engine, Main Menu and Mineclonia Game Source Code",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24526223"
-  },
-  {
     "Title":"Assessing community-based tourism in Kampung Luanti Baru and Kampung Kuantan using social network analysis",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

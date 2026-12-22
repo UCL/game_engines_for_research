@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Analyzing Strengths and Weaknesses of Modern Game Engines",
     "Citations":35,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x, CryEngine, GDevelop, Godot, Panda3D, Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.7763\/ijcte.2023.v15.1330"
   },
   {

@@ -177,7 +177,7 @@ const papers = {
   {
     "Title":"Experiencing Narrative Elements Through Social Communication in Computer Based Role-Playing Game \u2013 CASE: Castle of Oulu 1651",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/11944577_29"
   },
   {
@@ -379,12 +379,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.10268654"
   },
   {
-    "Title":"Tower and Castle Walls",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10301913"
-  },
-  {
     "Title":"Low Poly Castle",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -509,18 +503,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7225373638"
-  },
-  {
-    "Title":"Computer game \"castle defence\" development using unity platform.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7248662978"
-  },
-  {
-    "Title":"A Castle of Cards: Italo Calvino and Fiction as Combinatory Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7250477335"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

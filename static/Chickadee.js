@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2172\/947113"
   },
   {
-    "Title":"One, Two, Sort the Shoe; Three, Four, Win Some More: The Rhyme and Reason of Phil Ivey\u2019s Advantage Play at the Borgata",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3153367955"
-  },
-  {
     "Title":"Habitat Evaluation Procedure (HEP) Report for the Pend Oreille Wetlands Wildlife Project, Technical Report 2002.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

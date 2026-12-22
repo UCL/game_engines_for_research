@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Web-Based VR Application Development: Opportunities and Challenges",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Wonderland Engine",
     "Link":"https:\/\/doi.org\/10.12700\/ais.2025.015"
   }
 ]}

@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0587-7_5"
   },
   {
-    "Title":"3D Shooters Episode II: Doom for Android",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-2648-2_7"
-  },
-  {
     "Title":"3D Shooters for Doom",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

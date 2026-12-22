@@ -73,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-24727-2_21"
   },
   {
-    "Title":"A game semantics of names and pointers",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.apal.2007.10.006"
-  },
-  {
     "Title":"Network-induced nonequilibrium phase transition in the \u201cgame of Life\u201d",
     "Citations":30,
     "Game Engine - Actual":"Unknown",
@@ -151,12 +145,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.26877\/empati.v12i1.20557"
   },
   {
-    "Title":"UPAYA MENINGKATKAN KEMAMPUAN BERHITUNG ANAK MELALUI MEDIA ULAR TANGGA DI TK MUSLIMAT NU 1 PAMEKASAN",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.61743\/cg.v3i1.91"
-  },
-  {
     "Title":"Development of Game-Based Learning Media Using Construct 2 in Informatics Subjects in Class X of SMK NU Tulungagung",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -193,22 +181,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55943\/jipmukjt.v5i2.247"
   },
   {
-    "Title":"Improving The Eleventh Grade Students Mastery of Simple Past Tense Through Tic-Tac-Toe Game at MA NU Banat Kudus",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24176\/wasis.v4i2.11400"
-  },
-  {
     "Title":"Penggunaan Aplikasi Kamus Sinonim Antonim Sebagai Media Pembelajaran di MTs. Al-Hijrah Nu Medan",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.59024\/jnb.v2i3.401"
-  },
-  {
-    "Title":"Peningkatan Kemampuan Menulis Dasar Melalui Permainan Star Hidden Pada Kelompok A Muslimat NU 11 Kedungkandang Malang",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17977\/um053v2i2p53-61"
   },
   {
     "Title":"Improving students\u2019 understanding on adverb of frequency through memory round game (an action research with eighth grade students of MTs NU 07 Patebon kab. Kendal in the academic year of 2009\/2010)",
@@ -343,12 +319,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/03071849009417911"
   },
   {
-    "Title":"Peningkatan Keterampilan Menyimak Dongeng melalui Media Audiovisual dengan Teknik Dengar Catat dan Pendekatan Game Simulation Pada Siswa Kelas VII A SMP NU Kajen Kabupaten Pekalongan",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2093574984"
-  },
-  {
     "Title":"GAME EDUKASI TEBAK GAMBAR UNTUK SISWA SDSEBAGAI MEDIA PEMBELAJARAN(STUDI KASUS : MI NU ATTARBIYATUL ISLAMIYAH GEBOG KUDUS)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -359,12 +329,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2527989139"
-  },
-  {
-    "Title":"Teaching English Vocabulary Through Pelmanism Game For The Eleventh Grade Students\u2019 Of Smk Nu Ma\u2019arif Kudus In The Academic Year 2015\/2016",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2566277398"
   },
   {
     "Title":"The effectiveness of our live game in the teaching writing of recount text (an experimental research at eighth grade students of MTs NU 01 Cepiring Kendal in the academic year of 2015\/2016)",
@@ -431,12 +395,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22373\/jppg.v3i2.8545"
-  },
-  {
-    "Title":"The effectiveness of using riddle game on vocabulary mastery of the ninth graders at MTs Ma\u2019arif NU 1 Ajibarang Banyumas",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24090\/celti.2025.1355"
   },
   {
     "Title":"Pengaruh Edu Dbd Game Terhadap Pengetahuan Siswa SMP NU Sunan Kalijogo Kepanjen Kabupaten Malang",

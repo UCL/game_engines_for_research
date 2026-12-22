@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-73426-8_8"
   },
   {
-    "Title":"Playing with Vodou\/Voodoo",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780429351440-6"
-  },
-  {
     "Title":"The Time Machine and the Voodoo Doll: Exploring Customized Computer Game Controllers and Their Influence on the Experience of Play",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -127,18 +121,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2890341504"
   },
   {
-    "Title":"Once Upon a Time in Germany\u2026 : A Review Essay",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/padr.12286"
-  },
-  {
-    "Title":"Active Voodoo Dolls: A Vision Based Input Device for Nonrigid Control.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21236\/ada366988"
-  },
-  {
     "Title":"Hyper-Casual Simulation Video Games May Not Be Original Enough to Enjoy Copyright Protection, but Game Cloning Could Still Be Prevented by Relying on Unfair Competition: Voodoo v Rollic Games and Hero Games (Tribunal Judiciaire De Paris, 4 September 2020)",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -197,12 +179,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.55808\/1999-4214.2024-4.22"
-  },
-  {
-    "Title":"Aggressionsverhalten von Patienten mit Schizophrenie-Spektrum-St\u00f6rungen in sozialen und non-sozialen Kontexten",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18154\/rwth-2026-03787"
   },
   {
     "Title":"The Hard Question of Squishy Machines",

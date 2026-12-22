@@ -193,12 +193,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/pcc.0000000000003299"
   },
   {
-    "Title":"The gorilla game : picking winners in high technology",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W607252587"
-  },
-  {
     "Title":"Exploring Mars: An Immersive Survival Game for Planetary Education",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -245,12 +239,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.15666\/aeer\/0904_399410"
-  },
-  {
-    "Title":"Sprinkling Enchanting Pixie Dust on Teaching and Learning with Gamification",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.69732\/naiz7635"
   },
   {
     "Title":"Malathion Dust for the Control of Lice On Domestic Game Birds",
@@ -367,12 +355,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-06465-4_3"
   },
   {
-    "Title":"Dust To Dust",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W101916374"
-  },
-  {
     "Title":"Game Plans for Athletes with Hearing Loss",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -383,12 +365,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1494757230"
-  },
-  {
-    "Title":"The leaving game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1503\/cmaj.1041379"
   },
   {
     "Title":"Observation and simulation of dust aerosol cycle and impact on radiative fluxes during the FENNEC campaign in summer 2011",
@@ -449,12 +425,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1097\/ju.0000000000002105.04"
-  },
-  {
-    "Title":"Silicon Ashes to Silicon Ashes, Digital Dust to Digital Dust: Chronolibido and Technological Fragility in GlitchHiker",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781501380303.ch-007"
   },
   {
     "Title":"This game is far from over",
@@ -533,12 +503,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0360866"
-  },
-  {
-    "Title":"Unraveling the dust transport cascade: A game-theoretic source apportionment across a topographical transect in the arid Middle East",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23670635"
   },
   {
     "Title":"Spaceborne hybrid 1D-CNN deep stacking GeoAI for aeolian dust emission dynamics and regional atmospheric transport",

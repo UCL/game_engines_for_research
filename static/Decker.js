@@ -73,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/3799879"
   },
   {
-    "Title":"Negotiating boundaries of knowledge: Discourse analysis of Wikipedia's Articles for Deletion (AfD) discussion",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/14791420.2015.1137334"
-  },
-  {
     "Title":"HUNTING: A THEORETICAL EXPLANATION WITH MANAGEMENT IMPLICATIONS",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -95,12 +89,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22455\/978-5-9208-0777-9-314-340"
-  },
-  {
-    "Title":"Abstract Artifact Theory about Fictional Characters Defended \u2014 Why Sainsbury's Category-Mistake Objection is Mistaken",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2116951059"
   },
   {
     "Title":"The American Debate Association",
@@ -175,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/j.1558-5646.2007.00306.x"
   },
   {
-    "Title":"UTILIZING QUALITATIVE INFORMATION IN ONLINE REVIEWS FOR SALES FORECASTING: THE VALUE OF FUNCTIONAL AND EMOTIONAL USER-GENERATED CONTENT",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15444\/gmc2016.07.01.04"
-  },
-  {
     "Title":"Why Create a Social Game?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -223,12 +205,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3012541549"
   },
   {
-    "Title":"If It Bleeds, It Leads: Mediating Perspectives on Violence",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.2136"
-  },
-  {
     "Title":"\u2026From the Editor",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -257,12 +233,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7554\/elife.75474.sa1"
-  },
-  {
-    "Title":"Overlay",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14321\/fourthgenre.25.1.0128"
   },
   {
     "Title":"(Invited) The Importance of Patent Claim Language on the Path from Invention to Product",

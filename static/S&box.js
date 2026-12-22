@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2615663251"
   },
   {
-    "Title":"A new method in encryption of gray scale images using chaos game representation",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11042-022-12779-2"
-  },
-  {
     "Title":"Perancangan Teknik Kriptografi Block Cipher Berbasis Pola Permainan Tradisional Rangku Alu",
     "Citations":7,
     "Game Engine - Actual":"Unknown",

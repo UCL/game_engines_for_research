@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"Artificial Intelligence in Video Game Development with Accessibilities in Godot Engine",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.18421\/tem144-47"
   },
   {
@@ -131,12 +131,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.21070\/ups.1642"
-  },
-  {
-    "Title":"Programming for Game Design: A Hands-On Guide with Godot",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0190-7"
   },
   {
     "Title":"An Application of Game Theory to Beckett\u2019s Waiting for Godot and Endgame",
@@ -293,12 +287,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7213571222"
-  },
-  {
-    "Title":"Creating the Leyndell RPG Game Using the Godot Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7216923236"
   },
   {
     "Title":"PENGEMBANGAN GAME ADVENTURE SEBAGAI MEDIA PEMBELAJARAN PEMROGRAMAN DASAR DENGAN ENGINE GODOT",

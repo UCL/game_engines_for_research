@@ -103,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5962\/bhl.title.28882"
   },
   {
-    "Title":"Reproduction of the Greater Vasa Parrot",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2607095060"
-  },
-  {
     "Title":"Sandgrouse, A Review",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

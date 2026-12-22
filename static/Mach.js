@@ -91,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/ijop.12077"
   },
   {
-    "Title":"Abusing Good Intentions: Machiavellians Strive for Exploiting Cooperators",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/2158244015593119"
-  },
-  {
     "Title":"Least Squares Vertex Baking",
     "Citations":16,
     "Game Engine - Actual":"Unknown",
@@ -107,12 +101,6 @@ const papers = {
     "Citations":24,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2514\/2.4461"
-  },
-  {
-    "Title":"Parental Machiavellianism and Children's Cheating in Japan",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/002202217400500301"
   },
   {
     "Title":"Computationalism: Still the Only Game in Town",
@@ -199,12 +187,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1142\/s0217979206033991"
   },
   {
-    "Title":"Kill Zone Analysis for a Bank-to-Turn Missile-Target Engagement",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2563242970"
-  },
-  {
     "Title":"A Global Optimization Approach to Nonzero Sum Six-Person Game",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -239,12 +221,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2514\/6.1989-2353"
-  },
-  {
-    "Title":"Airturbojet or turbojet for small tactical missile propulsion",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2514\/6.1996-378"
   },
   {
     "Title":"The Lying Game: How Often and to Whom Do Individuals With Psychopathic Tendencies Lie?",
@@ -391,12 +367,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.ast.2020.106449"
   },
   {
-    "Title":"Aero-Optical Demonstration Test in the AEDC Hypervelocity Wind Tunnel 9,",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W196470616"
-  },
-  {
     "Title":"Multi-disciplinary Design Optimization of Air-Breathing Hypersonic Vehicle Using Pareto Games and Evolutionary Algorithms",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -445,12 +415,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2279067196"
   },
   {
-    "Title":"Internal waves patterns in the wake of a 3D body towed in a two-layer fluid",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2281888642"
-  },
-  {
     "Title":"Preliminary Systems Design Trade Analysis \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -461,12 +425,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/b19671-11"
-  },
-  {
-    "Title":"The Corporate Attorney-Client Privilege in the Federal Courts",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2613386261"
   },
   {
     "Title":"A ragdoll-less approach to physical animations of characters in vehicles",

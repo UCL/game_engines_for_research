@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/3800029"
   },
   {
-    "Title":"A Method for Obtaining Sage Grouse Age and Sex Ratios from Wings",
-    "Citations":116,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3796862"
-  },
-  {
     "Title":"The Impact of Online Game Addiction on Adolescent Mental Health: A Systematic Review and Meta-analysis",
     "Citations":116,
     "Game Engine - Actual":"Unknown",
@@ -101,12 +95,6 @@ const papers = {
     "Citations":70,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/3800030"
-  },
-  {
-    "Title":"Active Learning Facilitated by Using a Game-Show Format or Who Doesn\u2019t Want to be a Millionaire?",
-    "Citations":113,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1052562903260808"
   },
   {
     "Title":"Effects of Organophosphorus Insecticides on Sage Grouse in Southeastern Idaho",
@@ -179,12 +167,6 @@ const papers = {
     "Citations":29,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/jwmg.21274"
-  },
-  {
-    "Title":"Estimating sex\u2010ratio, survival, and harvest susceptibility in greater sage\u2010grouse: making the most of hunter harvests",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2981\/wlb.00362"
   },
   {
     "Title":"Students\u2019 Perspectives on Game-Based Learning and Computational Thinking",
@@ -301,12 +283,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2981\/0909-6396(2005)11[377:eagscu]2.0.co;2"
   },
   {
-    "Title":"SAGE Intrusion Detection System: Sensitivity Analysis Guided Explainability for Machine Learning.",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2172\/1820253"
-  },
-  {
     "Title":"Non-cooperative game theory",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -343,12 +319,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3174402116"
   },
   {
-    "Title":"Game theory and planning: some perspectives",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00320718108711630"
-  },
-  {
     "Title":"Game Genre Evolution for Educational Games",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -367,22 +337,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3133\/ofr20091113"
   },
   {
-    "Title":"Comparing Methods of Defining Priority Areas for Greater Sage-Grouse",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fevo.2022.896023"
-  },
-  {
     "Title":"Salvia (Sage) Species, a Game-Changer Bioactive Plant: Focus on Antioxidant Properties",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.69860\/nobel.9786053359333.4"
-  },
-  {
-    "Title":"Autecology of Coastal Sage Scrub Birds and Small Mammals",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W228677727"
   },
   {
     "Title":"Autecology of Coastal Sage Scrub Birds and Small Mammals - eScholarship",
@@ -409,12 +367,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1611096727"
   },
   {
-    "Title":"Bacon on Business: Advice From an Elizabethan Sage to 21st Century Medical Leaders",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0025-6196(11)62270-2"
-  },
-  {
     "Title":"Book reviews : PASSIONATE SOCIOLOGY Ann Game and Andrew Metcalfe London, Sage, 1996, viii, 182 pp., \u00a335.00 (hardback)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -437,12 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s12611-015-0320-1"
-  },
-  {
-    "Title":"Kittens, S(5,6,12), and Mathematical blackjack in SAGE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2123910939"
   },
   {
     "Title":"She got Game: Das Spiel der Frau in der F\u00fchrungsrolle",

@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10270-011-0198-8"
   },
   {
-    "Title":"A Simple Game-Theoretic Approach to Checkonly QVT Relations",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-02408-5_12"
-  },
-  {
     "Title":"Q-Learning for a Simple Board Game",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -35,12 +29,6 @@ const papers = {
     "Citations":59,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/bf01766188"
-  },
-  {
-    "Title":"The vetoers in a simple game with ordinal preferences",
-    "Citations":233,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf01763051"
   },
   {
     "Title":"The emergence of simple languages in an experimental coordination game",
@@ -191,12 +179,6 @@ const papers = {
     "Citations":51,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/0165-1889(94)90030-2"
-  },
-  {
-    "Title":"Bargaining With the President: A Simple Game and New Evidence",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/1963258"
   },
   {
     "Title":"Car Parking as a Game Between Simple Heuristics",
@@ -379,22 +361,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W175912515"
   },
   {
-    "Title":"\u041e \u043a\u0432\u0430\u0437\u0438\u043b\u0438\u043d\u0435\u0439\u043d\u043e\u0439 \u0434\u0438\u0444\u0444\u0435\u0440\u0435\u043d\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0439 \u0438\u0433\u0440\u0435 \u043f\u0440\u0435\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u044f \u0441 \u043f\u0440\u043e\u0441\u0442\u043e\u0439 \u0434\u0438\u043d\u0430\u043c\u0438\u043a\u043e\u0439 \u043f\u0440\u0438 \u043d\u0430\u043b\u0438\u0447\u0438\u0438 \u0444\u0430\u0437\u043e\u0432\u043e\u0433\u043e \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u044f",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4213\/mzm524"
-  },
-  {
     "Title":"Simple game semantics and Day convolution",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1810.06991"
-  },
-  {
-    "Title":"A Simple Game of Exchange",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1494759807"
   },
   {
     "Title":"Policy diffusion in a simple Stackelberg game",
@@ -409,12 +379,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2601997086"
   },
   {
-    "Title":"A simple random walk game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4281287023"
-  },
-  {
     "Title":"A Simple Three-Person Poker Game",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -423,7 +387,7 @@ const papers = {
   {
     "Title":"Simple shooting game engine in Python",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"wxgame2",
     "Link":"https:\/\/doi.org\/10.1504\/ijcvr.2015.068801"
   },
   {
@@ -443,12 +407,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2693158665"
-  },
-  {
-    "Title":"On a Simple Resource-Allocation Game.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21236\/ada065263"
   },
   {
     "Title":"It's a Simple Game, Really",
@@ -473,12 +431,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/333262"
-  },
-  {
-    "Title":"Simple game from the ground up",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2511479081"
   },
   {
     "Title":"A Simple Marketing Game Uniquely Scored",

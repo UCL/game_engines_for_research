@@ -61,12 +61,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2798387028"
   },
   {
-    "Title":"The Love-Game Comedy",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/00267929-10-1-109"
-  },
-  {
     "Title":"The Game of Love and Chance",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -133,12 +127,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1136\/sextrans-2015-052126.50"
   },
   {
-    "Title":"I still love this game!",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2430474653"
-  },
-  {
     "Title":"The Game Of Love",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -179,12 +167,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2798496721"
-  },
-  {
-    "Title":"The Game of Love",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2798677728"
   },
   {
     "Title":"I Love This Game",
@@ -277,12 +259,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3109663443"
   },
   {
-    "Title":"Game Love: a categorization model",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3158159493"
-  },
-  {
     "Title":"Love Is a Losing Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -343,12 +319,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/jj.18253317.9"
   },
   {
-    "Title":"The Game of Love and Chance",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781784603465"
-  },
-  {
     "Title":"For Love of the Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -407,12 +377,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7207308646"
-  },
-  {
-    "Title":"How to Love Game Spaces",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003607212-12"
   },
   {
     "Title":"Good game \/ i love you",

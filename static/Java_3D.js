@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"Penerapan heutagogi gamifikasi terhadap evaluasi pembelajaran geografi di sekolah menengah pertama",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Java 3D",
     "Link":"https:\/\/doi.org\/10.17977\/um034v29i2p190-197"
   },
   {
@@ -69,7 +69,7 @@ const papers = {
   {
     "Title":"Using a didactic game engine to teach computer science",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"enJine",
     "Link":"https:\/\/openalex.org\/W2915942230"
   },
   {
@@ -87,7 +87,7 @@ const papers = {
   {
     "Title":"The Utilization of Java 3D in Educational Virtual Reality",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Java 3D",
     "Link":"https:\/\/openalex.org\/W2383654062"
   },
   {

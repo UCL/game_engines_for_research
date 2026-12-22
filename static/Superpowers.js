@@ -67,22 +67,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-95874-8_13"
   },
   {
-    "Title":"Threat Escalation and Crisis Stability: A Game-theoretic Analysis",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/1962679"
-  },
-  {
     "Title":"Against the new space race: global AI competition and cooperation for people",
     "Citations":27,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s00146-022-01423-0"
-  },
-  {
-    "Title":"Superpowers on the Olympic Basketball Court: The United States Versus China Through Four Nationalistic Lenses",
-    "Citations":36,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1123\/ijsc.2.4.380"
   },
   {
     "Title":"The Geometry of the Arms Race",
@@ -101,12 +89,6 @@ const papers = {
     "Citations":35,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W69610292"
-  },
-  {
-    "Title":"Global Power Transitions and Their Implications for the 21st Century",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/pafo.12007"
   },
   {
     "Title":"Chess Game for Democracy: Hungary between East and West, 1944-1947",
@@ -131,12 +113,6 @@ const papers = {
     "Citations":17,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.15804\/ppsy2015008"
-  },
-  {
-    "Title":"Winding Down if Preemption or Escalation Occurs: A Game-Theoretic Analysis",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0022002787031004001"
   },
   {
     "Title":"Is it Always Efficient to be Nice? A Computer Simulation of Axelrod\u2019s Computer Tournament",
@@ -235,22 +211,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2582970867"
   },
   {
-    "Title":"Cold War Games and Postwar Art",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7110486789"
-  },
-  {
     "Title":"Genocide by proxy: Cambodian pawn on a superpower chessboard",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5860\/choice.29-5909"
-  },
-  {
-    "Title":"Notes on Arms-Control Verification: A Game-Theoretic Analysis",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-82943-7_27"
   },
   {
     "Title":"Ewolucja stanowiska Francji wobec Ukrainy w latach 2014\u20132022 jako przyk\u0142ad gry geopolitycznej mocarstw na obszarze Europy Wschodniej",
@@ -293,12 +257,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/tsmc.1978.4310037"
-  },
-  {
-    "Title":"Is Pok\u00e9mon GO Feminist? An Actor-Network Theory Analysis",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26503\/todigra.v3i3.78"
   },
   {
     "Title":"3. Breaking the Ice: Alexei Kosygin and the Secret Background of the 1972 Hockey Summit Series",
@@ -445,12 +403,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3122906383"
   },
   {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-349-11448-1_1"
-  },
-  {
     "Title":"G. Whitney Azoy, Buzkashi: Game and Power in Afghanistan (Philadelphia: University of Pennsylvania Press, 1982). Pp. xi + 147. - Henry S. Bradsher, Afghanistan and the Soviet Union (Durham: Duke University Press, 1983). Pp. viii + 324. - Gerard Chaliand, Report from Afghanistan (New York: Viking Press, 1982). Pp. xiii + 112. - Beverley Male, Revolutionary Afghanistan: A Reappraisal (New York: St. Martin's Press, 1982). Pp. 229. - Nancy Peabody Newell and Richard S. Newell, The Struggle for Afghanistan (Ithaca and London: Cornell University Press, 1981). Pp. 236. - Stanley Wolpert, Roots of Confrontation in South Asia: Afghanistan, Pakistan. India, and the Superpowers (New York and Oxford: Oxford University Press, 1982). Pp. xi + 222.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -521,18 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.47363\/jesmr\/2025(6)280"
-  },
-  {
-    "Title":"Power Transition in New Great Game: Strategic Options for Pakistan",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.52015\/jrss.13i1.280"
-  },
-  {
-    "Title":"Working with Claude\u2019s Special Features",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-2001-4_11"
   },
   {
     "Title":"\u201cQuantum Quest\u201d: A Card Game for Responsible Quantum Governance",

@@ -49,15 +49,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3324-5"
   },
   {
-    "Title":"Beginning Java Game Development with LibGDX",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-1500-5"
-  },
-  {
     "Title":"Investigating combinations of machine learning and classification techniques in a game environment",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/doi.org\/10.1109\/fskd.2016.7603367"
   },
   {
@@ -93,7 +87,7 @@ const papers = {
   {
     "Title":"Comparison of capabilities of the Unity environment and LibGDX in terms of computer game development",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, LibGDX",
     "Link":"https:\/\/doi.org\/10.35784\/jcsi.2735"
   },
   {

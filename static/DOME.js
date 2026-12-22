@@ -111,7 +111,7 @@ const papers = {
   {
     "Title":"Audience Interactivity as Leverage for Effective Learning in Gaming Environments for Dome Theaters",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-16020-2_36"
   },
   {
@@ -129,7 +129,7 @@ const papers = {
   {
     "Title":"Blender and Immersive Gaming in a Hemispherical Dome",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.5176\/978-981-08-5480-5_003"
   },
   {
@@ -155,12 +155,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/digitalheritage.2015.7413919"
-  },
-  {
-    "Title":"Fusing Conflicts Within Digital Heritage Through the Ambivalence of Gaming",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.52842\/conf.caadria.2015.839"
   },
   {
     "Title":"Note sur la faune magdal\u00e9nienne de l'abri Durif \u00e0 Enval (Vic-le-Comte, Puy-de-D\u00f4me)\/Note on the Magdalenian fauna of the Abri Durif at Enval (Vic-le-Comte, Puy-de-D\u00f4me)",
@@ -355,22 +349,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1057\/9780230513693_11"
   },
   {
-    "Title":"A Case of Osteochondral Autologous Graft Transplantation with Mosaicplasty for Osteochondral Lesion of the Talar Dome",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5035\/nishiseisai.54.488"
-  },
-  {
     "Title":"Adapting the OpenRelativity toolkit to multi-perspective dome projection",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2567044008"
-  },
-  {
-    "Title":"A STUDY ON THE FIXTURE USAGE IN A LAVATORY OF THE MULTI-PURPOSE STADIUM : Part 4 Estimation of the optimum number of the fixtures in a lavatory with the simulation program using the data of past surveys and verification by the investigation of the real fixture usage conditions at the pro-baseball game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3130\/aija.64.61_3"
   },
   {
     "Title":"Impact Analysis and Sound Insulation Improvement Plan for Inflow and Outflow Noise in Domestic Domed Stadium Construction - Focus on Gocheok Sky Dome -",
@@ -517,12 +499,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.60687\/2026-0030"
   },
   {
-    "Title":"Cruel Pleasure: Affective Security and Territoriality in Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26503\/dl.v2026i4.3092"
-  },
-  {
     "Title":"\u4f4e\u30b3\u30b9\u30c8\u666e\u53ca\u578b\u3092\u6307\u5411\u3057\u305f\u533b\u7642\u753b\u50cf\u30b7\u30b9\u30c6\u30e0\u306e\u7814\u7a76",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -533,12 +509,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7210373357"
-  },
-  {
-    "Title":"\u041c\u0410\u0420\u0490\u0406\u041d\u0410\u041b\u042c\u041d\u0418\u0419 \u0410\u0412\u0422\u041e\u0411\u0406\u041e\u0413\u0420\u0410\u0424\u0406\u0417\u041c \u0423 \u0427\u0415\u0421\u042c\u041a\u0406\u0419 \u041b\u0406\u0422\u0415\u0420\u0410\u0422\u0423\u0420\u0406: \u0411\u041e\u0413\u0423\u041c\u0406\u041b \u0413\u0420\u0410\u0411\u0410\u041b \u0422\u0410 \u0419\u041e\u0417\u0415\u0424 \u0428\u041a\u0412\u041e\u0420\u0415\u0426\u042c\u041a\u0418\u0419",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219697890"
   },
   {
     "Title":"The fragile equilibrium in the South Pars\/North Dome gas field assessed through the folk theorem",

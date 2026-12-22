@@ -55,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tvcg.2012.43"
   },
   {
-    "Title":"Cooperative hunting and meat sharing 400\u2013200 kya at Qesem Cave, Israel",
-    "Citations":329,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1073\/pnas.0900564106"
-  },
-  {
     "Title":"Upper Paleolithic raw material economies at \u00dc\u00e7a\u011f\u0131zl\u0131 cave, Turkey",
     "Citations":253,
     "Game Engine - Actual":"Unknown",
@@ -95,12 +89,6 @@ const papers = {
     "Citations":164,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/iv.2007.100"
-  },
-  {
-    "Title":"Modern hunting behavior in the early Middle Paleolithic: Faunal remains from Misliya Cave, Mount Carmel, Israel",
-    "Citations":131,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jhevol.2007.05.008"
   },
   {
     "Title":"A Middle Stone Age occupation site at Porc Epic Cave, Dire Dawa (east-central Ethiopia)",
@@ -173,12 +161,6 @@ const papers = {
     "Citations":42,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/vr.2017.7892342"
-  },
-  {
-    "Title":"In the Pursuit of Game: The Mousterian Cave Site of Gabasa 1 in the Spanish Pyrenees",
-    "Citations":65,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/jar.53.2.3631276"
   },
   {
     "Title":"Intensification of small game resources at Klissoura Cave 1 (Peloponnese, Greece) from the Middle Paleolithic to Mesolithic",
@@ -473,12 +455,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2174\/9781681085302117020006"
-  },
-  {
-    "Title":"Late Palaeolithic Cave Bear Hunters",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2174\/9781681085302117020010"
   },
   {
     "Title":"Insert Awesome Game Name Here",

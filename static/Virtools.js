@@ -129,7 +129,7 @@ const papers = {
   {
     "Title":"Research and Development of A Kinect Based Virtual System for Upper Limb Rehabilitation",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2469574004"
   },
   {
@@ -159,7 +159,7 @@ const papers = {
   {
     "Title":"Digital game design principles for spatial ability enhancement",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.1049\/cp.2010.0548"
   },
   {
@@ -177,7 +177,7 @@ const papers = {
   {
     "Title":"Implementation and its applications of 3D model dynamic interactive movement based on VSL",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2353953345"
   },
   {
@@ -237,7 +237,7 @@ const papers = {
   {
     "Title":"Collaborative Financial Feasibility With CAAD For Residential Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.52842\/conf.caadria.2008.594"
   },
   {

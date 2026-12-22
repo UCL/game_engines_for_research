@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2765753729"
   },
   {
-    "Title":"A Flexible Network Access Scheme for M2M Communications in Heterogeneous Wireless Networks",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3837\/tiis.2015.10.002"
-  },
-  {
     "Title":"Indeterminate Thyroid Cancer: Molecular Testing Changing Game, but Specific Rules Unclear",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -47,12 +41,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14309\/01.ajg.0000598080.00494.73"
-  },
-  {
-    "Title":"DNA and RNA extraction for molecular analyses from EUS-acquired pancreatic neoplasia samples employing different needles: a cohort of more than 300 cases",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1055\/s-0045-1805174"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

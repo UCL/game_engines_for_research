@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1038\/356097a0"
   },
   {
-    "Title":"zero sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2951061666"
-  },
-  {
     "Title":"Zero Sum Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -83,12 +77,6 @@ const papers = {
     "Citations":967,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1177\/1745691611406922"
-  },
-  {
-    "Title":"1. A Certain Zero-sum Two-person Game Equivalent to the Optimal Assignment Problem",
-    "Citations":676,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9781400881970-002"
   },
   {
     "Title":"Zero-Sum Game-Based Optimal Secure Control Under Actuator Attacks",
@@ -223,12 +211,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cdc.2012.6426383"
   },
   {
-    "Title":"Lawyers, Truth and the Zero-Sum Game",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2992326302"
-  },
-  {
     "Title":"Alpha as a Net Zero-Sum Game",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
@@ -269,12 +251,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1089\/end.2007.0447"
-  },
-  {
-    "Title":"Two-person zero-sum game theory",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2533438734"
   },
   {
     "Title":"Net-zero sum game?",
@@ -341,12 +317,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1483476627"
-  },
-  {
-    "Title":"Empowerment as a zero-sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1857022553"
   },
   {
     "Title":"Privatisation: the zero-sum game",
@@ -419,12 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3203796807"
-  },
-  {
-    "Title":"Zero-Sum Game?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780203988190-12"
   },
   {
     "Title":"Outsourcing: a zero-sum game?",

@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-85923-6_20"
   },
   {
-    "Title":"LonelyScape: Increasing Attractiveness of Escape Room Game Using Augmented Reality Technology",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icimtech59029.2023.10277954"
-  },
-  {
     "Title":"Benchmark data and code: RealityKit versus a visually calibrated Metal renderer on Apple silicon",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

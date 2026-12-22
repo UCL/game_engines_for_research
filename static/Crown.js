@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/anie.200805566"
   },
   {
-    "Title":"Upland game birds",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.161368"
-  },
-  {
     "Title":"Challengers are Coming for Nvidia's Crown: In AI's Game of Thrones, Don't Count Out the Upstarts",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
@@ -195,7 +189,7 @@ const papers = {
   {
     "Title":"The repertory grid game-based learning: a knowledge engineering technique embedded in RPG game-engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1117\/12.2504521"
   },
   {
@@ -247,12 +241,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2991\/978-94-6463-256-9_94"
   },
   {
-    "Title":"Study on Benefit Distribution of New Crown Vaccine Co-Distribution",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1061\/9780784485040.045"
-  },
-  {
     "Title":"Simple Low Poly Crown (for Global Game Jam 2020)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -285,7 +273,7 @@ const papers = {
   {
     "Title":"\u201cPharos Night: Crown Pursuit\u201d: An AI-Native Deck-Building and Tactical Arena Game Design Based on Multi-Agent Systems",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3800965.3834489"
   },
   {
@@ -349,12 +337,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1101\/731471"
   },
   {
-    "Title":"Management of a Complicated Crown Fracture in a 16-Year-Old Patient: A Case Report",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/reports8030132"
-  },
-  {
     "Title":"Multi-objective optimization of an arch dam shape under static loads using an evolutionary game method",
     "Citations":20,
     "Game Engine - Actual":"Unknown",
@@ -377,12 +359,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5750\/jgbe.v3i1.541"
-  },
-  {
-    "Title":"Who controls the hunt? Ontario's Game Act, the Canadian government and the Ojibwa, 1800-1940.",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20381\/ruor-15928"
   },
   {
     "Title":"The Basic Core of a Parallel Machines Scheduling Game",
@@ -451,12 +427,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1771158032"
   },
   {
-    "Title":"Game Intelligence: From Animal Play Behavior to Entertainment Computing",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-540-28643-1_4"
-  },
-  {
     "Title":"BCS Or Just BS: How College Football Could Crown The Wrong National Champion? Just Do The Math - Correctly!",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -503,12 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-2092-1_116"
-  },
-  {
-    "Title":"Football in the Middle East: State, Society, and the Beautiful Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/bustan.15.2.0237"
   },
   {
     "Title":"Utilization of fodder stands by game in Western Poland",

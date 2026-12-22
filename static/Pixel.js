@@ -265,12 +265,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2790559290"
   },
   {
-    "Title":"Pixel ripped 1989",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3306449.3329885"
-  },
-  {
     "Title":"Where is your player : Deep pixel-wise visual localization on baseball game data via text-phrase",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -327,7 +321,7 @@ const papers = {
   {
     "Title":"Mystery of the Pixel: Educational Game on Basic of Computer Vision",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/ki64036.2025.10916445"
   },
   {
@@ -471,7 +465,7 @@ const papers = {
   {
     "Title":"3D Environment Design For 2D Pixel Art Game \u201cMissing Melody\u201d",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.2991\/978-2-38476-603-1_15"
   },
   {

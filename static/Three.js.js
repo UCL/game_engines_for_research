@@ -171,13 +171,13 @@ const papers = {
   {
     "Title":"The Phaistos Disc \u2014 Complete Structural Dossier & Interactive 3D Procedural Engine (v3)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.20720529"
   },
   {
     "Title":"Multiplayer positioning in vr using low-cost hardware solutions",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.7148\/2026-0769"
   },
   {
@@ -197,12 +197,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21360851"
-  },
-  {
-    "Title":"Development of a 3D Sudoku Cube game for the web : algorithm implementation and interactive visualization using Three.js",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7168445378"
   },
   {
     "Title":"\u0397 \u03b5\u03ba\u03c0\u03b1\u03af\u03b4\u03b5\u03c5\u03c3\u03b7 \u03bc\u03ad\u03c3\u03b1 \u03b1\u03c0\u03cc \u03c4\u03b1 \u03b7\u03bb\u03b5\u03ba\u03c4\u03c1\u03bf\u03bd\u03b9\u03ba\u03ac \u03c0\u03b1\u03b9\u03c7\u03bd\u03af\u03b4\u03b9\u03b1",
@@ -279,13 +273,13 @@ const papers = {
   {
     "Title":"Interaktiv 3D-visualisering avmodulbyggnader: En integrationav procedurell modellering ochspel-inspirerad UX : Dynamisk geometrigenerering f\u00f6r modulhus",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/openalex.org\/W7240108431"
   },
   {
     "Title":"From VRML to Generative Immersive Web. Browser-based 3D worlds and AI Creative Practices",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js, A-Frame",
     "Link":"https:\/\/doi.org\/10.1145\/3860005.3860013"
   },
   {
@@ -297,7 +291,7 @@ const papers = {
   {
     "Title":"Lifesynth Cell: an open, biology-grounded artificial-life laboratory",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24680214"
   },
   {
@@ -341,12 +335,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24970676"
-  },
-  {
-    "Title":"OpenGames Technical Guide \u2014 MIT Open-Source 2D WebGL2 & 3D Three.js AI Browser Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25015811"
   },
   {
     "Title":"AI-Assisted Real-Time Shader and Material Authoring in a Browser-Based Game Engine",

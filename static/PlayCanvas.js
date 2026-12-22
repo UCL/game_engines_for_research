@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"EVOLUTION OF RENDERING BASED ON RADIANCE FIELDS. THE PALERMO CASE STUDY FOR A COMPARISON BETWEEN NERF AND GAUSSIAN SPLATTING",
     "Citations":38,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine, PlayCanvas",
     "Link":"https:\/\/doi.org\/10.5194\/isprs-archives-xlviii-2-w4-2024-57-2024"
   },
   {

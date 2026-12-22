@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3041589020"
   },
   {
-    "Title":"Beginning Game Development with Amazon Lumberyard: Create 3D Games Using Amazon Lumberyard and Lua",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0"
-  },
-  {
     "Title":"Terrain",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

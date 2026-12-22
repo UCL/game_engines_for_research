@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"Developing decision-making serious games using Ren\u2019Py visual novel engine",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.11591\/ijece.v14i5.pp5458-5467"
   },
   {
@@ -213,13 +213,13 @@ const papers = {
   {
     "Title":"Rancang Bangun Visual Novel Peduli Lingkungan dengan Metode Procedural Content Generation",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.26740\/jinacs.v4n01.p131-142"
   },
   {
     "Title":"Rancang Bangun Game Edukasi Bahasa Negeri Sawai ke Bahasa Indonesia Menggunakan Game Engine Ren'py",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.33506\/insect.v10i2.4061"
   },
   {
@@ -273,7 +273,7 @@ const papers = {
   {
     "Title":"From sociolinguistic perception to strategic action in the study of social meaning",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.1515\/lingvan-2023-0183"
   },
   {
@@ -291,7 +291,7 @@ const papers = {
   {
     "Title":"Perancangan Video Game Berupa Visual Novel sebagai Media Pembelajaran Tentang Sejarah Terpisahnya Korea Utara dan Korea Selatan",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W2905282140"
   },
   {
@@ -335,12 +335,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17605\/osf.io\/hvnmt"
-  },
-  {
-    "Title":"MODELING AND DEVELOPMENT OF THE INTERACTIVE GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33042\/2522-1809-2021-6-166-15-19"
   },
   {
     "Title":"Making A Web-Based Visual Novel Game To Introduce The Library Of UNIKA Soegijapranata",
@@ -387,7 +381,7 @@ const papers = {
   {
     "Title":"PENGENALAN SEJARAH SOEGIJAPRANATA MELALUI VISUAL NOVEL",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7127262681"
   },
   {
@@ -453,7 +447,7 @@ const papers = {
   {
     "Title":"Global Visual Novels & Interactive Fiction Metadata Index (2020-2026)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py, Unity, RPG Maker",
     "Link":"https:\/\/doi.org\/10.7910\/dvn\/mkb1k2"
   },
   {
@@ -513,7 +507,7 @@ const papers = {
   {
     "Title":"Konsep Rancangan Pengenalan Museum Le Mayeur Melalui Media Interaktif Game Visual Novel Menggunakan Aplikasi Ren\u2019py",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7242067820"
   },
   {

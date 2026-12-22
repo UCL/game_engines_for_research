@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Idrott \u2013 och helst lite mer idrott : Idrottsl\u00e4rarstudenters m\u00f6te med utbildningen",
-    "Citations":144,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1551214808"
-  },
-  {
     "Title":"Mote: A Musical Adventure Game",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -21,7 +15,7 @@ const papers = {
   {
     "Title":"Virtual Reality and Serious Games in Healthcare",
     "Citations":181,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-17824-5_9"
   },
   {
@@ -341,12 +335,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7238973812"
-  },
-  {
-    "Title":"Kyst-Norge i endring. N\u00e6ring, bosetting og kultur i kystlandskapet. Rapport fra Norske Geografers Forenings \u00e5rskonferanse 1998",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7239195125"
   },
   {
     "Title":"A strategy analysis of Nintendo - Executive summary",

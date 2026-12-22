@@ -91,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3233\/mgs-180287"
   },
   {
-    "Title":"Towards an Interdisciplinary Framework for Automated Negotiation",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-540-85717-4_9"
-  },
-  {
     "Title":"Are Many Heads Better Than One\u2014On Combining Information from Multiple Internet Sources",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -143,12 +137,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1515\/jcfs-2024-0007"
-  },
-  {
-    "Title":"V\u00e5ld- och kvinnoskildringar i TV-spel",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W650742930"
   },
   {
     "Title":"Multi-Agent AUTO Negotiation Model",
@@ -295,12 +283,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icces.2012.6408525"
   },
   {
-    "Title":"Organizational Gameplay: The Player as Designer of Character Organizations",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1155\/2015\/731031"
-  },
-  {
     "Title":"Survey: Development and Analysis of a Games-Based Crisis Scenario Generation System",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
@@ -321,7 +303,7 @@ const papers = {
   {
     "Title":"A Framework for Developing Multi-Agent Systems in Ambient Intelligence Scenarios",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.65109\/kutw9536"
   },
   {
@@ -521,12 +503,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.12794\/journals.ujds.v1i1.108"
-  },
-  {
-    "Title":"A Survey on Detection of Jamming Attacks in Time-Critical Wireless Applications",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21275\/v4i11.nov151046"
   },
   {
     "Title":"Does Genshin *impact* common prosperity? : Empirical Results Based on Panel Data of \"China\"",

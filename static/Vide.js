@@ -127,12 +127,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2783642259"
   },
   {
-    "Title":"Repr\u00e9senter la Premi\u00e8re Guerre mondiale : entre absence et uchronie",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3014230346"
-  },
-  {
     "Title":"Autobiography Series",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -271,12 +265,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W4391155629"
   },
   {
-    "Title":"LES ANT\u00c9C\u00c9DENTS ET CONS\u00c9QUENCES DE L\u2019AMOUR DE MARQUE : CAS DES CLUBS DE FOOTBALL MAROCAIN",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48376\/imist.prsm\/remarem-v14i1.33926"
-  },
-  {
     "Title":"My Odyssey through Medical Education",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -347,12 +335,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/ffj.70156"
-  },
-  {
-    "Title":"The effects of online interaction on trust: An experimental study with Facebook primes",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7250554112"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

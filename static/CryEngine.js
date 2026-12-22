@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Analyzing Strengths and Weaknesses of Modern Game Engines",
     "Citations":35,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x, CryEngine, GDevelop, Godot, Panda3D, Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.7763\/ijcte.2023.v15.1330"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"A Tool for Landscape Architecture Based on Computer Game Technology",
     "Citations":23,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine",
     "Link":"https:\/\/doi.org\/10.1109\/icat.2007.25"
   },
   {
@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"VR Based Visualization of Robotic Workcells using Cryengine",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine",
     "Link":"https:\/\/doi.org\/10.1109\/morse48060.2019.8998719"
   },
   {
@@ -99,7 +99,7 @@ const papers = {
   {
     "Title":"HLA Proxy: Towards Connecting Agents to Virtual Environments by Means of High Level Architecture (HLA)",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-36444-0_1"
   },
   {
@@ -143,12 +143,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003275664-25"
-  },
-  {
-    "Title":"Create games from pazyl in unity platform",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47533\/2024.1606-146x.12"
   },
   {
     "Title":"An Approach Towards Understanding Game Participants and Creating an Immersive, Interactive and Engaging Narrative in Modern Video Game Development",

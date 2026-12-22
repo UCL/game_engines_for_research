@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"Using Unity 3D to facilitate mobile augmented reality game development",
     "Citations":193,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/wf-iot.2014.6803110"
   },
   {
@@ -169,12 +169,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/b17100"
   },
   {
-    "Title":"Developing MOBA games using the Unity game engine",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23919\/mipro.2017.7973661"
-  },
-  {
     "Title":"Adaptive artificial intelligence in RPG-game on the Unity game engine",
     "Citations":22,
     "Game Engine - Actual":"Unknown",
@@ -247,12 +241,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9780203773727"
   },
   {
-    "Title":"Holistic Game Development with Unity",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780240819341"
-  },
-  {
     "Title":"Learning Unity Android game development",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -275,12 +263,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2995598941"
-  },
-  {
-    "Title":"Game development with unity",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2940279781"
   },
   {
     "Title":"Interactive Beating Drum Unity Game",

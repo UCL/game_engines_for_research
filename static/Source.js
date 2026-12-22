@@ -91,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tifs.2012.2237397"
   },
   {
-    "Title":"Quality-Optimized Joint Source Selection and Power Control for Wireless Multimedia D2D Communication Using Stackelberg Game",
-    "Citations":95,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tvt.2014.2355594"
-  },
-  {
     "Title":"Playing a quantum game with a corrupted source",
     "Citations":101,
     "Game Engine - Actual":"Unknown",
@@ -155,12 +149,6 @@ const papers = {
     "Citations":21,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2785799112"
-  },
-  {
-    "Title":"Game theoretic hypergraph matching for multi-source image correspondences",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.patrec.2016.07.011"
   },
   {
     "Title":"Understanding the Potential of Hydrogen as a Game\u2010Changing Energy Source",
@@ -397,12 +385,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W189832000"
   },
   {
-    "Title":"One Game Design to Rule Them All \u2013 Players as Game Designers: End-User Development in Open Source Game Development Context",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13140\/2.1.4995.4088"
-  },
-  {
     "Title":"Open Source Mazeball Game for Windows Phone",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -425,12 +407,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2365434140"
-  },
-  {
-    "Title":"Game between Source and Jamming Relay in Wireless Communication",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2370566643"
   },
   {
     "Title":"Game Analysis of Carbon Emission Reduction of China's Industrial Source",
@@ -521,12 +497,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icgsp70553.2026.11682733"
-  },
-  {
-    "Title":"Luanti Engine, Main Menu and Mineclonia Game Source Code",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24526223"
   },
   {
     "Title":"Replication package: contents of open-source game repositories",

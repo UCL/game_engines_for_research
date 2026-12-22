@@ -391,12 +391,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-19-8707-6_10"
   },
   {
-    "Title":"Collusive pricing detection in ocean container transport: A case study of Maritime Silk Road",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/b978-0-12-815971-2.00010-4"
-  },
-  {
     "Title":"The Influence of Tribal Conflict,the Great Game, and Trade on Qaraqalpaq Costume",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

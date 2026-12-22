@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Biting into evolution of language",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jole\/lzaa003"
-  },
-  {
     "Title":"ATTRACTING STORED OCTOPUS SPERM",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

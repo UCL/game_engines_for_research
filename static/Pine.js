@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/1364574"
   },
   {
-    "Title":"Grazing potential on lodgepole pine clearcuts in Montana",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.68832"
-  },
-  {
     "Title":"Scots pine (Pinus sylvestris L.) demonstrates a high resistance against bark stripping damage",
     "Citations":18,
     "Game Engine - Actual":"Unknown",
@@ -115,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.actao.2011.02.003"
   },
   {
-    "Title":"Shrub Preference and Utilization by Big Game on New Mexico Reclaimed Mine Land",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/4002247"
-  },
-  {
     "Title":"Successional Trends in a Ponderosa Pine\/Bitterbrush Community Related to Grazing by Livestock, Wildlife, and to Fire",
     "Citations":20,
     "Game Engine - Actual":"Unknown",
@@ -131,12 +119,6 @@ const papers = {
     "Citations":18,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3133\/wsp2006"
-  },
-  {
-    "Title":"Relationship Between Game Species and Landscape Structure in the SE of Spain",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2461\/wbp.2006.2.7"
   },
   {
     "Title":"A MODEL TO EVALUATE ABERT SQUIRREL HABITAT IN UNEVEN-AGED PONDEROSA PINE'",
@@ -175,12 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/f12060676"
   },
   {
-    "Title":"Spider communities (arthropoda, araneae) in different pine forests of Z\u00e9ralda game reserve (Algiers, Algeria) : taxonomy and biodiversity",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3406\/revec.2018.1934"
-  },
-  {
     "Title":"The effect of cattle and big game grazing on a ponderosa pine plantation",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
@@ -209,12 +185,6 @@ const papers = {
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.15942134"
-  },
-  {
-    "Title":"EVALUATION AND STRATEGY OF TAPPING PINE TREES AS AN ATTEMPT FOR COMMUNITY EMPOWERMENTIN SUMEDANG, WEST JAVA",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20886\/jpsek.2021.18.1.1-14"
   },
   {
     "Title":"Game damage to forest trees",
@@ -361,12 +331,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W40313953"
   },
   {
-    "Title":"Habitat associations of six\u2010lined racerunners in longleaf pine managed with a short fire rotation for northern bobwhites",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/ecs2.70126"
-  },
-  {
     "Title":"Diversity and Ethnobotanical Importance of Pine Species from Sub-Tropical Forests, Azad Jammu and Kashmir",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -421,12 +385,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2509866592"
   },
   {
-    "Title":"Children playing a game at the Pine Mountain Settlement School",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2587674428"
-  },
-  {
     "Title":"Simulation Studies of Quail Hunting Success Associated with Ecological Succession of Planted Pine Stands",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -437,12 +395,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1353\/nin.2015.0049"
-  },
-  {
-    "Title":"Ten Tips for Encouraging the Use of Your Pine Plantations By Game Species",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32473\/edis-uw318-2009"
   },
   {
     "Title":"Adaptation of gas tar for protecting Scots Pine plantations against game damage.",

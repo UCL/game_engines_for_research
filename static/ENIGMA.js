@@ -43,22 +43,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-70022-9_54"
   },
   {
-    "Title":"Resolving the taxonomic enigma of the iconic game fish, the hump-backed mahseer from the Western Ghats biodiversity hotspot, India",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0199328"
-  },
-  {
     "Title":"Deeply Infiltrating Endometriosis (DIE) No More: Dienogest as a Game Changer in Rectovaginal Endometriosis",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7759\/cureus.85165"
-  },
-  {
-    "Title":"Magic wand and the Enigma of the Sphinx",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.cag.2004.04.003"
   },
   {
     "Title":"Master of the game",
@@ -107,12 +95,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s10588-008-9053-z"
-  },
-  {
-    "Title":"A first semester freshman project: the enigma encryption system in C",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2432596.2432613"
   },
   {
     "Title":"Game of the truel",
@@ -283,12 +265,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/0952398950320211"
   },
   {
-    "Title":"Immigration's Enigma Principle: Protection and Paradox",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.2693100"
-  },
-  {
     "Title":"A Generative Game of Language,Being and Thought\u2014\u2014An Enigma of Heidegger\u2019s Later Thought",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -383,12 +359,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.37736\/kjlr.2023.06.14.3.06.271"
-  },
-  {
-    "Title":"Eco-Enigma Expedition Escape Room - The soils and climate change.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5194\/egusphere-egu24-6738"
   },
   {
     "Title":"AI in the Classroom: An Educational Enigma",

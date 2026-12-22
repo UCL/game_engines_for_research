@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1071\/wr9830249"
   },
   {
-    "Title":"An 'end-game' for sugar sweetened beverages?",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2460189021"
-  },
-  {
     "Title":"Sweet care against sugar bitterness, designing health-based electronic game",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -85,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9780203769157-25"
   },
   {
-    "Title":"The sugar-pie game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7112677552"
-  },
-  {
     "Title":"Sugar: The Rules of the Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -137,12 +125,6 @@ const papers = {
     "Citations":27,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.47577\/biochemmed.v3i2.6916"
-  },
-  {
-    "Title":"Game Changers of the C3 Value Chain: Gas, Coal, and Biotechnologies",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/ceat.201200297"
   },
   {
     "Title":"Sharing Responsibility: Responsibility for Health Is Not a Zero-Sum Game",
@@ -271,12 +253,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W624172099"
   },
   {
-    "Title":"Play up! Play up! And Play the Game!",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1510598550"
-  },
-  {
     "Title":"Virtual Learning Object to Support the Teaching of Sugar Production Technology",
     "Citations":3,
     "Game Engine - Actual":"FazGame",
@@ -321,7 +297,7 @@ const papers = {
   {
     "Title":"From \u201cCane\u201d to \u201cSugar\u201d: Empowering Taisugar History of Digital Design with \u201cInteractive Visual Storytelling\u201d",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-22012-9_31"
   },
   {
@@ -335,12 +311,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1177\/104687818301400412"
-  },
-  {
-    "Title":"Institutionalized Rent-Seeking: The Case of Sugar Imports at the Indonesia-Malaysia Land Border",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35308\/jpp.v9i2.7031"
   },
   {
     "Title":"El Beisbol: The Pleasures and Passions of the Latin American Game",
@@ -401,12 +371,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2429812939"
-  },
-  {
-    "Title":"The End Game of the Global Regime: A False Promise of Free Markets",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9780230251007_8"
   },
   {
     "Title":"Winning the Sports Nutrition Game",

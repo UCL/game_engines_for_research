@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Neuroeconomics: How Neuroscience Can Inform Economics",
-    "Citations":2728,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1257\/0022051053737843"
-  },
-  {
     "Title":"Player-Centred Game Design: Experiences in Using Scenario Study to Inform Mobile Game Design.",
     "Citations":132,
     "Game Engine - Actual":"Unknown",
@@ -45,7 +39,7 @@ const papers = {
   {
     "Title":"Using extracted features to inform alignment-driven design ideas in an educational game",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2556288.2557393"
   },
   {
@@ -69,19 +63,13 @@ const papers = {
   {
     "Title":"Design of a Serious Game to Inform the Public About the Critical Zone",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/segah49190.2020.9201697"
-  },
-  {
-    "Title":"A NON-ZERO SUM GAME: HOW GAME THEORY CAN INFORM BETTER TRANSBOUNDARY WATER RIGHTS TREATY DRAFTING",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1693716809"
   },
   {
     "Title":"A Serious Game to Inform about HIV Prevention: HInVaders, a Case Study",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-658-02897-8_1"
   },
   {
@@ -119,12 +107,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2617917662"
-  },
-  {
-    "Title":"How does game theory inform economic engineering?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2796934362"
   },
   {
     "Title":"How Does Match-Fixing Inform Computer Game Security? (Transcript of Discussion)",
@@ -223,18 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.54337\/jovi.v1i1.11208"
   },
   {
-    "Title":"Expert Behavior in Children\u2019s Video Game Play",
-    "Citations":146,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1046878102033001002"
-  },
-  {
-    "Title":"The Game Genre Map: A Revised Game Classification",
-    "Citations":84,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2793107.2793123"
-  },
-  {
     "Title":"Where are We Headed? Evidence to Inform Future Football Heading Guidelines",
     "Citations":39,
     "Game Engine - Actual":"Unknown",
@@ -269,12 +239,6 @@ const papers = {
     "Citations":56,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/07380569.2013.878975"
-  },
-  {
-    "Title":"Mismatch between planned and realized harvests: integrating hunter demography, harvest records and waterbird monitoring to inform game bird management in Poland",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.51812\/of.161605"
   },
   {
     "Title":"Understanding Clinician Experiences with Game-Based Interventions for Autistic Children to Inform a Future Game Platform Focused on Improving Motor Skills",
@@ -373,12 +337,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2196\/16003"
   },
   {
-    "Title":"Fleet Arctic Operations Game: Game Report",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21236\/ada591588"
-  },
-  {
     "Title":"The PAX Good Behavior Game: A Scoping Review of Implementation and Dissemination Strategies and Outcomes to Inform Expansion Efforts in Educational Contexts",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -417,7 +375,7 @@ const papers = {
   {
     "Title":"Beyond Human-Centric Play: A Review of Commercial Video Games to Inform More-than-Human Serious Game Design",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-02591-3_5"
   },
   {
@@ -451,12 +409,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-92182-8_8"
   },
   {
-    "Title":"Statistical Modeling to Inform Optimal Game Strategy: Markov Plays H-O-R-S-E",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00031305.2016.1148629"
-  },
-  {
     "Title":"Betting on a brand: How can trust game experiments inform a brand trust research agenda?",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -471,7 +423,7 @@ const papers = {
   {
     "Title":"EDUCATIONAL OBJECTIVES IN VIDEO GAMES: USING THEORIES OF EDUCATIONAL SCIENCE TO INFORM INSTRUCTIONAL VIDEO GAME DESIGN FOR NON-EDUCATIONAL GAMES",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W137793189"
   },
   {

@@ -13,18 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jesp.2012.03.007"
   },
   {
-    "Title":"Money, depletion, and prosociality in the dictator game.",
-    "Citations":139,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1037\/npe0000031"
-  },
-  {
-    "Title":"Ego Depletion Is Not Just Fatigue: Evidence From a Total Sleep Deprivation Experiment",
-    "Citations":159,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1948550610386123"
-  },
-  {
     "Title":"Ego depletion decreases trust in economic decision making",
     "Citations":82,
     "Game Engine - Actual":"Unknown",
@@ -67,12 +55,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W627734744"
   },
   {
-    "Title":"The Love Game as Expressed in Ego-Documents: The Culture of Emotions in Late Nineteenth Century Iceland",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jsh\/shv093"
-  },
-  {
     "Title":"Facing Anxiety through Ego Defense Mechanisms on The Walking Dead: Michonne Movie Game",
     "Citations":14,
     "Game Engine - Actual":"Unknown",
@@ -89,12 +71,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s10902-023-00691-x"
-  },
-  {
-    "Title":"What is a Game Ego : or How the embodied mind plays a role in computer game environments",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W612554736"
   },
   {
     "Title":"The Economic Optimality of Sanction Mechanisms in Interorganizational Ego Networks \u2013 A Game Theoretical Analysis \u2013",
@@ -157,12 +133,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1353\/plo.2013.0009"
   },
   {
-    "Title":"Personality and Game Playing: Identity formation and Ego Development",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2293569048"
-  },
-  {
     "Title":"\u201cGame Over, Man. Game Over\u201d: Understanding the Limitations of Ego-Centric Videogame Design and Analysis Through Adaptation of Alien",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -181,22 +151,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3195658063"
   },
   {
-    "Title":"Chapter 19. Ego Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9780822399070-023"
-  },
-  {
     "Title":"The effect of ego-threat on decision-making in the ultimatum bargaining game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1037\/e633872013-558"
-  },
-  {
-    "Title":"4 Ego Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4159\/9780674056534-005"
   },
   {
     "Title":"Ego-threaten and Player 2's Decisions in Ultimatum Bargaining Game",
@@ -207,7 +165,7 @@ const papers = {
   {
     "Title":"Ego-perspective enhanced fitness training experience of AR Try to Move game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.54254\/2755-2721\/41\/20230766"
   },
   {
@@ -235,22 +193,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5169\/seals-1103575"
   },
   {
-    "Title":"The mid-level leader's inner game: how ego development, as a master personality trait, influences leadership effectiveness",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7237373264"
-  },
-  {
     "Title":"The Role of Parental Phubbing and Ego-Resilience in Adolescents\u2019 Tendency Toward Digital Game Addiction: A Neural Network Approach",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22098\/jpc.2025.18185.1341"
-  },
-  {
-    "Title":"Game-Theoretic Planning for Self-Driving Cars in Multivehicle Competitive Scenarios",
-    "Citations":236,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tro.2020.3047521"
   },
   {
     "Title":"A Real-Time Game Theoretic Planner for Autonomous Two-Player Drone Racing",
@@ -263,12 +209,6 @@ const papers = {
     "Citations":124,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/cdc.2018.8619275"
-  },
-  {
-    "Title":"A Three-Level Game-Theoretic Decision-Making Framework for Autonomous Vehicles",
-    "Citations":90,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tits.2022.3172926"
   },
   {
     "Title":"Game Theoretic Motion Planning for Multi-robot Racing",
@@ -421,12 +361,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5353\/th_b5570799"
   },
   {
-    "Title":"Ego Depletion in Athletes:An Experiment Approach on Interference Task",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2379614898"
-  },
-  {
     "Title":"The Game of Death",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -497,12 +431,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.54664\/xpzf4570"
-  },
-  {
-    "Title":"The Impact of Elementary School Students' Emotional Problems on Smartphone Game Addiction: The Multi-Mediation Effects of Parent-Child Communication and Ego-Resilience",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14251\/jscm.2023.11.45"
   },
   {
     "Title":"Federated Learning Incentive Mechanism Based on User Ego-Drive",

@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"FBR Vortex Core Engine v1.1.0-Commercial",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23311078"
-  },
-  {
     "Title":"Unity Tutorial Game Engine",
     "Citations":12,
     "Game Engine - Actual":"Unknown",
@@ -25,12 +19,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3033376477"
   },
   {
-    "Title":"When artificial intelligence (AI) meets organoids and organs-on-chips (OoCs): Game-changer for drug discovery and development?",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59717\/j.xinn-life.2024.100115"
-  },
-  {
     "Title":"From Policy Catalysis to Market Relay: A Tripartite Evolutionary Game Study on Digital\u2013Green Synergy in E-Commerce",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -45,7 +33,7 @@ const papers = {
   {
     "Title":"Puzzle-it: An HTML5 Serious Games Platform for Education",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-33466-5_15"
   },
   {
@@ -69,7 +57,7 @@ const papers = {
   {
     "Title":"Convergence: Commodity flight simulation and the future",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1017\/s0001924000002566"
   },
   {

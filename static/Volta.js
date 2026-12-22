@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3025082690"
   },
   {
-    "Title":"Le Congr\u00e8s \u2018Volta\u2019",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0001972000008044"
-  },
-  {
     "Title":"Epidemiological studies on the animal reservoir of Gambiense sleeping sickness. Part III. Characterization of trypanozoon stocks by isoenzymes and sensitivity to human serum.",
     "Citations":173,
     "Game Engine - Actual":"Unknown",
@@ -117,7 +111,7 @@ const papers = {
   {
     "Title":"The design of exergaming systems for autonomous rehabilitation",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3038504782"
   },
   {
@@ -225,7 +219,7 @@ const papers = {
   {
     "Title":"Interac\u00e7\u00e3o e colabora\u00e7\u00e3o no contexto dos jogos : the Sims Carnival Game Creator",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"The Sims Carnival Game Creator",
     "Link":"https:\/\/openalex.org\/W2265705545"
   },
   {
@@ -287,12 +281,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1540284556"
-  },
-  {
-    "Title":"Novels and museums: N. Hawthorne, H. James and art appreciation in America (1850-1900)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1542860277"
   },
   {
     "Title":"MATTHIAS ROHRIG ASSUNCAO. Capoeira: The History of an Afro-Brazilian Martial Art. (Sport in the Global Society.) New York: Routledge. 2005. Pp. xiii, 267. $24.99",
@@ -371,12 +359,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/00220387108421382"
-  },
-  {
-    "Title":"New books in review",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00335636309382606"
   },
   {
     "Title":"Introduction",

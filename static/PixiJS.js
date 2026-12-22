@@ -23,12 +23,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7140348888"
-  },
-  {
-    "Title":"The Game Corner: PixiJS and the Golden Age of Arcade",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-2879-9_8"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

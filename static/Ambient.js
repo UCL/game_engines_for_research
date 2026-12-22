@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/iisec69317.2026.11418507"
   },
   {
-    "Title":"Bayesian coalition game for the internet of things: an ambient intelligence-based evaluation",
-    "Citations":71,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/mcom.2015.7010515"
-  },
-  {
     "Title":"Decentralized recommender system for ambient intelligence of tourism destinations serious game using known and unknown rating approach",
     "Citations":34,
     "Game Engine - Actual":"Unknown",
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"Math-VR: Mathematics Serious Game for Madrasah Students using Combination of Virtual Reality and Ambient Intelligence",
     "Citations":20,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.14569\/ijacsa.2023.0140524"
   },
   {
@@ -95,12 +89,6 @@ const papers = {
     "Citations":40,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/mis.2006.92"
-  },
-  {
-    "Title":"Energy-Aware Transmission Control for Wireless Sensor Networks Powered by Ambient Energy Harvesting: A Game-Theoretic Approach",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icc.2011.5962640"
   },
   {
     "Title":"Distributed interface bits: dynamic dialogue composition from ambient computing resources",
@@ -167,12 +155,6 @@ const papers = {
     "Citations":13,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2261357919"
-  },
-  {
-    "Title":"Adaptive game scoring with ambient music",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5920\/beyondairports.09"
   },
   {
     "Title":"Ambient Backscatter Communication System Empowered by Matching Game and Machine Learning for Enabling Massive IoT Over 6G HetNets",
@@ -447,7 +429,7 @@ const papers = {
   {
     "Title":"Simple touch sensor based game as ambient assistive device for mild autism spectrum disorder children",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7117278171"
   },
   {
@@ -459,7 +441,7 @@ const papers = {
   {
     "Title":"Chapter Visualization of Weather-Aware Ambient Heat Risks With Global Illumination in Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7207376286"
   },
   {
@@ -467,12 +449,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.71222\/b1e4hb44"
-  },
-  {
-    "Title":"Auditory Attention in Baseball: Associations of Playing Experience, Noise Sensitivity, and Fielding Position with Self-Reported Attention to Ambient and Game-Produced Sounds",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/sports14120562"
   },
   {
     "Title":"FROM LECTURE SLIDES TO LEARNING GAMES: AUTOMATED GENERATION OF GAME-SEEDS FOR AMBIENT SERIOUS GAMES USING LARGE LANGUAGE MODELS",
@@ -545,12 +521,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1525\/jsmg.2024.5.1.39"
-  },
-  {
-    "Title":"Low Poly 50Euro game Ready",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10363099"
   },
   {
     "Title":"Orchestrating and Choreographing Distributed Self-Explaining Ambient Applications",

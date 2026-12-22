@@ -151,12 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.23919\/mipro.2018.8400282"
   },
   {
-    "Title":"Game Development with Unreal Engine 5 Volume 1: Design Phase",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-9824-4"
-  },
-  {
     "Title":"Unreal engine 4 for computer scientists",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
@@ -223,12 +217,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-9824-4_1"
   },
   {
-    "Title":"Introduction to Unreal Engine 4",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6396-9_1"
-  },
-  {
     "Title":"Virtual Fieldwork in Unreal Engine (software)",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -253,18 +241,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.24821\/jags.v9i2.8830"
   },
   {
-    "Title":"Mastering Game Development with Unreal Engine 4",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2904736358"
-  },
-  {
-    "Title":"3D Game Environment in Unreal Engine 4",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W786061972"
-  },
-  {
     "Title":"Design and Implementation of a Game Session Plugin based on Unreal Engine",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -273,7 +249,7 @@ const papers = {
   {
     "Title":"BASIC ELEMENTS OF UNITY AND UNREAL ENGINE GAME ENGINES",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine",
     "Link":"https:\/\/openalex.org\/W2797107431"
   },
   {
@@ -315,7 +291,7 @@ const papers = {
   {
     "Title":"Viability of developing a video game with Unreal Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W2803575330"
   },
   {
@@ -463,12 +439,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.56622\/sentineljournal.v6i2.79"
   },
   {
-    "Title":"Game Arcade Adaptive Menggunakan Unreal Engine 4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219159719"
-  },
-  {
     "Title":"Implementation of user Interaction in a Computer Game using Unreal Engine Blueprints",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -503,12 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5040\/9781350866027"
-  },
-  {
-    "Title":"Unreal Engine 5 - Blueprints Game Developer Masterclass",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350865945"
   },
   {
     "Title":"Creating Stunning Environments in Unreal Engine 5 - A Game Artist Bootcamp",

@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
-    "Title":"Crazy for History",
-    "Citations":112,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3660360"
-  },
-  {
     "Title":"\u201cWe\u2019re not there yet\u201d but it\u2019s not \u201cpie-in-the-sky\u201d: Legal Consciousness, Decertification and the Equality Sector in England and Wales",
     "Citations":22,
     "Game Engine - Actual":"Unknown",

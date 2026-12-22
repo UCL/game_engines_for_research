@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Designing interpretative quests in the literature classroom",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Aurora toolset",
     "Link":"https:\/\/doi.org\/10.1145\/1183316.1183335"
   },
   {
@@ -23,12 +23,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1185111488"
-  },
-  {
-    "Title":"Core Corruption: A Neverwinter Nights 2 Mod",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3120302883"
   },
   {
     "Title":"Level Design",

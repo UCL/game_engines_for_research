@@ -91,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/01.eem.0000360598.63891.63"
   },
   {
-    "Title":"A Brand Sees the Error of its Ways and Tries to Give Back",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9780230239586_10"
-  },
-  {
     "Title":"Super Mario 64: No Disc, No Problem",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -113,12 +107,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5040\/9781501302640.0022"
-  },
-  {
-    "Title":"Are You Ready for Some Football Litigation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.3476646"
   },
   {
     "Title":"Upland game birds",
@@ -171,7 +159,7 @@ const papers = {
   {
     "Title":"A New Software Tool for Generating and Visualizing Robot Self-Collision Matrices",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bevy",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2512.23140"
   },
   {
@@ -183,7 +171,7 @@ const papers = {
   {
     "Title":"Utforskande av optimistisk peer-to-peer synkronisering under partiell observerbarhet f\u00f6r realtidsspel : Design, implementering och empirisk utv\u00e4rdering under partiell observerbarhet",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bevy",
     "Link":"https:\/\/openalex.org\/W7142565859"
   },
   {

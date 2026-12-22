@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Pandemic Preparedness: Learning from COVID-19",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4038\/sljid.v15i1.8817"
-  },
-  {
     "Title":"DESIGN OF A GAME BASED LEARNING EXPERIENCE: ESCAPE ROOM IN ENVIRONMENTAL AND OCCUPATIONAL OPTOMETRY",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -41,12 +35,6 @@ const papers = {
     "Citations":17,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/800017.800526"
-  },
-  {
-    "Title":"Historical Catch Data From California's Commercial Passenger Fishing Vessel Fleet: Status and Comparison of Two Sources",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2234057464"
   },
   {
     "Title":"Desenvolvimento e valida\u00e7\u00e3o do protocolo de autocuidado em doen\u00e7a falciforme (PAUT@-DF) para apoio educacional aos jovens pelo Aplicativo M\u00f3vel Globin",

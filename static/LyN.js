@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7210510166"
   },
   {
-    "Title":"More on: glycoprotein VI oligomerization: a novel concept of platelet inhibition",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1538-7836.2007.02714.x"
-  },
-  {
     "Title":"The Passive Gaze and Hyper-Immunised Spectators: The Politics of Theatrical Live-Broadcasting",
     "Citations":4,
     "Game Engine - Actual":"Unknown",

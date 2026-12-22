@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"An experience report and analysis of Java technologies in undergraduate game programming courses",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Slick, LWJGL, jMonkeyEngine",
     "Link":"https:\/\/openalex.org\/W2806277864"
   },
   {

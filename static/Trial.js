@@ -163,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/1533317517753362"
   },
   {
-    "Title":"Trial and error search in solving difficult problems: Evidence from the game of chess",
-    "Citations":51,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/bs.3830070402"
-  },
-  {
     "Title":"Randomized Controlled Trial of a Perceptual Training Game for Tinnitus Therapy",
     "Citations":36,
     "Game Engine - Actual":"Unknown",
@@ -241,18 +235,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2658537.2662977"
   },
   {
-    "Title":"CLL Trial Called Game Changer for Treating Elderly Patients",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.cot.0000444056.23139.f2"
-  },
-  {
-    "Title":"The PACMAN-AMI trial: game over for the \u201cvulnerable plaque\u201d?",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/eurheartj\/ehac222"
-  },
-  {
     "Title":"Color game--trial of a preventive method",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -297,7 +279,7 @@ const papers = {
   {
     "Title":"Trial treatment game a great success with children",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7748\/ncyp2013.06.25.5.4.s2"
   },
   {
@@ -407,12 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7146580127"
-  },
-  {
-    "Title":"Single blind randomised controlled trial of GAME (Goals Activity Motor Enrichment) in infants at high risk of cerebral palsy",
-    "Citations":255,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ridd.2016.04.005"
   },
   {
     "Title":"Effects of adaptive scaffolding on performance, cognitive load and engagement in game-based learning: a randomized controlled trial",

@@ -285,7 +285,7 @@ const papers = {
   {
     "Title":"RANCANG BANGUN TAMPILAN GAME EDUKASI PENGENALAN SATWA LANGKA MENGGUNAKAN METODE GAME DEVELOPMENT LIFE CYCLE (GDLC) BERBASIS ANDROID",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.32699\/biner.v3i2.7344"
   },
   {
@@ -477,7 +477,7 @@ const papers = {
   {
     "Title":"Game Puzzle Huruf Dan Angka 2 Dimensi Untuk Anak Menggunakan Construct 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7220055450"
   },
   {
@@ -555,13 +555,13 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Edukasi Matematika Bilangan Pecahan sebagai Media Pembelajaran untuk Siswa SDN 14 Sungai Raya",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.62335\/jhpbdw11"
   },
   {
     "Title":"PENGEMBANGAN GAME EDUKASI COVID-19 BERBASIS ANDROID MENGGUNAKAN METODE MULTIMEDIA DEVELOPMENT LIFE CYCLE (MDLC)",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.21009\/pinter.8.1.6"
   },
   {
@@ -573,7 +573,7 @@ const papers = {
   {
     "Title":"Implementasi Teknologi Game Face Beauty Untuk Pembelajaran Tata Rias Wajah Remaja menggunakan Metode MDLC Berbasis Mobile",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.58794\/santi.v4i1.783"
   },
   {

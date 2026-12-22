@@ -7,22 +7,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18178\/ijiet.2023.13.3.1843"
   },
   {
-    "Title":"Review of \"The IQ Game\" by Howard Taylor.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1504684500"
-  },
-  {
     "Title":"Ogilvy and Taylor Post-Game Press - UAH 11\/09\/08",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2789263800"
-  },
-  {
-    "Title":"Taylor, Elizabeth: A Game of Hide and Seek",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-476-05728-0_17213-1"
   },
   {
     "Title":"GAME CHANGER: Taylor Guitars",
@@ -67,18 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.23817\/lingtreff.29-16"
   },
   {
-    "Title":"Design of an Impulse-Debriefing-Spiral for Simulation Game Facilitation",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/10468781211006752"
-  },
-  {
-    "Title":"Stochastic and Boltzmann-like models for behavioral changes, and their relation to game theory",
-    "Citations":74,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0378-4371(93)90028-3"
-  },
-  {
     "Title":"NON-TAYLOR DIFFERENTIAL GAMING PATTERN ECLIPSE ATTACK ON BLOCKCHAIN NODE",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -97,22 +73,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1902.05622"
   },
   {
-    "Title":"Mega-events and the climate: what\u2019s the game?",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36950\/2025.2ciss074"
-  },
-  {
     "Title":"Chaos in game dynamics",
     "Citations":40,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/bf00171693"
-  },
-  {
-    "Title":"Haldane, Bailey, Taylor and Recombinant-Inbred Lines",
-    "Citations":36,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/genetics\/176.2.729"
   },
   {
     "Title":"The Price Equation, Gradient Dynamics, and Continuous Trait Game Theory",
@@ -197,12 +161,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.59638\/ashlition.v2i1.882"
-  },
-  {
-    "Title":"What Does Taylor Swift Have to Do with Soccer?",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003299646-18"
   },
   {
     "Title":"From boardroom to bunker: How Fred Taylor changed the game of golf forever",

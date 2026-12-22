@@ -79,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1044\/leader.gs.20012015.np"
   },
   {
-    "Title":"Snap, Crackle, Crunch Time",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1522397770"
-  },
-  {
     "Title":"Windows XP in a Snap (Sams Teach Yourself)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -259,12 +253,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/bb48857.2019.8941215"
   },
   {
-    "Title":"A pinball game in the left atrium",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ijcard.2011.12.002"
-  },
-  {
     "Title":"Game Utilization and Performance Following RTP From ACL Reconstruction Does not Influence a Subsequent Second ACL Injury in National Football League Players",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -329,12 +317,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-2740-3_8"
-  },
-  {
-    "Title":"Mistaken-for-Game Hunting Accidents: A Human Factors Review",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2473257590"
   },
   {
     "Title":"What Does a Policy Network Learn After Mastering a Pong Game?",

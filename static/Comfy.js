@@ -37,18 +37,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W101754004"
   },
   {
-    "Title":"For Wayne S. Fenton, in Memoriam",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/schbul\/sbt175"
-  },
-  {
-    "Title":"More Than Kin and Less Than Kind: The Evolution of Family Conflict",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/condor\/107.3.727"
-  },
-  {
     "Title":"No One Cares About Light - A Reflection on Lighting in the Smart Home Market",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -89,12 +77,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.38124\/ijisrt\/ijisrt24aug151"
-  },
-  {
-    "Title":"Football freaking : surreal sums behind the beautiful game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W657741140"
   },
   {
     "Title":"IOT IN DEFENCE AND MILITARY",

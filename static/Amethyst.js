@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-75251-4_5"
   },
   {
-    "Title":"Writing for Animation, Comics, and Games",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781351215985"
-  },
-  {
     "Title":"Project Writeup on Amethyst: A 3D Adventure Game for Tablets",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

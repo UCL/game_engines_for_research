@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.47475\/2949-3390-2025-5-1-332-339"
   },
   {
-    "Title":"Nostalgic Marketing: Soviet Period Precedent Texts in Post-Soviet Advertising",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34680\/verba-2023-4(9)-41-67"
-  },
-  {
     "Title":"Neologisms-hybrids in the texts of modern media communication",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -97,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.15405\/epsbs.2020.12.03.18"
   },
   {
-    "Title":"MODERN PUSHKIN STUDIES IN THE MEDIA DISCOURSE COMMUNICATION PRACTICES",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7225007168"
-  },
-  {
     "Title":"TEXT IN NEW MEDIA: SPECIFICITY OF THE VERBAL COMPONENT",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -113,12 +101,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2937927851"
-  },
-  {
-    "Title":"SEMANTICS OF THE GAME CODE OF CULTURE AND ITS ACTUALIZATION IN THE OPERA \"DON JUAN\" BY W. A. MOZART",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36871\/hon.202201008"
   },
   {
     "Title":"Speci c features of implementing communicative strategies and tacticsin anti-virus social discourse",
@@ -197,12 +179,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7225022424"
-  },
-  {
-    "Title":"ONE BELT ONE ROAD: EXPANDING THE BELT AND SPECIFYING THE ROAD (LANGUAGE GAME IN CHINESE MEMES)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7225025906"
   },
   {
     "Title":"The Linguocreative Potential of Russian Personal Pronouns in Polycode Internet Content: A Communicative-Pragmatic Analysis",

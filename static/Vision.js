@@ -153,7 +153,7 @@ const papers = {
   {
     "Title":"A Vision for Continuous Automated Game Design",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1609\/aiide.v13i2.12967"
   },
   {
@@ -237,20 +237,8 @@ const papers = {
   {
     "Title":"A virtual dance floor game using computer vision",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1049\/cp:20061974"
-  },
-  {
-    "Title":"Computer vision system for the chess game reconstruction",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3143998279"
-  },
-  {
-    "Title":"A Vision of Translation as Play and Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5755\/j01.sal.0.23.5610"
   },
   {
     "Title":"Basketball game analyzing based on computer vision",
@@ -287,12 +275,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.proeng.2012.07.265"
-  },
-  {
-    "Title":"Support Tool for Game Storming with Vision Sensor",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2582390960"
   },
   {
     "Title":"Volleyball Game Analysis Using Computer Vision Algorithms",
@@ -415,12 +397,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7212349295"
   },
   {
-    "Title":"The Long Game: Business Strategy Vision",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.22752297"
-  },
-  {
     "Title":"Use of game sports to improve students 'vision",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -447,7 +423,7 @@ const papers = {
   {
     "Title":"AG3: Automated Game GUI Text Glitch Detection Based on Computer Vision",
     "Citations":17,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3611643.3613867"
   },
   {
@@ -471,7 +447,7 @@ const papers = {
   {
     "Title":"LOST: A Serious Game to Develop a Comprehensive Vision of Logistics",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.34190\/gbl.19.036"
   },
   {

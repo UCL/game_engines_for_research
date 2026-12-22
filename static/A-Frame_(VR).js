@@ -139,12 +139,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/20507828.2015.1094227"
   },
   {
-    "Title":"Integration of Data Mining with Game Theory",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/0-387-34403-9_38"
-  },
-  {
     "Title":"Vision Based Game Development Using Human Computer Interaction",
     "Citations":9,
     "Game Engine - Actual":"Unknown",
@@ -343,12 +337,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-10-7850-7_4"
   },
   {
-    "Title":"A game-theoretic approach to proportional fair resource sharing in 5G mobile networks",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icc40277.2020.9148626"
-  },
-  {
     "Title":"Teaching Service Learning Using A Business Game Role-Play Simulation",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -453,7 +441,7 @@ const papers = {
   {
     "Title":"Authoring the \"Intelligence\" of an Educational Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2557055763"
   },
   {
@@ -465,7 +453,7 @@ const papers = {
   {
     "Title":"A location based game to collectively visualize spatial tactics: Discussion of a case-study",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2795309907"
   },
   {
@@ -485,12 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4457-9_1"
-  },
-  {
-    "Title":"How George R.R. Martin changed the ending of Game of Thrones",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003039662-19"
   },
   {
     "Title":"Newer initiatives towards the End TB game \u2013The Puducherry Scenario",

@@ -69,7 +69,7 @@ const papers = {
   {
     "Title":"AirGuard AI: Revolutionizing Air Cargo Inspection through Pygame and YOLOv8 Simulation",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.1109\/icrito61523.2024.10522203"
   },
   {
@@ -91,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55056\/ceur-ws.org\/vol-4043\/paper07.pdf"
   },
   {
-    "Title":"Pygame: Develop Games using Python",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22214\/ijraset.2021.35735"
-  },
-  {
     "Title":"A Review on Developing an Arcade Game Machine and an Arcade Game using Raspberry Pi and Pygame",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -111,7 +105,7 @@ const papers = {
   {
     "Title":"Desain Simulasi Gerak Parabola Sebagai Pemanfaatan Pembelajaran Fisika SMA Kelas X Menggunakan Pygame",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.58797\/pilar.0102.08"
   },
   {
@@ -185,12 +179,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2307767376"
-  },
-  {
-    "Title":"Introducing Pygame",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0970-7_3"
   },
   {
     "Title":"Airguard Ai: Revolutionizing Air Cargo Inspection through Pygame and YOLOv8 Simulation",
@@ -343,12 +331,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55041\/ijsrem17133"
   },
   {
-    "Title":"Developing a Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-8716-3_11"
-  },
-  {
     "Title":"SPACE SHOOTER GAME USING PYTON",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -371,12 +353,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.56726\/irjmets41808"
-  },
-  {
-    "Title":"GAME-BASED PROGRAMMING TEACHING FOR BEGINNERS IN PYGAME ZERO MODE \u2013 SAMPLE PYTHON TASKS. PART II \u2013 PYGAME LIBRARY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.53656\/math2023-3-3-gam"
   },
   {
     "Title":"StarshipMeteors Pygame",
@@ -425,12 +401,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.56726\/irjmets82193"
-  },
-  {
-    "Title":"Turing Machine- Inspired State Management for the 2048 Game: A Computational Approach to Game Logic and Efficiency",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icctdc64446.2025.11158908"
   },
   {
     "Title":"Computer Game\u2013Based Detection of ADHD in Adolescents",
@@ -579,7 +549,7 @@ const papers = {
   {
     "Title":"Research on Lightweight Go Voice Simulation Interactive System Integrating Traditional Strategic Game Thinking",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.12677\/airr.2026.155107"
   }
 ]}

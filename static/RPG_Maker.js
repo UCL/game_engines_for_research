@@ -93,7 +93,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Math Story Problems Menggunakan RPG Maker MZ untuk Anak 4-7 Tahun",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.15294\/edukomputika.v9i2.57411"
   },
   {
@@ -141,7 +141,7 @@ const papers = {
   {
     "Title":"\u201cPlaying RPG Maker\u201d? Amateur Game Design and Video Gaming",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2016i1.768"
   },
   {
@@ -165,7 +165,7 @@ const papers = {
   {
     "Title":"Educational Game Introduction to the North Sumatra State Museum Building using RPG Maker MV",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.59934\/jaiea.v5i1.1498"
   },
   {
@@ -183,7 +183,7 @@ const papers = {
   {
     "Title":"Using Frugal Education Principles and the RPG Maker MV Game Engine to Aid the Co-creation of Digital Game-based Learning Resources",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/doi.org\/10.34190\/gbl.20.029"
   },
   {
@@ -251,12 +251,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3135808602"
-  },
-  {
-    "Title":"Beginning RPG Maker VX Ace",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0784-0"
   },
   {
     "Title":"Rancang Bangun Media Pembelajaran Berbasis Game menggunakan RPG Maker MV",
@@ -449,12 +443,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2613101997"
-  },
-  {
-    "Title":"Perancangan Game Penjualan Pada PT. Aloe Vera Indonesia Dengan Rpg Maker Vx Ace",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2617643734"
   },
   {
     "Title":"Design and devolpment of an RPG game made with RPG maker engine",
