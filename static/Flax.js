@@ -7,27 +7,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jclepro.2020.124986"
   },
   {
-    "Title":"Fall Foods of Sharp-Tailed Grouse in Minnesota",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3798143"
-  },
-  {
     "Title":"Learning collocations with FLAX apps",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2559685343"
-  },
-  {
-    "Title":"A Procedure to Design Guide RNA, Assemble Fragments, and Detect Mutation for Genome Editing in Flax",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-0716-0616-2_11"
   },
   {
     "Title":"Comparative analysis of the performance of the Flax engine and Unity",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Flax Engine, Unity",
     "Link":"https:\/\/doi.org\/10.35784\/jcsi.3023"
   },
   {
@@ -37,52 +25,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2188721860"
   },
   {
-    "Title":"Sandgrouse, A Review",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2613173076"
-  },
-  {
-    "Title":"The forests of New Hampshire : an address before the New Hampshire Fish and Game League, delivered at their annual meeting at Manchester, April 5, 1883",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.158561"
-  },
-  {
-    "Title":"The advent of agriculture",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003131533-5"
-  },
-  {
-    "Title":"A Review of Dragonsbane by Barbara Hambly",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26226\/m.61f7bd47be545488cfaff300"
-  },
-  {
-    "Title":"An Analysis of the Montgomery Bus Boycott",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26226\/m.61f7bd47be545488cfaff301"
-  },
-  {
     "Title":"Notes",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/097061a0"
-  },
-  {
-    "Title":"Assessment of the level of competition in the flax market in Russia and Western Siberia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34925\/eip.2021.129.4.029"
-  },
-  {
-    "Title":"From an Unfinished Biography of George Sand",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/camqtly\/bfae025"
   },
   {
     "Title":"Autumn and winter diet of wood pigeon (Columba palumbus) in the Central Ciscaucasia",
@@ -93,7 +39,7 @@ const papers = {
   {
     "Title":"Evaluating Feature Extraction Model for Extracting Semantic Information from Game Engine Documentation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, L\u00d6VE, Flax Engine, Godot",
     "Link":"https:\/\/doi.org\/10.1109\/icsintesa68165.2025.11413671"
   }
 ]}

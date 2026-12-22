@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Beyond the Casual: Situating Ambient and Cultural Play",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9781137301420_11"
-  },
-  {
-    "Title":"Game Sound: An Introduction to the History, Theory, and Practice of Video Game Music and Sound Design",
-    "Citations":743,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7551\/mitpress\/7909.001.0001"
-  },
-  {
     "Title":"Microbiological conditions of meats from large game animals and birds",
     "Citations":156,
     "Game Engine - Actual":"Unknown",
@@ -39,7 +27,7 @@ const papers = {
   {
     "Title":"CoastMaster: An Ambient Speedometer to Gamify Safe Driving",
     "Citations":32,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3003715.3005412"
   },
   {
@@ -51,26 +39,14 @@ const papers = {
   {
     "Title":"Generating Ambient Behaviors in Computer Role-Playing Games",
     "Citations":40,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/mis.2006.92"
-  },
-  {
-    "Title":"Distributed interface bits: dynamic dialogue composition from ambient computing resources",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s00779-004-0327-2"
   },
   {
     "Title":"Gamification to Support Adherence to a Therapeutic Ambylopia Treatment for Children: Retrospective Study Using a Focal Ambient Visual Acuity Stimulation Game",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/32282"
-  },
-  {
-    "Title":"Digital Cultural Heritage Experience in Ambient Intelligence",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-49607-8_19"
   },
   {
     "Title":"An ambient intelligence platform for physical play",
@@ -83,18 +59,6 @@ const papers = {
     "Citations":13,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2308.01734"
-  },
-  {
-    "Title":"Single Step Solution Processed GaAs Thin Films from GaMe 3 and t BuAsH 2 under Ambient Pressure",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/acs.jpcc.6b00850"
-  },
-  {
-    "Title":"Adjunct Elimination Through Games in Static Ambient Logic",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-540-30538-5_18"
   },
   {
     "Title":"Towards Building Virtual Community for Ambient Assisted Living",
@@ -115,22 +79,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2261357919"
   },
   {
-    "Title":"Ambient Backscatter Communication System Empowered by Matching Game and Machine Learning for Enabling Massive IoT Over 6G HetNets",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/access.2024.3388720"
-  },
-  {
     "Title":"VAO++: Practical Volumetric Ambient Occlusion for Games",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2312\/sre.20171192"
-  },
-  {
-    "Title":"Hidden in the Dark: Dim Ambient Lighting Increases Game Play Duration and Total Spend",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10899-019-09921-5"
   },
   {
     "Title":"Context-Aware Tuples for the Ambient",
@@ -141,14 +93,8 @@ const papers = {
   {
     "Title":"Gaming for Therapy in a Healthcare Smart Ambient",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-31479-7_38"
-  },
-  {
-    "Title":"Ambient Displays and Game Design Patterns",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-16020-2_46"
   },
   {
     "Title":"Smart Tales: An Awareness Game for Ambient Assisted Living",
@@ -163,22 +109,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/11590323_4"
   },
   {
-    "Title":"Ambient Diagnostics",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b17354"
-  },
-  {
     "Title":"The Farm Game: A Game Designed to Follow Children\u2019s Playing Maturity",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-55834-9_3"
-  },
-  {
-    "Title":"Testing Ambient Assisted Living Solutions with Simulations",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-99927-2_5"
   },
   {
     "Title":"Playing and Cheating in Ambient Entertainment",
@@ -197,12 +131,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-10166-8_7"
-  },
-  {
-    "Title":"Ambient Play",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9781137301420_5"
   },
   {
     "Title":"ambient environmental inspections in repeated enforcement games",
@@ -241,12 +169,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2005i1.113"
   },
   {
-    "Title":"Bargaining Game Based Time Scheduling Scheme for Ambient Backscatter Communications",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/access.2021.3128207"
-  },
-  {
     "Title":"Using an RFID game to phenomenologically test a theoretical systemic model for describing ambient games",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
@@ -273,7 +195,7 @@ const papers = {
   {
     "Title":"A Corner-Highlighting Method for Ambient Occlusion",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3390\/app11073276"
   },
   {
@@ -283,15 +205,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18898\/0002000844"
   },
   {
-    "Title":"Understanding the use of game elements for persuasion in ambient intelligent environments",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W129363926"
-  },
-  {
     "Title":"Virtual Paintball Game implemented using the symbiosis between Java and Ambient Talk",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2153314956"
   },
   {
@@ -299,12 +215,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4156\/jnit.vol4.issue2.8"
-  },
-  {
-    "Title":"Emotional Ambient Media",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/978-1-60566-960-1.ch101"
   },
   {
     "Title":"Accounting for Non-Uniform Ambient Lighting in Ray Traced Ambient Occlusion",
@@ -315,7 +225,7 @@ const papers = {
   {
     "Title":"The Integration of Ambient Intelligence with Serious Game for Recommendation System of Tourist Destinations Post-COVID-19 Pandemic",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1201\/9781003331674-10"
   },
   {
@@ -361,15 +271,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21125\/iceri.2026.2096"
   },
   {
-    "Title":"Distributed Resource Allocation in RF-Powered Cognitive Ambient Backscatter Networks",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tgcn.2021.3102660"
-  },
-  {
     "Title":"Ambient Gamification of Automobile Driving to Encourage Safety Behaviors",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-13102-3_8"
   },
   {
@@ -381,7 +285,7 @@ const papers = {
   {
     "Title":"AmbiLearn: Ambient Intelligent Multimodal Learning Environment for Children",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2551587547"
   },
   {
@@ -399,7 +303,7 @@ const papers = {
   {
     "Title":"Motivational Ambient and Latent Behaviors in Computer RPGs",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Neverwinter Nights",
     "Link":"https:\/\/doi.org\/10.1609\/aiide.v3i1.18788"
   },
   {

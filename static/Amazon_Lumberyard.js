@@ -1,34 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Beginning Lua Scripting",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0_8"
-  },
-  {
     "Title":"Radiation network within a virtual environment",
     "Citations":0,
     "Game Engine - Actual":"Unity, Amazon Lumberyard",
     "Link":"https:\/\/openalex.org\/W2758652797"
-  },
-  {
-    "Title":"Setting Up a User Interface",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0_10"
-  },
-  {
-    "Title":"Install and Setup of Amazon Lumberyard",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0_1"
-  },
-  {
-    "Title":"Navigating the Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5073-0_2"
   },
   {
     "Title":"Scalable Dynamic Synthetic Environments using a Next Generation Game Architecture",

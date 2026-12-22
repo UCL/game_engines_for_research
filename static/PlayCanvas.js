@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"ENHANCING THE LEARNING ENVIRONMENT THROUGH SERIOUS GAMES: A CASE STUDY WITH PLAYCANVAS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PlayCanvas",
     "Link":"https:\/\/openalex.org\/W7248637825"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Visualizaci\u00f3n de variantes gen\u00e9ticas gamificada",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PlayCanvas",
     "Link":"https:\/\/openalex.org\/W7148211038"
   }
 ]}

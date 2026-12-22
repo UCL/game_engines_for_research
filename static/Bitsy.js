@@ -67,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32920\/ifmj.v5i1-2.2426"
   },
   {
-    "Title":"Items and Inventory",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_8"
-  },
-  {
     "Title":"Getting Started with Bitsy",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

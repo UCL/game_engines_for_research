@@ -1,46 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"New Ultra-Strong and Catalyst-Free PDC Cutting Element Technology",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2523\/iptc-19764-ms"
-  },
-  {
-    "Title":"Representative testing of personal protection equipment",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W898722672"
-  },
-  {
-    "Title":"Dungeon Master and the Rise of Real-Time 3D",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781351273404-11"
-  },
-  {
-    "Title":"Assassin\u2019s Creed, an Analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-23161-2_334"
-  },
-  {
-    "Title":"Blacksmith Anvil",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10383341"
-  },
-  {
     "Title":"Forging Information Literacy Skills With ANVIL: An Innovative Game-based Approach to Teaching Information Literacy",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W625600897"
-  },
-  {
-    "Title":"Development of Electrode Fabricated DAC and Physical Properties of Layered Nickel Oxide Superconductors",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4131\/jshpreview.35.180"
   },
   {
     "Title":"FAIR-Compute: A Roadmap for Fair and Efficient Allocation of Federated Digital Research Infrastructure",
@@ -53,12 +17,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.14711\/thesis-hdl174710"
-  },
-  {
-    "Title":"AME\u0420\u0418\u041a\u0410 \u0414\u0418\u041f\u041b\u041e\u041c\u0410\u0422\u0418 \u0412\u0410 M\u041e\u041b\u0418\u042f\u0412\u0418\u0419 M\u0410\u0421\u041b\u0410\u04b2\u0410\u0422\u0427\u0418\u0421\u0418 \u0423\u0418\u041b\u042c\u042f\u041c \u041c\u041e\u0420\u0413\u0410\u041d \u0428\u0423\u0421\u0422\u0415\u0420\u041d\u0418\u041d\u0413 XX \u0410\u0421\u0420 \u0411O\u0428\u041b\u0410\u0420\u0418\u0414\u0410 \u042d\u0420\u041e\u041d\u0414\u0410\u0413\u0418 \u0424\u0410\u041e\u041b\u0418\u042f\u0422\u0418",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217667992"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

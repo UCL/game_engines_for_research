@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Comparison of 3D games\u2019 efficiency with use of CRYENGINE and Unity game engines",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine, Unity",
     "Link":"https:\/\/doi.org\/10.35784\/jcsi.1330"
   },
   {
@@ -47,12 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2764088271"
-  },
-  {
-    "Title":"Visual Game Development [Wizualne tworzenie gier]",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7112026230"
   },
   {
     "Title":"An analysis of game engines",
@@ -69,7 +63,7 @@ const papers = {
   {
     "Title":"Using embodied conversational agents in video games to investigate emotional facial expressions",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.entcom.2011.03.007"
   },
   {
@@ -81,7 +75,7 @@ const papers = {
   {
     "Title":"From Asteroids to Architectoids: Close Encounters between Architecture and Game Design",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine",
     "Link":"https:\/\/doi.org\/10.14361\/9783839448021-014"
   },
   {
@@ -123,7 +117,7 @@ const papers = {
   {
     "Title":"\u03a3\u03c5\u03b3\u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ae \u03b5\u03c0\u03b9\u03c3\u03ba\u03cc\u03c0\u03b7\u03c3\u03b7 \u03ba\u03b1\u03b9 \u03b1\u03be\u03b9\u03bf\u03bb\u03cc\u03b3\u03b7\u03c3\u03b7 \u03c4\u03c9\u03bd \u03c3\u03b7\u03bc\u03b1\u03bd\u03c4\u03b9\u03ba\u03cc\u03c4\u03b5\u03c1\u03c9\u03bd \u03c3\u03cd\u03b3\u03c7\u03c1\u03bf\u03bd\u03c9\u03bd 3D Game Engines. \u03a3\u03c7\u03b5\u03b4\u03af\u03b1\u03c3\u03b7 \u03ba\u03b1\u03b9 \u03b1\u03bd\u03ac\u03c0\u03c4\u03c5\u03be\u03b7 \u03c4\u03c1\u03b9\u03c3\u03b4\u03b9\u03ac\u03c3\u03c4\u03b1\u03c4\u03c9\u03bd \u03b4\u03b9\u03b1\u03b4\u03c1\u03b1\u03c3\u03c4\u03b9\u03ba\u03ce\u03bd \u03c0\u03b1\u03b9\u03c7\u03bd\u03b9\u03b4\u03b9\u03ce\u03bd",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, CryEngine",
     "Link":"https:\/\/openalex.org\/W2758317255"
   },
   {
@@ -147,13 +141,13 @@ const papers = {
   {
     "Title":"\u0410\u043d\u0430\u043b\u0456\u0437 \u0441\u0443\u0447\u0430\u0441\u043d\u0438\u0445 \u0456\u0433\u0440\u043e\u0432\u0438\u0445 \u0440\u0443\u0448\u0456\u0457\u0432",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, CryEngine",
     "Link":"https:\/\/openalex.org\/W7200956183"
   },
   {
     "Title":"Unreal Engine kao simulacijsko okru\u017eenje za ROS bazirane mobilne robote",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7245002568"
   }
 ]}

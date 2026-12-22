@@ -13,34 +13,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W616483817"
   },
   {
-    "Title":"Pengaruh Permainan Sirkuit Akar Pensil Terhadap Hasil Belajar Gerak Dasar Pencak Silat Kelas V SD",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31539\/jpjo.v7i1.6387"
-  },
-  {
     "Title":"CONTEMPORARY ASPECTS IN THE FORMING OF THE ARCHITECTURAL AND ART ENVIRONMENT OF THE CITY",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.34660\/inf.2023.59.15.143"
-  },
-  {
-    "Title":"\u0421\u0442\u0438\u043b\u0435\u0443\u0442\u0432\u043e\u0440\u044e\u044e\u0447\u0456 \u0410\u0441\u043f\u0435\u043a\u0442\u0438 \u0425\u0443\u0434\u043e\u0436\u043d\u044c\u043e\u0433\u043e \u0412\u0456\u0442\u0440\u0430\u0436\u0443 \u0412 \u041a\u043e\u043d\u0442\u0435\u043a\u0441\u0442\u0456 \u041f\u043e\u0441\u0442\u043c\u043e\u0434\u0435\u0440\u043d\u0456\u0437\u043c\u0443",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.1443097"
-  },
-  {
-    "Title":"Bondespelet: En analys a\u03bd Pehr H\u00f6rbergs skulpturverk",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00233607308603827"
-  },
-  {
-    "Title":"Three women artists in postwar France: Anna-Eva Bergman, Germaine Richier, Maria Helena Vieira da Silva",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/fh\/crad029"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

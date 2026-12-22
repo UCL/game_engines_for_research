@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"An optimal solution for implementing a specific 3D web application",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js, Babylon.js",
     "Link":"https:\/\/openalex.org\/W2558124234"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Gladiotron - 3D Interactive Comics as an Ideal Entry Point for Transmedia IP Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Babylon.js",
     "Link":"https:\/\/doi.org\/10.32920\/ryerson.14657814"
   },
   {
@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"za2Play.svg data links 1 million point cloud player character 3D engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24387954"
   }
 ]}

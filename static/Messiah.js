@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Walter Benjamin's Philosophy of History",
-    "Citations":115,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0090591784012003005"
-  },
-  {
     "Title":"Dis-Enclosure: The Deconstruction of Christianity",
     "Citations":40,
     "Game Engine - Actual":"Unknown",
@@ -19,46 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1215\/00182168-2008-045"
   },
   {
-    "Title":"Cyborg Selves in Battlestar Galactica and Star Trek: The Next Generation: Genre, Hybridity, Identity",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/jpcu.12355"
-  },
-  {
-    "Title":"After the Messianic Idea",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/acprof:oso\/9780190255022.003.0001"
-  },
-  {
-    "Title":"America\u2019s Digital Messiah(s) of Detroit: Become Human (2018)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17951\/nh.2019.4.158-172"
-  },
-  {
-    "Title":"The Death of Christianity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/08879982-1729845"
-  },
-  {
-    "Title":"Sarah and the Samovar",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/41206150"
-  },
-  {
     "Title":"\u904a\u6232\u8207\u5716\uff08\u5f62\uff09\u50cf\uff1a\u9ad8\u9054\u7f8e\u300a\u771f\u7406\u8207\u65b9\u6cd5\u300b\u4e4b\u85dd\u8853\u8a6e\u91cb\u5e95\u8a6e\u91cb",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.6840\/cycu.2014.00379"
-  },
-  {
-    "Title":"Dark Messiah of Might & Magic (Prima Official Game Guide)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2268195502"
   },
   {
     "Title":"Revisiting Gabriel Knight. Troubled Hero and Unknowing Servant of the King of Kings",
@@ -79,40 +37,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1162\/afar_a_00433"
   },
   {
-    "Title":"Conceptualising sustainable neighbourhoods through collaborative placemaking",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2953093909"
-  },
-  {
-    "Title":"Children of \u201cToxic Parents\u201d: An Attempt of Interpretation of \u201cThe Unconsoled\u201d by Kazuo Ishiguro",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17951\/en.2021.6.281-301"
-  },
-  {
-    "Title":"David Reubeni and Early Islam?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.3498149"
-  },
-  {
     "Title":"Book Reviews",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.0022-3840.1977.1101_128.x"
-  },
-  {
-    "Title":"Vers un nouveau comparatisme",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7202015773"
-  },
-  {
-    "Title":"Representation of Sectarian Thinking and Power in Far Cry 5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221579081"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

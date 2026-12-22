@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Beyond the \u201cHistorical\u201d Simulation: Using Theories of History to Inform Scholarly Game Design.",
     "Citations":48,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W131687738"
   },
   {
@@ -73,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/hsi52170.2021.9538748"
   },
   {
-    "Title":"Review of Player Personality Classifications to Inform Game Design",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/gem.2018.8516513"
-  },
-  {
     "Title":"Health-game: a serious game to inform about coronavirus and combat false information",
     "Citations":2,
     "Game Engine - Actual":"Not stated",
@@ -87,14 +81,8 @@ const papers = {
   {
     "Title":"Introducing a new design tool to inform serious game behaviour change interventions",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3177407365"
-  },
-  {
-    "Title":"How Does Match-Fixing Inform Computer Game Security? (Transcript of Discussion)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-03251-7_20"
   },
   {
     "Title":"COVID-Game: A Serious Game to Inform About Coronavirus",
@@ -145,12 +133,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/1555412015591900"
   },
   {
-    "Title":"Scorekeeping in a Language Game",
-    "Citations":172,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/0195032047.003.0013"
-  },
-  {
     "Title":"Cognitive Radio game for secondary spectrum access problem",
     "Citations":144,
     "Game Engine - Actual":"Unknown",
@@ -163,40 +145,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tg.2021.3072241"
   },
   {
-    "Title":"Using Game Design to Inform a Plastics Treaty: Fostering Collaboration between Science, Machine Learning, and Policymaking",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54337\/jovi.v1i1.11208"
-  },
-  {
-    "Title":"Where are We Headed? Evidence to Inform Future Football Heading Guidelines",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s40279-023-01852-x"
-  },
-  {
     "Title":"Mental Health Professionals\u2019 Views on Gaming to Inform Game-Based Interventions: Qualitative Cross-Sectional Study",
     "Citations":2,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/69236"
   },
   {
-    "Title":"Quantifying Adversary Capabilities to Inform Defensive Resource Allocation",
-    "Citations":59,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/risa.12399"
-  },
-  {
     "Title":"Analyzing gameplay data to inform feedback loops in The Radix Endeavor",
     "Citations":59,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.compedu.2017.03.015"
-  },
-  {
-    "Title":"Neutrophils: game changers in glomerulonephritis?",
-    "Citations":60,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.molmed.2010.06.002"
   },
   {
     "Title":"Examining a Massive Multiplayer Online Role-Playing Game as a Digital Game-Based Learning Platform",
@@ -231,7 +189,7 @@ const papers = {
   {
     "Title":"Representation of Invisible Disability: Exploring the Lived Experience of Teenagers with ADHD to Inform Game Design",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3685276"
   },
   {
@@ -239,12 +197,6 @@ const papers = {
     "Citations":28,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/14606925.2017.1352913"
-  },
-  {
-    "Title":"Creating Interactive Fiction with Inform 7",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2744800757"
   },
   {
     "Title":"How Co-design and Personas can Inform Game Implementation for Robot-assisted Speech Therapy in Clinical Settings",
@@ -255,7 +207,7 @@ const papers = {
   {
     "Title":"Learning Player Preferences to Inform Delayed Authoring.",
     "Citations":23,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2902588196"
   },
   {
@@ -291,7 +243,7 @@ const papers = {
   {
     "Title":"Leveraging insights from mainstream gameplay to inform STEM game design: great idea, but what comes next?",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s11422-012-9453-8"
   },
   {
@@ -313,12 +265,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-92182-8_8"
   },
   {
-    "Title":"From Course Creation to Final Examination: Using Video Game Concepts to Inform the Writing Classroom",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1512833935"
-  },
-  {
     "Title":"EDUCATIONAL OBJECTIVES IN VIDEO GAMES: USING THEORIES OF EDUCATIONAL SCIENCE TO INFORM INSTRUCTIONAL VIDEO GAME DESIGN FOR NON-EDUCATIONAL GAMES",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
@@ -337,28 +283,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4135\/9781526421036838862"
   },
   {
-    "Title":"Introduction to Game Design, Development, and Criticism (GAME 201T)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3207400054"
-  },
-  {
-    "Title":"Blackmailing the mayor: Using semi-formal state-based game theory methods to inform a security situation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0377-2217(00)00251-4"
-  },
-  {
     "Title":"Using classroom based research to inform learning and teaching \u2013 using an ethics simulation game to design an effective learning experience",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2524894179"
-  },
-  {
-    "Title":"INEFFICIENCY IN THE FACE OF RATIONALITY: HOW GAME THEORY CAN INFORM ECONOMIC POLICY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2557084595"
   },
   {
     "Title":"Can seasonal hydrological forecasts inform local decisions and actions? A decision-making game",
@@ -383,12 +311,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/preprints.96669"
-  },
-  {
-    "Title":"Supplemental Material for Using the Game Can\u2019t Stop to Inform the Novel Behavioural State of Near-Loss",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1037\/cep0000406.supp"
   },
   {
     "Title":"NLP methods to inform Marketing Strategy",

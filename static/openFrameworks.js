@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Your First Shaders",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4457-9_2"
-  },
-  {
     "Title":"Beat-Station: A Real-Time Rhythm Annotation Software",
     "Citations":3,
     "Game Engine - Actual":"openFrameworks",

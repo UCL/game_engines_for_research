@@ -7,22 +7,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1038\/s41598-026-45304-8"
   },
   {
-    "Title":"Fish Bulletin 122. The Kelp Bass (Paralabrax clathratus) and Its Fishery, 1947\u20131958",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2767408591"
-  },
-  {
     "Title":"The effects of immersion in virtual reality environment on oral English learning for Chinese university students",
     "Citations":9,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.46690\/elder.2024.01.02"
-  },
-  {
-    "Title":"Fish Bulletin No. 28. Handbook of Common Commercial and Game Fishes of California",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W219226482"
   },
   {
     "Title":"Game-Based Learning in Language Education: A Review of Empirical Studies from 2009 to 2018",
@@ -35,18 +23,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.12681\/eadd\/14239"
-  },
-  {
-    "Title":"Marvelous Mini in Arizona",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2609411771"
-  },
-  {
-    "Title":"Proverbs.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003368397-13"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -1,42 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Development of the child's ego strength scale: an observation-based assessment of the board game behaviors in play therapy in Korea.",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1186\/s13034-021-00369-3"
-  },
-  {
-    "Title":"Game Projection and Robustness for Game-Theoretic Autonomous Driving",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tits.2024.3514826"
-  },
-  {
-    "Title":"The Play of Chance and Ego in Daniel Deronda",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/2902969"
-  },
-  {
-    "Title":"The Role of the Quiet Ego in Promoting Benefits from Social Participation: A Win-win Game for Sustained Social Participation",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10902-023-00691-x"
-  },
-  {
-    "Title":"The Economic Optimality of Sanction Mechanisms in Interorganizational Ego Networks \u2013 A Game Theoretical Analysis \u2013",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1569448928"
-  },
-  {
-    "Title":"Alter Ego : \u00e9tude ethnographique de la r\u00e9ception d\u2019un jeu artistique \u00e0 r\u00e9alit\u00e9 altern\u00e9e",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25965\/interfaces-numeriques.1571"
-  },
-  {
     "Title":"Ego Sum Game",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -55,24 +19,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2886338805"
   },
   {
-    "Title":"To Become a 'Game Ego'",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1748557837"
-  },
-  {
-    "Title":"My Dear Ego, Be",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/plo.2013.0009"
-  },
-  {
-    "Title":"Ego-threaten and Player 2's Decisions in Ultimatum Bargaining Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1037\/e617892011-178"
-  },
-  {
     "Title":"Ego-perspective enhanced fitness training experience of AR Try to Move game",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -85,28 +31,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14746\/i.2025.38.47.8"
   },
   {
-    "Title":"Approaching the end of the time metaphor game: Some constructions with the Moving-Ego metaphors from a cross-linguistic perspective",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1075\/hcp.81.09brd"
-  },
-  {
-    "Title":"Game in progress : virtuelle R\u00e4ume und Gemeinschaften am Beispiel von \"Ego-Shooter-Games\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5169\/seals-1103575"
-  },
-  {
     "Title":"Game Theoretic Motion Planning for Multi-robot Racing",
     "Citations":98,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-05816-6_16"
-  },
-  {
-    "Title":"Game Theoretic Planning for Self-Driving Cars in Competitive Scenarios",
-    "Citations":77,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15607\/rss.2019.xv.048"
   },
   {
     "Title":"Enhancing Game-Theoretic Autonomous Car Racing Using Control Barrier Functions",
@@ -141,20 +69,8 @@ const papers = {
   {
     "Title":"Task-involved versus Ego-Involved: Motivating children to exercise in a pervasive exergame",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/percomw.2011.5766922"
-  },
-  {
-    "Title":"Back translation reliability of TEOSQ in team game, individual game and gender category",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4314\/jfas.v9i2s.31"
-  },
-  {
-    "Title":"Dialogue and game theory",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/sped.2011.5940726"
   },
   {
     "Title":"\u201cBring Your A-game and Leave your Ego at the Door!\u201d: Songwriting Camps as Sites for the (Re-)production of Practice-based Knowledge",
@@ -169,34 +85,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.22819\/kscg.2016.29.4.002"
   },
   {
-    "Title":"Alter Ego reveals the future metaverse: Reality is fiction",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1386\/jgvw_00065_3"
-  },
-  {
     "Title":"Reflection and Expression in an Ego-Shooter Environment",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1492105221"
-  },
-  {
-    "Title":"How Does Ego Depletion Affect Moral Judgments and Pro-social Decisions?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W211435149"
-  },
-  {
-    "Title":"Vision Based Motion Estimation Method using Ego-Exo Cameras",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3015950370"
-  },
-  {
-    "Title":"Pembuatan Board Game Survival Land",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3120526290"
   },
   {
     "Title":"Incisive Real-Time Biosafety Decision-Making Under Societal Reopening: An Ego-Level Decision-Tree Understructure for a Serious Game (in the COVID-19 Pandemic Era)",
@@ -205,22 +97,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/978-1-7998-4087-9.ch005"
   },
   {
-    "Title":"The Only Game in Town",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003675099-16"
-  },
-  {
     "Title":"The great Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.19386867"
-  },
-  {
-    "Title":"THE MATHEMATICAL EGO & THE REGULATED BIO-ECONOMY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19592273"
   },
   {
     "Title":"PSN Game: Game-theoretic Prediction and Planning via a Player Selection Network",

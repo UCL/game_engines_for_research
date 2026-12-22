@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"Matrix-game 2.0: An open-source, real-time, and streaming interactive world model",
     "Citations":324,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2508.13009"
   },
   {
@@ -59,18 +59,6 @@ const papers = {
     "Citations":115,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1155\/2009\/452907"
-  },
-  {
-    "Title":"The Source Identification Game: An Information-Theoretic Perspective",
-    "Citations":104,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tifs.2012.2237397"
-  },
-  {
-    "Title":"Playing a quantum game with a corrupted source",
-    "Citations":101,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1103\/physreva.63.020302"
   },
   {
     "Title":"When AI Hides the Source: A Game-Theoretical Analysis of Open-Source Disclosure",
@@ -93,7 +81,7 @@ const papers = {
   {
     "Title":"Modding as an Open Source Approach to Extending Computer Game Systems",
     "Citations":36,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-24418-6_5"
   },
   {
@@ -121,46 +109,22 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2785799112"
   },
   {
-    "Title":"Adversarial Source Identification Game With Corrupted Training",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tit.2018.2806742"
-  },
-  {
     "Title":"Open source computer game application: An empirical analysis of quality concerns",
     "Citations":19,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.entcom.2017.04.001"
   },
   {
-    "Title":"Game theory and open source contribution: Rationale behind corporate participation in open source software development",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/10919392.2016.1228360"
-  },
-  {
     "Title":"Modding as an Open Source Approach to Extending Computer Game Systems",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/jossp.2011070103"
-  },
-  {
-    "Title":"A Reliability Game for Source Factors and Situational Awareness Experimentation",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17083\/ijsg.v5i2.243"
   },
   {
     "Title":"African game animals as a source of protein.",
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2226306438"
-  },
-  {
-    "Title":"A Framework of Camera Source Identification Bayesian Game",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcyb.2016.2557802"
   },
   {
     "Title":"Open-Source Game Engine & Framework for 2D Game Development",
@@ -181,12 +145,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.28945\/5563"
   },
   {
-    "Title":"Rumour Source Detection Using Game Theory.",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.9781\/ijimai.2020.10.003"
-  },
-  {
     "Title":"GE526: A Dataset of Open-Source Game Engines",
     "Citations":6,
     "Game Engine - Actual":"Various",
@@ -201,7 +159,7 @@ const papers = {
   {
     "Title":"Towards an Open Source Game Engine for Teaching and Research",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-23456-9_42"
   },
   {
@@ -219,14 +177,8 @@ const papers = {
   {
     "Title":"Game Edukasi Interaktif Kisah Nabi Berbasis Open Source",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Lazarus",
     "Link":"https:\/\/doi.org\/10.55635\/jic.v6i1.114"
-  },
-  {
-    "Title":"Camera Source Identification Game with Incomplete Information",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-662-43886-2_14"
   },
   {
     "Title":"Leveraging Open Source Technology in 3D Game Engine Development",
@@ -235,22 +187,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/978-1-60960-565-0.ch006"
   },
   {
-    "Title":"Security game between source and friendly relay",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/wcsp.2011.6096878"
-  },
-  {
     "Title":"Game art workflow: Open-source and comercial programs",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1552104585"
-  },
-  {
-    "Title":"The Video Game as a Source",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/cbo9781316337851.003"
   },
   {
     "Title":"Game Developer's Open Source Handbook",
@@ -265,15 +205,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3030868368"
   },
   {
-    "Title":"On improving the performance of an open-source oriental game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3194206.3194239"
-  },
-  {
     "Title":"Game development using open source software",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W3033994722"
   },
   {
@@ -285,38 +219,20 @@ const papers = {
   {
     "Title":"Contrasting Proprietary and Free\/Open Source Game Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W189832000"
   },
   {
     "Title":"Open Source Mazeball Game for Windows Phone",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2276418935"
-  },
-  {
-    "Title":"Game Development Using An Open Source Engine (Game Development Series)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2318504677"
-  },
-  {
-    "Title":"The Game Theory of Mint Estate Unclear Source Crime",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2362298113"
   },
   {
     "Title":"Game Analysis of Carbon Emission Reduction of China's Industrial Source",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2391411111"
-  },
-  {
-    "Title":"Open source in mobile operating systems, a game changing model?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2523615918"
   },
   {
     "Title":"The everchanging game of receiving hungarian-source income",
@@ -333,7 +249,7 @@ const papers = {
   {
     "Title":"PERANCANGAN GAME \u201cENERGY SOURCE CHANGE\u201d DENGAN ANIMASI",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Adobe Animate",
     "Link":"https:\/\/doi.org\/10.30873\/ji.v22i1.3171"
   },
   {
@@ -349,12 +265,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s35658-024-1974-x"
   },
   {
-    "Title":"The game of cricket as a source of metaphors",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W572218947"
-  },
-  {
     "Title":"Two-Dimensional Game: Source Code",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -363,7 +273,7 @@ const papers = {
   {
     "Title":"Open Source 3D Game Engines for Serious Games Modeling",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7112933273"
   },
   {
@@ -385,12 +295,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24356103"
   },
   {
-    "Title":"EEG source localization in an economic motivation game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7240417784"
-  },
-  {
     "Title":"Source Code for the Museum Narrative Augmented Reality Game",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -399,7 +303,7 @@ const papers = {
   {
     "Title":"Selection and use of open source game engine for development of game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/openalex.org\/W971259782"
   }
 ]}

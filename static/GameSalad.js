@@ -21,13 +21,13 @@ const papers = {
   {
     "Title":"An educational game for learning wind and gravity theory on iOS: Drop donuts",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.1109\/jcsse.2011.5930152"
   },
   {
     "Title":"A Efetividade das Estrat\u00e9gias de Advergaming: um Estudo Experimental comparando Advergames e In-game Advertisings",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.5585\/remark.v17i2.3534"
   },
   {
@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"Why and How Do Members Provide Help For Others Within Online Communities?",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameSalad",
     "Link":"https:\/\/doi.org\/10.54337\/nlc.v10.8896"
   },
   {
@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"Use of digital game creation tools in computer assisted language learning: A systematic literature review",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/openalex.org\/W7241568524"
   },
   {
@@ -87,7 +87,7 @@ const papers = {
   {
     "Title":"Using Game Development to Engage Students in Science and Technology",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/openalex.org\/W2571197214"
   },
   {

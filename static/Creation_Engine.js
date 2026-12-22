@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Investigating the Usability of the Leap Motion Controller: Gesture-Based Interaction with a 3D Virtual Environment",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2761867489"
   },
   {
@@ -33,14 +33,8 @@ const papers = {
   {
     "Title":"Planning For Non-Player Characters By Learning From Demonstration",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Creation Engine",
     "Link":"https:\/\/openalex.org\/W2884010831"
-  },
-  {
-    "Title":"Mastering Unreal Engine: A Beginner's Guide",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003214731"
   },
   {
     "Title":"Cosmopoiesis: To Code the Drawing",
@@ -51,32 +45,8 @@ const papers = {
   {
     "Title":"Unity-based adventure game asset creation engine design",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3047074838"
-  },
-  {
-    "Title":"Portmanteau word-play for vocabulary enhancement with humanoid robot support",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/9789811203480_0014"
-  },
-  {
-    "Title":"Non-Global Game Theory Preprint",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7116825204"
-  },
-  {
-    "Title":"Video games as spatial fictions from the trans",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7134994234"
-  },
-  {
-    "Title":"Free Instagram followers 1000",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209012320"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

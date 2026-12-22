@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"The epidemiology and effects of video game addiction: A systematic review and meta-analysis",
-    "Citations":149,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.actpsy.2023.104047"
-  },
-  {
     "Title":"A Comprehensive Review on Cybersecurity Issues and Their Mitigation Measures in FinTech",
     "Citations":78,
     "Game Engine - Actual":"Unknown",
@@ -43,28 +37,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1517958123"
   },
   {
-    "Title":"How to Prevent Student Mental Health Problems in Metaverse Era?",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17977\/um001v8i12023p33-46"
-  },
-  {
-    "Title":"An Interpretable Ensemble Heuristic for Principal-Agent Games with Machine Learning",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7155659821"
-  },
-  {
     "Title":"Serious games and eating behaviors: A systematic review of the last 5 years (2018\u20132022)",
     "Citations":32,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3389\/fnut.2022.978793"
-  },
-  {
-    "Title":"Game-Based Learning and Children\u2019s Digital Literacy to Support Pervasive Learning: A Systematic Reviews",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21009\/jtp.v25i3.38388"
   },
   {
     "Title":"Preparing for Multidisciplinary Decision-Making Using Role-Playing Games on Sustainability in Virtual Exchanges",
@@ -85,28 +61,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/978-1-83867-447-220201010"
   },
   {
-    "Title":"Revitalization of an amateur sports field with emerald grass",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1590\/2447-536x.v26i4.2212"
-  },
-  {
-    "Title":"Fringe Nations in World Soccer",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315878904"
-  },
-  {
     "Title":"Plato Meets Lawnmower Man in the Virtual Polis: The Case of PS 776",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/420718"
-  },
-  {
-    "Title":"Professional Baseball's Emerald Era: Irish Catholics and Early Major League Baseball, 1880\u20131910",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/cht.2018.0011"
   },
   {
     "Title":"STRIKE ONE! ALUMINUM. STRIKE TWO! MAPLE. WILL EAB BE STRIKE THREE?",
@@ -115,34 +73,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7139215"
   },
   {
-    "Title":"Emerald Transmutations",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.16995\/intransition.11414"
-  },
-  {
-    "Title":"Characterization of Ash (Fraxinus spp.) in a Riparian Forest in Southeastern Michigan Using Spectral and Physical Variable Models",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W134926726"
-  },
-  {
     "Title":"Emerald City: A Roleplaying Sustainability Game",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.7135\/upo9780857284006.017"
-  },
-  {
-    "Title":"Pokemon Emerald: Prima Official Game Guide",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2413406314"
-  },
-  {
-    "Title":"Library and Information Science",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s1876-0562(2012)0000006020"
   },
   {
     "Title":"Volume Editors",
@@ -151,106 +85,22 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s0573-8555(08)00216-2"
   },
   {
-    "Title":"Frontiers of economics and globalization",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1574-8715(08)05020-3"
-  },
-  {
-    "Title":"Advances in Medical Sociology",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s1057-6290(2012)0000014017"
-  },
-  {
-    "Title":"Conflict Management, Peace Economics and Development volume 5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1572-8323(08)05023-6"
-  },
-  {
-    "Title":"Blue-Ribbon Papers: Behind the Professional Mask: The Autobiographies of Leading Symbolic Interactionists",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s0163-2396(2012)0000038014"
-  },
-  {
-    "Title":"Giving Up the Authority Game: A Postmodern Critique of the Three-Perspective Framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/oso\/9780195071634.003.0010"
-  },
-  {
-    "Title":"Business Model Board Games as Experiential Tools for Entrepreneurial Learning: Global Bibliometric Evidence and Future Directions",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47772\/ijriss.2025.903sedu0668"
-  },
-  {
-    "Title":"Ethics, Equity, and Regulation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s1041-7060(2010)0000015014"
-  },
-  {
     "Title":"Qualitative Evidence Synthesis of Juiciness Components in Educational Game Design: A Thematic Meta-Synthesis Using the MDA Framework",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7112951417"
-  },
-  {
-    "Title":"The Prime Signal: A Cross-Traditional Convergence Study \u2014 Beneath Every Teaching, One Frequency",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.20437280"
-  },
-  {
-    "Title":"Generative AI-Driven Gamification in Marketing: A TCCM-Based Systematic Literature Review and Future Research Directions",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.64672\/ijifr\/26.06.13.10.021"
   },
   {
     "Title":"Video game - IMBA \/ WORLD",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21960087"
-  },
-  {
-    "Title":"Kohti k\u00e4yt\u00e4nn\u00f6llist\u00e4 hajautettua kvanttilaskentaa",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7204020881"
-  },
-  {
-    "Title":"Antioxidant Telange Coffee Drink: Blue brew, Better you",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7216784819"
-  },
-  {
-    "Title":"Claude plays Pok\u00e9mon Emerald (and Emerald Kaizo): working paper, harness, design documents and data",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23751628"
-  },
-  {
-    "Title":"ASH: Agents that self-hone via Embodied Learning",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7235810293"
   },
   {
     "Title":"Identifying the Key Success Factors of Advergames: A Meta-Synthesis Approach",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22059\/mmr.2026.411273.1250"
-  },
-  {
-    "Title":"Literature profiling on tourism, impairment and disability issues: A future directional guide",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4102\/ajod.v11i0.862"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

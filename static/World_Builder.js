@@ -1,24 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"INNOVATIONS: LSM Infomaster: A HyperCard CAI program on a Macintosh network",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/crln.49.7.437"
-  },
-  {
-    "Title":"A Study on the Perception as an Advertising Platform Viewed through the Use Behavior of Metaverse Users",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5392\/jkca.2023.23.03.493"
-  },
-  {
-    "Title":"Rieko Kodama, la gran dama de SEGA \u2013 Primera parte",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.18755968"
-  },
-  {
     "Title":"Michael Alyn \u2018Maximum Mike\u2019 Pondsmith (1954\u2013)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

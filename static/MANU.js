@@ -13,60 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/j.1744-7429.2007.00276.x"
   },
   {
-    "Title":"Whose Time Is It? The Pluralization of Time and the Global Condition, 1870s\u20131940s",
-    "Citations":78,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/ahr\/118.5.1376"
-  },
-  {
-    "Title":"Cock fighting all over the world",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.139725"
-  },
-  {
-    "Title":"The do\u2010it\u2010yourself movement as a source of innovation in biotechnology \u2013 and much more",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/1751-7915.12715"
-  },
-  {
-    "Title":"Toxoplasma gondii Antibodies in Wild White-Lipped Peccary (Tayassu pecari) From Peru",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1645\/ge-2583.1"
-  },
-  {
-    "Title":"Rugby revealed : reaching your rugby potential : featuring advice from over 100 of the world's top players and coaches",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2397952323"
-  },
-  {
-    "Title":"Nga Taonga Takaro: The Growth of Cultural Sports in Our Society",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W417402819"
-  },
-  {
-    "Title":"The Influence of the No Manu Foam Game on the Cooperation Skills of Group B Children",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33369\/jpp.v5i2.36381"
-  },
-  {
-    "Title":"Summer-fall movements migrations seasonal ranges and habitat selection of the Middle Fork elk herd",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2460899782"
-  },
-  {
-    "Title":"A critical edition of the full text of Heinrich von Beringen's \"Schachbuch\" with introduction, notes and appendices",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2604585643"
-  },
-  {
     "Title":"A Study on GST in India",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -77,18 +23,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/s0030605300006608"
-  },
-  {
-    "Title":"Journal of Diabetes NEWS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/1753-0407.12109"
-  },
-  {
-    "Title":"Codzienno\u015b\u0107 rozszczelniona. O \"Codziennej walce\" Manu Larceneta",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21697\/zk.2023.10.05"
   },
   {
     "Title":"Research on Real-Time Safey Risk Evaluation and Prediction of Power Battery for Electric Passenger Vehicles Based on Multidimen-Sional Feature Fusion",
@@ -119,12 +53,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17866\/rd.salford.34046445"
-  },
-  {
-    "Title":"The Ring of the Rowel: San Antonio Spurs Docuseries (2023)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/21558450.53.3.12"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2603848401"
   },
   {
-    "Title":"Effects of the Use of Arsenic in Agriculture. Poisoned Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/00000441-184907000-00100"
-  },
-  {
     "Title":"Introduction of the Sugar Glider, Petaurus breviceps, into Re-established Forest of the Tower Hill State Game Reserve, Vic.",
     "Citations":54,
     "Game Engine - Actual":"Unknown",
@@ -21,7 +15,7 @@ const papers = {
   {
     "Title":"Sweet care against sugar bitterness, designing health-based electronic game",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/1460458218799444"
   },
   {
@@ -29,12 +23,6 @@ const papers = {
     "Citations":5,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/bf01112807"
-  },
-  {
-    "Title":"Development and Evaluation of the Card Game for Children's Sugar Intake Reduction",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jneb.2019.05.433"
   },
   {
     "Title":"The Brazilian Sugar and Ethanol Game",
@@ -55,22 +43,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s1351-4180(14)70462-3"
   },
   {
-    "Title":"Play the 'sugar dissolving' game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780203769157-25"
-  },
-  {
     "Title":"New-Generation Glucokinase Activators: Potential Game-Changers in Type 2 Diabetes Treatment",
     "Citations":39,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3390\/ijms25010571"
-  },
-  {
-    "Title":"The game of the pentose phosphate cycle",
-    "Citations":78,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0022-5193(85)80220-4"
   },
   {
     "Title":"Livestock, Sugar and Slavery: Contested Terrain in Colonial Jamaica",
@@ -103,18 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.47577\/biochemmed.v3i2.6916"
   },
   {
-    "Title":"Economy of design in metabolic pathways: Further remarks on the game of the pentose phosphate cycle",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0022-5193(88)80193-0"
-  },
-  {
-    "Title":"The effect of the \u2018Stable Sugar Winner\u2019 board game on dietary knowledge, attitudes, and behavioral self-efficacy in preventing diabetes among community-dwelling older adults",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.gerinurse.2025.103579"
-  },
-  {
     "Title":"Narrative and Content Combine in a Learning Game for Virtual Heritage",
     "Citations":29,
     "Game Engine - Actual":"Not stated",
@@ -123,7 +87,7 @@ const papers = {
   {
     "Title":"Roles of Serious Game in Diabetes Patient Education",
     "Citations":19,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/10468781221120686"
   },
   {
@@ -157,28 +121,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icegic.2010.5716882"
   },
   {
-    "Title":"Endangered primates in the Selous Game Reserve and an imminent threat to their habitat",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0030605300028544"
-  },
-  {
     "Title":"Effect of Functional Strategies on Competitiveness of Sugar Industry in Western Kenya",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.29226\/tr1001.2022.304"
-  },
-  {
-    "Title":"Conflict and collusion in the British sugar industry, 1924 to 1928",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0305-7488(80)90083-3"
-  },
-  {
-    "Title":"Application of Game Theory to Field Crops in Khorasan-Razavi province",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W624172099"
   },
   {
     "Title":"Virtual Learning Object to Support the Teaching of Sugar Production Technology",
@@ -187,28 +133,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icalt.2019.00017"
   },
   {
-    "Title":"Facilitating adjustment to the sugar woes in Fiji",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2226256785"
-  },
-  {
-    "Title":"The impact of sugar cane farming on household food security in Muhoroni division",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1912168504"
-  },
-  {
     "Title":"The Human Gut Game",
     "Citations":2,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1525\/abt.2023.85.2.106"
-  },
-  {
-    "Title":"Automation of a sugar plant diffusion station with a subsystem for resolving conflict modes",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24263\/2310-1008-2023-11-2-7"
   },
   {
     "Title":"From \u201cCane\u201d to \u201cSugar\u201d: Empowering Taisugar History of Digital Design with \u201cInteractive Visual Storytelling\u201d",
@@ -221,12 +149,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/s0022-3182(86)80232-1"
-  },
-  {
-    "Title":"Game Review : STOP SEXUAL HARASSMENT. By S. E. Sugar, C. F. Buddenhagen and S. H. Carey. 1-4 hours, 3-5 players. Game and instructions available from the Game Group, 9728 Byeforde Road, Kensington, MD 20895",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/104687818301400412"
   },
   {
     "Title":"Impacts of U.S. Sugar Policy and the North American Free Trade Agreement in North American Sugar Containing Products",
@@ -247,27 +169,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2380058926"
   },
   {
-    "Title":"Game and Supplement of Nutrition",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2391414175"
-  },
-  {
-    "Title":"An Analysis of the Changes in Blood Sugar and Blood Lactate Concentration Before and After the Game in College Volleyball Players: Focused on the Changes by Position",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3031847530"
-  },
-  {
-    "Title":"Beverage composition during a game among top female college basketball players",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.clnesp.2020.09.585"
-  },
-  {
     "Title":"KALO AND SUGA: A Mobile Game On Awareness Of Calorie and Sugar Intake For Teenagers",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3126430903"
   },
   {
@@ -277,46 +181,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3153595186"
   },
   {
-    "Title":"Sugar Parade - New Slot at All Jackpots Casino with $\/\u20ac 1,600 Welcome Bonus",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3157162994"
-  },
-  {
-    "Title":"13 Homogeneously catalyzed conversion of sugars, sugar derivatives and oils to platform and specialty chemicals",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9783110705386-014"
-  },
-  {
-    "Title":"Little bits of sugar for the birds",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.126380"
-  },
-  {
     "Title":"DEVELOPMENT OF KOKAI SUGAR LEARNING MEDIA \"GAME OF LADDER SNAKE AND MAGIC BOX\" FOR CLASS XI HIGH SCHOOL",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.35457\/josar.v5i1.1738"
   },
   {
-    "Title":"THE \u201cWISE GUT\u201d: A PEDAGOGICAL CARD GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21125\/edulearn.2025.1903"
-  },
-  {
     "Title":"Game Virtual Reality Sorgum Untuk Ketahanan Pangan",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.32664\/smatika.v15i01.2049"
-  },
-  {
-    "Title":"Haunting Julia ; Sugar daddies ; Drowning on dry land ; Private fears in public places",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W642929151"
   },
   {
     "Title":"Enhancing Public Knowledge on Sugar Consumption Limits Through Educational Games with Fuzzy Logic Implementation",
@@ -325,22 +199,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.31937\/ijnmt.v13i1.4787"
   },
   {
-    "Title":"Sugar Rush: project 2. Transition in escapism",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209514809"
-  },
-  {
     "Title":"ON THE DEVELOPMENT OF A DIETARY CASUAL GAME FOR DISEASE MANAGEMENT",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7219315828"
-  },
-  {
-    "Title":"Playful mathematics learning: Beyond early childhood and sugar-coating",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22318\/cscl2018.1335"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

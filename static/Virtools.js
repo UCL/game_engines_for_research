@@ -45,13 +45,13 @@ const papers = {
   {
     "Title":"Balloons, an Augmented Virtuality computer game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2116381102"
   },
   {
     "Title":"Research on Interconnection of Multiple Federations in WAN Based on Virtools \/HLA",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2363702967"
   },
   {
@@ -93,7 +93,7 @@ const papers = {
   {
     "Title":"A virtual tabletop workspace for the assessment of upper limb function in Traumatic Brain Injury (TBI)",
     "Citations":35,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.1109\/icvr.2007.4362122"
   },
   {
@@ -111,7 +111,7 @@ const papers = {
   {
     "Title":"An Integrated Approach to Archaeology: From the Fieldwork to Virtual Reality Systems",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.15496\/publikation-2118"
   },
   {
@@ -141,7 +141,7 @@ const papers = {
   {
     "Title":"Computer Game Technology as a Tool for Participatory Design",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W3140710068"
   },
   {
@@ -171,7 +171,7 @@ const papers = {
   {
     "Title":"Building immersive scene roaming system",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2355832563"
   },
   {
@@ -189,7 +189,7 @@ const papers = {
   {
     "Title":"Decision making in an uncertain video game environment",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.1167\/8.6.470"
   },
   {
@@ -207,7 +207,7 @@ const papers = {
   {
     "Title":"Research on Indoor Earthquake Hedge Education System Based on Virtual Reality",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2363551756"
   },
   {
@@ -237,7 +237,7 @@ const papers = {
   {
     "Title":"The narrative Approach of Virtual heritage Real-Time applications",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W7250626217"
   }
 ]}

@@ -1,15 +1,9 @@
 const papers = { 
  "data": [
   {
-    "Title":"Juego multiplataforma con COCOS 2D-X y COCOS CREATOR",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3166490596"
-  },
-  {
     "Title":"An Online Game Platform for Intangible Cultural Heritage Tibetan Jiu Chess",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-6187-0_3"
   },
   {

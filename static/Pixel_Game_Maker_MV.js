@@ -7,15 +7,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.33365\/jtk.v18i1.3888"
   },
   {
-    "Title":"Ninjata",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7131760250"
-  },
-  {
     "Title":"PERANCANGAN VIDEO GAME SEJARAH AGRESI MILITER BELANDA I DI KOTA MALANG UNTUK GENERASI Z",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pixel Game Maker MV",
     "Link":"https:\/\/openalex.org\/W7218154551"
   }
 ]}

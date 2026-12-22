@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Videojuego de plataformas 2D en Unity",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3110010758"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

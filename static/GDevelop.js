@@ -39,13 +39,13 @@ const papers = {
   {
     "Title":"Proposal of an educational video game for the teaching-learning of the requirements classification in software engineering",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7111941156"
   },
   {
     "Title":"PELATIHAN PEMBUATAN GAME MENGGUNAKAN GDEVELOP UNTUK SISWA\/I SMA NEGERI 6 PALEMBANG",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.31764\/jpmb.v5i1.6333"
   },
   {
@@ -57,13 +57,13 @@ const papers = {
   {
     "Title":"A videogame as a support tool for dyslexia therapy using the GDevelop platform",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.1145\/3364138.3364172"
   },
   {
     "Title":"Penerapan Covid Shooter Berbasis Android sebagai Game Edukasi Pencegahan Covid-19 pada Anak Usia Dini",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.25126\/jtiik.20235961"
   },
   {
@@ -87,7 +87,7 @@ const papers = {
   {
     "Title":"Game Edukasi Pengenalan Batik Nusantara Berbasis HTML5 Menggunakan Metode Game Development Life Cycle",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.22441\/jitkom.v7i2.010"
   },
   {
@@ -141,7 +141,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Edukasi Berbasis GDevelop untuk Meningkatkan Pemahaman Murid dalam Materi Sistem Komputer",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.58477\/cj.v4i1.351"
   },
   {
@@ -159,7 +159,7 @@ const papers = {
   {
     "Title":"PERANCANGAN MEDIA PEMBELAJARAN GAME EDUKASI ADVENTURE BERBASIS MOBILE MATA PELAJARAN ILMU PENGETAHUAN ALAM PADA MATERI SISTEM PENCERNAAN MANUSIA KELAS VIII DI SMP N 18 SURAKARTA 2026",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7216328200"
   },
   {
@@ -171,7 +171,7 @@ const papers = {
   {
     "Title":"Systematic literature review: Gdevelop-based game learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7218158052"
   },
   {
@@ -195,7 +195,7 @@ const papers = {
   {
     "Title":"Cognitive Behavioral Intervention for Depression through Digital Tools: Case Study in Adolescent",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7239643879"
   },
   {

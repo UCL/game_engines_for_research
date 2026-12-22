@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"The role of fire in UK upland management: the need for informed challenge to conventional wisdoms: a comment on Davies et al. (2016)",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1098\/rstb.2016.0433"
-  },
-  {
     "Title":"OSS Scripting System for Game Development in Rust",
     "Citations":5,
     "Game Engine - Actual":"Not stated",

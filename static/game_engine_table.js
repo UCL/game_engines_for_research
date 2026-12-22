@@ -13,7 +13,7 @@ const game_engines = {
     "Name":"A-Frame (VR)",
     "OpenAlex citations":53743,
     "OpenAlex game citations":419,
-    "Relevancy and read papers.":"6% of 52",
+    "Relevancy and read papers.":"6% of 83",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22A-Frame%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22A-Frame%22+AND+%22game%22",
     "Page":"A-Frame_(VR)"
@@ -49,7 +49,7 @@ const game_engines = {
     "Name":"Amazon Lumberyard",
     "OpenAlex citations":11,
     "OpenAlex game citations":10,
-    "Relevancy and read papers.":"17% of 6",
+    "Relevancy and read papers.":"10% of 10",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Amazon+Lumberyard%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Amazon+Lumberyard%22+AND+%22game%22",
     "Page":"Amazon_Lumberyard"
@@ -58,7 +58,7 @@ const game_engines = {
     "Name":"Anvil",
     "OpenAlex citations":20523,
     "OpenAlex game citations":26,
-    "Relevancy and read papers.":"0% of 17",
+    "Relevancy and read papers.":"0% of 24",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Anvil%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Anvil%22+AND+%22game%22",
     "Page":"Anvil"
@@ -94,7 +94,7 @@ const game_engines = {
     "Name":"Babylon.js",
     "OpenAlex citations":51,
     "OpenAlex game citations":8,
-    "Relevancy and read papers.":"100% of 5",
+    "Relevancy and read papers.":"88% of 8",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Babylon.js%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Babylon.js%22+AND+%22game%22",
     "Page":"Babylon.js"
@@ -112,7 +112,7 @@ const game_engines = {
     "Name":"Blender Game Engine",
     "OpenAlex citations":80,
     "OpenAlex game citations":80,
-    "Relevancy and read papers.":"71% of 51",
+    "Relevancy and read papers.":"69% of 74",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blender+Game+Engine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blender+Game+Engine%22+AND+%22game%22",
     "Page":"Blender_Game_Engine"
@@ -166,7 +166,7 @@ const game_engines = {
     "Name":"Clausewitz",
     "OpenAlex citations":3958,
     "OpenAlex game citations":40,
-    "Relevancy and read papers.":"5% of 20",
+    "Relevancy and read papers.":"3% of 34",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clausewitz%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clausewitz%22+AND+%22game%22",
     "Page":"Clausewitz"
@@ -175,7 +175,7 @@ const game_engines = {
     "Name":"Clickteam Fusion",
     "OpenAlex citations":13,
     "OpenAlex game citations":6,
-    "Relevancy and read papers.":"33% of 3",
+    "Relevancy and read papers.":"60% of 5",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clickteam+Fusion%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clickteam+Fusion%22+AND+%22game%22",
     "Page":"Clickteam_Fusion"
@@ -184,7 +184,7 @@ const game_engines = {
     "Name":"Cocos2d, Cocos2d-x, Cocos2d-html5",
     "OpenAlex citations":121,
     "OpenAlex game citations":80,
-    "Relevancy and read papers.":"31% of 42",
+    "Relevancy and read papers.":"27% of 66",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%28%22Cocos2d%22+OR+%22Cocos2d-x%22+OR+%22Cocos2d-html5%22%29",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%28%22Cocos2d%22+OR+%22Cocos2d-x%22+OR+%22Cocos2d-html5%22%29+AND+%22game%22",
     "Page":"Cocos2d,_Cocos2d-x,_Cocos2d-html5"
@@ -193,7 +193,7 @@ const game_engines = {
     "Name":"Codea",
     "OpenAlex citations":176,
     "OpenAlex game citations":2,
-    "Relevancy and read papers.":"0% of 1",
+    "Relevancy and read papers.":"0% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Codea%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Codea%22+AND+%22game%22",
     "Page":"Codea"
@@ -211,7 +211,7 @@ const game_engines = {
     "Name":"Construct",
     "OpenAlex citations":1516472,
     "OpenAlex game citations":14011,
-    "Relevancy and read papers.":"63% of 49",
+    "Relevancy and read papers.":"62% of 80",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Construct%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Construct%22+AND+%22game%22",
     "Page":"Construct"
@@ -229,7 +229,7 @@ const game_engines = {
     "Name":"Creation Engine",
     "OpenAlex citations":88,
     "OpenAlex game citations":17,
-    "Relevancy and read papers.":"33% of 6",
+    "Relevancy and read papers.":"29% of 14",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Creation+Engine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Creation+Engine%22+AND+%22game%22",
     "Page":"Creation_Engine"
@@ -238,7 +238,7 @@ const game_engines = {
     "Name":"CryEngine",
     "OpenAlex citations":57,
     "OpenAlex game citations":32,
-    "Relevancy and read papers.":"55% of 20",
+    "Relevancy and read papers.":"56% of 27",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CryEngine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CryEngine%22+AND+%22game%22",
     "Page":"CryEngine"
@@ -301,7 +301,7 @@ const game_engines = {
     "Name":"Decima",
     "OpenAlex citations":5505,
     "OpenAlex game citations":8,
-    "Relevancy and read papers.":"33% of 3",
+    "Relevancy and read papers.":"12% of 8",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Decima%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Decima%22+AND+%22game%22",
     "Page":"Decima"
@@ -319,7 +319,7 @@ const game_engines = {
     "Name":"Delta3D",
     "OpenAlex citations":51,
     "OpenAlex game citations":18,
-    "Relevancy and read papers.":"91% of 11",
+    "Relevancy and read papers.":"93% of 15",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Delta3D%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Delta3D%22+AND+%22game%22",
     "Page":"Delta3D"
@@ -364,7 +364,7 @@ const game_engines = {
     "Name":"EGO",
     "OpenAlex citations":96105,
     "OpenAlex game citations":1001,
-    "Relevancy and read papers.":"0% of 65",
+    "Relevancy and read papers.":"0% of 86",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22EGO%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22EGO%22+AND+%22game%22",
     "Page":"EGO"
@@ -382,7 +382,7 @@ const game_engines = {
     "Name":"Enforce",
     "OpenAlex citations":115776,
     "OpenAlex game citations":1766,
-    "Relevancy and read papers.":"0% of 59",
+    "Relevancy and read papers.":"1% of 89",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Enforce%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Enforce%22+AND+%22game%22",
     "Page":"Enforce"
@@ -472,7 +472,7 @@ const game_engines = {
     "Name":"Frostbite",
     "OpenAlex citations":3714,
     "OpenAlex game citations":25,
-    "Relevancy and read papers.":"47% of 19",
+    "Relevancy and read papers.":"48% of 21",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Frostbite%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Frostbite%22+AND+%22game%22",
     "Page":"Frostbite"
@@ -481,7 +481,7 @@ const game_engines = {
     "Name":"Future Pinball",
     "OpenAlex citations":1,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Future+Pinball%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Future+Pinball%22+AND+%22game%22",
     "Page":"Future_Pinball"
@@ -490,7 +490,7 @@ const game_engines = {
     "Name":"Gamebryo",
     "OpenAlex citations":5,
     "OpenAlex game citations":5,
-    "Relevancy and read papers.":"75% of 4",
+    "Relevancy and read papers.":"80% of 5",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gamebryo%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gamebryo%22+AND+%22game%22",
     "Page":"Gamebryo"
@@ -499,7 +499,7 @@ const game_engines = {
     "Name":"Game Editor",
     "OpenAlex citations":86,
     "OpenAlex game citations":86,
-    "Relevancy and read papers.":"31% of 51",
+    "Relevancy and read papers.":"34% of 74",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Editor%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Editor%22+AND+%22game%22",
     "Page":"Game_Editor"
@@ -508,7 +508,7 @@ const game_engines = {
     "Name":"GameSalad",
     "OpenAlex citations":28,
     "OpenAlex game citations":22,
-    "Relevancy and read papers.":"64% of 11",
+    "Relevancy and read papers.":"75% of 16",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GameSalad%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GameSalad%22+AND+%22game%22",
     "Page":"GameSalad"
@@ -517,7 +517,7 @@ const game_engines = {
     "Name":"Gamestudio",
     "OpenAlex citations":8,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"0% of 2",
+    "Relevancy and read papers.":"33% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gamestudio%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gamestudio%22+AND+%22game%22",
     "Page":"Gamestudio"
@@ -526,7 +526,7 @@ const game_engines = {
     "Name":"GDevelop",
     "OpenAlex citations":79,
     "OpenAlex game citations":38,
-    "Relevancy and read papers.":"88% of 25",
+    "Relevancy and read papers.":"91% of 34",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GDevelop%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GDevelop%22+AND+%22game%22",
     "Page":"GDevelop"
@@ -544,7 +544,7 @@ const game_engines = {
     "Name":"Godot",
     "OpenAlex citations":4299,
     "OpenAlex game citations":512,
-    "Relevancy and read papers.":"52% of 58",
+    "Relevancy and read papers.":"55% of 87",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Godot%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Godot%22+AND+%22game%22",
     "Page":"Godot"
@@ -562,7 +562,7 @@ const game_engines = {
     "Name":"GoldSrc",
     "OpenAlex citations":2,
     "OpenAlex game citations":2,
-    "Relevancy and read papers.":"100% of 1",
+    "Relevancy and read papers.":"50% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GoldSrc%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GoldSrc%22+AND+%22game%22",
     "Page":"GoldSrc"
@@ -580,7 +580,7 @@ const game_engines = {
     "Name":"Horde3D",
     "OpenAlex citations":3,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Horde3D%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Horde3D%22+AND+%22game%22",
     "Page":"Horde3D"
@@ -670,7 +670,7 @@ const game_engines = {
     "Name":"Irrlicht",
     "OpenAlex citations":102,
     "OpenAlex game citations":10,
-    "Relevancy and read papers.":"50% of 4",
+    "Relevancy and read papers.":"75% of 8",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Irrlicht%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Irrlicht%22+AND+%22game%22",
     "Page":"Irrlicht"
@@ -679,7 +679,7 @@ const game_engines = {
     "Name":"ioquake3",
     "OpenAlex citations":4,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"100% of 2",
+    "Relevancy and read papers.":"100% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ioquake3%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ioquake3%22+AND+%22game%22",
     "Page":"ioquake3"
@@ -706,7 +706,7 @@ const game_engines = {
     "Name":"Jade",
     "OpenAlex citations":16692,
     "OpenAlex game citations":110,
-    "Relevancy and read papers.":"2% of 56",
+    "Relevancy and read papers.":"1% of 87",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jade%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jade%22+AND+%22game%22",
     "Page":"Jade"
@@ -715,7 +715,7 @@ const game_engines = {
     "Name":"Jake2",
     "OpenAlex citations":12,
     "OpenAlex game citations":6,
-    "Relevancy and read papers.":"100% of 4",
+    "Relevancy and read papers.":"100% of 5",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jake2%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jake2%22+AND+%22game%22",
     "Page":"Jake2"
@@ -724,7 +724,7 @@ const game_engines = {
     "Name":"Java 3D",
     "OpenAlex citations":459,
     "OpenAlex game citations":16,
-    "Relevancy and read papers.":"64% of 11",
+    "Relevancy and read papers.":"58% of 12",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Java+3D%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Java+3D%22+AND+%22game%22",
     "Page":"Java_3D"
@@ -733,7 +733,7 @@ const game_engines = {
     "Name":"Jedi",
     "OpenAlex citations":2109,
     "OpenAlex game citations":51,
-    "Relevancy and read papers.":"0% of 27",
+    "Relevancy and read papers.":"0% of 45",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jedi%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jedi%22+AND+%22game%22",
     "Page":"Jedi"
@@ -742,7 +742,7 @@ const game_engines = {
     "Name":"jMonkeyEngine",
     "OpenAlex citations":22,
     "OpenAlex game citations":10,
-    "Relevancy and read papers.":"38% of 8",
+    "Relevancy and read papers.":"40% of 10",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22jMonkeyEngine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22jMonkeyEngine%22+AND+%22game%22",
     "Page":"jMonkeyEngine"
@@ -760,7 +760,7 @@ const game_engines = {
     "Name":"Kivy (framework)",
     "OpenAlex citations":566,
     "OpenAlex game citations":9,
-    "Relevancy and read papers.":"50% of 4",
+    "Relevancy and read papers.":"38% of 8",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kivy%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kivy%22+AND+%22game%22",
     "Page":"Kivy_(framework)"
@@ -778,7 +778,7 @@ const game_engines = {
     "Name":"Leadwerks",
     "OpenAlex citations":1,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Leadwerks%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Leadwerks%22+AND+%22game%22",
     "Page":"Leadwerks"
@@ -787,7 +787,7 @@ const game_engines = {
     "Name":"LibGDX",
     "OpenAlex citations":95,
     "OpenAlex game citations":44,
-    "Relevancy and read papers.":"32% of 28",
+    "Relevancy and read papers.":"37% of 41",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LibGDX%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LibGDX%22+AND+%22game%22",
     "Page":"LibGDX"
@@ -814,7 +814,7 @@ const game_engines = {
     "Name":"LyN",
     "OpenAlex citations":8396,
     "OpenAlex game citations":31,
-    "Relevancy and read papers.":"0% of 19",
+    "Relevancy and read papers.":"0% of 28",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LyN%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LyN%22+AND+%22game%22",
     "Page":"LyN"
@@ -823,7 +823,7 @@ const game_engines = {
     "Name":"L\u00d6VE",
     "OpenAlex citations":449164,
     "OpenAlex game citations":6411,
-    "Relevancy and read papers.":"0% of 53",
+    "Relevancy and read papers.":"0% of 85",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22L%C3%96VE%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22L%C3%96VE%22+AND+%22game%22",
     "Page":"L\u00d6VE"
@@ -832,7 +832,7 @@ const game_engines = {
     "Name":"M.U.G.E.N",
     "OpenAlex citations":5,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"50% of 2",
+    "Relevancy and read papers.":"67% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22M.U.G.E.N%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22M.U.G.E.N%22+AND+%22game%22",
     "Page":"M.U.G.E.N"
@@ -841,7 +841,7 @@ const game_engines = {
     "Name":"Marmalade",
     "OpenAlex citations":1285,
     "OpenAlex game citations":9,
-    "Relevancy and read papers.":"14% of 7",
+    "Relevancy and read papers.":"12% of 8",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Marmalade%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Marmalade%22+AND+%22game%22",
     "Page":"Marmalade"
@@ -877,7 +877,7 @@ const game_engines = {
     "Name":"MonoGame \/ XNA",
     "OpenAlex citations":1399,
     "OpenAlex game citations":259,
-    "Relevancy and read papers.":"35% of 54",
+    "Relevancy and read papers.":"43% of 84",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%28%22MonoGame%22+OR+%22XNA%22%29",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%28%22MonoGame%22+OR+%22XNA%22%29+AND+%22game%22",
     "Page":"MonoGame___XNA"
@@ -904,7 +904,7 @@ const game_engines = {
     "Name":"O3DE",
     "OpenAlex citations":120,
     "OpenAlex game citations":6,
-    "Relevancy and read papers.":"100% of 4",
+    "Relevancy and read papers.":"100% of 5",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22O3DE%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22O3DE%22+AND+%22game%22",
     "Page":"O3DE"
@@ -922,7 +922,7 @@ const game_engines = {
     "Name":"OGRE",
     "OpenAlex citations":1416,
     "OpenAlex game citations":47,
-    "Relevancy and read papers.":"62% of 32",
+    "Relevancy and read papers.":"62% of 42",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OGRE%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OGRE%22+AND+%22game%22",
     "Page":"OGRE"
@@ -967,7 +967,7 @@ const game_engines = {
     "Name":"OpenSimulator",
     "OpenAlex citations":229,
     "OpenAlex game citations":21,
-    "Relevancy and read papers.":"87% of 15",
+    "Relevancy and read papers.":"89% of 18",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OpenSimulator%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OpenSimulator%22+AND+%22game%22",
     "Page":"OpenSimulator"
@@ -976,7 +976,7 @@ const game_engines = {
     "Name":"ORX",
     "OpenAlex citations":1629,
     "OpenAlex game citations":3,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ORX%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ORX%22+AND+%22game%22",
     "Page":"ORX"
@@ -985,7 +985,7 @@ const game_engines = {
     "Name":"Panda3D",
     "OpenAlex citations":34,
     "OpenAlex game citations":14,
-    "Relevancy and read papers.":"69% of 13",
+    "Relevancy and read papers.":"67% of 15",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Panda3D%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Panda3D%22+AND+%22game%22",
     "Page":"Panda3D"
@@ -1003,7 +1003,7 @@ const game_engines = {
     "Name":"Phaser",
     "OpenAlex citations":999,
     "OpenAlex game citations":51,
-    "Relevancy and read papers.":"59% of 29",
+    "Relevancy and read papers.":"57% of 37",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Phaser%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Phaser%22+AND+%22game%22",
     "Page":"Phaser"
@@ -1030,7 +1030,7 @@ const game_engines = {
     "Name":"Pie in the Sky",
     "OpenAlex citations":496,
     "OpenAlex game citations":16,
-    "Relevancy and read papers.":"9% of 11",
+    "Relevancy and read papers.":"6% of 16",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pie+in+the+Sky%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pie+in+the+Sky%22+AND+%22game%22",
     "Page":"Pie_in_the_Sky"
@@ -1039,7 +1039,7 @@ const game_engines = {
     "Name":"Pixel Game Maker MV",
     "OpenAlex citations":3,
     "OpenAlex game citations":3,
-    "Relevancy and read papers.":"100% of 1",
+    "Relevancy and read papers.":"67% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixel+Game+Maker+MV%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixel+Game+Maker+MV%22+AND+%22game%22",
     "Page":"Pixel_Game_Maker_MV"
@@ -1048,7 +1048,7 @@ const game_engines = {
     "Name":"PlayCanvas",
     "OpenAlex citations":15,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"100% of 2",
+    "Relevancy and read papers.":"100% of 4",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PlayCanvas%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PlayCanvas%22+AND+%22game%22",
     "Page":"PlayCanvas"
@@ -1057,7 +1057,7 @@ const game_engines = {
     "Name":"PlayN",
     "OpenAlex citations":24,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"100% of 2",
+    "Relevancy and read papers.":"100% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PlayN%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PlayN%22+AND+%22game%22",
     "Page":"PlayN"
@@ -1066,7 +1066,7 @@ const game_engines = {
     "Name":"Pygame",
     "OpenAlex citations":592,
     "OpenAlex game citations":181,
-    "Relevancy and read papers.":"50% of 54",
+    "Relevancy and read papers.":"45% of 88",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pygame%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pygame%22+AND+%22game%22",
     "Page":"Pygame"
@@ -1084,7 +1084,7 @@ const game_engines = {
     "Name":"Q",
     "OpenAlex citations":1445532,
     "OpenAlex game citations":5291,
-    "Relevancy and read papers.":"2% of 49",
+    "Relevancy and read papers.":"1% of 82",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Q%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Q%22+AND+%22game%22",
     "Page":"Q"
@@ -1111,7 +1111,7 @@ const game_engines = {
     "Name":"Ren'Py",
     "OpenAlex citations":151,
     "OpenAlex game citations":89,
-    "Relevancy and read papers.":"91% of 55",
+    "Relevancy and read papers.":"90% of 82",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ren%27Py%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ren%27Py%22+AND+%22game%22",
     "Page":"Ren'Py"
@@ -1129,7 +1129,7 @@ const game_engines = {
     "Name":"Roblox",
     "OpenAlex citations":1550,
     "OpenAlex game citations":624,
-    "Relevancy and read papers.":"27% of 59",
+    "Relevancy and read papers.":"23% of 83",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Roblox%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Roblox%22+AND+%22game%22",
     "Page":"Roblox"
@@ -1147,7 +1147,7 @@ const game_engines = {
     "Name":"RPG Maker",
     "OpenAlex citations":436,
     "OpenAlex game citations":340,
-    "Relevancy and read papers.":"65% of 63",
+    "Relevancy and read papers.":"66% of 87",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Maker%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Maker%22+AND+%22game%22",
     "Page":"RPG_Maker"
@@ -1156,7 +1156,7 @@ const game_engines = {
     "Name":"SAGE",
     "OpenAlex citations":71130,
     "OpenAlex game citations":519,
-    "Relevancy and read papers.":"2% of 54",
+    "Relevancy and read papers.":"1% of 81",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SAGE%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SAGE%22+AND+%22game%22",
     "Page":"SAGE"
@@ -1165,7 +1165,7 @@ const game_engines = {
     "Name":"SCUMM",
     "OpenAlex citations":6,
     "OpenAlex game citations":2,
-    "Relevancy and read papers.":"100% of 1",
+    "Relevancy and read papers.":"100% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SCUMM%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SCUMM%22+AND+%22game%22",
     "Page":"SCUMM"
@@ -1174,7 +1174,7 @@ const game_engines = {
     "Name":"Scratch",
     "OpenAlex citations":107065,
     "OpenAlex game citations":2081,
-    "Relevancy and read papers.":"51% of 55",
+    "Relevancy and read papers.":"48% of 85",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Scratch%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Scratch%22+AND+%22game%22",
     "Page":"Scratch"
@@ -1192,7 +1192,7 @@ const game_engines = {
     "Name":"Shark 3D",
     "OpenAlex citations":4,
     "OpenAlex game citations":2,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Shark+3D%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Shark+3D%22+AND+%22game%22",
     "Page":"Shark_3D"
@@ -1210,7 +1210,7 @@ const game_engines = {
     "Name":"Snowdrop",
     "OpenAlex citations":607,
     "OpenAlex game citations":3,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Snowdrop%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Snowdrop%22+AND+%22game%22",
     "Page":"Snowdrop"
@@ -1228,7 +1228,7 @@ const game_engines = {
     "Name":"Source",
     "OpenAlex citations":5213102,
     "OpenAlex game citations":21872,
-    "Relevancy and read papers.":"12% of 49",
+    "Relevancy and read papers.":"12% of 77",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Source%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Source%22+AND+%22game%22",
     "Page":"Source"
@@ -1237,7 +1237,7 @@ const game_engines = {
     "Name":"Source 2",
     "OpenAlex citations":2746,
     "OpenAlex game citations":13,
-    "Relevancy and read papers.":"17% of 6",
+    "Relevancy and read papers.":"10% of 10",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Source+2%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Source+2%22+AND+%22game%22",
     "Page":"Source_2"
@@ -1291,7 +1291,7 @@ const game_engines = {
     "Name":"Stride",
     "OpenAlex citations":33524,
     "OpenAlex game citations":261,
-    "Relevancy and read papers.":"2% of 60",
+    "Relevancy and read papers.":"2% of 91",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Stride%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Stride%22+AND+%22game%22",
     "Page":"Stride"
@@ -1300,7 +1300,7 @@ const game_engines = {
     "Name":"Three.js",
     "OpenAlex citations":1137,
     "OpenAlex game citations":62,
-    "Relevancy and read papers.":"61% of 38",
+    "Relevancy and read papers.":"60% of 53",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Three.js%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Three.js%22+AND+%22game%22",
     "Page":"Three.js"
@@ -1309,7 +1309,7 @@ const game_engines = {
     "Name":"TIC-80",
     "OpenAlex citations":11,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TIC-80%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TIC-80%22+AND+%22game%22",
     "Page":"TIC-80"
@@ -1318,7 +1318,7 @@ const game_engines = {
     "Name":"TOSHI",
     "OpenAlex citations":796,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"0% of 2",
+    "Relevancy and read papers.":"0% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TOSHI%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TOSHI%22+AND+%22game%22",
     "Page":"TOSHI"
@@ -1345,7 +1345,7 @@ const game_engines = {
     "Name":"Twine",
     "OpenAlex citations":2712,
     "OpenAlex game citations":169,
-    "Relevancy and read papers.":"76% of 58",
+    "Relevancy and read papers.":"78% of 88",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Twine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Twine%22+AND+%22game%22",
     "Page":"Twine"
@@ -1363,7 +1363,7 @@ const game_engines = {
     "Name":"Unigine",
     "OpenAlex citations":25,
     "OpenAlex game citations":8,
-    "Relevancy and read papers.":"50% of 4",
+    "Relevancy and read papers.":"29% of 7",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unigine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unigine%22+AND+%22game%22",
     "Page":"Unigine"
@@ -1372,7 +1372,7 @@ const game_engines = {
     "Name":"Unity",
     "OpenAlex citations":358359,
     "OpenAlex game citations":9308,
-    "Relevancy and read papers.":"25% of 59",
+    "Relevancy and read papers.":"27% of 86",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unity%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unity%22+AND+%22game%22",
     "Page":"Unity"
@@ -1381,7 +1381,7 @@ const game_engines = {
     "Name":"Unreal Engine",
     "OpenAlex citations":4624,
     "OpenAlex game citations":1363,
-    "Relevancy and read papers.":"25% of 59",
+    "Relevancy and read papers.":"32% of 84",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unreal+Engine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unreal+Engine%22+AND+%22game%22",
     "Page":"Unreal_Engine"
@@ -1417,7 +1417,7 @@ const game_engines = {
     "Name":"Virtools",
     "OpenAlex citations":469,
     "OpenAlex game citations":42,
-    "Relevancy and read papers.":"89% of 28",
+    "Relevancy and read papers.":"92% of 37",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Virtools%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Virtools%22+AND+%22game%22",
     "Page":"Virtools"
@@ -1426,7 +1426,7 @@ const game_engines = {
     "Name":"Vision",
     "OpenAlex citations":1619632,
     "OpenAlex game citations":10304,
-    "Relevancy and read papers.":"4% of 47",
+    "Relevancy and read papers.":"4% of 82",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vision%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vision%22+AND+%22game%22",
     "Page":"Vision"
@@ -1471,7 +1471,7 @@ const game_engines = {
     "Name":"World Builder",
     "OpenAlex citations":82,
     "OpenAlex game citations":10,
-    "Relevancy and read papers.":"0% of 5",
+    "Relevancy and read papers.":"0% of 8",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22World+Builder%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22World+Builder%22+AND+%22game%22",
     "Page":"World_Builder"
@@ -1480,7 +1480,7 @@ const game_engines = {
     "Name":"WorldForge",
     "OpenAlex citations":5,
     "OpenAlex game citations":2,
-    "Relevancy and read papers.":"100% of 1",
+    "Relevancy and read papers.":"100% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22WorldForge%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22WorldForge%22+AND+%22game%22",
     "Page":"WorldForge"
@@ -1507,7 +1507,7 @@ const game_engines = {
     "Name":"S&box",
     "OpenAlex citations":5049,
     "OpenAlex game citations":11,
-    "Relevancy and read papers.":"12% of 8",
+    "Relevancy and read papers.":"9% of 11",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22S%26box%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22S%26box%22+AND+%22game%22",
     "Page":"S&box"
@@ -1543,7 +1543,7 @@ const game_engines = {
     "Name":"Flame",
     "OpenAlex citations":265030,
     "OpenAlex game citations":260,
-    "Relevancy and read papers.":"9% of 47",
+    "Relevancy and read papers.":"5% of 81",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flame%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flame%22+AND+%22game%22",
     "Page":"Flame"
@@ -1552,7 +1552,7 @@ const game_engines = {
     "Name":"GameMaker",
     "OpenAlex citations":186,
     "OpenAlex game citations":109,
-    "Relevancy and read papers.":"55% of 69",
+    "Relevancy and read papers.":"57% of 88",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GameMaker%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GameMaker%22+AND+%22game%22",
     "Page":"GameMaker"
@@ -1570,7 +1570,7 @@ const game_engines = {
     "Name":"Messiah",
     "OpenAlex citations":8656,
     "OpenAlex game citations":52,
-    "Relevancy and read papers.":"0% of 33",
+    "Relevancy and read papers.":"0% of 45",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Messiah%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Messiah%22+AND+%22game%22",
     "Page":"Messiah"
@@ -1588,7 +1588,7 @@ const game_engines = {
     "Name":"Zero[19]",
     "OpenAlex citations":1530900,
     "OpenAlex game citations":18589,
-    "Relevancy and read papers.":"0% of 55",
+    "Relevancy and read papers.":"0% of 84",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Zero%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Zero%22+AND+%22game%22",
     "Page":"Zero[19]"
@@ -1606,7 +1606,7 @@ const game_engines = {
     "Name":"Doom engine",
     "OpenAlex citations":9,
     "OpenAlex game citations":7,
-    "Relevancy and read papers.":"0% of 3",
+    "Relevancy and read papers.":"33% of 6",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Doom+engine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Doom+engine%22+AND+%22game%22",
     "Page":"Doom_engine"
@@ -1615,7 +1615,7 @@ const game_engines = {
     "Name":"Quake engine",
     "OpenAlex citations":9,
     "OpenAlex game citations":2,
-    "Relevancy and read papers.":"100% of 1",
+    "Relevancy and read papers.":"100% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Quake+engine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Quake+engine%22+AND+%22game%22",
     "Page":"Quake_engine"
@@ -1651,7 +1651,7 @@ const game_engines = {
     "Name":"001 Game Creator",
     "OpenAlex citations":1,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22001+Game+Creator%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22001+Game+Creator%22+AND+%22game%22",
     "Page":"001_Game_Creator"
@@ -1687,7 +1687,7 @@ const game_engines = {
     "Name":"Allegro",
     "OpenAlex citations":5476,
     "OpenAlex game citations":23,
-    "Relevancy and read papers.":"0% of 16",
+    "Relevancy and read papers.":"0% of 19",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Allegro%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Allegro%22+AND+%22game%22",
     "Page":"Allegro"
@@ -1696,7 +1696,7 @@ const game_engines = {
     "Name":"Ambient",
     "OpenAlex citations":644764,
     "OpenAlex game citations":1073,
-    "Relevancy and read papers.":"7% of 59",
+    "Relevancy and read papers.":"6% of 86",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ambient%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ambient%22+AND+%22game%22",
     "Page":"Ambient"
@@ -1705,7 +1705,7 @@ const game_engines = {
     "Name":"Amethyst",
     "OpenAlex citations":1580,
     "OpenAlex game citations":8,
-    "Relevancy and read papers.":"0% of 7",
+    "Relevancy and read papers.":"0% of 8",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Amethyst%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Amethyst%22+AND+%22game%22",
     "Page":"Amethyst"
@@ -1741,7 +1741,7 @@ const game_engines = {
     "Name":"Arcade",
     "OpenAlex citations":10016,
     "OpenAlex game citations":1705,
-    "Relevancy and read papers.":"11% of 55",
+    "Relevancy and read papers.":"9% of 80",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Arcade%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Arcade%22+AND+%22game%22",
     "Page":"Arcade"
@@ -1795,7 +1795,7 @@ const game_engines = {
     "Name":"Bevy",
     "OpenAlex citations":1019,
     "OpenAlex game citations":41,
-    "Relevancy and read papers.":"23% of 26",
+    "Relevancy and read papers.":"26% of 38",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bevy%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bevy%22+AND+%22game%22",
     "Page":"Bevy"
@@ -1813,7 +1813,7 @@ const game_engines = {
     "Name":"Bitsy",
     "OpenAlex citations":175,
     "OpenAlex game citations":26,
-    "Relevancy and read papers.":"35% of 17",
+    "Relevancy and read papers.":"33% of 18",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bitsy%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bitsy%22+AND+%22game%22",
     "Page":"Bitsy"
@@ -1840,7 +1840,7 @@ const game_engines = {
     "Name":"Blitz3D",
     "OpenAlex citations":2,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blitz3D%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blitz3D%22+AND+%22game%22",
     "Page":"Blitz3D"
@@ -1867,7 +1867,7 @@ const game_engines = {
     "Name":"Calico",
     "OpenAlex citations":2592,
     "OpenAlex game citations":15,
-    "Relevancy and read papers.":"0% of 9",
+    "Relevancy and read papers.":"0% of 13",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Calico%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Calico%22+AND+%22game%22",
     "Page":"Calico"
@@ -1894,7 +1894,7 @@ const game_engines = {
     "Name":"Castle",
     "OpenAlex citations":51133,
     "OpenAlex game citations":589,
-    "Relevancy and read papers.":"6% of 62",
+    "Relevancy and read papers.":"6% of 86",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Castle%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Castle%22+AND+%22game%22",
     "Page":"Castle"
@@ -1903,7 +1903,7 @@ const game_engines = {
     "Name":"Cave",
     "OpenAlex citations":92524,
     "OpenAlex game citations":770,
-    "Relevancy and read papers.":"11% of 54",
+    "Relevancy and read papers.":"10% of 81",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cave%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cave%22+AND+%22game%22",
     "Page":"Cave"
@@ -1912,7 +1912,7 @@ const game_engines = {
     "Name":"Ceramic",
     "OpenAlex citations":401344,
     "OpenAlex game citations":230,
-    "Relevancy and read papers.":"0% of 60",
+    "Relevancy and read papers.":"0% of 88",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ceramic%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ceramic%22+AND+%22game%22",
     "Page":"Ceramic"
@@ -1921,7 +1921,7 @@ const game_engines = {
     "Name":"Chickadee",
     "OpenAlex citations":1319,
     "OpenAlex game citations":14,
-    "Relevancy and read papers.":"0% of 11",
+    "Relevancy and read papers.":"0% of 13",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Chickadee%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Chickadee%22+AND+%22game%22",
     "Page":"Chickadee"
@@ -1930,7 +1930,7 @@ const game_engines = {
     "Name":"Clickteam Fusion 2.5",
     "OpenAlex citations":10,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"0% of 1",
+    "Relevancy and read papers.":"67% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clickteam+Fusion+2.5%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clickteam+Fusion+2.5%22+AND+%22game%22",
     "Page":"Clickteam_Fusion_2.5"
@@ -1939,7 +1939,7 @@ const game_engines = {
     "Name":"Cocos Creator",
     "OpenAlex citations":6,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"100% of 1",
+    "Relevancy and read papers.":"33% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cocos+Creator%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cocos+Creator%22+AND+%22game%22",
     "Page":"Cocos_Creator"
@@ -1948,7 +1948,7 @@ const game_engines = {
     "Name":"Comfy",
     "OpenAlex citations":513,
     "OpenAlex game citations":17,
-    "Relevancy and read papers.":"0% of 11",
+    "Relevancy and read papers.":"0% of 14",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Comfy%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Comfy%22+AND+%22game%22",
     "Page":"Comfy"
@@ -1957,7 +1957,7 @@ const game_engines = {
     "Name":"Construct 3",
     "OpenAlex citations":974,
     "OpenAlex game citations":140,
-    "Relevancy and read papers.":"90% of 50",
+    "Relevancy and read papers.":"91% of 77",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Construct+3%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Construct+3%22+AND+%22game%22",
     "Page":"Construct_3"
@@ -1966,7 +1966,7 @@ const game_engines = {
     "Name":"CopperCube",
     "OpenAlex citations":2,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CopperCube%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CopperCube%22+AND+%22game%22",
     "Page":"CopperCube"
@@ -1975,7 +1975,7 @@ const game_engines = {
     "Name":"CORE",
     "OpenAlex citations":3307159,
     "OpenAlex game citations":21461,
-    "Relevancy and read papers.":"0% of 56",
+    "Relevancy and read papers.":"0% of 82",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CORE%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CORE%22+AND+%22game%22",
     "Page":"CORE"
@@ -1984,7 +1984,7 @@ const game_engines = {
     "Name":"Core Engine",
     "OpenAlex citations":1709,
     "OpenAlex game citations":37,
-    "Relevancy and read papers.":"11% of 27",
+    "Relevancy and read papers.":"9% of 32",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Core+Engine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Core+Engine%22+AND+%22game%22",
     "Page":"Core_Engine"
@@ -1993,7 +1993,7 @@ const game_engines = {
     "Name":"Crown",
     "OpenAlex citations":211549,
     "OpenAlex game citations":850,
-    "Relevancy and read papers.":"0% of 55",
+    "Relevancy and read papers.":"0% of 80",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Crown%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Crown%22+AND+%22game%22",
     "Page":"Crown"
@@ -2038,7 +2038,7 @@ const game_engines = {
     "Name":"Decker",
     "OpenAlex citations":8672,
     "OpenAlex game citations":59,
-    "Relevancy and read papers.":"0% of 41",
+    "Relevancy and read papers.":"0% of 52",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Decker%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Decker%22+AND+%22game%22",
     "Page":"Decker"
@@ -2056,7 +2056,7 @@ const game_engines = {
     "Name":"DOME",
     "OpenAlex citations":78468,
     "OpenAlex game citations":195,
-    "Relevancy and read papers.":"10% of 68",
+    "Relevancy and read papers.":"11% of 90",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DOME%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DOME%22+AND+%22game%22",
     "Page":"DOME"
@@ -2110,7 +2110,7 @@ const game_engines = {
     "Name":"Dust",
     "OpenAlex citations":361785,
     "OpenAlex game citations":552,
-    "Relevancy and read papers.":"0% of 62",
+    "Relevancy and read papers.":"1% of 85",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dust%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dust%22+AND+%22game%22",
     "Page":"Dust"
@@ -2119,7 +2119,7 @@ const game_engines = {
     "Name":"Easel",
     "OpenAlex citations":2057,
     "OpenAlex game citations":12,
-    "Relevancy and read papers.":"17% of 6",
+    "Relevancy and read papers.":"10% of 10",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Easel%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Easel%22+AND+%22game%22",
     "Page":"Easel"
@@ -2173,7 +2173,7 @@ const game_engines = {
     "Name":"Emerald",
     "OpenAlex citations":17743,
     "OpenAlex game citations":121,
-    "Relevancy and read papers.":"0% of 62",
+    "Relevancy and read papers.":"0% of 89",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Emerald%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Emerald%22+AND+%22game%22",
     "Page":"Emerald"
@@ -2191,7 +2191,7 @@ const game_engines = {
     "Name":"ENIGMA",
     "OpenAlex citations":37649,
     "OpenAlex game citations":307,
-    "Relevancy and read papers.":"2% of 57",
+    "Relevancy and read papers.":"1% of 89",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ENIGMA%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ENIGMA%22+AND+%22game%22",
     "Page":"ENIGMA"
@@ -2254,7 +2254,7 @@ const game_engines = {
     "Name":"Flax",
     "OpenAlex citations":26770,
     "OpenAlex game citations":37,
-    "Relevancy and read papers.":"0% of 23",
+    "Relevancy and read papers.":"6% of 35",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flax%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flax%22+AND+%22game%22",
     "Page":"Flax"
@@ -2263,7 +2263,7 @@ const game_engines = {
     "Name":"Flecs",
     "OpenAlex citations":106,
     "OpenAlex game citations":3,
-    "Relevancy and read papers.":"100% of 1",
+    "Relevancy and read papers.":"100% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flecs%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flecs%22+AND+%22game%22",
     "Page":"Flecs"
@@ -2290,7 +2290,7 @@ const game_engines = {
     "Name":"FNA",
     "OpenAlex citations":29014,
     "OpenAlex game citations":11,
-    "Relevancy and read papers.":"0% of 9",
+    "Relevancy and read papers.":"0% of 11",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FNA%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FNA%22+AND+%22game%22",
     "Page":"FNA"
@@ -2326,7 +2326,7 @@ const game_engines = {
     "Name":"Game Creation Framework",
     "OpenAlex citations":4,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"33% of 3",
+    "Relevancy and read papers.":"25% of 4",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Creation+Framework%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Creation+Framework%22+AND+%22game%22",
     "Page":"Game_Creation_Framework"
@@ -2353,7 +2353,7 @@ const game_engines = {
     "Name":"GB Studio",
     "OpenAlex citations":12,
     "OpenAlex game citations":11,
-    "Relevancy and read papers.":"25% of 8",
+    "Relevancy and read papers.":"33% of 9",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GB+Studio%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GB+Studio%22+AND+%22game%22",
     "Page":"GB_Studio"
@@ -2362,7 +2362,7 @@ const game_engines = {
     "Name":"GGEZ",
     "OpenAlex citations":3,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GGEZ%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GGEZ%22+AND+%22game%22",
     "Page":"GGEZ"
@@ -2389,7 +2389,7 @@ const game_engines = {
     "Name":"Gosu",
     "OpenAlex citations":69,
     "OpenAlex game citations":3,
-    "Relevancy and read papers.":"0% of 2",
+    "Relevancy and read papers.":"33% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gosu%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gosu%22+AND+%22game%22",
     "Page":"Gosu"
@@ -2407,7 +2407,7 @@ const game_engines = {
     "Name":"HaxeFlixel",
     "OpenAlex citations":1,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22HaxeFlixel%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22HaxeFlixel%22+AND+%22game%22",
     "Page":"HaxeFlixel"
@@ -2488,7 +2488,7 @@ const game_engines = {
     "Name":"Inform",
     "OpenAlex citations":850123,
     "OpenAlex game citations":6441,
-    "Relevancy and read papers.":"0% of 63",
+    "Relevancy and read papers.":"0% of 82",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Inform%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Inform%22+AND+%22game%22",
     "Page":"Inform"
@@ -2497,7 +2497,7 @@ const game_engines = {
     "Name":"Inky",
     "OpenAlex citations":635,
     "OpenAlex game citations":8,
-    "Relevancy and read papers.":"20% of 5",
+    "Relevancy and read papers.":"25% of 8",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Inky%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Inky%22+AND+%22game%22",
     "Page":"Inky"
@@ -2506,7 +2506,7 @@ const game_engines = {
     "Name":"Intersect",
     "OpenAlex citations":71125,
     "OpenAlex game citations":583,
-    "Relevancy and read papers.":"0% of 62",
+    "Relevancy and read papers.":"0% of 89",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Intersect%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Intersect%22+AND+%22game%22",
     "Page":"Intersect"
@@ -2515,7 +2515,7 @@ const game_engines = {
     "Name":"Isogenic",
     "OpenAlex citations":32910,
     "OpenAlex game citations":12,
-    "Relevancy and read papers.":"0% of 8",
+    "Relevancy and read papers.":"0% of 9",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Isogenic%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Isogenic%22+AND+%22game%22",
     "Page":"Isogenic"
@@ -2587,7 +2587,7 @@ const game_engines = {
     "Name":"Kool",
     "OpenAlex citations":2557,
     "OpenAlex game citations":18,
-    "Relevancy and read papers.":"0% of 16",
+    "Relevancy and read papers.":"0% of 17",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kool%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kool%22+AND+%22game%22",
     "Page":"Kool"
@@ -2695,7 +2695,7 @@ const game_engines = {
     "Name":"luxe",
     "OpenAlex citations":6718,
     "OpenAlex game citations":12,
-    "Relevancy and read papers.":"0% of 7",
+    "Relevancy and read papers.":"0% of 10",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22luxe%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22luxe%22+AND+%22game%22",
     "Page":"luxe"
@@ -2704,7 +2704,7 @@ const game_engines = {
     "Name":"LWJGL",
     "OpenAlex citations":17,
     "OpenAlex game citations":12,
-    "Relevancy and read papers.":"45% of 11",
+    "Relevancy and read papers.":"50% of 12",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LWJGL%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LWJGL%22+AND+%22game%22",
     "Page":"LWJGL"
@@ -2713,7 +2713,7 @@ const game_engines = {
     "Name":"Mach",
     "OpenAlex citations":135018,
     "OpenAlex game citations":108,
-    "Relevancy and read papers.":"2% of 65",
+    "Relevancy and read papers.":"2% of 87",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mach%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mach%22+AND+%22game%22",
     "Page":"Mach"
@@ -2731,7 +2731,7 @@ const game_engines = {
     "Name":"MANU",
     "OpenAlex citations":7663,
     "OpenAlex game citations":51,
-    "Relevancy and read papers.":"0% of 33",
+    "Relevancy and read papers.":"0% of 45",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MANU%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MANU%22+AND+%22game%22",
     "Page":"MANU"
@@ -2776,7 +2776,7 @@ const game_engines = {
     "Name":"MelonJS",
     "OpenAlex citations":8,
     "OpenAlex game citations":7,
-    "Relevancy and read papers.":"50% of 4",
+    "Relevancy and read papers.":"50% of 6",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MelonJS%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MelonJS%22+AND+%22game%22",
     "Page":"MelonJS"
@@ -2803,7 +2803,7 @@ const game_engines = {
     "Name":"Mikoto",
     "OpenAlex citations":158,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mikoto%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mikoto%22+AND+%22game%22",
     "Page":"Mikoto"
@@ -2857,7 +2857,7 @@ const game_engines = {
     "Name":"mote",
     "OpenAlex citations":26289,
     "OpenAlex game citations":62,
-    "Relevancy and read papers.":"0% of 33",
+    "Relevancy and read papers.":"0% of 56",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22mote%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22mote%22+AND+%22game%22",
     "Page":"mote"
@@ -2920,7 +2920,7 @@ const game_engines = {
     "Name":"nebula",
     "OpenAlex citations":31536,
     "OpenAlex game citations":33,
-    "Relevancy and read papers.":"26% of 27",
+    "Relevancy and read papers.":"21% of 33",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22nebula%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22nebula%22+AND+%22game%22",
     "Page":"nebula"
@@ -2929,7 +2929,7 @@ const game_engines = {
     "Name":"NeoAxis",
     "OpenAlex citations":7,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"33% of 3",
+    "Relevancy and read papers.":"50% of 4",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NeoAxis%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NeoAxis%22+AND+%22game%22",
     "Page":"NeoAxis"
@@ -2965,7 +2965,7 @@ const game_engines = {
     "Name":"Nu",
     "OpenAlex citations":180805,
     "OpenAlex game citations":406,
-    "Relevancy and read papers.":"0% of 58",
+    "Relevancy and read papers.":"1% of 84",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Nu%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Nu%22+AND+%22game%22",
     "Page":"Nu"
@@ -2983,7 +2983,7 @@ const game_engines = {
     "Name":"Octo",
     "OpenAlex citations":2420,
     "OpenAlex game citations":5,
-    "Relevancy and read papers.":"0% of 4",
+    "Relevancy and read papers.":"0% of 5",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Octo%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Octo%22+AND+%22game%22",
     "Page":"Octo"
@@ -2992,7 +2992,7 @@ const game_engines = {
     "Name":"openFrameworks",
     "OpenAlex citations":59,
     "OpenAlex game citations":2,
-    "Relevancy and read papers.":"100% of 1",
+    "Relevancy and read papers.":"50% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22openFrameworks%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22openFrameworks%22+AND+%22game%22",
     "Page":"openFrameworks"
@@ -3019,7 +3019,7 @@ const game_engines = {
     "Name":"Overload",
     "OpenAlex citations":192893,
     "OpenAlex game citations":1000,
-    "Relevancy and read papers.":"2% of 58",
+    "Relevancy and read papers.":"2% of 86",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Overload%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Overload%22+AND+%22game%22",
     "Page":"Overload"
@@ -3055,7 +3055,7 @@ const game_engines = {
     "Name":"Pine",
     "OpenAlex citations":175844,
     "OpenAlex game citations":640,
-    "Relevancy and read papers.":"0% of 53",
+    "Relevancy and read papers.":"0% of 77",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pine%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pine%22+AND+%22game%22",
     "Page":"Pine"
@@ -3064,7 +3064,7 @@ const game_engines = {
     "Name":"Pixel",
     "OpenAlex citations":341550,
     "OpenAlex game citations":1268,
-    "Relevancy and read papers.":"16% of 55",
+    "Relevancy and read papers.":"16% of 87",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixel%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixel%22+AND+%22game%22",
     "Page":"Pixel"
@@ -3091,7 +3091,7 @@ const game_engines = {
     "Name":"PixiJS",
     "OpenAlex citations":15,
     "OpenAlex game citations":5,
-    "Relevancy and read papers.":"67% of 3",
+    "Relevancy and read papers.":"75% of 4",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PixiJS%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PixiJS%22+AND+%22game%22",
     "Page":"PixiJS"
@@ -3127,7 +3127,7 @@ const game_engines = {
     "Name":"Polycode",
     "OpenAlex citations":901,
     "OpenAlex game citations":40,
-    "Relevancy and read papers.":"0% of 22",
+    "Relevancy and read papers.":"0% of 32",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Polycode%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Polycode%22+AND+%22game%22",
     "Page":"Polycode"
@@ -3181,7 +3181,7 @@ const game_engines = {
     "Name":"Puzzlescript",
     "OpenAlex citations":8,
     "OpenAlex game citations":7,
-    "Relevancy and read papers.":"100% of 2",
+    "Relevancy and read papers.":"100% of 5",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Puzzlescript%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Puzzlescript%22+AND+%22game%22",
     "Page":"Puzzlescript"
@@ -3217,7 +3217,7 @@ const game_engines = {
     "Name":"pyglet",
     "OpenAlex citations":15,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"33% of 3",
+    "Relevancy and read papers.":"25% of 4",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22pyglet%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22pyglet%22+AND+%22game%22",
     "Page":"pyglet"
@@ -3235,7 +3235,7 @@ const game_engines = {
     "Name":"Pyxel",
     "OpenAlex citations":24,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pyxel%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pyxel%22+AND+%22game%22",
     "Page":"Pyxel"
@@ -3280,7 +3280,7 @@ const game_engines = {
     "Name":"RayLib",
     "OpenAlex citations":14,
     "OpenAlex game citations":3,
-    "Relevancy and read papers.":"0% of 1",
+    "Relevancy and read papers.":"33% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RayLib%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RayLib%22+AND+%22game%22",
     "Page":"RayLib"
@@ -3298,7 +3298,7 @@ const game_engines = {
     "Name":"RealityKit",
     "OpenAlex citations":22,
     "OpenAlex game citations":5,
-    "Relevancy and read papers.":"50% of 2",
+    "Relevancy and read papers.":"33% of 3",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RealityKit%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RealityKit%22+AND+%22game%22",
     "Page":"RealityKit"
@@ -3433,7 +3433,7 @@ const game_engines = {
     "Name":"RPG Maker MZ",
     "OpenAlex citations":33,
     "OpenAlex game citations":28,
-    "Relevancy and read papers.":"94% of 17",
+    "Relevancy and read papers.":"96% of 26",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Maker+MZ%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Maker+MZ%22+AND+%22game%22",
     "Page":"RPG_Maker_MZ"
@@ -3469,7 +3469,7 @@ const game_engines = {
     "Name":"SDL Simple DirectMedia Layer",
     "OpenAlex citations":6,
     "OpenAlex game citations":2,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SDL+Simple+DirectMedia+Layer%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SDL+Simple+DirectMedia+Layer%22+AND+%22game%22",
     "Page":"SDL_Simple_DirectMedia_Layer"
@@ -3514,7 +3514,7 @@ const game_engines = {
     "Name":"Silk",
     "OpenAlex citations":97062,
     "OpenAlex game citations":368,
-    "Relevancy and read papers.":"0% of 46",
+    "Relevancy and read papers.":"0% of 82",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Silk%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Silk%22+AND+%22game%22",
     "Page":"Silk"
@@ -3523,7 +3523,7 @@ const game_engines = {
     "Name":"Simple",
     "OpenAlex citations":4700718,
     "OpenAlex game citations":33814,
-    "Relevancy and read papers.":"4% of 50",
+    "Relevancy and read papers.":"2% of 80",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Simple%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Simple%22+AND+%22game%22",
     "Page":"Simple"
@@ -3559,7 +3559,7 @@ const game_engines = {
     "Name":"Snap!",
     "OpenAlex citations":56859,
     "OpenAlex game citations":361,
-    "Relevancy and read papers.":"8% of 52",
+    "Relevancy and read papers.":"7% of 81",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Snap%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Snap%22+AND+%22game%22",
     "Page":"Snap!"
@@ -3568,7 +3568,7 @@ const game_engines = {
     "Name":"SnaX",
     "OpenAlex citations":33,
     "OpenAlex game citations":1,
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SnaX%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SnaX%22+AND+%22game%22",
     "Page":"SnaX"
@@ -3604,7 +3604,7 @@ const game_engines = {
     "Name":"SpriteKit",
     "OpenAlex citations":22,
     "OpenAlex game citations":15,
-    "Relevancy and read papers.":"25% of 8",
+    "Relevancy and read papers.":"23% of 13",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SpriteKit%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SpriteKit%22+AND+%22game%22",
     "Page":"SpriteKit"
@@ -3631,7 +3631,7 @@ const game_engines = {
     "Name":"SUGAR",
     "OpenAlex citations":519153,
     "OpenAlex game citations":770,
-    "Relevancy and read papers.":"0% of 54",
+    "Relevancy and read papers.":"2% of 82",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SUGAR%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SUGAR%22+AND+%22game%22",
     "Page":"SUGAR"
@@ -3640,7 +3640,7 @@ const game_engines = {
     "Name":"Sundown",
     "OpenAlex citations":1019,
     "OpenAlex game citations":11,
-    "Relevancy and read papers.":"0% of 5",
+    "Relevancy and read papers.":"0% of 10",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Sundown%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Sundown%22+AND+%22game%22",
     "Page":"Sundown"
@@ -3649,7 +3649,7 @@ const game_engines = {
     "Name":"Superpowers",
     "OpenAlex citations":8388,
     "OpenAlex game citations":269,
-    "Relevancy and read papers.":"0% of 50",
+    "Relevancy and read papers.":"0% of 84",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Superpowers%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Superpowers%22+AND+%22game%22",
     "Page":"Superpowers"
@@ -3667,7 +3667,7 @@ const game_engines = {
     "Name":"Taylor",
     "OpenAlex citations":236389,
     "OpenAlex game citations":1266,
-    "Relevancy and read papers.":"0% of 60",
+    "Relevancy and read papers.":"0% of 81",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Taylor%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Taylor%22+AND+%22game%22",
     "Page":"Taylor"
@@ -3685,7 +3685,7 @@ const game_engines = {
     "Name":"Tetra",
     "OpenAlex citations":81791,
     "OpenAlex game citations":30,
-    "Relevancy and read papers.":"0% of 18",
+    "Relevancy and read papers.":"0% of 25",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tetra%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tetra%22+AND+%22game%22",
     "Page":"Tetra"
@@ -3694,7 +3694,7 @@ const game_engines = {
     "Name":"The Mirror",
     "OpenAlex citations":55208,
     "OpenAlex game citations":468,
-    "Relevancy and read papers.":"5% of 57",
+    "Relevancy and read papers.":"4% of 82",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22The+Mirror%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22The+Mirror%22+AND+%22game%22",
     "Page":"The_Mirror"
@@ -3703,7 +3703,7 @@ const game_engines = {
     "Name":"The Sandbox",
     "OpenAlex citations":2368,
     "OpenAlex game citations":111,
-    "Relevancy and read papers.":"5% of 55",
+    "Relevancy and read papers.":"6% of 90",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22The+Sandbox%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22The+Sandbox%22+AND+%22game%22",
     "Page":"The_Sandbox"
@@ -3712,7 +3712,7 @@ const game_engines = {
     "Name":"Thunder",
     "OpenAlex citations":12532,
     "OpenAlex game citations":142,
-    "Relevancy and read papers.":"2% of 64",
+    "Relevancy and read papers.":"1% of 87",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Thunder%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Thunder%22+AND+%22game%22",
     "Page":"Thunder"
@@ -3757,7 +3757,7 @@ const game_engines = {
     "Name":"traktor",
     "OpenAlex citations":2319,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"0% of 2",
+    "Relevancy and read papers.":"0% of 4",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22traktor%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22traktor%22+AND+%22game%22",
     "Page":"traktor"
@@ -3775,7 +3775,7 @@ const game_engines = {
     "Name":"Trial",
     "OpenAlex citations":2275396,
     "OpenAlex game citations":10209,
-    "Relevancy and read papers.":"2% of 55",
+    "Relevancy and read papers.":"1% of 85",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Trial%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Trial%22+AND+%22game%22",
     "Page":"Trial"
@@ -3811,7 +3811,7 @@ const game_engines = {
     "Name":"Unbound",
     "OpenAlex citations":42014,
     "OpenAlex game citations":95,
-    "Relevancy and read papers.":"1% of 73",
+    "Relevancy and read papers.":"1% of 89",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unbound%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unbound%22+AND+%22game%22",
     "Page":"Unbound"
@@ -3829,7 +3829,7 @@ const game_engines = {
     "Name":"Urho3D",
     "OpenAlex citations":6,
     "OpenAlex game citations":4,
-    "Relevancy and read papers.":"100% of 2",
+    "Relevancy and read papers.":"75% of 4",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Urho3D%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Urho3D%22+AND+%22game%22",
     "Page":"Urho3D"
@@ -3883,7 +3883,7 @@ const game_engines = {
     "Name":"Vide",
     "OpenAlex citations":30376,
     "OpenAlex game citations":65,
-    "Relevancy and read papers.":"0% of 36",
+    "Relevancy and read papers.":"0% of 58",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vide%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vide%22+AND+%22game%22",
     "Page":"Vide"
@@ -3892,7 +3892,7 @@ const game_engines = {
     "Name":"Volta",
     "OpenAlex citations":65355,
     "OpenAlex game citations":104,
-    "Relevancy and read papers.":"8% of 61",
+    "Relevancy and read papers.":"6% of 88",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Volta%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Volta%22+AND+%22game%22",
     "Page":"Volta"
@@ -3901,7 +3901,7 @@ const game_engines = {
     "Name":"Voodoo",
     "OpenAlex citations":2319,
     "OpenAlex game citations":38,
-    "Relevancy and read papers.":"0% of 17",
+    "Relevancy and read papers.":"3% of 32",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Voodoo%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Voodoo%22+AND+%22game%22",
     "Page":"Voodoo"
@@ -3937,7 +3937,7 @@ const game_engines = {
     "Name":"Wick Editor",
     "OpenAlex citations":5,
     "OpenAlex game citations":2,
-    "Relevancy and read papers.":"100% of 1",
+    "Relevancy and read papers.":"100% of 2",
     "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wick+Editor%22",
     "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wick+Editor%22+AND+%22game%22",
     "Page":"Wick_Editor"

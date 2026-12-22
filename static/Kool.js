@@ -5,12 +5,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2186852301"
-  },
-  {
-    "Title":"Viper on the Hearth 's Unfinished Business: Anti-Mormonism and Mormon Studies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/24736031.49.1.08"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

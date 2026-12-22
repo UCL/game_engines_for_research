@@ -13,21 +13,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W986902125"
   },
   {
-    "Title":"A frame analysis of political-media discourse on the Belt and Road Initiative: evidence from China, Australia, India, Japan, the United Kingdom, and the United States",
-    "Citations":69,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/09557571.2021.1968794"
-  },
-  {
     "Title":"Learning Sustainable Development with a New Simulation Game",
     "Citations":64,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/104687810003100112"
   },
   {
     "Title":"A frame\u2010reflective discourse analysis of serious games",
     "Citations":38,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1111\/bjet.12245"
   },
   {
@@ -45,7 +39,7 @@ const papers = {
   {
     "Title":"Vision-Based Game Interface Using Human Gesture",
     "Citations":26,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/11949534_66"
   },
   {
@@ -55,22 +49,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/1536513.1536575"
   },
   {
-    "Title":"Selling college: a longitudinal study of American college football bowl game public service announcements",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/08841241.2014.911790"
-  },
-  {
     "Title":"Investigating the Impact of 'Emphasis Frames' and Social Loafing on Player Motivation and Performance in a Crowdsourcing Game",
     "Citations":15,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2858036.2858588"
-  },
-  {
-    "Title":"Triadic game design: balancing reality, meaning and play",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.48-6954"
   },
   {
     "Title":"Hardware Design of a Real-Time Pong Game on FPGA with VGA Display Support",
@@ -91,27 +73,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1002.2191"
   },
   {
-    "Title":"Swift's Satire: Rules of the Game",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/2872594"
-  },
-  {
     "Title":"Frame Selection for Automatic Comic Generation from Game Log",
     "Citations":9,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-89222-9_21"
   },
   {
-    "Title":"\"The Academic Game\" as a Frame Game.",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2606375081"
-  },
-  {
     "Title":"A Semantic Frame Approach to Support Serious Game Design",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-50182-6_22"
   },
   {
@@ -127,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2009i1.370"
   },
   {
-    "Title":"Implementing a Decision-Theoretic Approach to Game Theory for Socially Competent Agents",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4615-1107-6_6"
-  },
-  {
     "Title":"Designing a Game for Playful Communication within Families",
     "Citations":5,
     "Game Engine - Actual":"Not stated",
@@ -145,28 +109,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.15373\/22778160\/august2014\/81"
   },
   {
-    "Title":"Twitching Laborious Play or: How Game-Streaming Changes Modes of Playing",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-658-30721-9_9"
-  },
-  {
-    "Title":"A Novel Approach to Tennis Game Analysis and Emulation using Computer Vision",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/iccsp48568.2020.9182453"
-  },
-  {
     "Title":"Game theory and power theory: a critical comparison",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2226699649"
-  },
-  {
-    "Title":"Anagram, Gestalt, Game in Maya Deren: Reconfiguring the Image in Post-war Cinema",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/pmc.2009.0006"
   },
   {
     "Title":"Motion-Matching: A Challenge Game to Generate Motion Concepts",
@@ -187,18 +133,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/wkdd.2009.220"
   },
   {
-    "Title":"SEASONAL RESPONSES OF TWO FAUNAL TAXA TO FIRE TREATMENTS IN YANKARI GAME RESERVE, NIGERIA",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217511381"
-  },
-  {
-    "Title":"Playing with the script: Super Smash Bros. Melee. From a casual game to a competitive game.",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W750885946"
-  },
-  {
     "Title":"Opportunities, Traps, and Sanctuaries: A Frame Analysis of Learned Societies",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -209,12 +143,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"A-Frame",
     "Link":"https:\/\/doi.org\/10.3390\/proceedings2020054047"
-  },
-  {
-    "Title":"Spiel mit mir. Die Konstruktion von Geschlecht und Professionalit\u00e4t in Organisationen \u2013 eine Rahmenanalyse",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17169\/fqs-18.3.2587"
   },
   {
     "Title":"Creating a Homemade Mobile Augmented Reality Game in a Community College Library: An Open Source Approach",
@@ -229,30 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-10-7850-7_4"
   },
   {
-    "Title":"Teaching Service Learning Using A Business Game Role-Play Simulation",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2598574811"
-  },
-  {
-    "Title":"Playing a tic-tac-toe game against a robot manipulator using a vision system",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2193991178"
-  },
-  {
-    "Title":"A Study on Montage and Expression Styles in Cut-scenes of Mobile Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.9728\/dcs.2017.18.1.55"
-  },
-  {
-    "Title":"Using Game Theory to Manage Self-Aware Unmanned Aerial Systems",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/fas-w.2018.00050"
-  },
-  {
     "Title":"Quickly Build a Frame-by-Frame Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -261,7 +165,7 @@ const papers = {
   {
     "Title":"Multi-language and multi-purpose educational tool for kids: design of Crazipes, a SMAALL project game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/health.2005.1500442"
   },
   {
@@ -295,34 +199,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2557055763"
   },
   {
-    "Title":"Framing Game Theory",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2782248389"
-  },
-  {
     "Title":"A location based game to collectively visualize spatial tactics: Discussion of a case-study",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2795309907"
-  },
-  {
-    "Title":"Newer initiatives towards the End TB game \u2013The Puducherry Scenario",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3097704894"
-  },
-  {
-    "Title":"Related Data for: Can a good break shot determine the game outcome in 9-ball?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25340\/r4\/m7oec2"
-  },
-  {
-    "Title":"Quickly Build a Frame-by-Frame Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4423-3_5"
   },
   {
     "Title":"Learning efficacy and user acceptance of a game-based social skills learning environment",
@@ -331,40 +211,22 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32657\/10356\/53394"
   },
   {
-    "Title":"Comparing AI Media and Traditional Media: A Frame Analysis of NewsGPT and Reuters Coverage of the 2024 Olympic Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23977\/mediacr.2024.050328"
-  },
-  {
     "Title":"Wicked Problems as a Frame to Teach Environmental Literacy in a Digitally-Mediated Seminar Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-78269-5_16"
   },
   {
     "Title":"AI Gesture-Based Game Assistant with Real-Time Hand Tracking",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21701084"
-  },
-  {
-    "Title":"Critical Roles and Critical Rolls: A Frame-Analytical Perspective of Self-Making, Safe Spaces, and Worldbuilding in Tabletop Role-Playing Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.56902\/etdcrp.2026.64"
   },
   {
     "Title":"GEM: A Dataset of Engine Version Migrations in Open-Source Game Projects",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.22264307"
-  },
-  {
-    "Title":"MiMeSi: the idea of a frame game, an example and possible developments",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217451666"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

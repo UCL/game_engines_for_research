@@ -7,58 +7,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7132264672"
   },
   {
-    "Title":"On the Thermodynamics of Volta-contact Electricity",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s037016460005104x"
-  },
-  {
-    "Title":"Cooperation in Transboundary Water Sharing with Issue Linkage: Game-Theoretical Case Study in the Volta Basin",
-    "Citations":34,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1061\/(asce)wr.1943-5452.0000252"
-  },
-  {
     "Title":"Uma Volta Pelo Sistema Solar: Aprendendo Astronomia atrav\u00e9s de um Serious Game",
     "Citations":6,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames_estendido.2022.225644"
-  },
-  {
-    "Title":"I giochi di una volta nella scuola dell'infanzia oggi",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2765309218"
-  },
-  {
-    "Title":"Confronto tra i giochi di una volta e quelli moderni",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3025082690"
-  },
-  {
-    "Title":"Bionomics of Tsetse and other parasitological notes in the Gold Coast",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0007485300037639"
-  },
-  {
-    "Title":"Epidemics and pandemics in the history of humankind and how governments dealt with them. A review from the Bronze Age to the Early Modern Age",
-    "Citations":36,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32049\/rtsa.2020.2.03"
-  },
-  {
-    "Title":"Planning the control of sleeping sickness",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0035-9203(49)90040-1"
-  },
-  {
-    "Title":"Game of Nudes: notas sobre a nudez em Game of Thrones",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.19132\/1807-8583.57.142348"
   },
   {
     "Title":"Cria\u00e7\u00e3o de um simulador educacional para empreendedores: simulando novos neg\u00f3cios B2B de base tecnol\u00f3gica",
@@ -73,12 +25,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3038504782"
   },
   {
-    "Title":"A UTILIZA\u00c7\u00c3O DO SIMCITY 5 COMO FERRAMENTA DE AN\u00c1LISE DOS PROBLEMAS AMBIENTAIS URBANOS NO ENSINO DE GEOGRAFIA",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46789\/edugeo.v9i17.532"
-  },
-  {
     "Title":"Percep\u00e7\u00e3o dos visitantes em rela\u00e7\u00e3o a aglomera\u00e7\u00e3o no Parque Nacional do Igua\u00e7u (PR)",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -91,28 +37,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4403\/jlis.it-20"
   },
   {
-    "Title":"Pengaruh Model Pembelajaran Problem-Based Learning (PBL) Berbasis Game \u201cMeet The Right Couple\u201d terhadap Motivasi Belajar Siswa pada Materi Elektrokimia",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35508\/jbk.v3i1.11901"
-  },
-  {
-    "Title":"Cantori di nostoi : strutture giuridiche e politiche delle comunit\u00e0 omeriche",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W376283940"
-  },
-  {
     "Title":"Feasible Aural Rehabilitation Services for Busy Clinical Settings",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1044\/1059-0889.0303.33"
-  },
-  {
-    "Title":"The SLP and Early Intervention with Infants and Toddlers with Hearing Loss",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1044\/leader.ftr3.14042009.16"
   },
   {
     "Title":"Gamifica\u00e7\u00e3o e turismo: uma proposta de inova\u00e7\u00e3o e co-cria\u00e7\u00e3o de experi\u00eancias em destinos tur\u00edsticos a partir de um videogame",
@@ -121,22 +49,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.22398\/2525-2828.71928-45"
   },
   {
-    "Title":"PUBLIC SCIENCE IN THE ENLIGHTENMENT",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s1479244305000429"
-  },
-  {
     "Title":"Podcast no metaverso? explorando o desconhecido",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.55738\/alaic.v22i44.1073"
-  },
-  {
-    "Title":"Rete e gioco",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14277\/2280-6792\/94p"
   },
   {
     "Title":"Interac\u00e7\u00e3o e colabora\u00e7\u00e3o no contexto dos jogos : the Sims Carnival Game Creator",
@@ -145,28 +61,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2265705545"
   },
   {
-    "Title":"Pr\u00e1tica de ensino supervisionada em ensino do 1\u00ba e do 2\u00ba ciclo do Ensino B\u00e1sico",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2281677551"
-  },
-  {
     "Title":"A guideline towards designing serious games in manufacturing education",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3035518121"
-  },
-  {
-    "Title":"Atemporalitat en l\u2019obra madura de Livio Vacchini (1987-2007)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5821\/dissertation-2117-95768"
-  },
-  {
-    "Title":"Corpi sportivi e pratiche di ben-essere: il caso degli Urban Game a Bologna",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2802982429"
   },
   {
     "Title":"Desenvolvimento e avalia\u00e7\u00e3o do serious game anjos azuis voltado para a educa\u00e7\u00e3o patrimonial",
@@ -199,22 +97,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2567302110"
   },
   {
-    "Title":"Game of Thrones\/ Game of stories: Le sfide narrative e produttive di un adattamento fantasy in tv",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2568827853"
-  },
-  {
     "Title":"La montagna di Mao",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2796118675"
-  },
-  {
-    "Title":"Mimesi. Vino, arte, musica, spettacolo",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2903313769"
   },
   {
     "Title":"ROLE-PLAYING GAME NO ENSINO H\u00cdBRIDO: pr\u00e1ticas interdisciplinares",
@@ -229,12 +115,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3018661054"
   },
   {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350205079.ch-001"
-  },
-  {
     "Title":"weDraw Movement Corpus",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -247,28 +127,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.23900\/eddcs.978-65-02-15714-5_3"
   },
   {
-    "Title":"Editorial",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7119358795"
-  },
-  {
     "Title":"Educare all\u2019accessibilit\u00e0 e all\u2019inclusione attraverso Fortnite: il caso Kimap City",
     "Citations":0,
     "Game Engine - Actual":"Unreal Editor for Fortnite",
     "Link":"https:\/\/doi.org\/10.61007\/qdc.2025.4.367"
-  },
-  {
-    "Title":"AIPH 59 \u2013 Giocando \u00e8 tutta un\u2019altra storia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14273\/unisa-6385"
-  },
-  {
-    "Title":"Metodi numerici per l\u2019imaging: dal 2D al 3D",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7131325710"
   },
   {
     "Title":"Piano Learn VR",
@@ -291,26 +153,8 @@ const papers = {
   {
     "Title":"Madeleines: Un gioco di enigmi in una biblioteca digitale",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7215482680"
-  },
-  {
-    "Title":"APPRENDIMENTO COOPERATIVO IN CONTESTO PREALGEBRICO: UNA PRIMA SPERIMENTAZIONE PILOTA NEL PROGETTO EUROPEO PMATHS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217041770"
-  },
-  {
-    "Title":"Voci per la \u201cEnciclopedia della Musica Contemporanea Treccani 1900-2024\u201d (Dance, Pop, Pop-rock, Streaming, Trap, Trash, Underground)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217981800"
-  },
-  {
-    "Title":"The RPG game in astronomy in elementary school 2",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22409\/profis.2021.mp.11756725721"
   },
   {
     "Title":"Un videogioco a Paestum. Assedianti e assediati: ricostruzione virtuale di una battaglia intorno alle mura",

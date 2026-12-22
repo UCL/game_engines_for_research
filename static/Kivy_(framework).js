@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Osmin's rage: philosophical reflections on opera, drama, and text",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.27-0229"
-  },
-  {
-    "Title":"Aesthetics : A Reader in Philosophy of the Arts",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1606840060"
-  },
-  {
     "Title":"Portable Game Based Instruction of American Sign Language",
     "Citations":3,
     "Game Engine - Actual":"Kivy",
     "Link":"https:\/\/openalex.org\/W8815801"
-  },
-  {
-    "Title":"KIVY, PETER. De Gustibus: Arguing about Taste and Why We Do It. Oxford University Press, 2015, 192 pp., $50.00 cloth",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/jaac.12664"
   },
   {
     "Title":"Building Your First Multi-Level Game in Kivy",
@@ -39,7 +21,7 @@ const papers = {
   {
     "Title":"1254-UC Interactive Game Hub & Engagement Analysis for the Carters Lake Visitor Center",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Kivy",
     "Link":"https:\/\/openalex.org\/W7237387256"
   }
 ]}

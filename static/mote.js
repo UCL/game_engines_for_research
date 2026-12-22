@@ -19,46 +19,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-17824-5_9"
   },
   {
-    "Title":"Delay optimization and energy balancing algorithm for improving network lifetime in fixed wireless sensor networks",
-    "Citations":70,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.phycom.2023.102038"
-  },
-  {
-    "Title":"An ephemeral investigation on energy proficiency mechanisms in WSN",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icatcct.2017.8389129"
-  },
-  {
     "Title":"Pervasive games in a mote-enabled virtual world using tuple space middleware",
     "Citations":31,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1230040.1230098"
-  },
-  {
-    "Title":"Exploring the Potential of Dakon as a Means of Preserving Cultural Heritage, Teaching Local Wisdom, and Promoting Inclusive Learning for ADHD Children in the Digital Era",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2991\/978-94-6463-918-6_28"
-  },
-  {
-    "Title":"Gender, electrodermal activity, and videogames: Adding a psychophysiological dimension to sociolinguistic methods",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/josl.12248"
-  },
-  {
-    "Title":"Autoethnography, Phenomenology and Hermeneutics",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/9781108670289.012"
-  },
-  {
-    "Title":"England's oldest hunt : being chapters of the history of the Bilsdale, Farndale and Sinnington Hunts, collected during several years",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.22112"
   },
   {
     "Title":"Sensorium games: usability considerations for pervasive gaming",
@@ -69,14 +33,8 @@ const papers = {
   {
     "Title":"Immersive multiplayer tennis with microsoft kinect and body sensor networks",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2393347.2396526"
-  },
-  {
-    "Title":"Thinking with Birds: Avian Song and Psychology in Old English Poetry",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/isle\/isac019"
   },
   {
     "Title":"Elevers m\u00f8te med komplekse utfordringer i digitale spill i naturfag Students\u2019 dealing with complex issues in video gaming in school science",
@@ -91,18 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cw.2012.45"
   },
   {
-    "Title":"Introduction to a Framework for Multi-modal and tangible interaction",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icsmc.2010.5641977"
-  },
-  {
-    "Title":"Promoting Engagement Through Means of Gamification : Case: A Saudi Arabian Massive Open Online Courses Platform",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1599960496"
-  },
-  {
     "Title":"Learning through Virtual Environment",
     "Citations":2,
     "Game Engine - Actual":"Not stated",
@@ -115,33 +61,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.17613\/147gk-h7h45"
   },
   {
-    "Title":"Coral Reef Resilience in Hot Water",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/biosci\/biac081"
-  },
-  {
-    "Title":"The Second International Congress of Complex Systems in Sport",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W26887629"
-  },
-  {
-    "Title":"Den nya marknaden",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1196495751"
-  },
-  {
-    "Title":"\uc601\uc6c5\uc18c\uc124 \u3008\uc720\ucda9\ub82c\uc804\u3009\uc758 \uac8c\uc784 \uc2a4\ud1a0\ub9ac\ud154\ub9c1 \uc5f0\uad6c",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1508978200"
-  },
-  {
     "Title":"Er olje og gass kontroversielt i geofagsundervisningen? : et casestudie av arrangementet PetroChallenge",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2500132845"
   },
   {
@@ -153,38 +75,14 @@ const papers = {
   {
     "Title":"Projeto Pula-Carrapato: o jogo digital como forma de di\u00e1logo para a preven\u00e7\u00e3o em sa\u00fade de um p\u00fablico infantojuvenil",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3088293580"
-  },
-  {
-    "Title":"\u201c\u4e09\u4fc3\u8fdb\u4e24\u4fdd\u969c\u201d\u7684\u5e7c\u513f\u56ed\u6e38\u620f\u6d3b\u52a8\u5b9e\u8df5\u7814\u7a76 \u2014\u2014\u4ee5\u5c6f\u6eaa\u793a\u8303\u5e7c\u513f\u56ed\u4e3a\u4f8b",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.11995\/j.issn.2095-770x.2020.10.004"
-  },
-  {
-    "Title":"Genetic improvement of data for maths functions",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3449726.3462730"
   },
   {
     "Title":"Book Reviews",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1540-6563.2001.tb01480.x"
-  },
-  {
-    "Title":"The Exploration in Choice of Rural Pension Mode for the Elderly by Using Game Theory",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12677\/aam.2022.118589"
-  },
-  {
-    "Title":"Child Development 1",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003430445-2"
   },
   {
     "Title":"Supply and Demand - A Multiplayer Classroom Learning Game",
@@ -195,7 +93,7 @@ const papers = {
   {
     "Title":"Exploring the Potential of a Serious Game as a Pre-simulation Strategy for Novice Nursing Students",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7236906112"
   },
   {
@@ -203,12 +101,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7236965616"
-  },
-  {
-    "Title":"A strategy analysis of Nintendo - Executive summary",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3239\/9783656079170"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

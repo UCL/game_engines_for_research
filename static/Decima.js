@@ -7,34 +7,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
-    "Title":"Guicciardini\u2019s La Decima Scalata: The First Treatise on Progressive Taxation",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/00182702-2647522"
-  },
-  {
-    "Title":"\u201cLet the Games Begin!\u201d La figura del gioco distopico nel cinema e nella letteratura fantascientifica",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.6092\/issn.2280-9481\/7389"
-  },
-  {
-    "Title":"Waiting for wait times.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1809362930"
-  },
-  {
     "Title":"Respecting Historical Spatial Integrity: Building a Historical 3D Florence and Avoiding the Video Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.20365\/disegnarecon.21.2018.10"
-  },
-  {
-    "Title":"IMPLEMENTATION OF GOVERNMENT POLICY, EFFECTIVE LEADERSHIP AND ENGAGEMENT OF QUALIFIED PERSONNEL AS KEY INDICES FOR THE DEVELOPMENT OF SPORT TOURISM IN NIGERIA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.3687121"
   },
   {
     "Title":"Sustainability in play: testing a learning game with children and pre-teens",

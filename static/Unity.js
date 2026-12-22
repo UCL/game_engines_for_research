@@ -3,19 +3,13 @@ const papers = {
   {
     "Title":"A History of the Unity Game Engine",
     "Citations":427,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2909608117"
-  },
-  {
-    "Title":"Unity Game Development Essentials",
-    "Citations":180,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W626811621"
   },
   {
     "Title":"Unity Game Development Engine: A Technical Survey",
     "Citations":105,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3136543668"
   },
   {
@@ -29,12 +23,6 @@ const papers = {
     "Citations":51,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.35793\/jti.13.1.2018.20191"
-  },
-  {
-    "Title":"Beginning 3D Game Development with Unity",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3423-4"
   },
   {
     "Title":"Unity 2D Game Development",
@@ -51,7 +39,7 @@ const papers = {
   {
     "Title":"Game Development on Unity.",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3206360674"
   },
   {
@@ -69,13 +57,13 @@ const papers = {
   {
     "Title":"United We Stand: Platforms, Tools and Innovation With the Unity Game Engine",
     "Citations":139,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1177\/2056305119880177"
   },
   {
     "Title":"Improving Mobile Game Performance with Basic Optimization Techniques in Unity",
     "Citations":63,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.3390\/modelling3020014"
   },
   {
@@ -127,12 +115,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2910352551"
   },
   {
-    "Title":"Unity 4.x Game AI Programming",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2249563731"
-  },
-  {
     "Title":"Using Unity to Teach Game Development",
     "Citations":16,
     "Game Engine - Actual":"Unknown",
@@ -147,7 +129,7 @@ const papers = {
   {
     "Title":"Mobile Game Development Using Unity Engine",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-42134-1_13"
   },
   {
@@ -155,24 +137,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.25124\/ijait.v3i02.2779"
-  },
-  {
-    "Title":"Learn Unity for 2D Game Development",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6230-5"
-  },
-  {
-    "Title":"Learn Unity for Android Game Development",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2704-6"
-  },
-  {
-    "Title":"Holistic Mobile Game Development with Unity",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780203773727"
   },
   {
     "Title":"Learning Unity Android game development",
@@ -185,18 +149,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.51211\/biict.v7i2.1406"
-  },
-  {
-    "Title":"Game Development with Unity",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-2923-0_7"
-  },
-  {
-    "Title":"3D Game Design with UNITY 3D Game Simulator",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2995598941"
   },
   {
     "Title":"Interactive Beating Drum Unity Game",
@@ -217,12 +169,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3169\/itej.71.353"
   },
   {
-    "Title":"Game development with Game Maker, Flash and Unity",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2016039.2016049"
-  },
-  {
     "Title":"2D Game Development with Unity",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -231,38 +177,14 @@ const papers = {
   {
     "Title":"Experimental design with Unity Game Engine",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1167\/jov.20.11.810"
-  },
-  {
-    "Title":"Constructing A 3d Game With Unity 3d Game Engine",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.4514950"
   },
   {
     "Title":"EDUCATIONAL GAME FOR FORESTRY : Creating Unity 3D Game",
     "Citations":2,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2788544192"
-  },
-  {
-    "Title":"Game Ramayana Menggunakan Unity 3d Game Engine",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2286165500"
-  },
-  {
-    "Title":"Unity, Difference and the 'National Game'",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W101510702"
-  },
-  {
-    "Title":"2D PLATFORM GAME : Developed using Unity game engine",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2792814047"
   },
   {
     "Title":"Game architectures in Unity projects",
@@ -283,15 +205,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2234432363"
   },
   {
-    "Title":"Unity 4 Game Development HOTSHOT",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2562945611"
-  },
-  {
     "Title":"Mobile Game Development using Unity game engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3015578886"
   },
   {
@@ -305,12 +221,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3171971644"
-  },
-  {
-    "Title":"EGG HUNT GAME USING UNITY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33564\/ijeast.2024.v09i01.025"
   },
   {
     "Title":"Game Demo in Unity",
@@ -327,26 +237,14 @@ const papers = {
   {
     "Title":"2D Game in Unity",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7135847473"
   },
   {
     "Title":"Unity game for traffic education",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7162352928"
-  },
-  {
-    "Title":"Game development using unity engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7162380513"
-  },
-  {
-    "Title":"Unity Game Projects \u2013 20+ Mini Projects in Unity and C#",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350866096"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

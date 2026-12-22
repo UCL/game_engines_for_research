@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evaluating Wick Editor as Open-Source Alternative for Developing Educational Games using Heuristics",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Wick Editor",
     "Link":"https:\/\/doi.org\/10.37934\/araset.48.1.180192"
   },
   {

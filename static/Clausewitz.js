@@ -7,40 +7,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
-    "Title":"Heuristics and Biases in Military Decision Making",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1547926642"
-  },
-  {
-    "Title":"A game-theoretic analysis of the Waterloo campaign and some comments on the analytic narrative project",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11698-017-0162-0"
-  },
-  {
     "Title":"Daniel Pick. War Machine: The Rationalisation of Slaughter in the Modern Age. New Haven: Yale University Press. 1993. Pp. 292. $30.00",
     "Citations":30,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1086\/ahr\/99.5.1657-a"
   },
   {
-    "Title":"Essays in national defence",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2882979552"
-  },
-  {
     "Title":"Privatisering av Forsvaret: hvor g\u00e5r grensen?",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2465936822"
-  },
-  {
-    "Title":"Cooperation and Conflict in International Relations",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/9781108671187.003"
   },
   {
     "Title":"NATO IN THE NEW STRATEGIC ENVIRONMENT: CYBER ATTACKS NOW COVERED BY ARTICLE 5 OF THE NORTH ATLANTIC TREATY",
@@ -55,46 +31,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W278356911"
   },
   {
-    "Title":"Finesse: A Short Theory of War",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1534082883"
-  },
-  {
-    "Title":"European Football During the Second World War",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3726\/b13977"
-  },
-  {
-    "Title":"War games: a history of war on paper",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.50-0252"
-  },
-  {
-    "Title":"Churchill, the Great Game and Total War",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315035994"
-  },
-  {
     "Title":"A Game of War",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1818452439"
-  },
-  {
-    "Title":"The Strategy Project",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.2208836"
-  },
-  {
-    "Title":"Vem vann, egentligen? Quid Pro Quo? Analys av Andra Libanonkriget 2006",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2886671194"
   },
   {
     "Title":"Gamification: Social Trends, Revolutions in Military Affairs and Drone Warfare.- Unknown Knowns: a study of the Gamification of the Military Edutainment Complex and the Reformation of War Post September 11th 2001.",
@@ -107,30 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.32855\/1930-014x.1218"
-  },
-  {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-56108-0_1"
-  },
-  {
-    "Title":"Reviews Book",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/07075332.1992.9640634"
-  },
-  {
-    "Title":"Clausewitz e os Modernos Jogos de Guerra: perder pode ser melhor do que ganhar",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22480\/revunifa.1985.1.562"
-  },
-  {
-    "Title":"The rise of hybrid war : a study on the transformation of international security and the allied powers` future conflict environments",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7111939828"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

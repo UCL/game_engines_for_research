@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Jogos digitais : uma experi\u00eancia de aprendizagem de l\u00edngua inglesa em uma escola p\u00fablica",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.14393\/ufu.di.2017.404"
   },
   {
@@ -17,18 +17,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-02242-6_22"
-  },
-  {
-    "Title":"Let\u2019s get comfy! Preventing computer pain and strain",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3200416220"
-  },
-  {
-    "Title":"Secured Merchant Payment Using Biometric Transactions",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.38124\/ijisrt\/ijisrt24aug151"
   },
   {
     "Title":"IOT IN DEFENCE AND MILITARY",

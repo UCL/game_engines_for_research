@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Skype4Games",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Irrlicht",
     "Link":"https:\/\/doi.org\/10.1145\/1326257.1326260"
   },
   {
@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Towards Interfacing BDI With 3D Graphics Engines",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Irrlicht, Unreal Engine",
     "Link":"https:\/\/openalex.org\/W818671459"
   },
   {
@@ -45,13 +45,13 @@ const papers = {
   {
     "Title":"Generation of 3D autostereoscopic integral images using computer simulated imaging systems.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Irrlicht",
     "Link":"https:\/\/openalex.org\/W296925195"
   },
   {
     "Title":"Hur g\u00f6r man egentligen? : Konstruktion av en spelmotor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE, Irrlicht, Horde3D",
     "Link":"https:\/\/openalex.org\/W405666839"
   }
 ]}

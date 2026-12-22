@@ -1,40 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Women, Men, and Cycles of Evangelism in the Southwest Borderlands, a.d. 750 to 1750",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/ahr\/118.3.738"
-  },
-  {
-    "Title":"Soccer game continues after sundown",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2904398732"
-  },
-  {
-    "Title":"Reflections on Home",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/jgs.16355"
-  },
-  {
-    "Title":"Testing the Koufax Curse: How 18 Jewish Players (and Rod Carew) Performed on Yom Kippur",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.3598544"
-  },
-  {
     "Title":"Title not found",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7588\/worllitetoda.93.3.0091"
-  },
-  {
-    "Title":"[Obituaries]",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/157328c0"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -11,36 +11,6 @@ const papers = {
     "Citations":22,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s10691-022-09509-2"
-  },
-  {
-    "Title":"Water for life",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1890\/1540-9295-7.2.63"
-  },
-  {
-    "Title":"Some Government Skin in the Game: How to Encourage New Technology",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/eej.2014.10"
-  },
-  {
-    "Title":"The Real Dimensions of Languages.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W222242553"
-  },
-  {
-    "Title":"Game of Patience: Is Complete Denuclearisation of North Korea Possible?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/s1793930519000230"
-  },
-  {
-    "Title":"The Value of a Patient's Story",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.eem.0000996360.26050.a3"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

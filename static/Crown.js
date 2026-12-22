@@ -1,34 +1,16 @@
 const papers = { 
  "data": [
   {
-    "Title":"Watch True to the Game 2: Gena's Story (2020) Online",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3115197066"
-  },
-  {
     "Title":"Visits of Crown Prince Rudolf and Renovations of Vla\u0161im Castle and Game Preserve",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.56112\/psc.2022.1.06"
   },
   {
-    "Title":"Concussion in Professional Football: Reconstruction of Game Impacts and Injuries",
-    "Citations":805,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/neurosurgery\/53.3.799"
-  },
-  {
     "Title":"Foresight in a Game of Leadership",
     "Citations":19,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1038\/s41598-020-57562-1"
-  },
-  {
-    "Title":"Tsilhqot\u2019in Nation v. British Columbia : Is It a Game Changer in Canadian Aboriginal Title Law and Crown-Indigenous Relations?",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2625040575"
   },
   {
     "Title":"Using Mission US: For Crown or Colony? to Develop Historical Empathy and Nurture Ethical Thinking",
@@ -41,24 +23,6 @@ const papers = {
     "Citations":14,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.amjmed.2021.06.031"
-  },
-  {
-    "Title":"Metacestodes of moose, Alces alces, of the Chapleau Crown Game Preserve, Ontario",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1139\/z79-212"
-  },
-  {
-    "Title":"Phoneme identification in bilingual children in Singapore \u2013 a preregistered investigation using the CROWN game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/15475441.2024.2429039"
-  },
-  {
-    "Title":"Reconsidering Reconciliation: The Long Game",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.60082\/2563-8505.1289"
   },
   {
     "Title":"The CROWN Game: An open access phoneme identification task",
@@ -85,30 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2016.1114"
   },
   {
-    "Title":"Three Dimensional Simulation and Visualization of Larix Crown Models",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1115\/1.859742.paper133"
-  },
-  {
-    "Title":"THE HARDEST GAME OF ALL",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W165844883"
-  },
-  {
-    "Title":"Crown-of-thorns Control as Exempt Action",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2285535216"
-  },
-  {
-    "Title":"New season of game of thorns dawns",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W236464041"
-  },
-  {
     "Title":"The Best Baseball Season Ever? A Triple Crown Perspective",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -121,21 +61,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1117\/12.2504521"
   },
   {
-    "Title":"Peregian Springs prodigy eyes off Olympic crown with confidence",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W290988977"
-  },
-  {
-    "Title":"Fair game? Why Karl Bitar lobbying for Crown is undemocratic",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.64628\/aa.k9cuwxjes"
-  },
-  {
     "Title":"The Elder Crown A Multi-Agent based Artificial Intelligence",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W33056881"
   },
   {
@@ -143,12 +71,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5117\/9789463729611_ch07"
-  },
-  {
-    "Title":"7 Win the Crown",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/9789048544998.009"
   },
   {
     "Title":"Analysis and Adaptation of the Evolutionary Game of Multi-Subject Behavior Decision-Making in the Prevention and Control of the New Crown Epidemic",
@@ -163,28 +85,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3800965.3834489"
   },
   {
-    "Title":"The Crown 1957-10-16",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7206391678"
-  },
-  {
     "Title":"1969 Homecoming Football Game Program",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7223609909"
-  },
-  {
-    "Title":"Management of a Complicated Crown Fracture: A Case Report",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.identj.2026.110437"
-  },
-  {
-    "Title":"Digital Virtual Simulation for Cultural Clothing Restoration: Case Study of Tang Dynasty Mural \u2018Diplomatic Envoys\u2019 from Crown Prince Zhang Huai\u2019s Tomb",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/jtaer19020069"
   },
   {
     "Title":"Henry Neville and English Republican Culture in the Seventeenth Century: Dreaming of Another Game",
@@ -193,22 +97,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.25405\/ncl.34418010"
   },
   {
-    "Title":"Woody vegetation damage by the African elephant during severe drought at Pongola Game Reserve, South Africa",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/aje.12736"
-  },
-  {
     "Title":"A Game of Thrones at Human Centromeres II. A new molecular\/evolutionary model",
     "Citations":25,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1101\/731471"
-  },
-  {
-    "Title":"Multi-objective optimization of an arch dam shape under static loads using an evolutionary game method",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/0305215x.2017.1378876"
   },
   {
     "Title":"A Checklist of the Plants of Ndumu Game Reserve, North-eastern Zululand",
@@ -223,34 +115,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.47172\/2965-730x.sdgsreview.v5.n01.pe02262"
   },
   {
-    "Title":"TABLE GAMES OR SLOTS? COMPETITION, EVOLUTION AND GAME PREFERENCE IN MACAO\u2019S CASINO MARKET",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5750\/jgbe.v3i1.541"
-  },
-  {
-    "Title":"Synthesis and Structural Characterization of the Novel Compounds from the Reactions of Trimethylaluminum or Trimethylgallium with N,O-Donor Crown Ethers",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/om970740p"
-  },
-  {
     "Title":"Colonization of the Crown: Hunting, Class, and the Creation of Glacier National Park, 1885-1915",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W791313422"
-  },
-  {
-    "Title":"Nature conservation in changing socio-political conditions at Londolozi Private Game Reserve",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1157991315"
-  },
-  {
-    "Title":"Bitches Be Crazy: Patriarchal Weaponization of Mental Distress in Game of Thrones",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9781805432821-005"
   },
   {
     "Title":"The jewel in British Rail's crown : an account of the closure at Shildon Wagon Works",
@@ -259,22 +127,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1771158032"
   },
   {
-    "Title":"BCS Or Just BS: How College Football Could Crown The Wrong National Champion? Just Do The Math - Correctly!",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.19030\/ajbe.v3i3.393"
-  },
-  {
     "Title":"Ancient and Medieval: Crown, Household and Parliament in Fifteenth\u2010Century England. By A.R. Myers",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1468-229x.1987.tb01467.x"
-  },
-  {
-    "Title":"Application of Computer Aided Technology in Kindergarten Interior Design Under the \u201cNew Crown\u201d Epidemic",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-99-2092-1_116"
   },
   {
     "Title":"Utilization of fodder stands by game in Western Poland",

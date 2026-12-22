@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
-    "Title":"Ebullition in foliated surfaces versus gravitational clumping",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1111.5752"
-  },
-  {
     "Title":"Cross-platform mobile application testing",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

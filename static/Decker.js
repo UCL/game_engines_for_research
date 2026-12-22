@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Preservation of video games and their role as cultural heritage",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jiplp\/jpac090"
-  },
-  {
-    "Title":"A theoretical framework for game jams in applied contexts",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3082105762"
-  },
-  {
     "Title":"Computergest\u00fctzte Planspiele als Instrument zur F\u00f6rderung von Soft Skills bei Studierenden",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3217\/zfhe-7-04\/04"
-  },
-  {
-    "Title":"HUNTING: A THEORETICAL EXPLANATION WITH MANAGEMENT IMPLICATIONS",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2523668874"
   },
   {
     "Title":"The Lord of the Rings' Interlace: From Tolkien to Tarot",
@@ -31,46 +13,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W214327579"
   },
   {
-    "Title":"The American Debate Association",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00028533.1996.11978003"
-  },
-  {
     "Title":"Breathing Games: Promoting Respiratory Health Through Co-creation",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1080\/14606925.2017.1352976"
   },
   {
-    "Title":"UTAH STATE UNIVERSITY'S ACADEMIC PROGRAM IN WILDLIFE DAMAGE MANAGEMENT",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1547782714"
-  },
-  {
-    "Title":"Thou Shalt Not Share? Biological Notions in Intellectual Property Law",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W157016134"
-  },
-  {
     "Title":"Illustrated Beetles of Quail Ridge Reserve",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2583185313"
-  },
-  {
-    "Title":"Olde Tymer: Al Muhlethaler, Urban Aviculturist",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2621361904"
-  },
-  {
-    "Title":"The Cambridge Companion to Women\u2019s Writing in the Romantic Period. Edited by Devoney Looser. Cambridge: Cambridge University Press, 2015. Pp. xxix+238.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/693153"
   },
   {
     "Title":"\u2026From the Editor",
@@ -101,18 +53,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.51388\/20.500.12265\/262"
-  },
-  {
-    "Title":"April 2026 JUOP Editorial: Highlights from the 2026 EAU in London\u2014Part 2",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/ju9.0000000000000472"
-  },
-  {
-    "Title":"Iowa State College Journal of Science 10.4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7211503201"
   },
   {
     "Title":"Summer in the City: Baltimore Program Recruits SLPs to Help Students",

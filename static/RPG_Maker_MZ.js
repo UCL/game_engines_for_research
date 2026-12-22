@@ -45,13 +45,13 @@ const papers = {
   {
     "Title":"Implementation of Finite State Machine on NPCs to Improve Game Productivity",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.59934\/jaiea.v4i3.982"
   },
   {
     "Title":"Mangrove Awareness and Coastal Resilience Education through Geo-game Design: Bridging Ecological Knowledge and Student Experience",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.1051\/e3sconf\/202565208001"
   },
   {
@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"GAMED dan GDLC : PEMBUATAN VIDEO GAME UNTUK EDUKASI MORAL",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.36549\/ijis.v9i1.299"
   },
   {
@@ -93,7 +93,7 @@ const papers = {
   {
     "Title":"Chatbot-Enhanced Non-Player Characters Bridging Game AI and Conversational Systems",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.3390\/engproc2025107110"
   },
   {
@@ -105,7 +105,7 @@ const papers = {
   {
     "Title":"Uso de Intelig\u00eancia Artificial Generativa para Cria\u00e7\u00e3o de Di\u00e1logos e Intera\u00e7\u00f5es Mais Realistas entre NPCs e Jogadores",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.14210\/cotb.v17.p725-727"
   },
   {
@@ -117,7 +117,7 @@ const papers = {
   {
     "Title":"Playtesting a Graded Digital Roleplaying Game for Second Language Learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.55853\/llp_v8pg2"
   },
   {
@@ -129,7 +129,7 @@ const papers = {
   {
     "Title":"Narrative Designer: Developing an Interactive Visual Novel Using RPG Maker MZ with Psychological Themes",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.22968661"
   },
   {
@@ -141,7 +141,7 @@ const papers = {
   {
     "Title":"Design of the \u201cCELL CHRONICLES\u201d game as an educational Role-Playing Game (RPG) on the human organ system",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/openalex.org\/W7218161054"
   },
   {
@@ -159,7 +159,7 @@ const papers = {
   {
     "Title":"DIGITAL GAME-BASED LEARNING FOR MALAYSIAN FOLKLORE: ASUMMATIVE EVALUATION OF \u2018REALM OF MYTHS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.32890\/jcisc2026.5.10"
   }
 ]}

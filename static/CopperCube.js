@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"The design and implementation determining age of fossils game simulation at virtual museum of Indonesia (A case study at a Museum of Geology)",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CopperCube",
     "Link":"https:\/\/doi.org\/10.1109\/icsengt.2012.6339318"
   }
 ]}

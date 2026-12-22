@@ -3,13 +3,13 @@ const papers = {
   {
     "Title":"Immersive Gaming in a Hemispherical Dome Case study: Blender Game Engine",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.5176\/2010-2283_1.1.05"
   },
   {
     "Title":"Immersive Gaming in a Hemispherical Dome Case study: Blender Game Engine",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1037\/e527392013-005"
   },
   {
@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"STEM learning, science identity and immersivity: Giant screen films comparing 2D, 3D, and dome formats including a videogame assessment",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3389\/feduc.2022.1096889"
   },
   {
@@ -65,12 +65,6 @@ const papers = {
     "Citations":14,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1201\/b21261-11"
-  },
-  {
-    "Title":"Untethered Stretchable Displays for Tactile Interaction",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1089\/soro.2017.0059"
   },
   {
     "Title":"Modeling the exploitation of common oil and gas resources under different conditions of resource distribution and extraction power: A game theory approach",
@@ -117,7 +111,7 @@ const papers = {
   {
     "Title":"Dancing game by digital textile sensor",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icegic.2010.5716887"
   },
   {
@@ -125,18 +119,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/digitalheritage.2015.7413919"
-  },
-  {
-    "Title":"Animal Resource Use Related to Socioenvironmental Change among Mesa Verde Farmers",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/704143"
-  },
-  {
-    "Title":"Effect of Weather and Game Factors on Injury Rates in Professional Baseball Players",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/03635465211070287"
   },
   {
     "Title":"Interaction Design of Gesture-Controlled Dome Hologram Display for Traditional Game Batu Seremban",
@@ -147,7 +129,7 @@ const papers = {
   {
     "Title":"Human-computer interaction experiments in an immersive virtual reality environment for e-learning applications",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W1524085655"
   },
   {
@@ -175,30 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.58837\/chula.the.2008.1004"
   },
   {
-    "Title":"Defining isotopic signatures of potential procurement sources: A case study in the Mesa Verde region of the US Southwest",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jasrep.2021.103334"
-  },
-  {
-    "Title":"A STUDY ON THE FIXTURE USAGE IN A LAVATORY OF THE MULTIPURPOSE STADIUM : Part 2 Investigation of the real fixture usage conditions of the pro-baseball audiences at a multi-purpose dome and a single-purpose baseball ground",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3130\/aija.62.69_4"
-  },
-  {
-    "Title":"A Study on the Comparison Analysis of the Field Measurement and CFD Simulation in Dome Stadium",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1902448046"
-  },
-  {
-    "Title":"Correct weight? Analysing Australian football through a derivative global or cultural cringe model",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1548565268"
-  },
-  {
     "Title":"A Dome-Shaped Interface Embedded with Low-Cost Infrared Sensors for Car-Game Control by Gesture Recognition",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -207,32 +165,14 @@ const papers = {
   {
     "Title":"GROOVY ASSIGNMENT: Immersive Dome Projection Media",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3388530.3407242"
-  },
-  {
-    "Title":"Algoritmos paralelos para busca em \u00e1rvores de jogo",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.11606\/d.45.1989.tde-20210728-235943"
-  },
-  {
-    "Title":"Building the Perfect Playpen",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W905875046"
   },
   {
     "Title":"The Introduction of building a Cylindrical Multi Display System by Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.14257\/ijmue.2014.9.7.13"
-  },
-  {
-    "Title":"Death Dome for Android - Review",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2417386211"
   },
   {
     "Title":"Adapting the OpenRelativity toolkit to multi-perspective dome projection",
@@ -247,24 +187,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2789286920"
   },
   {
-    "Title":"Artist in snow dome: analyzing Toni Morrison's Who's got game?: the ant or the grasshopper",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W278962042"
-  },
-  {
-    "Title":"15. A TROUBLE-some Simulation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23943\/princeton\/9780691171920.003.0015"
-  },
-  {
-    "Title":"Out of Bounds Injury Tests Stadium Liability Limits",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3144727136"
-  },
-  {
     "Title":"Independent game development for immersive dome projection",
     "Citations":0,
     "Game Engine - Actual":"Unity",
@@ -275,18 +197,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.2.29424.12804"
-  },
-  {
-    "Title":"Beyond EPICA: The Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5194\/egusphere-egu25-8263"
-  },
-  {
-    "Title":"Slices of orange : great games and performers in Syracuse University sports history",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W647656234"
   },
   {
     "Title":"Educational Multiplayer Game for the Planetarium",

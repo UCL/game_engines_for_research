@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"A Genre-Specific Game Description Language for Game Boy RPGs",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GB Studio",
     "Link":"https:\/\/doi.org\/10.1109\/cog52621.2021.9619109"
   },
   {

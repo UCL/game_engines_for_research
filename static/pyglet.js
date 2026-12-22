@@ -5,12 +5,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Cocos2d, pyglet",
     "Link":"https:\/\/openalex.org\/W2782044847"
-  },
-  {
-    "Title":"Using The Python Library to Create Simple Game Animations",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35870\/ijmsit.v2i2.699"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

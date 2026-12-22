@@ -3,14 +3,8 @@ const papers = {
   {
     "Title":"Cross-Platform Game Development Without Game Engines",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"raylib",
     "Link":"https:\/\/openalex.org\/W7125464366"
-  },
-  {
-    "Title":"Testing Suite of UwUrg (The Royal Game of Ur) the game using Blackbox Testing, Performance Testing, Whitebox Testing and Expert Testing",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7125668695"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

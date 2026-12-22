@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"Potentials of game engines for wind power digital twin development: an investigation of the Unreal Engine",
     "Citations":56,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1186\/s42162-022-00227-2"
   },
   {
@@ -85,15 +85,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18327926"
   },
   {
-    "Title":"Research and development of virtual reality game based on unreal engine 4",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icsai.2017.8248503"
-  },
-  {
     "Title":"Development of Character Design Frameworks using Game Engine: Unreal Engine",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1109\/ecti-ncon.2019.8692268"
   },
   {
@@ -105,7 +99,7 @@ const papers = {
   {
     "Title":"Creating a tabletop game prototype in unreal engine 4",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.23919\/mipro.2018.8400282"
   },
   {
@@ -121,15 +115,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3452383.3452404"
   },
   {
-    "Title":"Unreal Engine 4 Game Development in 24 Hours, Sams Teach Yourself",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2776025144"
-  },
-  {
     "Title":"MODEL GAME SEJARAH PERANG BANJAR MENGGUNAKAN UNREAL ENGINE 4",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.35889\/jutisi.v9i3.545"
   },
   {
@@ -153,13 +141,13 @@ const papers = {
   {
     "Title":"Naval Wargame Prototyping: Multiplayer Real-Time Strategy Game Simulation Using Unreal Engine",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1109\/icitee59582.2023.10317764"
   },
   {
     "Title":"Virtual Fieldwork in Unreal Engine (software)",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.3289\/sw_6_2024"
   },
   {
@@ -171,7 +159,7 @@ const papers = {
   {
     "Title":"Design and Implementation of a Game Session Plugin based on Unreal Engine",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1145\/3617184.3623451"
   },
   {
@@ -189,7 +177,7 @@ const papers = {
   {
     "Title":"Teaching introductory game development with unreal engine: Challenges, strategies, and experiences",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W1810960314"
   },
   {
@@ -205,22 +193,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2734986290"
   },
   {
-    "Title":"Unreal Engine 4 RPG",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2746235554"
-  },
-  {
     "Title":"Viability of developing a video game with Unreal Engine",
     "Citations":0,
     "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W2803575330"
-  },
-  {
-    "Title":"Pembuatan game runner dengan blueprint menggunakan aplikasi unreal engine 4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2984416423"
   },
   {
     "Title":"Jumping AI for Unreal Engine",
@@ -235,28 +211,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3122331491"
   },
   {
-    "Title":"RANCANG BANGUN GAME RPG DENGAN UNREAL ENGINE BERBASIS DESKTOP",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3132846010"
-  },
-  {
     "Title":"First-person 3D game development with Unreal Engine 4",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W3202949428"
   },
   {
     "Title":"Game Development Using Unreal Engine A Case Study of ToonTanks",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.5191813"
-  },
-  {
-    "Title":"Game Development Concepts in C++: Elevate Your Skills with Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-1399-3"
   },
   {
     "Title":"AI-Assisted Development of a C++ RTS Game in Unreal Engine 5",
@@ -267,32 +231,20 @@ const papers = {
   {
     "Title":"Blueprint-based game development in Unreal Engine 5",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7115095517"
   },
   {
     "Title":"HashimaXR Unreal Engine Codebase",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18068723"
-  },
-  {
-    "Title":"Game development in Unreal Engine 5 using Voronoi diagram",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7130627078"
   },
   {
     "Title":"Exploring Unreal Engine: Developing a Single-Player Digital Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26258\/heal.hua.7467"
-  },
-  {
-    "Title":"Simul\u00e1tor hokeje v Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7166489673"
   },
   {
     "Title":"Comparative Analysis of Modern Game Engines: Unity and Unreal Engine",
@@ -305,12 +257,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.56622\/sentineljournal.v6i2.79"
-  },
-  {
-    "Title":"Implementation of user Interaction in a Computer Game using Unreal Engine Blueprints",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219223894"
   },
   {
     "Title":"Development of an interactive educational VR game in Unreal Engine 5 \/ Unity",
@@ -327,20 +273,8 @@ const papers = {
   {
     "Title":"Implementation of enemy behavior in a souls-like game in Unreal Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7220539306"
-  },
-  {
-    "Title":"Unreal Engine 5 - Make AAA Game Vehicles",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350866027"
-  },
-  {
-    "Title":"Creating Stunning Environments in Unreal Engine 5 - A Game Artist Bootcamp",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350865921"
   },
   {
     "Title":"Marauder: Recovering Unreal Engine type mappings from game files alone",
@@ -357,7 +291,7 @@ const papers = {
   {
     "Title":"Using Unreal Engine 5 to Develop an Online Multiplayer Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7245622823"
   }
 ]}

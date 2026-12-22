@@ -3,13 +3,13 @@ const papers = {
   {
     "Title":"Declarative Game Programming: Distilled Tutorial",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SDL",
     "Link":"https:\/\/doi.org\/10.1145\/2643135.2643160"
   },
   {
     "Title":"Collaborative Live Multimedia Surface Interaction",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SDL",
     "Link":"https:\/\/openalex.org\/W7250415504"
   }
 ]}

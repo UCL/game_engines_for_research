@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Genomic localization of the maize cross-incompatibility gene, Gametophyte factor 1 (ga1)",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1525318712"
-  },
-  {
     "Title":"Competitiveness of reutericyclin producing and nonproducing Limosilactobacillus reuteri in food and intestinal ecosystems: a game of rock, paper, and scissors?",
     "Citations":6,
     "Game Engine - Actual":"Unknown",

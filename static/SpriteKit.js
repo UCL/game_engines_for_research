@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Getting Started with SpriteKit",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-1754-2_17"
-  },
-  {
-    "Title":"Simple Games Using SpriteKit",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2223-2_17"
-  },
-  {
     "Title":"Computer Science Education: A Game to Teach Children about Programming",
     "Citations":2,
     "Game Engine - Actual":"SpriteKit",
@@ -27,20 +15,8 @@ const papers = {
   {
     "Title":"Casual Game Production Using Spritekit",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SpriteKit",
     "Link":"https:\/\/doi.org\/10.14400\/jdc.2016.14.2.369"
-  },
-  {
-    "Title":"SpriteKit Best Practices",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2310-9_9"
-  },
-  {
-    "Title":"Setting Up Your Game Scene and Adding Your First Sprites",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2310-9_1"
   },
   {
     "Title":"Adding Points and Sound",

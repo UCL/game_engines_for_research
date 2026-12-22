@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"The mirror game as a paradigm for studying the dynamics of two people improvising motion together",
-    "Citations":375,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1073\/pnas.1108155108"
-  },
-  {
-    "Title":"The Attacker in the Mirror: Breaking Self-Consistency in Safety via Anchored Bipolicy Self-Play",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2605.08427"
-  },
-  {
     "Title":"An augmented reality home-training system based on the mirror training and imagery approach",
     "Citations":92,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3758\/s13428-013-0412-4"
-  },
-  {
-    "Title":"Would you like to play together? Adults\u2019 attachment and the mirror game",
-    "Citations":50,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/14616734.2015.1109677"
   },
   {
     "Title":"Virtual reality for pediatric neuro-rehabilitation: Adaptive visual feedback of movement to engage the mirror neuron system",
@@ -69,14 +51,8 @@ const papers = {
   {
     "Title":"Serious Games for Reflective Learning: Experiences from the MIRROR Project",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-4666-2848-9.ch023"
-  },
-  {
-    "Title":"Robotic Mirror Game for movement rehabilitation",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icvr.2017.8007494"
   },
   {
     "Title":"The Mirror Game",
@@ -91,22 +67,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/14788810.2023.2208989"
   },
   {
-    "Title":"Dyadic body competence predicts movement synchrony during the mirror game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fnhum.2024.1401494"
-  },
-  {
     "Title":"\"Diana frente al espejo\": Una propuesta de videojuego para la prevenci\u00f3n de la violencia de pareja entre j\u00f3venes",
     "Citations":4,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3109145707"
-  },
-  {
-    "Title":"Playing the Mirror Game with a Robot: Who Takes the Lead, and What Movements Are Most",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3029798.3038356"
   },
   {
     "Title":"SynchroMouse: A Game of Improvised Joint Action",
@@ -127,34 +91,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/09670731111125934"
   },
   {
-    "Title":"Quitting the Game Auden's The Sea and the Mirror",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/00267929-41-1-73"
-  },
-  {
     "Title":"Getting synchronised in the mirror game: an exploratory study",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/17432979.2019.1694071"
-  },
-  {
-    "Title":"UT PICTURA AUTO-POESIS? II. (MARINO'S NARCISSUS POEMS IN THE MIRROR\/GAME OF DECONSTRUCTION)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1489970427"
-  },
-  {
-    "Title":"The mirror-game of the four",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2737082871"
-  },
-  {
-    "Title":"Reflecting the eventsof the African continentin the mirror of the great game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2747414032"
   },
   {
     "Title":"Cyborg in the \u201cmirror\u201d of philosophical reflection (using the example of the game \u201cCyberpunk 2077\u201d)",
@@ -175,18 +115,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.17076\/mgta_2023_3_75"
   },
   {
-    "Title":"Mirror Game - CC Measure",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.5373157"
-  },
-  {
-    "Title":"One-Armed Bandit Problem and the Mirror Descent Algorithm",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1134\/s1064562424702429"
-  },
-  {
     "Title":"Integracja spo\u0142eczna w lustrze edukacji ustawicznej, czyli gra w \u201enajs\u0142absze ogniwo\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -195,20 +123,8 @@ const papers = {
   {
     "Title":"Within the Mirror: A Narrative RPG to Empathize About Mental Health",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cog64752.2025.11114104"
-  },
-  {
-    "Title":"The mirror game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7110574072"
-  },
-  {
-    "Title":"The City in the Mirror. Plato's Menexenus as a Philosophical Example of \"Democratic Propaganda",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7112313810"
   },
   {
     "Title":"Through the Mirror: A Serious Game for Interspecies Amiable Cohabitation and Urban Reimagining",
@@ -223,15 +139,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18828436"
   },
   {
-    "Title":"MSYNC: Can playing the mirror game increase interpersonal synchrony in a conversation?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17605\/osf.io\/2pm75"
-  },
-  {
     "Title":"Me behind the mirror: a video game reflecting school bullying.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7221383194"
   },
   {
@@ -245,12 +155,6 @@ const papers = {
     "Citations":125,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3389\/fneng.2014.00021"
-  },
-  {
-    "Title":"More than an imitation game: Top-down modulation of the human mirror system",
-    "Citations":66,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.neubiorev.2017.01.035"
   },
   {
     "Title":"A Brain\u2013Computer Interface-Based Action Observation Game That Enhances Mu Suppression",
@@ -267,32 +171,14 @@ const papers = {
   {
     "Title":"TARBoard: Tangible Augmented Reality System for Table-top Game Environment \u2217",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W32434360"
-  },
-  {
-    "Title":"Modulation of the motor area activity during observation of a competitive game",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/wnr.0b013e32832d2d36"
-  },
-  {
-    "Title":"IMAGE OF THE WEST IN THE MIRROR OF THE RUSSIAN PRESS: SPHERES-SOURCES OF METAPHORICAL EXPANSION",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30853\/filnauki.2019.2.35"
   },
   {
     "Title":"Sound Reflections in an audio-based game for visually impaired children",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W909687944"
-  },
-  {
-    "Title":"Dying Game: Unrepentant Outlaws in Christie and Doyle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-16000-4_3"
   },
   {
     "Title":"Design and research of VR interactive game based on mirror elements",

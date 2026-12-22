@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Hur g\u00f6r man egentligen? : Konstruktion av en spelmotor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE, Irrlicht, Horde3D",
     "Link":"https:\/\/openalex.org\/W405666839"
   }
 ]}

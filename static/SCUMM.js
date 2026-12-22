@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"PyCAPGE: A Python-Based Adventure Game Engine for Preserving SCUMM Mechanics and Teaching Object-Oriented Programming",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PyCAPGE, Pygame",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18183593"
   }
 ]}

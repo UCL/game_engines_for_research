@@ -9,19 +9,19 @@ const papers = {
   {
     "Title":"An approach to general videogame evaluation and automatic generation using a description language",
     "Citations":39,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PuzzleScript",
     "Link":"https:\/\/doi.org\/10.1109\/cig.2014.6932896"
   },
   {
     "Title":"ScriptDoctor: Automatic Generation of PuzzleScript Games via Large Language Models and Tree Search",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PuzzleScript",
     "Link":"https:\/\/doi.org\/10.1109\/cog64752.2025.11114269"
   },
   {
     "Title":"Playspecs: Regular Expressions for Game Play Traces",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PuzzleScript",
     "Link":"https:\/\/doi.org\/10.1609\/aiide.v11i1.12803"
   },
   {

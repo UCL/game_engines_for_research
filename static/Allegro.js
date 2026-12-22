@@ -7,34 +7,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2941144335"
   },
   {
-    "Title":"ANALISIS TEKNIK DALAM LAGU ROMANCE DE AMOUR PADA INSTRUMEN GITAR KLASIK",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220128268"
-  },
-  {
     "Title":"Tinjauan Permainan Kesenian Irama Minang (KIM) Sebagai Budaya Masyarakat Minangkabau",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.24036\/js.v13i1.127249"
   },
   {
-    "Title":"On the intermediality of the Lesya Ukrainka essay \"Loud strings\"",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26565\/2227-1864-2021-89-03"
-  },
-  {
     "Title":"The birth of a style--the three markets",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2336425592"
-  },
-  {
-    "Title":"Compositional Influences",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315299839-6"
   },
   {
     "Title":"\u00b5VR Forum",

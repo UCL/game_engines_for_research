@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"GPU Power Optimization Strategy for Cocos2d-x Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x",
     "Link":"https:\/\/openalex.org\/W2750331687"
   },
   {
@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"An Exploratory Approach for Game Engine Architecture Recovery",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x, Godot, Urho3D",
     "Link":"https:\/\/doi.org\/10.1109\/gas59301.2023.00009"
   },
   {
@@ -81,7 +81,7 @@ const papers = {
   {
     "Title":"An implementation of a structured and highly engaging learning environment on educational games for elementary education",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2D",
     "Link":"https:\/\/doi.org\/10.1109\/itime.2011.6132115"
   },
   {
@@ -93,26 +93,14 @@ const papers = {
   {
     "Title":"Design and Implementation of Four Arithmetic Operations Learning Games in Primary Mathematics Based on cocos2d-js",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-JS",
     "Link":"https:\/\/doi.org\/10.1109\/icmcce.2018.00130"
-  },
-  {
-    "Title":"Learn cocos2D Game Development with iOS 5",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0"
   },
   {
     "Title":"Research on War Strategy Games on Mobile Phone Based on Cocos2d-JS",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-JS",
     "Link":"https:\/\/doi.org\/10.1109\/3pgcic.2015.128"
-  },
-  {
-    "Title":"Architecture Overview",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_2"
   },
   {
     "Title":"ARgo: animate everyday object in augmented reality",
@@ -127,22 +115,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0262-3"
   },
   {
-    "Title":"Physics, Sprites, and Animation with the cocos2d-iPhone Framework",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-2358-0_5"
-  },
-  {
     "Title":"An Investigation into Game Based Learning Using High Level Programming Languages",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1953598422"
-  },
-  {
-    "Title":"Your First Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_4"
   },
   {
     "Title":"Pembuatan Game Ksatria Wasis Gamelan Jawa BerbasiiOS",
@@ -175,57 +151,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2356195301"
   },
   {
-    "Title":"Getting Started with SpriteKit",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-1754-2_17"
-  },
-  {
-    "Title":"Simple Games Using SpriteKit",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2223-2_17"
-  },
-  {
-    "Title":"Handling Inputs and Events",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_4"
-  },
-  {
-    "Title":"A Deeper Look at Sprites",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_3"
-  },
-  {
-    "Title":"Adding a GUI",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_5"
-  },
-  {
-    "Title":"Adding Physics to Your Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_7"
-  },
-  {
     "Title":"Untraceable: A Videogame Designed to Teach Programming Terms and Concepts",
     "Citations":0,
     "Game Engine - Actual":"Cocos2d, pyglet",
     "Link":"https:\/\/openalex.org\/W2782044847"
   },
   {
-    "Title":"iOS Game Programming with Xcode and Cocos2d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315883755"
-  },
-  {
     "Title":"Development of educational game based on Cocos2d-JS engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-JS",
     "Link":"https:\/\/doi.org\/10.1117\/12.2544580"
   },
   {
@@ -233,30 +167,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Cocos2d",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2020.0690"
-  },
-  {
-    "Title":"Juego multiplataforma con COCOS 2D-X y COCOS CREATOR",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3166490596"
-  },
-  {
-    "Title":"Getting Started",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_2"
-  },
-  {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_1"
-  },
-  {
-    "Title":"Kobold2D Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_16"
   },
   {
     "Title":"Your First Game",
@@ -271,28 +181,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4417-2_16"
   },
   {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4417-2_1"
-  },
-  {
-    "Title":"Essentials",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_3"
-  },
-  {
     "Title":"Optimisation of Rendering Performance of Adobe After Effects Film Effects Based on GPU Acceleration and Task Scheduling Algorithm",
     "Citations":0,
     "Game Engine - Actual":"Cocos2d-js",
     "Link":"https:\/\/doi.org\/10.61091\/jcmcc127a-015"
-  },
-  {
-    "Title":"iOS Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135466908"
   },
   {
     "Title":"Cocos2d for iPhone and iPad; It Is Easier than You Think",

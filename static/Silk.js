@@ -13,18 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1155\/2019\/2812418"
   },
   {
-    "Title":"Blue Carbon Cooperation in the Maritime Silk Road with Network Game Model and Simulation",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/su11102748"
-  },
-  {
-    "Title":"China\u2019s Health Silk Road",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4337\/9781035320202"
-  },
-  {
     "Title":"A Comparison of Online and Offline Measures of Metacognition: Featuring The Silk Road Game",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -45,7 +33,7 @@ const papers = {
   {
     "Title":"Designing and Evaluating a Cultural Heritage Rpg: A Story-Driven Game for Maritime Silk Road Engagement in Museum Contexts",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.5381159"
   },
   {
@@ -53,12 +41,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7110474122"
-  },
-  {
-    "Title":"Tripartite evolutionary game of port cooperative governance along the Maritime Silk Road with fairness preferences",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.7275159"
   },
   {
     "Title":"The great game : the struggle for empire in central Asia",
@@ -73,82 +55,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/18366503.2025.2480945"
   },
   {
-    "Title":"Mapping the margins of China\u2019s global ambitions: economic corridors, Silk Roads, and the end of proximity in the borderlands",
-    "Citations":52,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/15387216.2020.1717363"
-  },
-  {
-    "Title":"Fighting and assessment in the net-spinning caddis larva Arctopsyche ladogensis: a test of the sequential assessment game",
-    "Citations":75,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0003-3472(05)80725-0"
-  },
-  {
-    "Title":"The Rise of China in Central Asia: The New Silk Road Diplomacy",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s40647-017-0210-y"
-  },
-  {
-    "Title":"The \u201cNew Great Game\u201d in Central Asia: From a Sino-Russian Axis of Convenience to Chinese Primacy?",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/03932729.2021.2007611"
-  },
-  {
-    "Title":"Diffusion of low-carbon shipping along the 21st century maritime silk road: From complex network perspective",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ocecoaman.2025.107662"
-  },
-  {
-    "Title":"No Silk Road for Online Gamers! Using Social Network Analysis to Unveil Black Markets in Online Games",
-    "Citations":38,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3178876.3186177"
-  },
-  {
     "Title":"Strategic Narratives of the Past: An Analysis of China\u2019s New Silk Road Communication",
     "Citations":35,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/13600826.2019.1674251"
-  },
-  {
-    "Title":"New Great Game: Players, Interests, Strategies and Central Asia",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W806956723"
-  },
-  {
-    "Title":"Dynamic Game Behavior of Retailers Considering the Quality of Substitute Products Based on Delay Decision",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/s0218127417502066"
-  },
-  {
-    "Title":"Japan on the Silk Road: Encounters and Perspectives of Politics and Culture in Eurasia",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1163\/9789004274310"
-  },
-  {
-    "Title":"Multi-period port cluster investment along the maritime silk road considering the matching of relocated industries and recipient countries",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ocecoaman.2025.107665"
-  },
-  {
-    "Title":"The Making of the Finnish Polar Silk Road: Status in Spring 2019",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-15-3133-0_9"
-  },
-  {
-    "Title":"The Silk Road and Chinese interests in Central Asia and the Caucasus: the case of Georgia",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2566270640"
   },
   {
     "Title":"Pressing Play: Digital Game Techniques and Interactive Art",
@@ -161,18 +71,6 @@ const papers = {
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/03088839.2024.2324144"
-  },
-  {
-    "Title":"The Central Asia\u2013Afghanistan Relationship: From Soviet Intervention to the Silk Road Initiatives",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798216459019"
-  },
-  {
-    "Title":"Research on E-sports Promotion in Terms of Cross-cultural Communication : \u2014\u2014Case Study of Honor of Kings' Silk Road E-sports Tournament (SRET)",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcs52929.2021.00036"
   },
   {
     "Title":"Central Asia: Geopolitics and \u201cNew Great Game\u201d",
@@ -193,70 +91,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W4388928265"
   },
   {
-    "Title":"The Game Changer\u2019: A Critical Discourse Analysis of News Headlines about CPEC",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26710\/sbsee.v2i1.1335"
-  },
-  {
-    "Title":"Strategy of China\u2019s investment in Arctic Passage development based on Stackelberg game theory",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18402\/resci.2020.11.05"
-  },
-  {
     "Title":"New Great Game in Central Asia: The Return of China",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W4297912074"
-  },
-  {
-    "Title":"Balancing the Chinese presence in Sri Lanka: India and Japan's game of the stag hunt",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2903169438"
-  },
-  {
-    "Title":"Pattern Recognition and Automatic Rendering of Silkscreen Printmaking Technology in Animation and Game Production",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2478\/amns-2024-1683"
-  },
-  {
-    "Title":"POWER GAMES ON THE SILK ROUTE: A JOURNEY FROM HISTORICAL TO MODERN ERA",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.53277\/2519-2442-2021.2-03"
-  },
-  {
-    "Title":"Study on the Withdrawal Way of Silk Road Fund under the Belt and Road Initiative Based on Game Theory Model",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1051\/matecconf\/201710005059"
-  },
-  {
-    "Title":"Global Game Change: How the Global Southern Belt Will Reshape Our World",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2779551467"
-  },
-  {
-    "Title":"The Influence of Tribal Conflict,the Great Game, and Trade on Qaraqalpaq Costume",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W152695411"
-  },
-  {
-    "Title":"Traces of War: The Revival of Silk Weaving in Cambodia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1690316084"
-  },
-  {
-    "Title":"Analysis on Dynamic Game of Island Development under Government Encouragement",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2991\/icesame-16.2016.275"
   },
   {
     "Title":"Study on the Financial Cooperation Prospect of the Northwest Provinces in China under the Silk Road Economic Belt Background",
@@ -269,30 +107,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2991100787"
-  },
-  {
-    "Title":"A Study on the Evolutionary Game of BCIM Science and Technology Cooperation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12677\/orf.2021.112025"
-  },
-  {
-    "Title":"Multiple Faces of China: Defending Against Chinese \u201cSilk Road\u201d Encirclement",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-17203-8_5"
-  },
-  {
-    "Title":"On Interferences between the Pannonian-Finnish Corridor and the Silk Road",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30958\/ajhis.10-2-4"
-  },
-  {
-    "Title":"An Exploration of China\u2019s New South China Sea Strategy from the Perspective of the 21st-Century Maritime Silk Road",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35629\/7722-13113440"
   },
   {
     "Title":"Designing an IoT-based Biorobotic Complex Board Game ",
@@ -313,27 +127,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.5861153"
   },
   {
-    "Title":"The Rising of Energy Economics in the Silk Road Periphery and Competition on Energy: Potential, Strategies and the New Great Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7127780525"
-  },
-  {
-    "Title":"Visionaire 30: The Game Louis Vuitton Switzerland",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7128876291"
-  },
-  {
-    "Title":"Risks of Connecting Silk Road Economic Belt with Eurasian Integration",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-95-3898-0_6"
-  },
-  {
     "Title":"Replication-support data for Navigating History Through Play: Designing an AR-Enhanced Board Game for the Chinese Maritime Silk Road with Emergent Narrative Mechanisms",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24576211"
   }
 ]}

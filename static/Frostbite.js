@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/criq.12174"
   },
   {
-    "Title":"Evolving hypernetworks for game-playing agents",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3377929.3389961"
-  },
-  {
     "Title":"A Ride to Khiva: Travels and Adventures in Central Asia",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -81,7 +75,7 @@ const papers = {
   {
     "Title":"Building the city of glass in mirror's edge\u2122",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/doi.org\/10.1145\/2775280.2775282"
   },
   {

@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"A Novel Realizer of Conversational Behavior for Affective and Personalized Human Machine Interaction - EVA U-Realizer",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2801373413"
   },
   {
@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"UAV Testbed Training Platform development using Panda3d",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Panda3D",
     "Link":"https:\/\/doi.org\/10.1108\/ir-01-2015-0017"
   },
   {

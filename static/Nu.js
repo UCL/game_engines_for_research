@@ -1,34 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Video of NU Pep Band songs, rehearsal and at basketball game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221379027"
-  },
-  {
-    "Title":"Photo of NU Doghouse fans at hockey game in Matthews Arena",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221387850"
-  },
-  {
     "Title":"NU Pep Band at a basketball game in Matthews Arena",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7221395257"
-  },
-  {
-    "Title":"Cheerleaders at NU Basketball Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221422199"
-  },
-  {
-    "Title":"Generic Rigidity Percolation: The Pebble Game",
-    "Citations":557,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1103\/physrevlett.75.4051"
   },
   {
     "Title":"Pengembangan Media Pembelajaran Berbasis Game Educaplay untuk Meningkatkan Keaktifan Siswa pada Mata Pelajaran SKI",
@@ -61,18 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.31603\/edukasi.v12i2.4227"
   },
   {
-    "Title":"Nominal games and full abstraction for the nu-calculus",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/lics.2004.27"
-  },
-  {
-    "Title":"Nu, the Serene Statesman",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/2752684"
-  },
-  {
     "Title":"Pengembangan bahan ajar Al-Qur\u2019An Hadis berbasis game di MI Ma\u2019Arif NU Nogosari Pandaan Pasuruan",
     "Citations":7,
     "Game Engine - Actual":"Not stated",
@@ -87,7 +51,7 @@ const papers = {
   {
     "Title":"Development of Game-Based Learning Media Using Construct 2 in Informatics Subjects in Class X of SMK NU Tulungagung",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.29100\/bicone.v1i1.53"
   },
   {
@@ -109,28 +73,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32764\/saintekbu.v10i1.157"
   },
   {
-    "Title":"Penggunaan Aplikasi Kamus Sinonim Antonim Sebagai Media Pembelajaran di MTs. Al-Hijrah Nu Medan",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59024\/jnb.v2i3.401"
-  },
-  {
-    "Title":"Improving students\u2019 understanding on adverb of frequency through memory round game (an action research with eighth grade students of MTs NU 07 Patebon kab. Kendal in the academic year of 2009\/2010)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1601395668"
-  },
-  {
     "Title":"PENGEMBANGAN MEDIA GAME ANIMASI INTERAKTIF UNTUK ANAK USIA KANAK-KANAK DI TK MUSLIMAT NU 12 BLIMBING MALANG",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2277523695"
-  },
-  {
-    "Title":"The crying game: het sentimentalisme van de Verlichting",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2582666141"
   },
   {
     "Title":"Mechanical and artificial \u2018n\u00fc-horror metal\u2019: The film music of Resident Evil",
@@ -139,34 +85,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1386\/mms_00062_1"
   },
   {
-    "Title":"SISTEM MULTI LEVEL MARKETING DI SKINCARE NU AMOOREA DALAM PERSFEKTIF FATWA MUI",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37968\/jhesy.v1i1.217"
-  },
-  {
     "Title":"\u2018Stop nu met pesten!\u2019: Een \u2018serious game\u2019- interventie voor ouders, leraren en begeleiders van kinderen met een beperking.",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2615119278"
-  },
-  {
-    "Title":"HUKUM JUAL BELI AKUN GAME ONLINE MENURUT PANDANGAN NAHDLATUL ULAMA (NU) DI KABUPATEN MEMPAWAH",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24260\/al-aqad.v4i1.2721"
-  },
-  {
-    "Title":"Analisis media yang digunakan dalam model pembelajaran game based learning untuk meningkatkan motivasi belajar IPS di MTs Ma'arif NU Kota Malang",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7215426571"
-  },
-  {
-    "Title":"Peningkatan Hasil Belajar Matematika Materi Bilangan Prima dengan Model Pembelajaran Teams Game Tournament pada Siswa Kelas IV MI NU Manbaul Hidayah",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.58578\/yasin.v1i2.125"
   },
   {
     "Title":"Efektivitas penggunaan model cooperative learning tipe Teams Games Tournament (TGT) berbantu game edukasi berbasis multimedia terhadap hasil belajar biologi materi animalia invertebrata kelas X di MA NU Nurul Huda Kota Semarang tahun 2018\/2019",
@@ -185,30 +107,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7220774895"
-  },
-  {
-    "Title":"Improving Vocabulary Mastery of the Fifth Grade Students of MI NU NurusShofaKarangbener Kudus in Academic Year 2013\/2014 by Using Gesture Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W105571728"
-  },
-  {
-    "Title":"The Reading Comprehension in Descriptive Text of the Eighth Grade Students of SMP NU AL MA\u2019RUF Kudus Taught by Using Crazy Teacher Reading Game in Academic Year 2011\/2012",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1263783"
-  },
-  {
-    "Title":"It's all in the game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1722889696"
-  },
-  {
-    "Title":"The British Sea War-Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/03071849009417911"
   },
   {
     "Title":"GAME EDUKASI TEBAK GAMBAR UNTUK SISWA SDSEBAGAI MEDIA PEMBELAJARAN(STUDI KASUS : MI NU ATTARBIYATUL ISLAMIYAH GEBOG KUDUS)",
@@ -243,7 +141,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Animasi untuk Meningkatkan Aspek Nilai Agama Moral TK Muslimat NU 01 Gresik",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.30587\/jieec.v4i2.3968"
   },
   {
@@ -283,46 +181,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.70610\/jcpa.1484"
   },
   {
-    "Title":"Studi komparatif Ulama NU dan Muhammadiyah Kota Sidoarjo tentang game sebagai sumber penghasilan",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7166602826"
-  },
-  {
-    "Title":"Student\u2019s Perception on Implementation of Telephone Game as Icebreaker in English Learning at MTs Muslimat NU Palangka Raya",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55210\/interling.v4i1.2598"
-  },
-  {
-    "Title":"Inovasi digital literasi melalui penggunaan ai (artificial inteligence) dengan game word wall di ra muslimat nu 02 tuban",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7215579570"
-  },
-  {
-    "Title":"DEVELOPING MONOPOLY GAME TO IMPROVE STUDENT\u2019S WRITING SKILL OF X CLASS TKJ SMK MA\u2019ARIF NU DORO",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7218071782"
-  },
-  {
     "Title":"Photo of Victoria Dominguez in NU Pep Band at a basketball game in Matthews Arena",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7221425408"
-  },
-  {
-    "Title":"TI\u1ec2U THUY\u1ebeT N\u1eee GI\u1edaI 15 N\u0102M \u0110\u1ea6U TH\u1ebe K\u1ec8 XXI \u2013 DI\u1ec6N M\u1ea0O V\u00c0 TRI\u1ec2N V\u1eccNG",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7230331443"
-  },
-  {
-    "Title":"Implementasi Permainan Monopoli Jamaah Berkah Untuk Meningkatkan Pemahaman Materi Shalat Berjamaah di MI Ma'arif NU Bentul Kebasen",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7238648244"
   },
   {
     "Title":"Efektifitas Game Pendidikan GCompris Terhadap Kemampuan Membaca Permulaan Pada Tahapan Praoperasional (Studi Eksperimental di TK Muslimat NU Jombang)",

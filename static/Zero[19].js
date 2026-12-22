@@ -7,42 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1038\/srep13096"
   },
   {
-    "Title":"State investment tax incentives: A zero-sum game?",
-    "Citations":225,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jpubeco.2008.07.005"
-  },
-  {
-    "Title":"Mixed Zero-Sum Stochastic Differential Game and American Game Options",
-    "Citations":125,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1137\/s036301290444280x"
-  },
-  {
-    "Title":"Zero-sum game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/nphys3980"
-  },
-  {
-    "Title":"Tank Game Zero",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5650-3_7"
-  },
-  {
-    "Title":"Zero-Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.64590\/ayv"
-  },
-  {
-    "Title":"Zero-A Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7110481577"
-  },
-  {
     "Title":"Reforming Fiscal Federalism and Local Government: Beyond the Zero-Sum Game",
     "Citations":110,
     "Game Engine - Actual":"Unknown",
@@ -61,70 +25,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s41870-024-01810-4"
   },
   {
-    "Title":"Asymptotic properties of a non-zero sum stochastic game",
-    "Citations":83,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf01770978"
-  },
-  {
-    "Title":"Expert perceptions of game-changing innovations towards net zero",
-    "Citations":43,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.esr.2022.101022"
-  },
-  {
-    "Title":"A Zero-Sum Game? Repression and Protest in China",
-    "Citations":56,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/gov.2017.24"
-  },
-  {
     "Title":"Evolution as a zero-sum game for energy",
     "Citations":50,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2752042235"
-  },
-  {
-    "Title":"Carbon Neutrality and Bioenergy: A Zero-Sum Game?",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.1808080"
-  },
-  {
-    "Title":"A zero-sum game: the zero-day market in 2018",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/23738871.2018.1546883"
-  },
-  {
-    "Title":"Adversarial detection as a zero-sum game",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/cdc.2012.6426383"
-  },
-  {
-    "Title":"Alpha as a Net Zero-Sum Game",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3905\/jpm.2006.644189"
-  },
-  {
-    "Title":"Aging Theories and the Zero-Sum Game",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1089\/rej.2014.1548"
-  },
-  {
-    "Title":"Net-zero sum game?",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.joule.2021.10.005"
-  },
-  {
-    "Title":"Rights as a Zero-Sum Game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7113333704"
   },
   {
     "Title":"Recursive Zero-Sum Stochastic Differential Game",
@@ -133,28 +37,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icicta.2008.116"
   },
   {
-    "Title":"More Than a Zero\u2010Sum Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781119240822.ch18"
-  },
-  {
-    "Title":"Is Recognition a Zero-Sum Game?",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2549473248"
-  },
-  {
     "Title":"Zero-sum two-person game",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/1-4020-0611-x_1138"
-  },
-  {
-    "Title":"MULITISTAGE NON-ZERO-SUM ARBITRATION GAME",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W609015047"
   },
   {
     "Title":"Jargon alert: Zero-sum game",
@@ -163,28 +49,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1483476627"
   },
   {
-    "Title":"Privatisation: the zero-sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12968\/bjhc.2002.8.10.19017"
-  },
-  {
     "Title":"Outsourcing: a zero-sum game?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.9774\/gleaf.978-1-909493-60-5_5"
-  },
-  {
-    "Title":"Zero Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2970325491"
-  },
-  {
-    "Title":"The Zero Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2976888305"
   },
   {
     "Title":"Players in a Zero-Sum Game.",
@@ -205,22 +73,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3153162926"
   },
   {
-    "Title":"Avoiding the zero-sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3203796807"
-  },
-  {
     "Title":"Outsourcing: a zero-sum game?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781351280563-4"
-  },
-  {
-    "Title":"Introduction Beyond the zero sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780203154724-3"
   },
   {
     "Title":"Symmetric zero-sum two-person game",
@@ -235,46 +91,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.4446995"
   },
   {
-    "Title":"ZERO-SUM GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/jj.4688133.8"
-  },
-  {
-    "Title":"Z \u2013 Zero Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-34463-3_26"
-  },
-  {
     "Title":"ZERO SUM GAME",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W562595989"
   },
   {
-    "Title":"A zero-sum game?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W645936266"
-  },
-  {
-    "Title":"is justice a zero-sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7112162473"
-  },
-  {
     "Title":"Insurance, a Zero Sum Game?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.58079\/15fi1"
-  },
-  {
-    "Title":"Zero-sum Territorial Expansion Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17605\/osf.io\/xtvma"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

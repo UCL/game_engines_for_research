@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"L\u2019Antiquit\u00e9 dans Game of Thrones (HBO, 2011\u2011) : une pr\u00e9sence polys\u00e9mique",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4000\/books.momeditions.3338"
-  },
-  {
-    "Title":"Making an American Opera Career: Conductor May Valentine (1890\u20131974) and a Woman's Role(s) in the Business of Opera",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/19452349.40.1.04"
-  },
-  {
     "Title":"Infringement is the New Black: Why Fast Fashion Has Taken Over and What Designers Can Do about It",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.2196078"
-  },
-  {
-    "Title":"The University in South America",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W59264927"
   },
   {
     "Title":"Enjeux professionnels des technologies et applications ludiques",

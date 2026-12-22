@@ -1,22 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Central and peripheral monoamine changes in a rat model of Gaming Disorder.",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.neuropharm.2025.110703"
-  },
-  {
     "Title":"The Epistatic Handicap Principle Does Work",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1006\/jtbi.1997.0573"
-  },
-  {
-    "Title":"ORX volume 12 issue 4 Back matter",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0030605300012163"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

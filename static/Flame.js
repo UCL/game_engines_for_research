@@ -13,18 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.58602\/jaiti.v4i2.261"
   },
   {
-    "Title":"FLAME: Free-Form Language-Based Motion Synthesis & Editing",
-    "Citations":338,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1609\/aaai.v37i7.25996"
-  },
-  {
-    "Title":"Geochemometric approach to groundwater quality and health risk assessment of heavy metals of Yankari Game Reserve and its environs, Northeast Nigeria",
-    "Citations":65,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jclepro.2021.129916"
-  },
-  {
     "Title":"Ludo game-based metaheuristics for global and engineering optimization",
     "Citations":58,
     "Game Engine - Actual":"Unknown",
@@ -49,24 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.engappai.2015.06.012"
   },
   {
-    "Title":"Keepers of the Flame: NFL Films and the Rise of Sports Media",
-    "Citations":36,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/illinois\/9780252038389.001.0001"
-  },
-  {
-    "Title":"Controllable Self\u2010Assembly of Carbon Nanotubes on Ammonium Polyphosphate as a Game\u2010Changer for Flame Retardancy and Thermal Conductivity in Epoxy Resin",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/marc.202400356"
-  },
-  {
-    "Title":"Flame Badges and Virtual Pets: Gamified Sociality on Douyin",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/20563051251358748"
-  },
-  {
     "Title":"Stoking the flame: Subsistence and wood energy in rural Alaska, United States",
     "Citations":14,
     "Game Engine - Actual":"Unknown",
@@ -77,18 +47,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/aina.2013.66"
-  },
-  {
-    "Title":"Trial by a Many-Colored Flame: A Multi-disciplinary, Community-Centric Approach to Digital Media and Computing Education",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-54226-3_14"
-  },
-  {
-    "Title":"Environmental Game Design as Activism \/\/ El dise\u00f1o del juego medioambiental como activismo",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37536\/ecozona.2017.8.2.1350"
   },
   {
     "Title":"Analysis of Flutter Mobile Game Implementation with Flame Library in Indonesian History Education for Students",
@@ -111,26 +69,14 @@ const papers = {
   {
     "Title":"FireVolleyball: multi-player interactive game providing a sense of touching fire",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1873951.1874114"
   },
   {
     "Title":"A Flame Work of Park Redevelopment Design by Simulation Game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5632\/jila.69.671"
-  },
-  {
-    "Title":"Flying with a game controller: RC through an Intel Edison",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15781\/t26f8f"
-  },
-  {
-    "Title":"A Game Analysis on China's Policy Towards Foreign Direct Investment",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2367091310"
   },
   {
     "Title":"2-D Diffusion Game",
@@ -139,57 +85,21 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4231\/d37h1dn67"
   },
   {
-    "Title":"EverQuest II: Desert of Flame (Prima Official Game Guide)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2526468169"
-  },
-  {
-    "Title":"Watch True to the Game 2: Gena's Story (2020) Online",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3115197066"
-  },
-  {
-    "Title":"The blue flame and the red flame : love and eroticism",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W378588604"
-  },
-  {
-    "Title":"Flame Fundamentals",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0063-4_3"
-  },
-  {
     "Title":"FireImpact-Fracture: Unreal Engine-Python framework for interactive thin-shell fracture with flame-induced material weakening",
     "Citations":0,
     "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1016\/j.softx.2026.102723"
   },
   {
-    "Title":"Ignite All: Leadership, Team Enablement, & Sparking That Inner Flame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4128\/9781637426159"
-  },
-  {
-    "Title":"Flame retardant poly(limonene carbonate): material innovation as a game changer",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14279\/depositonce-26397"
-  },
-  {
     "Title":"The Olympic Flame: Can a short computer game teach Olympic values to elementary school children? An exploratory pre-post study with embedded value dilemmas",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17605\/osf.io\/q8euz"
   },
   {
     "Title":"A Technique for Building 3D Game Characters from Cartoon Character Images Using Deep 3D Face Reconstruction",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.22819\/kscg.2023.36.2.006"
   },
   {
@@ -205,22 +115,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.combustflame.2022.112073"
   },
   {
-    "Title":"Harnessing Logistic Industries and Warehouses With Autonomous Carebot for Security and Protection: A Smart Protection Approach",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4018\/979-8-3693-3234-4.ch017"
-  },
-  {
     "Title":"Advanced Security and Protection for Logistic Industries and Warehouse Using Autonomous Carebot",
     "Citations":25,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/acroset62108.2024.10743701"
-  },
-  {
-    "Title":"Jaya Hunger Game Search Enabled Energy Efficient Optimal Resource Allocation in Internet of Things and Energy Prediction Using Deep Long Short Term Memory",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s44196-026-01187-1"
   },
   {
     "Title":"Harnessing Logistic Industries Using Autonomous Carebot for Smart Surveillence, Protection and Security",
@@ -243,26 +141,8 @@ const papers = {
   {
     "Title":"NARCSim an agent-based illegal drug market simulation",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icegic.2009.5293584"
-  },
-  {
-    "Title":"Un gioco di specchi per la Foscarina. Foto di Eleonora Duse al Vittoriale",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4404279536"
-  },
-  {
-    "Title":"Evolution Game and Simulation Analysis of Disturbance Emergency Disposal of In-Flight Cabin: China Civil Aviation Security Strategy Study",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/su15119029"
-  },
-  {
-    "Title":"Evaluating the Combustion Performance of the Usual Timbers in Furniture Using a Grey Correlation Method Based on Thermolysis, Ignition, and Flame Spread",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/fire7070218"
   },
   {
     "Title":"Study on Virtual Reality System for Mine Fire Emergency Rescue Training",
@@ -277,46 +157,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W24137031"
   },
   {
-    "Title":"2P1-J17 Object Recognition Using Real Time Templates",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1299\/jsmermd.2008._2p1-j17_1"
-  },
-  {
-    "Title":"Baseball Specific Speed",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2740619088"
-  },
-  {
-    "Title":"A Game Changer, Avoiding Production Deferment: First Successful Wireless Ignition System for Floating Flare Unit FFU in Malaysia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2118\/196499-ms"
-  },
-  {
-    "Title":"Towards Building a Better Dungeon",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003053576-77"
-  },
-  {
-    "Title":"PEMBUATAN ROBOT PENJEJAK DINDING DAN PEMADAM API OTOMATIS MENGGUNAKAN METODE FUZZY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47047\/ct.v8i1.19"
-  },
-  {
     "Title":"Real-Time Animation",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781439865644-14"
-  },
-  {
-    "Title":"Essent ial Ski l l Sets and Tools",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780080494265-7"
   },
   {
     "Title":"Audio",
@@ -325,34 +169,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0063-4_14"
   },
   {
-    "Title":"FaReT 2.1: Anatomically precise manipulation of race in 3D face models and a pipeline to import real face scans",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1167\/jov.24.10.788"
-  },
-  {
     "Title":"Rozvoj hasi\u010dsk\u00fdch z\u00e1jmov\u00fdch \u00fatvar\u016f v Jiho\u010desk\u00e9m kraji",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7128322785"
   },
   {
-    "Title":"Preparation of early school age children in fire sport",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135442266"
-  },
-  {
     "Title":"\u30d1\u30fc\u30c6\u30a3\u30af\u30eb\u30b7\u30b9\u30c6\u30e0\u306b\u3088\u308b\u6c34\u306e\u8868\u73fe\u306e\u8a66\u307f",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7145405532"
-  },
-  {
-    "Title":"Hyperbolic Riemannian Game Theory for Privacy-Preserving Threat Detection in Cloud-Edge 6G-IoT Wireless Networks for Smart Healthcare",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/ojcoms.2026.3722670"
   },
   {
     "Title":"Data-driven model for reduced combustion chemistry via Bayesian Optimization",

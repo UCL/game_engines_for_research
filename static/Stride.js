@@ -1,15 +1,9 @@
 const papers = { 
  "data": [
   {
-    "Title":"Normative In-Game Data for Collegiate Baseball Pitchers Using Markerless Tracking Technology.",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/23259671241274137"
-  },
-  {
     "Title":"Development and implementation of the frog-in-maze game to study upper limb movement in people with Parkinson's disease.",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/s41598-023-49382-w"
   },
   {
@@ -19,58 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1038\/s41598-023-41290-3"
   },
   {
-    "Title":"Game-play affects hamstring but not adductor muscle fibre mechanics in elite U20 basketball athletes.",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/14763141.2022.2133006"
-  },
-  {
-    "Title":"Grip Strength Measurement in Baseball Pitchers: A Clinical Examination to Indicate Stride Length Inefficiency.",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26603\/001c.28086"
-  },
-  {
-    "Title":"The influence of a simulated game on muscular strength in female high-school and collegiate softball pitchers.",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/14763141.2021.1941229"
-  },
-  {
     "Title":"Effects of a Simulated Game on Pitching Kinematics in Youth Softball Pitcher.",
     "Citations":22,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1055\/a-1062-6475"
-  },
-  {
-    "Title":"Walking is more like catching than tapping: gait in the elderly as a complex cognitive task",
-    "Citations":613,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s00221-005-2280-3"
-  },
-  {
-    "Title":"Neuromuscular Fatigue Induced by a 90-Minute Soccer Game Modeling",
-    "Citations":148,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1519\/jsc.0b013e318220dda0"
-  },
-  {
-    "Title":"Dribbling determinants in sub-elite youth soccer players",
-    "Citations":101,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/02640414.2015.1057210"
-  },
-  {
-    "Title":"Comparison of Training and Game Demands of National Level Cricketers",
-    "Citations":64,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1519\/jsc.0b013e3181d82cfd"
-  },
-  {
-    "Title":"A Game of Drones : Cyber Security in UAVs",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2997723226"
   },
   {
     "Title":"AWATO: A Serious Game to Improve Cybersecurity Awareness",
@@ -87,26 +33,14 @@ const papers = {
   {
     "Title":"Fine Motor Serious Game Training Improves Gait in Parkinson\u2019s Disease: A Pilot Study",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1101\/2025.09.16.676299"
-  },
-  {
-    "Title":"A Choke-Up Grip Facilitates Faster Swing and Stride Times Without Compromising Bat Velocity and Bat Control",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W192106044"
   },
   {
     "Title":"The Right Foot in the Wrong Place: Half-Life Character LocomotionCharacter Locomotion in Half-Life: Alyx",
     "Citations":5,
     "Game Engine - Actual":"Source 2",
     "Link":"https:\/\/doi.org\/10.1145\/3450623.3469664"
-  },
-  {
-    "Title":"Pain Management in Knee Arthroplasty: An Overview",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23937\/2378-3397\/1410035"
   },
   {
     "Title":"Comparative Study of Effects of Motor-Sensing-Input-Based Game and Conventional Rehabilitation on Gait and Balance in Children with Spastic Diplegic Cerebral Palsy: A Randomized Controlled Trial",
@@ -117,14 +51,8 @@ const papers = {
   {
     "Title":"A Study on the Impact of Stepping Gamification on Improving Gait Ability in Elderly People",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5143\/jesk.2024.43.3.245"
-  },
-  {
-    "Title":"Motion Analysis of Sprinting in Ball Game Players",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7219\/jjses.15.91"
   },
   {
     "Title":"EFFECTS OF A SIMULATED GAME ON PITCHING KINEMATICS IN YOUTH FEMALE SOFTBALL PITCHERS",
@@ -147,7 +75,7 @@ const papers = {
   {
     "Title":"VR Threat Analysis for Information Assurance of VR Device and Game System",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Quake engine",
     "Link":"https:\/\/doi.org\/10.13089\/jkiisc.2018.28.2.437"
   },
   {
@@ -157,34 +85,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1542673862"
   },
   {
-    "Title":"KINEMATIC CHANGES AT BALL RELEASE IN BASEBALL PITCHING OVER A SIMULATED GAME OF BASEBALL",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2284770416"
-  },
-  {
-    "Title":"Analysis of the Running Technique of Chinese Elite Male Sprinting Athletes in the 9th National Game of China(NGC)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2356369577"
-  },
-  {
     "Title":"DEVELOPING OF HADANG TRADITIONAL GAME THROUGH PLYOMETRIC TRAINING ON FIFTH GRADE STUDENTS OF SD NEGERI 98 NORTH BENGKULU",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.24114\/pjkr.v4i1.14031"
-  },
-  {
-    "Title":"OPPORTUNITY OF IMPROVING THE SPEED QUALITY OF KIDS UP TO 11 YEARS AGE, PRACTICING FOOTBALL",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15547\/tjs.2019.s.01.122"
-  },
-  {
-    "Title":"Dominique Braga\u2019s Literary Stride",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3828\/liverpool\/9781800856899.003.0007"
   },
   {
     "Title":"Development of a serious game for gait intervention in Augmented reality: a prospective study on the impact of virtual feedback on walking speed. Abstract Background. Improving walking speed can be a time consuming and tiresome process for people with disabilities. Integrating augmented reality (AR) games into gait training programs could increase motivation and engagement in rehabilitation sessions. Research question. Does an AR game with visual feedback help to achieve or exceed target walking speed without increasing variability in walking speed? Methods. This prospective study presents the game framework used to develop five AR mini-game activities for gait training. These mini-games combine different feedback modalities. 15 he (Preprint)",
@@ -199,30 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.26686\/wgtn.25472191"
   },
   {
-    "Title":"Patient empowerment in plastic surgery: The game-changing effect of Martha\u2019s Rule in the UK",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.bjps.2024.07.032"
-  },
-  {
-    "Title":"Analysis of Knee Joint Load Characteristics in Different Angle of Stride Movements in Table Tennis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18122\/ijpah.3.3.96.boisestate"
-  },
-  {
-    "Title":"Advanced Lunar Robots Security by Using Blockchain Governance Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icras65818.2025.11108747"
-  },
-  {
-    "Title":"The changes in pitching mechanics and pitch velocity during a seven-inning simulated game in high school baseball pitchers: A prospective descriptive study.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33915\/etd.11001"
-  },
-  {
     "Title":"A World Built of Actors: The Ironic Design Language of Game Engines",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -233,12 +113,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.22213908"
-  },
-  {
-    "Title":"Center of Mass, Ball Velocity, and Elbow Valgus in Baseball Pitching Stride Strategies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1055\/a-2964-6229"
   },
   {
     "Title":"Little Learning Machines: Real-Time Deep Reinforcement Learning as a Casual Creativity Game",
@@ -255,32 +129,14 @@ const papers = {
   {
     "Title":"Adaptations of Prefrontal Brain Activity, Executive Functions, and Gait in Healthy Elderly Following Exergame and Balance Training: A Randomized-Controlled Study",
     "Citations":210,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3389\/fnagi.2016.00278"
-  },
-  {
-    "Title":"Humeral Torque in Professional Baseball Pitchers",
-    "Citations":166,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0363546503259354"
-  },
-  {
-    "Title":"Repeated-Sprint Ability: Where Are We?",
-    "Citations":87,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1123\/ijspp.7.3.285"
   },
   {
     "Title":"From Classroom to Metaverse: A Study on Gamified Constructivist Teaching in Higher Education",
     "Citations":30,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-8385-8_8"
-  },
-  {
-    "Title":"From Paris Agreement to Action: Enhancing Climate Change Familiarity and Situation Awareness",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/su10061929"
   },
   {
     "Title":"Efficacy of Vibration Exercise as a Warm-up Modality for Overground Sprinting",
@@ -293,18 +149,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-65883-0_12"
-  },
-  {
-    "Title":"Corrective Self Defence Training Unit using sensing of Kinect Maps",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5120\/15665-3692"
-  },
-  {
-    "Title":"The Kinematic Comparison and Analysis between National Long Jumpers and Foreign long Jumpers with record of over 8 meter",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5103\/kjsb.2005.15.3.133"
   },
   {
     "Title":"\u5c0f\u5b66\u6821\u9ad8\u5b66\u5e74\u306b\u304a\u3051\u308b\u77ed\u8ddd\u96e2\u8d70\u6388\u696d\u306b\u95a2\u3059\u308b\u7814\u7a76 : 60m\u8d70\u30bf\u30a4\u30e0\u3001\u6700\u9ad8\u901f\u5ea6\u3001\u6700\u9ad8\u6b69\u5e45\u3001\u6700\u9ad8\u6b69\u6570\u983b\u5ea6\u306e\u77ed\u7e2e\u91cf\u306b\u3064\u3044\u3066",

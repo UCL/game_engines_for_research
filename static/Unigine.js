@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"On GPU pass-through performance for cloud gaming: Experiments and analysis",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unigine",
     "Link":"https:\/\/doi.org\/10.1109\/netgames.2013.6820614"
   },
   {
@@ -15,13 +15,13 @@ const papers = {
   {
     "Title":"Evaluation of Power Consumption of Entry-Level and Mid-Range Multi-Core Mobile Processor",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unigine",
     "Link":"https:\/\/doi.org\/10.1145\/3462676.3462682"
   },
   {
     "Title":"Increasing realism of animated grass in real-time game environments",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2787626.2787660"
   },
   {

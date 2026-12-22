@@ -13,21 +13,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21153\/ps2017vol3no1art650"
   },
   {
-    "Title":"Game Development with Ren'Py: Introduction to Visual Novel Games Using Ren'Py, TyranoBuilder, and Twine",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4920-8"
-  },
-  {
     "Title":"Twine and Generative AI in Interactive Learning Ecosystems: A Framework for AI-Assisted Narrative Game Design in Higher Education",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-30784-2_36"
   },
   {
     "Title":"Untangling Twine: A Platform Study",
     "Citations":44,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2013i1.693"
   },
   {
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"Twitchy Twine Tales: Building a Text Game Live in Online Teaching",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W3094000655"
   },
   {
@@ -99,7 +93,7 @@ const papers = {
   {
     "Title":"5. \u2018How history arrives\u2019: Twine as a minor platform",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1017\/9789048540303.006"
   },
   {
@@ -117,7 +111,7 @@ const papers = {
   {
     "Title":"An interactive research dilemma using Twine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.53962\/z09h-s2e5"
   },
   {
@@ -129,19 +123,19 @@ const papers = {
   {
     "Title":"Teaching Cultural Heritage through a Narrative-based Game",
     "Citations":69,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1145\/3414833"
   },
   {
     "Title":"Twine\u2019s revolution : Democratization, depoliticization, and the queering of game design",
     "Citations":72,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W1695800561"
   },
   {
     "Title":"Interactive Storytelling mit Twine und ChatGPT. Ein Kooperationsprojekt zwischen Schule und Universit\u00e4t zur Nutzung von KI f\u00fcr literarisches Schreiben",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.18716\/ojs\/midu\/2026.1.8"
   },
   {
@@ -183,7 +177,7 @@ const papers = {
   {
     "Title":"Other Eyes: Choose your own digital archaeology paradata adventure",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.11141\/ia.69.10"
   },
   {
@@ -207,13 +201,13 @@ const papers = {
   {
     "Title":"BeadED Adventures: Crafting STEM Learning",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1145\/3294109.3300997"
   },
   {
     "Title":"Modeling computational algorithms using nonlinear storytelling methods of computer game design",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1016\/j.procs.2017.11.169"
   },
   {
@@ -231,13 +225,13 @@ const papers = {
   {
     "Title":"Game Essays as Critical Media and Research Praxis",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine, GameMaker, Unity",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2016i1.767"
   },
   {
     "Title":"Assessing Empathy Across Game Fidelity Levels: A Case Study of 3D and Text-Based Versions of Brukel",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2025i2.2440"
   },
   {
@@ -249,13 +243,13 @@ const papers = {
   {
     "Title":"Creating a Choose-Your-Own-Adventure Library Orientation: The Process of Using a Text-based, Interactive Storytelling Tool to Take your Orientation Virtual",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.33011\/newlibs\/10\/3"
   },
   {
     "Title":"Social Media Integration with Nonlinear Educational Storytelling Application",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1109\/ithet.2018.8424793"
   },
   {
@@ -285,7 +279,7 @@ const papers = {
   {
     "Title":"\u201cA Certain Enemy Robbed Me of My Life\u201d: Medieval Riddles, Digital Transformations, and Pandemic Pedagogy",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.16995\/dm.8177"
   },
   {
@@ -297,13 +291,13 @@ const papers = {
   {
     "Title":"Interactive Fiction in the Humanities Classroom: How to Create Interactive Text Games Using Twine",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.46430\/phen0095"
   },
   {
     "Title":"LEARNING HISTORICAL THINKING THROUGH DESIGN-BASED PEDAGOGY FORMS: A CASE FOR TWINE-MEDIATED TECHNOLOGY ENVIRONMENTS INSIDE CLASSROOMS",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.21125\/iceri.2018.2540"
   },
   {
@@ -315,13 +309,13 @@ const papers = {
   {
     "Title":"Hearing the Voices of the Deserters: Activist Critical Making in Electronic Literature",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W2990770986"
   },
   {
     "Title":"Introduction",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.4324\/9780367855055-1"
   },
   {
@@ -339,7 +333,7 @@ const papers = {
   {
     "Title":"What Are Your Choices? Visualization of the Behavioral Log Analytics Using Interactive Nonlinear Stories",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-72325-4_10"
   },
   {
@@ -373,15 +367,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3172\/bb.5.1.37"
   },
   {
-    "Title":"MisubaTwine CompetiFest 20B",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2732061634"
-  },
-  {
     "Title":"Novel games can come from novice game makers",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1108\/oth-08-2015-0054"
   },
   {
@@ -411,7 +399,7 @@ const papers = {
   {
     "Title":"Training perceptions through play",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.4324\/9780367855055-5"
   },
   {
@@ -447,7 +435,7 @@ const papers = {
   {
     "Title":"Proposal for Solving Smartphone Addiction Using a Narrative-Based Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-72325-4_50"
   },
   {
@@ -507,7 +495,7 @@ const papers = {
   {
     "Title":"Teaching Writers to Think Queerly: Twine, Interactive Narrative, and the Unlearning of Linear Storytelling",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W7165289107"
   },
   {
@@ -519,7 +507,7 @@ const papers = {
   {
     "Title":"Designing a Narrative-Based Game for Suicide Prevention Education",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.13016\/tb6o-yjsu"
   },
   {
@@ -537,7 +525,7 @@ const papers = {
   {
     "Title":"Enriching Ethics Education Through Game Design: A Demonstration of Student Experience",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1145\/3845801"
   },
   {
@@ -555,7 +543,7 @@ const papers = {
   {
     "Title":"STUDENT PROJECTS AS A DESIGN PIPELINE FOR CROSS-CURRICULAR GAME-BASED LEARNING RESOURCES: LESSONS FROM WELSH CURRICULUM-ALIGNED PRACTICE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/doi.org\/10.21125\/iceri.2026.0393"
   }
 ]}

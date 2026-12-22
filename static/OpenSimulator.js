@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Game-based learning in an OpenSim-supported virtual environment on perceived motivational quality of learning",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.1080\/1475939x.2017.1308267"
   },
   {
@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"OpenSimulator Interoperability with DRDC Simulation Tools: Compatibility Study",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator, Unity",
     "Link":"https:\/\/openalex.org\/W2749946034"
   },
   {
@@ -123,7 +123,7 @@ const papers = {
   {
     "Title":"Exploring XR Games in English Instruction: A Systematic Review of Empirical Studies",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/doi.org\/10.23977\/aetp.2024.080604"
   }
 ]}

@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"War and Its Remembrance: The Perspective from Japan",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/17419160601017727"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

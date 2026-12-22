@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/ijgi13070241"
   },
   {
-    "Title":"Revolutionizing Multiplayer Gaming: A Deep Dive into VisionXO, a 3D Multiplayer Tic-Tac-Toe Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-85923-6_20"
-  },
-  {
     "Title":"Benchmark data and code: RealityKit versus a visually calibrated Metal renderer on Apple silicon",
     "Citations":0,
     "Game Engine - Actual":"RealityKit",

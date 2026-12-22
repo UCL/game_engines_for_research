@@ -1,23 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"United States Exercise \u201cSnowdrop\u201d, 1948 [Summarised from an article in the New York Times, 7 February 1948.]",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0032247400044752"
-  },
-  {
-    "Title":"Tiny tunes book",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7139431409"
-  },
-  {
-    "Title":"Automotive Associations in Post\u2013New Wave Films by Czech Directors",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/19346018.75.3.02"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

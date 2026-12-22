@@ -1,24 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Enhancing strategic basketball decisions using a bipolar complex fuzzy multi criteria group decision making framework",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s41598-026-42277-6"
-  },
-  {
-    "Title":"Reflections on Animals, Property, and the Law and Rain Without Thunder",
-    "Citations":65,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1561566394"
-  },
-  {
-    "Title":"Censusing Pheasants by Detonations",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3796196"
-  },
-  {
     "Title":"Hunting in the jungle with gun and guide after large game; adapted from \"Les animaux sauvages,\" by Warren F. Kellogg ...",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -33,56 +15,14 @@ const papers = {
   {
     "Title":"Aroma Release of Olfactory Displays Based on Audio-Visual Content",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.3390\/app9224866"
-  },
-  {
-    "Title":"Mansfield\u2019s \u2018Writing Game\u2019 and World War One",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9780748695355-006"
   },
   {
     "Title":"Instream Flow Incremental Methodology (IFIM) for Modelling Fish Habitat",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14796\/jwmm.r176-01"
-  },
-  {
-    "Title":"Feeling the narrative control(ler): Casual art games as trauma therapy",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18778\/2391-8551.08.07"
-  },
-  {
-    "Title":"Threatening Whiteness: \u201cAngry Russell\u201d and the Rhetoricity of Race",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/02773945.2021.1877802"
-  },
-  {
-    "Title":"Valida\u00e7\u00e3o de uma estrutura de an\u00e1lise ofensiva no basquetebol baseada no sequenciamento de din\u00e2micas de cria\u00e7\u00e3o de espa\u00e7o",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.11606\/d.39.2016.tde-30052016-160418"
-  },
-  {
-    "Title":"Basketball in America",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315043869"
-  },
-  {
-    "Title":"From Carlin's Seven to Bono's One: The Federal Communications Commission's Regulation of Those Words You Can Never Say on Broadcast Television",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1503180961"
-  },
-  {
-    "Title":"Choose Your Arsenal",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6917-6_4"
   },
   {
     "Title":"Towards a User-Friendly System for Environmental Sound Synthesis in Games",
@@ -97,28 +37,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1566755608"
   },
   {
-    "Title":"The Battle of Little Round Top: An Analysis of Battle Alternatives Through Commercial Wargames",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1892665178"
-  },
-  {
-    "Title":"The Parade Square",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2244197442"
-  },
-  {
     "Title":"Study of Graphic Engine Arithmetic and Application",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2360686412"
-  },
-  {
-    "Title":"The Date Selection of Lanzhou International Marathon Race Based on Meteorological Condition",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2383098979"
   },
   {
     "Title":"Days of Thunder (2010 Video Game)",
@@ -133,28 +55,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/b22247-10"
   },
   {
-    "Title":"The Waste Land",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781351111119-7"
-  },
-  {
-    "Title":"The Waste Land \uc5d0 \ub300\ud55c \ud504\ub85c\uc774\ub4dc\uc801 \uc811\uadfc: \ucd08-\uc790\uc544\uc758 \uc804\ubcf5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3161111078"
-  },
-  {
     "Title":"First Grade",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1086\/453103"
-  },
-  {
-    "Title":"Images in T.S. Eliot\u2019s the Waste Land",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20431\/2347-3134.0407014"
   },
   {
     "Title":"Chanting Cupcake",
@@ -167,12 +71,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31250\/2618-8600-2023-2(20)-139-162"
-  },
-  {
-    "Title":"Null Subjects",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/9781108973021.021"
   },
   {
     "Title":"Seminole",
@@ -205,34 +103,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W143746446"
   },
   {
-    "Title":"Copia and the Discourse of Abundance in Cross-Cultural Exchange",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1506804125"
-  },
-  {
-    "Title":"The Historical Development of Sexual Assault Policy at the University of Saskatchewan: An Institutional Ethnography",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2168499975"
-  },
-  {
-    "Title":"Cannibalism and infertility among the Lillooet, Thompson and Shuswap : the shaman as a sexual mediator",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14288\/1.0093153"
-  },
-  {
     "Title":"Takeshi Kitano",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/obo\/9780199791286-0356"
-  },
-  {
-    "Title":"Chop Suey",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7250281113"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

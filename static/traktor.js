@@ -5,18 +5,6 @@ const papers = {
     "Citations":8,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.52985\/insyst.v4i1.191"
-  },
-  {
-    "Title":"Level 4 \u2013 Teach like a Game-Designer",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-658-45130-1_5"
-  },
-  {
-    "Title":"X-traktor: A Rookie Robot, Simple, Yet Complex, Impeccably Designed, a Very Innovative Multidisciplinary Engineering Masterpiece",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W823076897"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

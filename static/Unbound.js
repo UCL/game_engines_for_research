@@ -9,38 +9,14 @@ const papers = {
   {
     "Title":"Learning programming with serious games",
     "Citations":49,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4108\/trans.gbl.01-06.2013.e6"
-  },
-  {
-    "Title":"RebirthDay Attack: Reviving DNS Cache Poisoning with the Birthday Paradox",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3719027.3744832"
   },
   {
     "Title":"Robotic pursuit evasion problem in a constrained game area using deep reinforcement learning and self-play training",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21203\/rs.3.rs-6279213\/v1"
-  },
-  {
-    "Title":"Analisis Pengalaman Pengguna melalui Kata Kunci pada Video Game \u201cA Space for the Unbound\u201d Berdasarkan Ulasan Steam",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36262\/dpj.v4i2.1293"
-  },
-  {
-    "Title":"Raya\u2019s Psychological Individuation in A Space for the Unbound: A Jungian Analysis",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26740\/nld.v6n2.p177-189"
-  },
-  {
-    "Title":"Space and depth-related enhancements of the history-ADS strategy in game playing",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/cig.2015.7317956"
   },
   {
     "Title":"IMERSI DAN NOSTALGIA DALAM GAME A SPACE FOR THE UNBOUND",
@@ -61,46 +37,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W16785007"
   },
   {
-    "Title":"Intimacy Unbound: Exploring the Role of Improvisation in Online Communication and Its Influence on Address Patterns",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54254\/2753-7048\/54\/20241629"
-  },
-  {
-    "Title":"\u2018I don\u2019t believe you...you\u2019re a liar\u2019: the fabulatory function of Bob Dylan",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1482530309"
-  },
-  {
-    "Title":"The shoe and the American president",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003010319-2"
-  },
-  {
     "Title":"Title not found",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7588\/worllitetoda.93.2.0087"
-  },
-  {
-    "Title":"TRANSLATION STRATEGIES AND ACCURACY OF CONNOTATIVE NOUN PHRASES IN \u201cA SPACE FOR THE UNBOUND\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32722\/epi.v22i2.7985"
-  },
-  {
-    "Title":"Diversity of immersion mechanics in video ludic novels",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7037379168"
-  },
-  {
-    "Title":"Exploring Raya\u2019s Mental State In The Game A Space For The Unbound (2021)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7113126293"
   },
   {
     "Title":"AN ANALYSIS OF THE CULTURAL REPRESENTATION IN\"A SPACE FOR THE UNBOUND\u201d VIDEO GAME",
@@ -127,40 +67,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.51698\/tripodos.2026.59.08"
   },
   {
-    "Title":"Deiksis pada Cerita dalam Gim Video Buatan Indonesia A Space for the Unbound",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36312\/panthera.v6i4.1496"
-  },
-  {
-    "Title":"The Monitorability-Welfare Frontier of Latent Agent Communication: Involuntary Contextual Leakage vs. Adaptive Spectral KV Evasion",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25225661"
-  },
-  {
     "Title":"Pervasive Games with Persistent Worlds",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-17632-1_1"
-  },
-  {
-    "Title":"A Defiant Sociologist and His Craft: Jan Breman An Appreciation and a Conversation",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/dech.12252"
-  },
-  {
-    "Title":"From the Editors",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/jaal.442"
-  },
-  {
-    "Title":"Book Reviews",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1540-6563.1998.tb01399.x"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

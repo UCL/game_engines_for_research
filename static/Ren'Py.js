@@ -57,14 +57,8 @@ const papers = {
   {
     "Title":"Improving Students\u2019 self-directed learning through visual novel games: its effectiveness and potential",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.15294\/ijcets.v12i1.15307"
-  },
-  {
-    "Title":"Game Development with Ren'Py: Introduction to Visual Novel Games Using Ren'Py, TyranoBuilder, and Twine",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4920-8"
   },
   {
     "Title":"Pembuatan Game Visual Novel Sebagai Media Perkuliahan Menggunakan Ren\u2019Py Berbasis Android",
@@ -85,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32672\/jnkti.v8i1.8487"
   },
   {
-    "Title":"Penggunaan Metode MDLC dalam Pengembangan Game Visual Novel Anastasia Love Story berbasis Ren'Py",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.53842\/juki.v7i2.1609"
-  },
-  {
     "Title":"Rancang Bangun Aplikasi Game Edukasi Pembelajaran Aksara Lampung \"Ajo dan Atu - Belajar Aksara Lampung \", berbasis Android dengan Sistem Multi-Ending Menggunakan Engine Ren\u2019Py",
     "Citations":14,
     "Game Engine - Actual":"Ren'Py",
@@ -99,19 +87,19 @@ const papers = {
   {
     "Title":"From hypertext to hyperdimension Neptunia: The future of VR visual novels: The potentials of new technologies for branching-path narrative games",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py, Unity",
     "Link":"https:\/\/doi.org\/10.1109\/vsmm.2017.8346298"
   },
   {
     "Title":"PERANCANGAN DAN PEMBUATAN VISUAL NOVEL SEJARAH KH. AHMAD DAHLAN SEBAGAI MEDIA PEMBELAJARAN BERBASIS ANDROID",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.36341\/rabit.v3i2.444"
   },
   {
     "Title":"PERANCANGAN GAME EDUKASI VISUAL NOVEL BERTEMA PERUBAHAN IKLIM MENGGUNAKAN REN\u2019PY BERBASIS PYTHON",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.36341\/rabit.v10i2.6196"
   },
   {
@@ -135,7 +123,7 @@ const papers = {
   {
     "Title":"Designing Mobile Educational Games on Voter\u201fs Education: A Tale of Three Engines",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py, AndEngine, Usbong",
     "Link":"https:\/\/doi.org\/10.7763\/ijeeee.2013.v3.259"
   },
   {
@@ -171,19 +159,19 @@ const papers = {
   {
     "Title":"Penerapan Metode Logika Fuzzy dalam mengolah pilihan pada Game Visual Novel Informasi Penerimaan Mahasiswa Baru Fakultas Ilmu Komputer Universitas Muhammadiyah Riau sebagai Sarana Evaluasi Mandiri",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.37859\/jf.v10i1.1914"
   },
   {
     "Title":"Visual Novel Media in Enhancing Intermediate Japanese Reading Comprehension",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.5220\/0007173707100715"
   },
   {
     "Title":"Educational potential of visual novels in remedial and developmental work",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.32744\/pse.2023.3.24"
   },
   {
@@ -201,7 +189,7 @@ const papers = {
   {
     "Title":"Game Edukasi Visual Novel Bermain Pantun dan Peribahasa Menggunakan Ren'py Berbasis Python",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.47065\/josyc.v4i1.2582"
   },
   {
@@ -231,7 +219,7 @@ const papers = {
   {
     "Title":"Visual Novel Based Education in English Literature",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W4366835531"
   },
   {
@@ -243,7 +231,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Cerita Rakyat Ande-Ande Lumut Berbasis Game Visual Novel Menggunakan Ren\u2019py",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7218490328"
   },
   {
@@ -279,7 +267,7 @@ const papers = {
   {
     "Title":"Tracks in Snow: A Digital Play About Judaism and Home",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W3196284535"
   },
   {
@@ -297,19 +285,13 @@ const papers = {
   {
     "Title":"Proses Pembuatan Interactive Story-Telling Visual Novel Newsgame: Jakarta Trip (Kajian Kemacetan Jakarta)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W2925048730"
-  },
-  {
-    "Title":"Konzeption und Entwicklung eines Stat-Raising Spiels",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2949454975"
   },
   {
     "Title":"Development of a Game for High School Students on Politics",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.1109\/laclo49268.2019.00014"
   },
   {
@@ -327,7 +309,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME INTERAKTIF VISUAL NOVEL REN\u2019PY BERBASIS PEMBANGUNAN AKHLAK UNTUK ANAK - ANAK",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.31602\/jssi.v2i3.16390"
   },
   {
@@ -339,7 +321,7 @@ const papers = {
   {
     "Title":"IMMERSIVE NARRATIVE GAMES FOR SUPPORTING ANTI-BULLYING",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7110564645"
   },
   {
@@ -369,7 +351,7 @@ const papers = {
   {
     "Title":"EDUKASI PENTINGNYA PENGGUNAAN TRANSPORTASI UMUM MENGGUNAKAN GAME VISUAL NOVEL",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7132877299"
   },
   {
@@ -399,19 +381,19 @@ const papers = {
   {
     "Title":"Implementasi Ren\u2019py pada Game Visual Novel Tempat Bersejarah Kabupaten Demak",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.25157\/jsig.v4i2.5929"
   },
   {
     "Title":"Rancang Bangun Game Edukasi Berbasis Visual Novel sebagai Media Pembelajaran Bahasa Indonesia di SMP Negeri 1 Banjarsari",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.61132\/neptunus.v4i3.1785"
   },
   {
     "Title":"The history of software engineering as the basis for computer games in the visual novel genre",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.55056\/cssesw2025\/paper37"
   },
   {
@@ -423,7 +405,7 @@ const papers = {
   {
     "Title":"Applying Self-Determination Theory in an Interactive Visual Novel for Folklore Preservation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.1109\/ies71033.2026.11702746"
   },
   {
@@ -435,7 +417,7 @@ const papers = {
   {
     "Title":"Game Edukasi Menggunakan Ren\u2019Py Dengan User Centered Design Studi Kasus Mata Pelajaran Bahasa Indonesia = Educational Game Using Ren\u2019Py with User-Centered Design: A Case Study of Indonesian Language Subject",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7217135020"
   },
   {
@@ -453,7 +435,7 @@ const papers = {
   {
     "Title":"Mihrage: Visual Novel Interativa para o Ensino de Programa\u00e7\u00e3o e Conscientiza\u00e7\u00e3o sobre Viol\u00eancia de G\u00eanero",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames_estendido.2026.26404"
   },
   {
@@ -477,7 +459,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Visual Novel Edukasi Kebersihan Lingkungan",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7238589238"
   },
   {

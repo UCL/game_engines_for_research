@@ -39,13 +39,13 @@ const papers = {
   {
     "Title":"Enhancing Engineering Education in the Roblox Metaverse: Utilizing chatGPT for Game Development for Electrical Machine Course",
     "Citations":51,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.18517\/ijaseit.13.3.18458"
   },
   {
     "Title":"Sentiment Analysis of Roblox Game Reviews Using Support Vector Machine Method",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.33395\/sinkron.v9i4.15272"
   },
   {
@@ -87,7 +87,7 @@ const papers = {
   {
     "Title":"Analisis Faktor-Faktor yang Mempengaruhi Intensitas Bermain Game Roblox pada Remaja",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.47134\/pjp.v3i3.5701"
   },
   {
@@ -111,7 +111,7 @@ const papers = {
   {
     "Title":"Search-Aware Reinforcement Learning for Multi-Component Query Understanding in Roblox Game Search",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2609.30177"
   },
   {
@@ -129,13 +129,13 @@ const papers = {
   {
     "Title":"Representasi Gaya Bicara dan Perilaku Anak-anak SD dari Game Online Roblox",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.30997\/karimahtauhid.v4i8.20161"
   },
   {
     "Title":"Solving the Content Gap in Roblox Game Recommendations: LLM-Based Profile Generation and Reranking",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2502.06802"
   },
   {
@@ -165,7 +165,7 @@ const papers = {
   {
     "Title":"Pengaruh Perilaku Pengguna Pada Keputusan Pembelian Item Virtual Game Roblox Di Itemku.Com",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7217599992"
   },
   {
@@ -189,7 +189,7 @@ const papers = {
   {
     "Title":"Improving Parent-Child Co-play in a Roblox Game",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-27818-1_62"
   },
   {
@@ -201,14 +201,8 @@ const papers = {
   {
     "Title":"8. From Memes to Logos: Commercial Detours in the Game of Roblox",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.18574\/nyu\/9781479831746.003.0009"
-  },
-  {
-    "Title":"Best Computer For Roblox",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3150844088"
   },
   {
     "Title":"Analysis of Creativity Differences Among Roblox Creators Utilizing Game GenAI",
@@ -225,7 +219,7 @@ const papers = {
   {
     "Title":"A Maqasid Sharia Analysis of Item Purchase Practices in the Roblox Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.17773907"
   },
   {
@@ -249,7 +243,7 @@ const papers = {
   {
     "Title":"Analisis Faktor-Faktor yang Mempengaruhi Perilaku Keuangan Pemain Game Roblox pada Generasi Z",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.47467\/alkharaj.v8i3.11283"
   },
   {
@@ -273,7 +267,7 @@ const papers = {
   {
     "Title":"Peran Interaksi Kolaboratif dalam Game Roblox Terhadap Keterampilan Empati pada Gen Z",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.17605\/osf.io\/vsk4c"
   },
   {
@@ -345,19 +339,19 @@ const papers = {
   {
     "Title":"Hubungan Intensitas Bermain Game Online Roblox Dengan Keterampilan Sosial Pada Anggota Komunitas Discord Roblox Indonesia",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7204859504"
   },
   {
     "Title":"Aktivitas Game Online Dalam Menarik Minat Mahasiswa Bermedia Sosial (Studi Kasus: Pada Game Online Roblox)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.57250\/ajsh.v6i2.3127"
   },
   {
     "Title":"Parental Assistance Strategies to Enhance Children\u2019s Creativity Using the Online Game Roblox",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.24036\/spektrumpls.v14i3.138110"
   },
   {
@@ -411,7 +405,7 @@ const papers = {
   {
     "Title":"KONFORMITAS SEBAGAI PREDIKTOR IMPULSIVE BUYING PADA DEWASA AWAL PENGGUNA GAME ROBLOX",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7216222100"
   },
   {
@@ -447,7 +441,7 @@ const papers = {
   {
     "Title":"ALIH WAHANA DONG\u00c9NG SANGKURIANG KANA M\u00c9DIA GAME ROBLOX: Ulikan Intertekstual",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7219418162"
   },
   {
@@ -469,21 +463,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7222366798"
   },
   {
-    "Title":"Pengembangan Game Horor First Person Perspective (FPP) University Story Menggunakan Roblox Studio",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32409\/jikstik.25.3.4076"
-  },
-  {
     "Title":"Komunikasi Toksik Pada Anak dalam Platform Game Online Roblox",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7223432704"
   },
   {
     "Title":"Ruang kreatif dalam game digital: Analisis pemanfaatan roblox untuk kreativitas dan nilai ekonomi",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7225289216"
   },
   {
@@ -501,7 +489,7 @@ const papers = {
   {
     "Title":"TOGARDEN: Game Edukasi Tanaman Obat Keluarga Berbasis Roblox Menggunakan Metode Game Development Life Cycle",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.30591\/smartcomp.v15i4.10410"
   },
   {
@@ -543,13 +531,13 @@ const papers = {
   {
     "Title":"The Grammar of Micro-Narratives: Sentence Variety in the Descriptions of Roblox Games: Tata Bahasa Narasi Mikro: Keragaman Kalimat dalam Deskripsi Game Roblox",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7252643413"
   },
   {
     "Title":"Game Edukasi Kuis Roblox dengan Mekanisme Giliran dan Eliminasi untuk Siswa Sekolah Dasar",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7252798232"
   },
   {

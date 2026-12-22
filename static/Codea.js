@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Chain-Wide Efficiency in Industrial and Supply Chains: A Review of Definitions, Efficiency\u2013Resilience Linkages, and Measurement Approaches",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/systems14111450"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

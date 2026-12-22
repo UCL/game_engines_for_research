@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"User experience evaluation of 2D side-scrolling game developed using Overlap2D game editor and LibGDX game engine",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/doi.org\/10.23919\/mipro.2018.8400284"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"The development of \u201cI Sangging Lobangkara\u201d balinese folklore as an android based game",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/doi.org\/10.1088\/1742-6596\/1516\/1\/012012"
   },
   {
@@ -29,12 +29,6 @@ const papers = {
     "Citations":6,
     "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W2781810165"
-  },
-  {
-    "Title":"Java Game Development with LibGDX",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3324-5"
   },
   {
     "Title":"Investigating combinations of machine learning and classification techniques in a game environment",
@@ -45,26 +39,8 @@ const papers = {
   {
     "Title":"An Evaluation of the Framework Libgdx when Developing a Game Prototype for Android Devices.",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W264998901"
-  },
-  {
-    "Title":"APLIKASI GAME RACING \\\"BALAPAN KARAPAN SAPI\\\" PADA SMARTPHONE BERBASIS ANDROID DENGAN MENGGUNAKAN LIBGDX ENGINE",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1021354678"
-  },
-  {
-    "Title":"The LibGDX Framework",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-1500-5_2"
-  },
-  {
-    "Title":"The Implementation of RPG Concept on Breakout Games Using LibGDX Framework",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15575\/join.v6i2.517"
   },
   {
     "Title":"Comparison of capabilities of the Unity environment and LibGDX in terms of computer game development",
@@ -79,15 +55,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.15421\/40270636"
   },
   {
-    "Title":"The LibGDX Framework",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3324-5_2"
-  },
-  {
     "Title":"Software Development Based on the LibGDX Physics Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W2350580681"
   },
   {
@@ -99,7 +69,7 @@ const papers = {
   {
     "Title":"Cross-platform mobile game development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W2598775021"
   },
   {
@@ -107,12 +77,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W2617291163"
-  },
-  {
-    "Title":"Android aplikacija logi\u010dke igre stabla i \u0161atori",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2909369416"
   },
   {
     "Title":"Game-based learning approach for learning",
@@ -133,15 +97,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.62051\/ijcsit.v4n3.06"
   },
   {
-    "Title":"\u0391\u03bd\u03ac\u03c0\u03c4\u03c5\u03be\u03b7 \u03c0\u03b1\u03b9\u03b3\u03bd\u03af\u03bf\u03c5 \u03bc\u03b5 \u03b5\u03b9\u03ba\u03cc\u03bd\u03b5\u03c2 (puzzle) \u03c0\u03c1\u03bf\u03b5\u03c1\u03c7\u03cc\u03bc\u03b5\u03bd\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf \u03ba\u03bf\u03b9\u03bd\u03c9\u03bd\u03b9\u03ba\u03cc \u03b4\u03af\u03ba\u03c4\u03c5\u03bf \u03a4witter \u03b3\u03b9\u03b1 \u03c4\u03bf \u03bb\u03b5\u03b9\u03c4\u03bf\u03c5\u03c1\u03b3\u03b9\u03ba\u03cc \u03c3\u03cd\u03c3\u03c4\u03b7\u03bc\u03b1 Android",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26258\/heal.hua.6835"
-  },
-  {
     "Title":"Gamificaci\u00f3n de Microprocesadores",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W7169980523"
   },
   {

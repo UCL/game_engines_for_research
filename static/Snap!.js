@@ -31,21 +31,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.71086\/iajir\/v11i2\/iajir1108"
   },
   {
-    "Title":"SNaP 2: The Evolution of a Board Game for Smart Nature Environments",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3341215.3356281"
-  },
-  {
-    "Title":"Improving Arabic Vocabulary among Form 2 Students at Temerloh Distric, Pahang using the 'Snap Card' Game",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37134\/sibawayh.vol5.2.5.2024"
-  },
-  {
     "Title":"Snap & play: auto-generate personalized find-the-difference mobile game",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2072298.2071921"
   },
   {
@@ -57,62 +45,14 @@ const papers = {
   {
     "Title":"Minecraft, The New Border Of The Snap World",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.1109\/andescon56260.2022.9989767"
-  },
-  {
-    "Title":"Oh, Snap! Instagram for SLPs",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1044\/leader.gs.20012015.np"
-  },
-  {
-    "Title":"Windows XP in a Snap (Sams Teach Yourself)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2746465136"
   },
   {
     "Title":"SNaP 2: The Evolution of a Board Game for Smart Nature Environments",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3162105709"
-  },
-  {
-    "Title":"Golden Eagles Snap Nine Game Losing Streak with Big 68-65 Conference Win over Bemidji State",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3204559584"
-  },
-  {
-    "Title":"Entretenimento e consumo: adquirindo bens digitais e criando distin\u00e7\u00e3o social no game Marvel Snap",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47456\/simbitica.v12i2.46681"
-  },
-  {
-    "Title":"BENS DIGITAIS, CONSUMO E ENTRETENIMENTO: UM ESTUDO DE ABORDAGEM QUALITATIVA COM USU\u00c1RIOS DO GAME MARVEL SNAP",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14244\/2179-1465.rg.2025v16p315-336"
-  },
-  {
-    "Title":"SNAP, SNAP, FLASH, CONCURRENT, GOOSE The Data Set Instant Copy Game.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W5786422"
-  },
-  {
-    "Title":"Using Ive-Snap card game to improve year 4 students\u2019 memorisation of past simple irregular verbs",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7124180700"
-  },
-  {
-    "Title":"NFL Game Length 2025-2026: 465 Games Timed from Kickoff to Last Snap",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25286815"
   },
   {
     "Title":"Efficacy and Safety of a Video Game\u2013Like Digital Therapy Intervention for Chinese Children With Attention-Deficit\/Hyperactivity Disorder: Single-Arm, Open-Label Pre-Post Study",
@@ -129,7 +69,7 @@ const papers = {
   {
     "Title":"Field of View Restriction and Snap Turning as Cybersickness Mitigation Tools",
     "Citations":32,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/tvcg.2024.3470214"
   },
   {
@@ -149,12 +89,6 @@ const papers = {
     "Citations":22,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icdcs47774.2020.00060"
-  },
-  {
-    "Title":"`I'm gonna beat you!' SNAP!: an observational paradigm for assessing young children's disruptive behaviour in competitive play",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/1469-7610.00041"
   },
   {
     "Title":"Mind Game for Cover Steganography: A Refuge",
@@ -193,12 +127,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/dessert50317.2020.9125023"
   },
   {
-    "Title":"Game theoretical analysis of Atomic Cross-Chain Swaps",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4394629460"
-  },
-  {
     "Title":"Photogeist: an augmented reality photography game",
     "Citations":7,
     "Game Engine - Actual":"Not stated",
@@ -219,20 +147,8 @@ const papers = {
   {
     "Title":"Kids Save Lives by Learning through a Serious Game",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Snap!",
     "Link":"https:\/\/doi.org\/10.3390\/mti7120112"
-  },
-  {
-    "Title":"Game addiction and severity of ADHD symptoms among adolescent ADHD patients",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.58837\/chula.cmj.66.1.9"
-  },
-  {
-    "Title":"Innovative, wearable snap connector technology for improved device networking in electronic garments",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1117\/12.719974"
   },
   {
     "Title":"Working time among video game developers 2004-2014: Summary Report",
@@ -247,15 +163,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55549\/epess.1381977"
   },
   {
-    "Title":"Development and Evaluation of the Card Game for Children's Sugar Intake Reduction",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jneb.2019.05.433"
-  },
-  {
     "Title":"PROGRAMMING FOR GIRLS: A GAME-BASED APPROACH THAT DEPLOYS DESIGN THINKING PRINCIPLES",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Snap!",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2020.1716"
   },
   {
@@ -295,12 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5815\/ijieeb.2021.01.03"
   },
   {
-    "Title":"Snap launches gaming platform, looks to cash in on 'Fortnite' effect",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3195480215"
-  },
-  {
     "Title":"Increased Snap Counts Were Not Seen Prior to Lisfranc Injuries in the National Football League",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -319,34 +223,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/9781003386865-8"
   },
   {
-    "Title":"Analysis of Different Monetization Models That Are in the Video Game Industry and Their Real-Life Applications",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.58445\/rars.1534"
-  },
-  {
-    "Title":"The explosive power of the arms and legs and their relationship to performing the skill of snap shooting with the handball",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54702\/2708-3454.1586"
-  },
-  {
-    "Title":"Comprehensive Assessment Instrument for Game-Based Learning to Enhance Understanding of 'Vakkiyam Vagaigal\u2019 in Tamil Grammar",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37134\/jvt.vol5.2.3.2024"
-  },
-  {
     "Title":"Efficacy of a Digital Game-Based Intervention for Children With Clinical and Subclinical Attention-Deficit\/Hyperactivity Disorder: An 8-Week Randomized Controlled Trial (Preprint)",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/preprints.92767"
-  },
-  {
-    "Title":"Snap Count vs. Peak Power Output Over the Course of a Football Season",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7131602711"
   },
   {
     "Title":"A feasibility trial of digital game intervention in Chinese children vulnerable to ADHD",
@@ -357,26 +237,14 @@ const papers = {
   {
     "Title":"Perancangan Kerangka Kerja Procedural Map Generation Berbasis Modular-Rule untuk Optimasi Performa Runtime pada Game Tactical Shooter",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.32975741"
   },
   {
     "Title":"Feasibility, Safety, and Preliminary Outcome of Focus Run, a Game-Based Digital Therapeutic for Children with ADHD: A Prospective Single-Arm Pilot Study (Preprint)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/94736"
-  },
-  {
-    "Title":"STEM Learning with Solar Kits and Snap Circuits to Improve Elementary Students\u2019 Understanding of Electricity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7226019750"
-  },
-  {
-    "Title":"Machine Learning-Based Stability Prediction for Magnet Packing in the Game Kluster",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21203\/rs.3.rs-11733631\/v1"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

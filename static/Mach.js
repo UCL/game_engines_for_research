@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Using the Machiavellianism instrument to predict trustworthiness in a bargaining game",
-    "Citations":531,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0167-4870(01)00067-8"
-  },
-  {
-    "Title":"Neural correlates of Machiavellian strategies in a social dilemma task",
-    "Citations":114,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.bandc.2013.02.012"
-  },
-  {
     "Title":"The RAD: Making Racing Games Equivalently Accessible to People Who Are Blind",
     "Citations":81,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3173574.3174090"
-  },
-  {
-    "Title":"Design of transmission line driven slot waveguide Mach-Zehnder interferometers and application to analog optical links",
-    "Citations":85,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1364\/oe.18.016902"
   },
   {
     "Title":"Personality and situational factors differently influence high Mach and low Mach persons\u2019 decisions in a social dilemma game",
@@ -39,7 +21,7 @@ const papers = {
   {
     "Title":"Brightness of the glare illusion",
     "Citations":33,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1394281.1394297"
   },
   {
@@ -55,34 +37,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.22330\/heb\/331\/039-048"
   },
   {
-    "Title":"Group Composition and Machiavellianism",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2466\/pr0.1981.49.3.783"
-  },
-  {
-    "Title":"How to make a video game Easter Egg: legal tips and tricks",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jiplp\/jpz107"
-  },
-  {
     "Title":"Hypersonic Vehicles: State-of-the-Art and Potential Game Changers for Future Warfare",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2531025390"
-  },
-  {
-    "Title":"The Cooperative Learning Model of the Make a Match Method to Increase the Learning Output",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20961\/shes.v3i4.53292"
-  },
-  {
-    "Title":"The Universe as a Computer Game, from Virtual to Actual Reality",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12775\/setf.2018.007"
   },
   {
     "Title":"Investigating the Effects of Trend Lines with the Microworld GridRail",
@@ -103,22 +61,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W127401795"
   },
   {
-    "Title":"Komparace vybran\u00fdch parametr\u016f hern\u00edho v\u00fdkonu v modifikovan\u00fdch form\u00e1ch fotbalu",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3010551556"
-  },
-  {
     "Title":"Atomix for Microsoft Kinect for Windows",
     "Citations":0,
     "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W7135599380"
-  },
-  {
-    "Title":"The analysis of individual gaming performance offensive central midfielder in football.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135699079"
   },
   {
     "Title":"Stochastic Fluid-Structure-Topology Interactions: Rigorous Homogenization and Lasry-Lions Optimal Control of Fractional SPDEs via Kunita Flows",
@@ -133,34 +79,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2514\/3.60220"
   },
   {
-    "Title":"Reusability report: Comparing gradient descent and Monte Carlo tree search optimization of quantum annealing schedules",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s42256-022-00535-y"
-  },
-  {
-    "Title":"Aberrant self-promotion versus Machiavellianism: a differentiation of constructs",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1920680348"
-  },
-  {
     "Title":"Experimental study of Stagnation Pressure Reaction Control for mid-calibre non-spinning projectiles",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.ast.2020.106449"
-  },
-  {
-    "Title":"Helyzetbe hozni vagy helyzetbe ker\u00fclni",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2263087512"
-  },
-  {
-    "Title":"The importance of monitoring vergence eye movements for solutions using virtual technologies",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4302\/plp.v12i2.1015"
   },
   {
     "Title":"An\u00e0lisi i quantificaci\u00f3 de les accions i el temps de joc en l'hoquei sobre patins en equips de l'OK Lliga",
@@ -169,21 +91,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2279067196"
   },
   {
-    "Title":"Preliminary Systems Design Trade Analysis \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b19671-12"
-  },
-  {
     "Title":"A ragdoll-less approach to physical animations of characters in vehicles",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3306307.3328146"
   },
   {
     "Title":"Development of a flight simulator for lowend computers",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1201\/9781003324539-40"
   },
   {
@@ -191,30 +107,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W4405418833"
-  },
-  {
-    "Title":"Online Medicine Delivery App: Benefits, Features & Development Cost",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.17863361"
-  },
-  {
-    "Title":"BA TAY M\u1ed8T NH\u1ecaP \u2014 Di\u1ec5n ca V\u0103n \u2013 Th\u01a1 \u00b7 CPU, GPU, QPU v\u00e0 t\u1ea7ng trung gian \u0111i\u1ec1u ph\u1ed1i t\u00e1c v\u1ee5 lai",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25262175"
-  },
-  {
-    "Title":"NGHE NH\u1ecaP M\u1ede KH\u00d3A \u2014 Di\u1ec5n ca V\u0103n \u2013 Th\u01a1 \u00b7 Thu\u1eadt to\u00e1n Shor: t\u00ecm chu k\u1ef3, ph\u00e2n t\u00edch th\u1eeba s\u1ed1 v\u00e0 m\u1eadt m\u00e3 RSA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25266108"
-  },
-  {
-    "Title":"L\u1ed7 h\u1ed5ng tr\u00ean b\u1ee9c t\u01b0\u1eddng v\u00e0 gi\u1ecdt n\u01b0\u1edbc m\u1eaft c\u1ee7a ng\u01b0\u1eddi th\u1ea7y",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25467096"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

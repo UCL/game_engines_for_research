@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Produ\u00e7\u00e3o e avalia\u00e7\u00e3o de um jogo did\u00e1tico usando de an\u00e1lises fatoriais para reconhecimento de padr\u00f5es",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"001 Game Creator",
     "Link":"https:\/\/doi.org\/10.33448\/rsd-v11i15.36696"
   }
 ]}

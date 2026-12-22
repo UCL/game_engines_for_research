@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Development of a 3D Game Engine Radish and Its Application to Architecture Comparisons",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Radish, jMonkeyEngine",
     "Link":"https:\/\/doi.org\/10.9762\/digraj.4.1_1"
   },
   {
@@ -35,12 +35,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"jMonkeyEngine",
     "Link":"https:\/\/openalex.org\/W2468923343"
-  },
-  {
-    "Title":"ANALISIS DAN PERANCANGAN PROTOTIPE GAME TURN BASED STRATEGY \"CARDVENTURE\" DENGAN MENGGUNAKAN JAVA 2D DAN JMONKEYENGINE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W947345883"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

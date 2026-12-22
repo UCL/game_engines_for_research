@@ -1,17 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"A Fibonacci Property of Wythoff Pairs",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00150517.1976.12430540"
-  },
-  {
-    "Title":"The Game Changing Utility of EUS-FNA for Pancreatic Evaluation: Not All Pancreas Masses on CT Are Pancreas Tumors!",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14309\/01.ajg.0000598080.00494.73"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

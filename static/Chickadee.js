@@ -1,22 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Classical Spies: American Archaeologists with the OSS in World War II Greece",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W405015660"
-  },
-  {
     "Title":"Habitat Evaluation Procedure (HEP) Report for the Pend Oreille Wetlands Wildlife Project, Technical Report 2002.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2172\/947114"
-  },
-  {
-    "Title":"Studying Native North American Literature: Nature\/Land Relationships and Native (Ojibwe) Ecologue in Louise Erdrich's Birchbark House Series",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3021354994"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

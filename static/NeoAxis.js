@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Perancangan Dan Implementasi Game 3d \u201cWelcome to Javanese\u201d Dengan Tipe Game Simulasi Menggunakan Visual C#",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"NeoAxis",
     "Link":"https:\/\/openalex.org\/W2098167741"
   }
 ]}

@@ -1,24 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Assassin\u2019s Creed, an Analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-23161-2_334"
-  },
-  {
-    "Title":"Modeling, Evaluation and Detection of Jamming Attacks in Time-Critical Wireless Applications",
-    "Citations":131,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tmc.2013.146"
-  },
-  {
-    "Title":"The Jade Gateway to Exergaming: How Socio-Cultural Factors Shape Exergaming Among East Asian Older Adults",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3677106"
-  },
-  {
     "Title":"JGOMAS: New Approach to AI Teaching",
     "Citations":29,
     "Game Engine - Actual":"Not stated",
@@ -39,13 +21,13 @@ const papers = {
   {
     "Title":"Gamification and BIM - The didactic guidance of decentralised interactions of a real-life BIM business game for higher education",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.22260\/isarc2021\/0126"
   },
   {
     "Title":"Understanding BIM through a Simulation Game - Case study of Indian Students subjected to this course",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.22260\/isarc2023\/0044"
   },
   {
@@ -55,33 +37,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-4049-3_52"
   },
   {
-    "Title":"Are Many Heads Better Than One\u2014On Combining Information from Multiple Internet Sources",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-540-85257-5_18"
-  },
-  {
     "Title":"Multi-Agent-System for General Strategic Interaction",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-01665-3_65"
   },
   {
-    "Title":"Verification of JADE Agents Using ATL Model Checking",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15837\/ijccc.2015.5.803"
-  },
-  {
-    "Title":"ADAPTIVE LEARNING OF ASSIMILATION AND ACCOMMODATION FOR INTELLIGENT AGENT SYSTEM",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/9789812709677_0166"
-  },
-  {
     "Title":"JADE - An Experimenting in Distributed Simulation Based Joint Tactical Training",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2108679921"
   },
   {
@@ -89,42 +53,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3660515.3661330"
-  },
-  {
-    "Title":"Jade Seal of Good Omen\u2014\u2014An Analysis of the State Seal Event in Zhezong Reign of Song Dynasty",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2350407673"
-  },
-  {
-    "Title":"Using Game Theory in Information Retrieving",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2391752851"
-  },
-  {
-    "Title":"A Young Girl Becomes a Designer and Goes Global: Succeeding at Twenty-First-Century Skills but Not at School",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9780230106734_4"
-  },
-  {
-    "Title":"AER Club - The devil\u2019s game by Jade D. Redd Gay",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3203694738"
-  },
-  {
-    "Title":"Play to Inspect: How to Help Expert to Inspect UI",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3650104.3652906"
-  },
-  {
-    "Title":"A Cultural-Linguistic Perspective on the Semantics of Chinese \u201cYu\u201d (Jade)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31985\/jcl.101.8"
   },
   {
     "Title":"title.alternative",
@@ -159,7 +87,7 @@ const papers = {
   {
     "Title":"Mayhem in Online Game and Virtual Environment Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"JADE (Java Adaptive Dynamic Environment)",
     "Link":"https:\/\/doi.org\/10.2312\/egs.20011043"
   },
   {
@@ -175,34 +103,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/593732"
   },
   {
-    "Title":"From jammer to gambler: Modeling and detection of jamming attacks against time-critical traffic",
-    "Citations":66,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/infcom.2011.5934989"
-  },
-  {
-    "Title":"The 'Barbarous Old English Jig': The 'Black Joke' in the Eighteenth and Nineteenth Centuries",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W39468358"
-  },
-  {
     "Title":"An Approach for Integrating 3D Virtual Worlds with Multiagent Systems",
     "Citations":27,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/waina.2011.15"
-  },
-  {
-    "Title":"Interest management in agent-based distributed simulations",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/disrta.2003.1242993"
-  },
-  {
-    "Title":"Argumentation based negotiation in multiagent system",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icces.2012.6408525"
   },
   {
     "Title":"Survey: Development and Analysis of a Games-Based Crisis Scenario Generation System",
@@ -217,22 +121,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.65109\/kutw9536"
   },
   {
-    "Title":"A Manual Approach to Mourning",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1632\/pmla.2010.125.2.382"
-  },
-  {
     "Title":"A Framework for Developing Multi-Agent Systems in Ambient Intelligence Scenarios",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2271116565"
-  },
-  {
-    "Title":"Multi-agent based simulation architecture for distribution system regarding PEVs",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/powercon.2014.6993719"
   },
   {
     "Title":"Future Frontier: Ante Up",
@@ -253,30 +145,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2402293347"
   },
   {
-    "Title":"Ebony rising: short fiction of the greater Harlem Renaissance era",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.42-1403"
-  },
-  {
-    "Title":"i-Mode: A Primer",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2348347401"
-  },
-  {
-    "Title":"ATTITUDE OF CHINESE RELIGIONS AND CHRISTIANITY TOWARDS THE ANIMAL KINGDOM: .",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7215015300"
-  },
-  {
-    "Title":"Trends in real-time rendering: an interview with bioware's Ben Earhart",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/1349332.1349336"
-  },
-  {
     "Title":"A Framework for Developing Multi-Agent Systems in Ambient Intelligence Scenarios (Demonstration)",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -295,40 +163,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/978-1-60960-567-4.ch005"
   },
   {
-    "Title":"Bridal Showers Forecast",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2734408198"
-  },
-  {
-    "Title":"Binaural Dinner Date [Live Performance]",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3029771071"
-  },
-  {
     "Title":"Audience Testimonies from Binaural Dinner Date [Live Performance]",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3032849380"
-  },
-  {
-    "Title":"New PS Plus Tiers Won't Include Day One Sony Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.6403470"
-  },
-  {
-    "Title":"IEEE Transactions on Education publication information",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/te.2009.2022216"
-  },
-  {
-    "Title":"Does Genshin *impact* common prosperity? : Empirical Results Based on Panel Data of \"China\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31235\/osf.io\/dfzmh_v3"
   },
   {
     "Title":"RADIO GHOST",

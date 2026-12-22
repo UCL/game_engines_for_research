@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Hur g\u00f6r man egentligen? : Konstruktion av en spelmotor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE, Irrlicht, Horde3D",
     "Link":"https:\/\/openalex.org\/W405666839"
   },
   {
@@ -35,12 +35,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.4028\/www.scientific.net\/amr.926-930.2714"
-  },
-  {
-    "Title":"The Computational Complexity of Fire Emblem Series and similar Tactical Role-Playing Games",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1909.07816"
   },
   {
     "Title":"MSQUASH - An Exergame using the Playstation Move Controller",
@@ -75,7 +69,7 @@ const papers = {
   {
     "Title":"A Study of Testing Tools for the Fatigue Caused by the Stereoscopic Video Considering Temporal and Spatial Characteristics",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.7763\/ijcte.2013.v5.781"
   },
   {
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"Design and Study on Virtual Simulation System about Warship Training",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2362137386"
   },
   {
@@ -123,7 +117,7 @@ const papers = {
   {
     "Title":"Tabula ex-cambio",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.1145\/1631272.1631511"
   },
   {
@@ -147,13 +141,13 @@ const papers = {
   {
     "Title":"The Design and Implementation of an Intelligent Game Engine Based on OGRE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2363577794"
   },
   {
     "Title":"The Design and Implementation of an Intelligent Game Engine Based on OGRE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2364259647"
   },
   {
@@ -175,34 +169,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W272355800"
   },
   {
-    "Title":"New Paths Toward a History of Pennsylvania Outdoor Recreation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/pennhistory.79.4.0463"
-  },
-  {
     "Title":"PENENTUAN DAN SIMULASI GERHANA BULAN DENGAN PEMODELAN 3D MENGGUNAKAN OGRE 3D",
     "Citations":0,
     "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2809383802"
   },
   {
-    "Title":"Gender Power Contestations: Man the Ogre, the Weaker Sex; Images of Men in Kikuyu Oral Narratives",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.66563\/0zxf1a05"
-  },
-  {
     "Title":"Active Child Program by Electronic Craft Work",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1541\/ieejfms.139.463"
-  },
-  {
-    "Title":"Warabeuta which has been Handed down in the Kishiku Cho in Goto archipelago -Though the Charting Musical Scores of the Game Songs of Ogre-",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3171775841"
   },
   {
     "Title":"Research of Battlefield Visualization Shadow Effects on Ogre",

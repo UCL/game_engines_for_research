@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Application to monitoring a USB control with Ruby in Windows and Linux Ubuntu",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Gosu",
     "Link":"https:\/\/doi.org\/10.35429\/jsta.2022.21.8.10.15"
   }
 ]}

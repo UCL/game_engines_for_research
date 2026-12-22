@@ -21,13 +21,13 @@ const papers = {
   {
     "Title":"Usability and game design : improving the MITAR Game Editor",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"MITAR Game Editor",
     "Link":"https:\/\/openalex.org\/W1496593179"
   },
   {
     "Title":"Usability improvements for the TaleBlazer game editor",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"TaleBlazer",
     "Link":"https:\/\/openalex.org\/W1515252954"
   },
   {
@@ -35,12 +35,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/aixvr59861.2024.00054"
-  },
-  {
-    "Title":"The Doom Game Editor",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W628489354"
   },
   {
     "Title":"Revamp and redesign of game editor (Maze works)",
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"User-centred design with visually impaired pupils: A case study of a game editor for orientation and mobility training",
     "Citations":39,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.ijcci.2016.11.001"
   },
   {
@@ -117,13 +111,13 @@ const papers = {
   {
     "Title":"MazeStar: a platform for studying virtual identity and computer science education",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3102071.3116221"
   },
   {
     "Title":"Tangible Audio Game Development Kit: Prototyping Audio Games with a Tangible Editor",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3024969.3025077"
   },
   {
@@ -135,7 +129,7 @@ const papers = {
   {
     "Title":"The real augmented reality: real-time game editor in a spatial augmented environment",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"i.Ge",
     "Link":"https:\/\/doi.org\/10.1145\/2663806.2663853"
   },
   {
@@ -147,7 +141,7 @@ const papers = {
   {
     "Title":"Knowledge Modeling for Educational Games",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-04754-1_17"
   },
   {
@@ -171,7 +165,7 @@ const papers = {
   {
     "Title":"User experience evaluation of 2D side-scrolling game developed using Overlap2D game editor and LibGDX game engine",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/doi.org\/10.23919\/mipro.2018.8400284"
   },
   {
@@ -201,14 +195,8 @@ const papers = {
   {
     "Title":"\u041a\u043e\u043c\u043f\u044c\u044e\u0442\u0435\u0440\u043d\u044b\u0435 \u0438\u0433\u0440\u044b \u0432 \u043e\u0431\u0443\u0447\u0435\u043d\u0438\u0438 \u0438 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0438 \u0438\u0445 \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W180765374"
-  },
-  {
-    "Title":"Information Literacy and Instruction: Creating Analog and Digital Games for Reference Training: Overview and Examples",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/rusq.58.4.7147"
   },
   {
     "Title":"Computer Games for Interacting with a Rural Landscape",
@@ -225,7 +213,7 @@ const papers = {
   {
     "Title":"RANCANG BANGUN APLIKASI GAME PENGENALAN ORGAN PENCERNAAN MANUSIA MENGGUNAKAN UNITY",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.23960\/jitet.v12i1.3764"
   },
   {
@@ -249,7 +237,7 @@ const papers = {
   {
     "Title":"Creating Audio Games Online with a Browser-Based Editor",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3356590.3356636"
   },
   {
@@ -267,7 +255,7 @@ const papers = {
   {
     "Title":"Improved Iterative Software Development Method for Game Design",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1908783802"
   },
   {
@@ -285,13 +273,13 @@ const papers = {
   {
     "Title":"Super Mario Maker 2 as a Tool for Educational Game Design",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Super Mario Maker 2",
     "Link":"https:\/\/openalex.org\/W4412285109"
   },
   {
     "Title":"Analyzing Level of International Humanitarian Law Knowledge and its Compliance Through Military Simulation Game",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Arma 3",
     "Link":"https:\/\/doi.org\/10.31937\/ti.v14i2.2882"
   },
   {
@@ -309,7 +297,7 @@ const papers = {
   {
     "Title":"PEMBUATAN EDUGAME KUIS MATEMATIKA ARITMATIKA DASAR BERBASIS WEB MENGGUNAKAN CONSTRUCT 2",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W2741164401"
   },
   {
@@ -339,7 +327,7 @@ const papers = {
   {
     "Title":"CODE RED: MOBILE, a Live\\Synthetic Test Bed for Firefighter Training",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"CryEngine",
     "Link":"https:\/\/doi.org\/10.1163\/9781848883390_012"
   },
   {
@@ -375,14 +363,8 @@ const papers = {
   {
     "Title":"Knowledge Management in Educational Games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-4666-0948-8.ch019"
-  },
-  {
-    "Title":"Pro OpenGL for C# Developers: High-Performance 2D and 3D Graphics for Desktop, Web, iOS and Android",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2529394735"
   },
   {
     "Title":"RESPONSIBLE RESEARCH AND INNOVATION WITH AND FOR STUDENTS",
@@ -441,7 +423,7 @@ const papers = {
   {
     "Title":"Editor para dispositivos m\u00f3viles de videojuegos educativos",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W35097892"
   },
   {
@@ -463,12 +445,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.37859\/seis.v1i1.1912"
   },
   {
-    "Title":"C# Development inUnity Logic Game Editor \u2013 First Person Shooter",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33619\/2414-2948\/115\/25"
-  },
-  {
     "Title":"TGDG - Test-Driven Game Development",
     "Citations":0,
     "Game Engine - Actual":"Ludii",
@@ -483,7 +459,7 @@ const papers = {
   {
     "Title":"HISABATI: Ambiente Interativo Shisima para Habilidades em Tratamento da Informa\u00e7\u00e3o (HISABATI: Shisima Interactive Environment for Information Management Skills)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W7239496445"
   }
 ]}

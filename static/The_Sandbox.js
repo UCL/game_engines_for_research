@@ -9,19 +9,19 @@ const papers = {
   {
     "Title":"A serious game model for cultural heritage",
     "Citations":249,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2399180.2399185"
   },
   {
     "Title":"Minecraft as a Creative Tool: A Case Study",
     "Citations":134,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.4018\/ijgbl.2014040101"
   },
   {
     "Title":"The power of play: integrating competitive sandbox game for experiential learning to foster twenty-first century skills",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1186\/s41239-025-00528-y"
   },
   {
@@ -33,31 +33,25 @@ const papers = {
   {
     "Title":"You cannot do this alone! Increasing task interdependence in cooperative educational videogames to encourage collaboration",
     "Citations":55,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s11423-017-9511-8"
   },
   {
     "Title":"Agents in the Sandbox: End-to-End Crash Bug Reproduction for Minecraft",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.1109\/ase63991.2025.00254"
   },
   {
     "Title":"Accessibility evaluation system for site layout planning \u2013 a tractor trailer example",
     "Citations":34,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.1186\/2213-7459-1-12"
-  },
-  {
-    "Title":"Grand Theft Auto is a \u201cSandbox\u201d Game, but There are Weapons, Criminals, and Prostitutes in the Sandbox: Response to Ferguson and Donnellan (2017)",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10964-017-0731-3"
   },
   {
     "Title":"Playing, Mapping, and Power: A Critical Analysis of Using Minecraft in Spatial Design",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/openalex.org\/W3125189484"
   },
   {
@@ -69,14 +63,8 @@ const papers = {
   {
     "Title":"The Impact of Minecraft on the Development of Prosocial Behaviors in Regular Basic Education Students",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.1109\/rita.2024.3368375"
-  },
-  {
-    "Title":"How To Save A World: The Go-Along Interview as Game Preservation Methodology in Wurm Online",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3649921.3650017"
   },
   {
     "Title":"Artefacts: Minecraft meets collaborative interactive evolution",
@@ -87,7 +75,7 @@ const papers = {
   {
     "Title":"MineLoC: A Rapid Production of Lab-on-a-Chip Biosensors Using 3D Printer and the Sandbox Game, Minecraft",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.3390\/s18061896"
   },
   {
@@ -109,15 +97,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1063\/5.0308788"
   },
   {
-    "Title":"Data Driven Development Persona for Video Game Based on Player Logs",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icoseit67010.2025.11290995"
-  },
-  {
     "Title":"Towards the development of prosocial behavior in students through the use of video games",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.18844\/wjet.v15i1.6893"
   },
   {
@@ -129,7 +111,7 @@ const papers = {
   {
     "Title":"Programming with Minecraft Bedrock Up: Modeling, Coding, and Computational Concepts",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-34433-6_15"
   },
   {
@@ -145,64 +127,22 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.procir.2024.04.022"
   },
   {
-    "Title":"Narrativas H\u00edbridas e o G\u00eanero Sandbox",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25029\/od.2013.32.5"
-  },
-  {
-    "Title":"MineLlama: Llama with Retrieval-Augmented Generation as A Decision Maker in Minecraft",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-70415-4_9"
-  },
-  {
-    "Title":"The Sandbox Investment",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.chi.0000313970.01502.aa"
-  },
-  {
-    "Title":"Proceedings of the 2008 ACM SIGGRAPH symposium on Video games",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/1401843"
-  },
-  {
     "Title":"COUNTERPOINT: Want to keep playing in the sandbox? Change the game.",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31189\/2165-6193-4.1.36"
   },
   {
-    "Title":"Trouble in paradise: Viva Pi\u00f1ata, charismatic megafauna and the sour side of gaming with animals",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1386\/jgvw.7.2.203_1"
-  },
-  {
     "Title":"Web 3.0 Business Model Canvas of Metaverse Gaming Platform, The Sandbox",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"The Sandbox",
     "Link":"https:\/\/doi.org\/10.7236\/ijasc.2024.13.2.119"
-  },
-  {
-    "Title":"The Application of Sandbox Game Therapy in Higher Vocational College Students\u2019 Mental Health Education",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.9790\/7388-0702026770"
   },
   {
     "Title":"Practice of Sandbox Game in Higher Education Based on Graphic and Game Programming Environment",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-50729-9_51"
-  },
-  {
-    "Title":"Sandbox symposium pitch game post-mortem",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/1183316.1183317"
   },
   {
     "Title":"The Impact of College Students' Self-efficacy of Career Decision-Making through Group Sandbox Games",
@@ -219,20 +159,14 @@ const papers = {
   {
     "Title":"Evaluating User Experience in Sandbox Game\u2019s Development Environment in Higher Education",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-80091-8_20"
   },
   {
     "Title":"An exploration on stimulating game developers' engagement using sandbox game development environment in higher education design courses",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.54941\/ahfe1001001"
-  },
-  {
-    "Title":"Proceedings of the 2011 ACM SIGGRAPH Symposium on Video Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2018556"
   },
   {
     "Title":"A Concise 3D Voxel Engine: Data Structures & Algorithms",
@@ -247,27 +181,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.46248\/kidrs.2025.3.202"
   },
   {
-    "Title":"Capital Sandbox: Fantasy and the Mechanics of Form in Fallout 3",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.57709\/7168061"
-  },
-  {
     "Title":"Design and Implementation of Reinforcement Learning Environments in Sandbox Games with Proximal Policy Optimization",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.9717\/kmms.2025.28.7.893"
   },
   {
-    "Title":"From Sand Table to Sandbox: The War Game Origins of Every Game You've Ever Played",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19623142"
-  },
-  {
     "Title":"Minecraft in Cultural Heritage Education: A Systematic Review",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/openalex.org\/W7159750133"
   },
   {
@@ -277,27 +199,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.12677\/jc.2026.147183"
   },
   {
-    "Title":"The Sandbox, Fletcher's never heard or seen reviews, Andrew Ference, Rap game, Third Eye Blind and The WTF line",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221404487"
-  },
-  {
     "Title":"Exclusive franchise license to use the 'Sandbox VR' trademarks, processes and system to operate a business which operates facilities, game rooms and holodecks to offer live-action, hyperreality experiences, including virtual reality and physical adventures with a full body tracking system.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.34675\/l42060"
   },
   {
-    "Title":"Applied Identity Physics: The Sandbox Baseline Diagnostic Framework \u2014 Identifying Mentally Enabled (ME) \/ High-Resolution Internal Simulation (HRIS) Cognition Through Digital Play Artifacts",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7242038606"
-  },
-  {
     "Title":"Comparison of Text-Based and Visual-Based Programming Input Methods for First-Time Learners",
     "Citations":31,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Minecraft",
     "Link":"https:\/\/doi.org\/10.28945\/3775"
   },
   {
@@ -325,12 +235,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.54254\/2753-7048\/4\/2022146"
   },
   {
-    "Title":"Cyber Security Issues and Challenges on Non-fungible Tokens",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-99-5091-1_12"
-  },
-  {
     "Title":"The Games they Play (At Siesta Time): Juegos a la hora de siesta",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -343,28 +247,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.54941\/ahfe1003569"
   },
   {
-    "Title":"Practice Winning",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781394319725.ch49"
-  },
-  {
     "Title":"Building Belonging: An Ethnographic Exploration of Autistic Communication and Community in Minecraft",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7113629373"
-  },
-  {
-    "Title":"Theta-Star Governed AGI: The Lock, the Door, and the Horizon",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21228134"
-  },
-  {
-    "Title":"Applied Identity Physics: Palworld Co-Play as HRIS Recognition Protocol",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21925769"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

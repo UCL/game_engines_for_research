@@ -9,14 +9,8 @@ const papers = {
   {
     "Title":"Optimizing Bevy-ECS Using Predictive JSSP Approach",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bevy",
     "Link":"https:\/\/doi.org\/10.1109\/icpeca63937.2025.10928833"
-  },
-  {
-    "Title":"Differential geometry of curves and surfaces",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/cbo9781139523967.005"
   },
   {
     "Title":"Edge Computing for Computer Games by Offloading Physics Computation",
@@ -25,57 +19,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.54287\/gujsa.1338594"
   },
   {
-    "Title":"Justice Harry Blackmun and the Phenomenon of Judicial Preference Change",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W834541975"
-  },
-  {
-    "Title":"Drug use in the Australian football league: a critical survey",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W20963164"
-  },
-  {
     "Title":"Hemingway's Faith",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5040\/9798881869243"
   },
   {
-    "Title":"Electrocardiograms You Need to Know: Brugada Syndrome",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.eem.0000357582.93696.e2"
-  },
-  {
-    "Title":"Electrocardiograms You Need to Know: Tricyclic Antidepressant Toxicity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.eem.0000360598.63891.63"
-  },
-  {
-    "Title":"Film and Television in Italy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781501302640.0022"
-  },
-  {
-    "Title":"What It\u2019s Actually About",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7551\/mitpress\/13837.003.0007"
-  },
-  {
-    "Title":"Executive Development and Organizational Learning for Global Business",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315870427"
-  },
-  {
     "Title":"Development of dependable simulation software",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bevy",
     "Link":"https:\/\/openalex.org\/W7112118198"
   },
   {
@@ -111,7 +63,7 @@ const papers = {
   {
     "Title":"AIVERSE agent-development history dataset",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"AIVERSE",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.25107341"
   },
   {
@@ -123,7 +75,7 @@ const papers = {
   {
     "Title":"VALERE91\/PubSubGaming: v0.1.0",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bevy",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.25389281"
   }
 ]}

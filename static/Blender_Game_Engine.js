@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Using game engines for physical based simulations a forklift",
     "Citations":28,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W1794189103"
   },
   {
@@ -15,13 +15,13 @@ const papers = {
   {
     "Title":"BioBlender: Fast and Efficient All Atom Morphing of Proteins Using Blender Game Engine",
     "Citations":24,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1009.4801"
   },
   {
     "Title":"X3D\/X3DOM, Blender Game Engine and OSG4WEB: Open source visualisation for cultural heritage environments",
     "Citations":17,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/digitalheritage.2013.6744840"
   },
   {
@@ -33,25 +33,25 @@ const papers = {
   {
     "Title":"Using the blender game engine for real-time emulation of production devices",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1080\/00207543.2011.601772"
   },
   {
     "Title":"SysML requirements for training game design",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/itsc.2014.6957684"
   },
   {
     "Title":"Pengembangan Media Animasi Interaktif 3(Tiga) Dimensi sebagai Alat Bantu Ajar Mata Pelajaran IPA Kelas VII menggunakan Blender Game Engine",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2777553456"
   },
   {
     "Title":"Immersive Gaming in a Hemispherical Dome Case study: Blender Game Engine",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.5176\/2010-2283_1.1.05"
   },
   {
@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"Rigged hand model for the Blender Game Engine",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.17667\/riim.2019.1\/5."
   },
   {
@@ -81,7 +81,7 @@ const papers = {
   {
     "Title":"Immersive Gaming in a Hemispherical Dome Case study: Blender Game Engine",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1037\/e527392013-005"
   },
   {
@@ -95,12 +95,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2177104923"
-  },
-  {
-    "Title":"PERANCANGAN APLIKASI GAME SIMULASI MOBIL TURUN GUNUNG MENGGUNAKAN OVA INITIAL D",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2489474180"
   },
   {
     "Title":"Simulation of Umbilical Cable of Remotely Operated Underwater Vehicle with Blender Game Engine Package",
@@ -169,22 +163,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2914542122"
   },
   {
-    "Title":"The Future of Game Engines",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5340-3_6"
-  },
-  {
     "Title":"IMPLEMENTASI PEMODELAN RAD DALAM PEMBUATAN ANIMASI PEMBELAJARAN LALU LINTAS BERBASIS 3 DIMENSI MENGGUNAKAN BLENDER GAME ENGINE",
     "Citations":0,
     "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W3170439686"
-  },
-  {
-    "Title":"The Blender Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b17123-26"
   },
   {
     "Title":"PROJEKT GRY KOMPUTEROWEJ Z WYKORZYSTANIEM BLENDER GAME ENGINE",
@@ -195,7 +177,7 @@ const papers = {
   {
     "Title":"Projektowanie gier z wykorzystaniem Blender Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W7248345214"
   },
   {
@@ -235,12 +217,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3123514.3123559"
   },
   {
-    "Title":"Mastering Blender",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2739829156"
-  },
-  {
     "Title":"Virtual Reality Visualization for Photogrammetric 3D Reconstructions of Cultural Heritage",
     "Citations":16,
     "Game Engine - Actual":"Not stated",
@@ -249,7 +225,7 @@ const papers = {
   {
     "Title":"Game Edukasi Sebagai Media Pembelajaran Untuk Kelas IV SDN Banjarsugihan II Menggunakan Blender 3D",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2918106810"
   },
   {
@@ -267,7 +243,7 @@ const papers = {
   {
     "Title":"Write-Once, Transpile-Everywhere: Re-using Motion Controllers of Virtual Humans Across Multiple Game Engines",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-95270-3_37"
   },
   {
@@ -285,13 +261,13 @@ const papers = {
   {
     "Title":"Developing an interactive 4D cinema platform with open source tools",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/isce.2016.7797404"
   },
   {
     "Title":"Virtual Reality: A tool for treating phobias of hei ghts",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W270693825"
   },
   {
@@ -373,15 +349,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2345163063"
   },
   {
-    "Title":"The bgl and blf Modules",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2802-9_6"
-  },
-  {
     "Title":"Gesteninterpretation zur Transformation von 3D-Primitiven auf einem Touchscreen in Kombination mit der Leap-Motion",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2774191667"
   },
   {
@@ -389,12 +359,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2886411658"
-  },
-  {
-    "Title":"Animacija ra\u010dunalnog lika u Blenderu",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2913893350"
   },
   {
     "Title":"Simulador de ve\u00edculos subaqu\u00e1ticos n\u00e3o tripulados e estruturas do tipo cabo",
@@ -405,13 +369,13 @@ const papers = {
   {
     "Title":"An integrated system design interface for operating 8-DoF robotic arm",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.31224\/osf.io\/m7rtg"
   },
   {
     "Title":"Aperfei\u00e7oamento da localiza\u00e7\u00e3o de um ve\u00edculo aut\u00f4nomo com sensores de baixo custo",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.47749\/t\/unicamp.2018.1065795"
   },
   {

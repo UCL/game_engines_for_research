@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"za2Play.svg data links 1 million point cloud player character 3D engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24387954"
   },
   {
@@ -55,12 +55,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2969623227"
   },
   {
-    "Title":"Roguelike Development with JavaScript: Build and Publish Roguelike Genre Games with JavaScript and Phaser",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6059-3"
-  },
-  {
     "Title":"Designing and Implementing a Mobile Web-based Math Game with Good and Stable Performance",
     "Citations":1,
     "Game Engine - Actual":"Phaser",
@@ -99,7 +93,7 @@ const papers = {
   {
     "Title":"Porting interactive web content from Flash to HTML5",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser, Construct 2",
     "Link":"https:\/\/openalex.org\/W2518869207"
   },
   {
@@ -117,7 +111,7 @@ const papers = {
   {
     "Title":"Dru\u0161tvena web usluga za u\u010denje matematike zasnovana na konceptu igre: studijski slu\u010daj u\u010denja ra\u010dunanja s brojevima",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W2966986567"
   },
   {
@@ -147,19 +141,19 @@ const papers = {
   {
     "Title":"Desenvolvimento de um jogo multijogador com tecnologias web",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.55905\/oelv22n12-115"
   },
   {
     "Title":"Design and Development of Learning Tools Through Web-Based Puzzle Games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.32664\/icobits.v1.126"
   },
   {
     "Title":"Programming HTML5 games using the MelonJS framework",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"melonJS, Phaser",
     "Link":"https:\/\/openalex.org\/W7128336863"
   },
   {
@@ -209,12 +203,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.62712\/juktisi.v5i2.1494"
-  },
-  {
-    "Title":"River Manatee Dash",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23422045"
   },
   {
     "Title":"Prototyping a Waste-Sorting Game using Phaser 3 Framework",

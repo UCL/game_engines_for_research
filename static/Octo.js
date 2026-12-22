@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"P(r)ose of Pain",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2752\/175174310x12549254318944"
-  },
-  {
     "Title":"PeTh computer system as a therapeutic aid in physiotherapy of children with cerebral palsy",
     "Citations":0,
     "Game Engine - Actual":"Not stated",

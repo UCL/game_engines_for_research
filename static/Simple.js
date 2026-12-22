@@ -13,18 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s003550000067"
   },
   {
-    "Title":"The emergence of simple languages in an experimental coordination game",
-    "Citations":204,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1073\/pnas.0702077104"
-  },
-  {
-    "Title":"10. A SIMPLE THREE-PERSON POKER GAME",
-    "Citations":49,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9781400881727-011"
-  },
-  {
     "Title":"Simple Constrained Bargaining Game",
     "Citations":15,
     "Game Engine - Actual":"Unknown",
@@ -35,18 +23,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1467-9639.2007.00307.x"
-  },
-  {
-    "Title":"On Simple MIX game",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf01258277"
-  },
-  {
-    "Title":"A SIMPLE FORECASTING GAME",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/s0129183106009047"
   },
   {
     "Title":"A Simple Game",
@@ -61,15 +37,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3187100978"
   },
   {
-    "Title":"A Simple Marketing Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00218499.1964.12519752"
-  },
-  {
     "Title":"Simple Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7135701988"
   },
   {
@@ -77,24 +47,6 @@ const papers = {
     "Citations":102,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1558\/cj.v33i2.26063"
-  },
-  {
-    "Title":"Measuring Motivations for the Reciprocal Responses Observed in a Simple Dilemma Game",
-    "Citations":152,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1023\/a:1009951108693"
-  },
-  {
-    "Title":"A Game-Theoretic Approach to the Simple Coevolutionary Algorithm",
-    "Citations":98,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/3-540-45356-3_46"
-  },
-  {
-    "Title":"Commitment through Incomplete Information in a Simple Repeated Bargaining Game",
-    "Citations":77,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1006\/jeth.1993.1037"
   },
   {
     "Title":"Statistical equilibrium in simple exchange games II. The redistribution game",
@@ -107,24 +59,6 @@ const papers = {
     "Citations":23,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icalt.2016.71"
-  },
-  {
-    "Title":"Spy-game on graphs: Complexity and simple topologies",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.tcs.2017.11.015"
-  },
-  {
-    "Title":"A game-theoretic look at simple relay channel",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11276-006-6534-1"
-  },
-  {
-    "Title":"Stabilization of an uncertain simple fishery management game",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.fishres.2017.07.018"
   },
   {
     "Title":"A simple game simulating quantum measurements of qubits",
@@ -169,64 +103,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14530\/se.2015.3.007-015"
   },
   {
-    "Title":"Oligopoly and Merger: A Simple Classroom Game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00220485.1971.10845328"
-  },
-  {
     "Title":"A simple indeterminate infinite game",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1515\/9781614518044.205"
   },
   {
-    "Title":"A simple dynamic jamming game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/isit.1994.394636"
-  },
-  {
-    "Title":"Learning from a Simple Options Trading Game",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2189196384"
-  },
-  {
-    "Title":"Analysis of a simple capacity game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1475-3995.2011.00835.x"
-  },
-  {
-    "Title":"A Simple Game with No Symmetric Solution",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1137\/0606002"
-  },
-  {
-    "Title":"Game Programming with the Simple DirectMedia Layer",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W175912515"
-  },
-  {
-    "Title":"Policy diffusion in a simple Stackelberg game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1503943243"
-  },
-  {
     "Title":"BANKRUPT A Deceptively Simple Business Strategy Game",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2601997086"
-  },
-  {
-    "Title":"A Simple Three-Person Poker Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4337\/9781781956298.00008"
   },
   {
     "Title":"Simple shooting game engine in Python",
@@ -237,20 +123,8 @@ const papers = {
   {
     "Title":"A Simple Computer Game for Learning Mathematics",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2786931106"
-  },
-  {
-    "Title":"A Simple Game Semantics Model of Concurrency",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2259501080"
-  },
-  {
-    "Title":"Differential game of simple convergence on manifolds",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2693158665"
   },
   {
     "Title":"It's a Simple Game, Really",
@@ -259,40 +133,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1542432035"
   },
   {
-    "Title":"A Simple Income Distribution Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/048661347100300307"
-  },
-  {
-    "Title":"A Simple Spanish Card-Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/333262"
-  },
-  {
     "Title":"A Simple Marketing Game Uniquely Scored",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/00220310.1972.11646102"
-  },
-  {
-    "Title":"Variations on a simple dice game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1119\/1.5028249"
-  },
-  {
-    "Title":"Motive und Rationalit\u00e4t des Protektionismus. Einige einfache spieltheoretische \u00dcberlegungen",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s41025-020-00201-4"
-  },
-  {
-    "Title":"A Simple form of Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/scientificamerican11151890-308"
   },
   {
     "Title":"Chapter 10: A Simple Game of Pong",
@@ -301,22 +145,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1515\/9781942270218-011"
   },
   {
-    "Title":"The Simple Inspection Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4337\/9781800373280.00007"
-  },
-  {
     "Title":"A Simple Token Game and its Logic",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.29007\/6wtm"
-  },
-  {
-    "Title":"Differential game with simple movement",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7249277123"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

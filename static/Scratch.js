@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Improving programming skills in engineering education through problem-based game projects with Scratch",
     "Citations":301,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.1016\/j.compedu.2018.01.011"
   },
   {
@@ -39,13 +39,13 @@ const papers = {
   {
     "Title":"The Effects of Scratch-Based Game Activities on Students\u2019 Attitudes, Self-Efficacy and Academic Achievement",
     "Citations":64,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.5815\/ijmecs.2016.01.03"
   },
   {
     "Title":"Perancangan Game Sederhana Perancangan Game Sederhana Menggunakan Scratch Programming Sebagai Media Pembelajaran Visual Bagi Anak Usia Dini",
     "Citations":31,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.47065\/bit.v4i3.769"
   },
   {
@@ -87,7 +87,7 @@ const papers = {
   {
     "Title":"Developing Gaming Fluencies with Scratch: Realizing Game Design as an Artistic Process",
     "Citations":40,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.1017\/cbo9781139031127.026"
   },
   {
@@ -117,13 +117,13 @@ const papers = {
   {
     "Title":"Pengenalan Coding Membuat Game pada Siswa Sekolah Dasar menggunakan Scratch",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.37339\/jurpikat.v5i3.1827"
   },
   {
     "Title":"MYTH TROUBLES: An Open-Source Educational Game in Scratch for Greek Mythology",
     "Citations":17,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.1177\/1046878117748175"
   },
   {
@@ -141,7 +141,7 @@ const papers = {
   {
     "Title":"The development of scratch based virtual lab game on electrical topics",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.31893\/multiscience.2025082"
   },
   {
@@ -159,13 +159,13 @@ const papers = {
   {
     "Title":"Pemanfaatan Game Scratch sebagai Media Pembelajaran Interaktif di SD Inpres Waharia",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.55606\/jupti.v4i3.5577"
   },
   {
     "Title":"Systematic Literature Review: Penggunaan Game Edukasi Berbasis Scratch dalam Pembelajaran Matematika",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/openalex.org\/W7220345047"
   },
   {
@@ -191,12 +191,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.14400\/jdc.2016.14.5.403"
-  },
-  {
-    "Title":"Building a Space Shooter Game: Utilizing Scratch for an Engaging Action Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29103\/game.v1i4.18857"
   },
   {
     "Title":"2D Platformer Game Prototype on Indonesian History Using Scratch",
@@ -225,7 +219,7 @@ const papers = {
   {
     "Title":"Desain Game Mengenal Huruf untuk Siswa PAUD dengan Menggunakan Website Scratch",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/openalex.org\/W7215580218"
   },
   {
@@ -243,7 +237,7 @@ const papers = {
   {
     "Title":"Scratch-Based Game Development Resource Set for a Toolkit to Game Design",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-06809-6_2"
   },
   {
@@ -251,12 +245,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W185284712"
-  },
-  {
-    "Title":"Mary Livecodes a JavaScript Game from Scratch",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2742580.2742816"
   },
   {
     "Title":"Avalia\u00e7\u00e3o da usabilidade de um Role-Playing Game desenvolvido em Scratch",
@@ -271,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.36478\/jeasci.2019.3942.3945"
   },
   {
-    "Title":"Into the block game from scratch",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3177240461"
-  },
-  {
     "Title":"GAME + SCRATCH = COMBATE FAKE NEWS",
     "Citations":0,
     "Game Engine - Actual":"Scratch",
@@ -287,18 +269,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.29103\/game.v1i3.16642"
-  },
-  {
-    "Title":"Development of the Basket Challenge Game Using Scratch Application",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29103\/game.v1i3.16996"
-  },
-  {
-    "Title":"Design and Implementation of Flappy Chick Game: A Study on Game Development Using Scratch 3",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29103\/game.v1i4.18855"
   },
   {
     "Title":"Gamification in Education: Implementing the Donuts Catcher Game Using Scratch",
@@ -321,7 +291,7 @@ const papers = {
   {
     "Title":"Scratch Assisted Educational Game Development on Data Presentation Material",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.35194\/jp.v15i1.6308"
   },
   {
@@ -343,12 +313,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7197106781"
   },
   {
-    "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off no. 1506 \"Power-up\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7197475177"
-  },
-  {
     "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off no. 1507 \"Max money\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -361,58 +325,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7197789962"
   },
   {
-    "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off no. 1521 \"X the money\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7197995884"
-  },
-  {
-    "Title":"South Carolina Education Lottery Scratch-Off Game Rules and Guidelines: Scratch-Off No. 1651 \"Lady Jumbo Bucks Crossword\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198419281"
-  },
-  {
-    "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off game no. 1505 \"Stacks of green\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198614835"
-  },
-  {
-    "Title":"South Carolina Education Lottery Scratch-off Ticket Game Rules and Guidelines Scratch-off Game no. 1550 \"Win It All\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7199235569"
-  },
-  {
-    "Title":"South Carolina Education Lottery Scratch-off Ticket Game Rules and Guidelines Scratch-off Game no. 1558 \"Lady Jumbo Bucks Crossword\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7199882200"
-  },
-  {
-    "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off game no. 1520 \"Money vauly multiplier\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7200063513"
-  },
-  {
     "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off no. 1512 \"Silver & gold\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7200828099"
-  },
-  {
-    "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off no. 1483 \"$30,000 bonus scratch\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7208911059"
-  },
-  {
-    "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off no. 1392 \"Carolina gold 100X\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209280804"
   },
   {
     "Title":"Desain Game Mengenal Warna untuk Anak PAUD dengan Menggunakan Website Scratch",
@@ -423,14 +339,8 @@ const papers = {
   {
     "Title":"Desain Game Menangkap Kata Ganti dengan Menggunakan Website Scratch",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/openalex.org\/W7215307516"
-  },
-  {
-    "Title":"APLIKASI GAME FINDING SEA MENGGUNAKAN SCRATCH 1.4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7215449547"
   },
   {
     "Title":"Desain Game Belajar Membaca Mengeja untuk PAUD dengan menggunakan Website Scratch",
@@ -459,13 +369,13 @@ const papers = {
   {
     "Title":"DESAIN GAME EDUKASI INTERAKTIF MENGGUNAKAN APLIKASI SCRATCH PADA PELAJARAN IPAS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/openalex.org\/W7219458370"
   },
   {
     "Title":"PELATIHAN GAME EDUKATIF BERBASIS SCRATCH BAGI GURU SEKOLAH DASAR",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/openalex.org\/W7219610601"
   },
   {

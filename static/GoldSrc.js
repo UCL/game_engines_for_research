@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"AACGUARD: Evidence-Weighted, User-Mode Forensic Cheat Detection for Community Game Servers",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.7525780"
   },
   {

@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Vision-Based Game Interface Using Human Gesture",
     "Citations":26,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/11949534_66"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"Snake Game with Motion Control Using Computer Vision",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-3608-3_36"
   },
   {
@@ -29,18 +29,6 @@ const papers = {
     "Citations":327,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s00779-015-0844-1"
-  },
-  {
-    "Title":"VLN-Game: Vision-Language Equilibrium Search for Zero-Shot Semantic Navigation",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tro.2026.3677047"
-  },
-  {
-    "Title":"Can Vision-Language Models Solve the Shell Game?",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18653\/2026.emnlp-main.1987"
   },
   {
     "Title":"Are Large Vision Language Models Good Game Players?",
@@ -51,7 +39,7 @@ const papers = {
   {
     "Title":"VideoGameQA-Bench: Evaluating Vision-Language Models for Video Game Quality Assurance",
     "Citations":28,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.52202\/085713-4990"
   },
   {
@@ -61,45 +49,27 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10846-018-0966-6"
   },
   {
-    "Title":"A tourist's \u201cvision quest\u201d in an African game reserve",
-    "Citations":86,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0160-7383(85)90038-6"
-  },
-  {
     "Title":"Video Game Vision Syndrome: A New Clinical Picture in Children?",
     "Citations":85,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3928\/01913913-20170510-01"
   },
   {
-    "Title":"The new growth path: Game changing vision or cop-out?",
-    "Citations":67,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4102\/sajs.v107i3\/4.638"
-  },
-  {
     "Title":"Human-AI Collaborative Game Testing with Vision Language Models",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2501.11782"
   },
   {
     "Title":"Automated game testing using computer vision methods",
     "Citations":33,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/asew52652.2021.00024"
-  },
-  {
-    "Title":"Humanoid robot learning and game playing using PC-based vision",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/irds.2002.1041635"
   },
   {
     "Title":"Dalton's Jungle: a video game for assessing color anomalies in children's vision",
     "Citations":36,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1167\/4.8.310"
   },
   {
@@ -113,12 +83,6 @@ const papers = {
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/sist61555.2024.10629276"
-  },
-  {
-    "Title":"A Robust Vision Module for Humanoid Robotic Ping-Pong Game",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5772\/60406"
   },
   {
     "Title":"A Vision for Continuous Automated Game Design",
@@ -139,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/11573425_7"
   },
   {
-    "Title":"Vision-Based Finger Guessing Game in Human Machine Interaction",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/robio.2006.340271"
-  },
-  {
     "Title":"Vision-based real-time game interface",
     "Citations":6,
     "Game Engine - Actual":"Not stated",
@@ -159,7 +117,7 @@ const papers = {
   {
     "Title":"Space Vision: Developing a Game for Vision Screening and Home-Based Monitoring",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3474699"
   },
   {
@@ -167,12 +125,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1057\/9781137385673_11"
-  },
-  {
-    "Title":"Integration of vision modules: a game-theoretic framework",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/cvpr.1991.139743"
   },
   {
     "Title":"Stereo vision based 3D game interface",
@@ -193,27 +145,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1049\/cp:20061974"
   },
   {
-    "Title":"Basketball game analyzing based on computer vision",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W923664078"
-  },
-  {
     "Title":"Multi-dimensional Game Interface with Stereo Vision",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/11558651_36"
   },
   {
-    "Title":"The vision and the game : making the Canadian Constitution",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W589337659"
-  },
-  {
     "Title":"Game Automation System Based on Computer Vision",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icscds56580.2023.10105000"
   },
   {
@@ -221,18 +161,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1501750.1501867"
-  },
-  {
-    "Title":"Robotic Vision in Game Theme",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.proeng.2012.07.265"
-  },
-  {
-    "Title":"Volleyball Game Analysis Using Computer Vision Algorithms",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18690\/um.feri.6.2024.9"
   },
   {
     "Title":"Hand Cricket Game Application Using Computer Vision",
@@ -249,7 +177,7 @@ const papers = {
   {
     "Title":"Interactive Boxing Game Based on Computer Vision",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1664279283"
   },
   {
@@ -279,38 +207,8 @@ const papers = {
   {
     "Title":"Loose Support Tool for Game Storming -- Ubiquitous Game Board using Vision Sensor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2246057084"
-  },
-  {
-    "Title":"Vision and knowledge representation methodologies for game analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34626\/c8r7-6388"
-  },
-  {
-    "Title":"Game Theory,a New Vision for Enterprise Management",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2348842152"
-  },
-  {
-    "Title":"Seoul Olympic game. 6. Hi-vision. 2. Hi-vision live broadcasting and demonstration.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3169\/itej1978.43.144"
-  },
-  {
-    "Title":"Sensor and vision aided labyrinth game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2521721433"
-  },
-  {
-    "Title":"The Beautiful Game: Performing the Freyrean Vision",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/9781316800058.007"
   },
   {
     "Title":"Chapter 3 - The End Game: Values and Vision",
@@ -321,7 +219,7 @@ const papers = {
   {
     "Title":"Ping pong game using computer vision",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1063\/5.0299041"
   },
   {
@@ -337,21 +235,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7212349295"
   },
   {
-    "Title":"Game vision",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7245409692"
-  },
-  {
     "Title":"Game engine-driven synthetic data generation for computer vision-based safety monitoring of construction workers",
     "Citations":71,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.autcon.2023.105060"
   },
   {
     "Title":"From Game Generation to Game Playing: Fully Automated Ability Training for Vision-Language-Action Models",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.11136"
   },
   {
@@ -391,12 +283,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14569\/ijacsa.2023.0140834"
   },
   {
-    "Title":"Intelligent Blowgun Game Scoring Recognition System Based on Computer Vision",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/access.2021.3081457"
-  },
-  {
     "Title":"Bee prepared: Simulating bee vision in an educational game",
     "Citations":1,
     "Game Engine - Actual":"Not stated",
@@ -405,19 +291,13 @@ const papers = {
   {
     "Title":"VISION BASED INTERACTION GAME FOR REVISING THE PERIODIC TABLE",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2019.2326"
-  },
-  {
-    "Title":"From vision to sense: When TV becomes a game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1530849168"
   },
   {
     "Title":"Crystal Vision: An Interactive Video Game for Engineering Materials",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.18260\/1-2--59187"
   },
   {

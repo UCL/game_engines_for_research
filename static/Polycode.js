@@ -1,34 +1,16 @@
 const papers = { 
  "data": [
   {
-    "Title":"Sociocultural Aspects of the Perception of Language Game Polycode Texts in the Space of a Modern City",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26170\/1999-2629_2022_05_04"
-  },
-  {
     "Title":"Hashtag as a Linguocognitive Unit of Spanish Political Discourse",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22363\/2313-2299-2021-12-3-774-788"
   },
   {
-    "Title":"Reading the Signs\u201d: Aspects of Perception of a Game Polycode Text in Space of a Modern City",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24224\/2227-1295-2022-11-8-166-184"
-  },
-  {
     "Title":"Polycode Essence of Postmodern Comic Literary Text",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17507\/tpls.1209.02"
-  },
-  {
-    "Title":"Strategic Model Analysis of the Crisis Network Communication",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29025\/2079-6021-2022-3-183-195"
   },
   {
     "Title":"Quiz show as a hybrid genre of media discourse",
@@ -55,52 +37,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.47475\/1994-2796-2022-10108"
   },
   {
-    "Title":"Multiple actualization of meaning in English and German advertising texts",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26565\/2227-8877-2018-87-08"
-  },
-  {
-    "Title":"Folkloric Elements in the Internet Image of the Professional Basketball Player",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.51554\/td.2017.28524"
-  },
-  {
-    "Title":"Features of polycode text of demotivators about a healthy lifestyle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30914\/2072-6783-2024-18-1-85-91"
-  },
-  {
     "Title":"Pragmatics of Code-Switching in Memes With Different Degrees of Creolization",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.35231\/25419803_2024_2_186"
-  },
-  {
-    "Title":"Theoretical issues of marketing linguoculturology",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20310\/2587-6953-2026-12-1-64-74"
-  },
-  {
-    "Title":"Irony and sarcasm as communication strategies in memes",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21453\/2311-3065-2025-13-4-209-224"
-  },
-  {
-    "Title":"Creative use of the German language in the polycode text of the festive discourse",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33910\/2686-830x-2025-7-4-197-204"
-  },
-  {
-    "Title":"Verbal and non-verbal linguistic means of communication in shaping user choice in interactive film Detroit: Become Human",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37493\/2409-1030.2025.3.21"
   },
   {
     "Title":"The verbal component of video game text as a resource for retraining large language models",

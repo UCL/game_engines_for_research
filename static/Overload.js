@@ -19,22 +19,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/rita.2013.2284955"
   },
   {
-    "Title":"Viewpoint From 2 Graduate Medical Education Deans Application Overload in the Residency Match Process",
-    "Citations":55,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4300\/jgme-d-16-00239.1"
-  },
-  {
     "Title":"Game On: Transforming CLABSI Prevention Through Adult Learning Theory",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.ajic.2026.02.061"
-  },
-  {
-    "Title":"Impact of Weekly Eccentric Overload Training on Locomotor and Mechanical Performance in Youth Soccer Players",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.52082\/jssm.2025.351"
   },
   {
     "Title":"SeGAE: A Serious Game Authoring Environment",
@@ -49,15 +37,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/ijgbl.2012040106"
   },
   {
-    "Title":"Fair-QoS Broker Algorithm for Overload-State Downlink Resource Scheduling in LTE Networks",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/jsyst.2017.2702109"
-  },
-  {
     "Title":"My Little Robot: User Preferences in Game Agent Customization",
     "Citations":20,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3410404.3414241"
   },
   {
@@ -69,7 +51,7 @@ const papers = {
   {
     "Title":"Mastering the Game: How Level Structure and Game Elements Shape Competency Acquisition",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.34190\/ecgbl.18.1.2695"
   },
   {
@@ -105,7 +87,7 @@ const papers = {
   {
     "Title":"Game Multimedia in Numeracy Learning for Elementary School Students",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1088\/1757-899x\/180\/1\/012068"
   },
   {
@@ -115,28 +97,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7752\/jpes.2021.s6431"
   },
   {
-    "Title":"Coalition Game-Based Clustering Strategy for Crossroads in VANETs",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/iiki.2016.17"
-  },
-  {
     "Title":"Info Overload: A Cooperative Evacuation Game",
     "Citations":4,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2407.09559"
-  },
-  {
-    "Title":"Language game as a tool of advertising creativity",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29025\/2079-6021-2025-2-127-145"
-  },
-  {
-    "Title":"Teaching system for a polishing robot using a game joystick",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/sice.2000.889676"
   },
   {
     "Title":"Coordinate Geometry Learning Environment with Game-Like Properties",
@@ -147,7 +111,7 @@ const papers = {
   {
     "Title":"A Coordinate Geometry Learning Environment with Game-Like Properties",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-13437-1_97"
   },
   {
@@ -155,12 +119,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2103319434"
-  },
-  {
-    "Title":"Collaborative Intrusion Detection System in SDN Using Game Theory",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-10-6890-4_58"
   },
   {
     "Title":"Exercise intensity during interactive video game",
@@ -171,7 +129,7 @@ const papers = {
   {
     "Title":"Debate-Based Learning Game for Constructing Mathematical Proofs",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-61581-3_4"
   },
   {
@@ -179,18 +137,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2896150928"
-  },
-  {
-    "Title":"Multicast Routing Strategy Based on Game Traffic Overload",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2209701115"
-  },
-  {
-    "Title":"The Game Analysis of Overload Transportation and Regulation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2352785014"
   },
   {
     "Title":"Analyzing on Coal Enterprises under Resourse-Depleting of Competetively Overload Mining",
@@ -213,7 +159,7 @@ const papers = {
   {
     "Title":"Engagement Overload: Using Augmented Reality to Promote Student Interest in Computing",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.18260\/1-2--19499"
   },
   {
@@ -223,69 +169,21 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/ccis.2018.8691268"
   },
   {
-    "Title":"Exploiting Mobile Energy Storages for Overload Mitigation in Smart Grid",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2969640097"
-  },
-  {
-    "Title":"Retaining Expert Knowledge: What to Keep in an Age of Information Overload",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781351002905"
-  },
-  {
-    "Title":"Virtual Machine Migration Based on Coalition Formation Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21203\/rs.3.rs-890412\/v1"
-  },
-  {
     "Title":"Dynamic Game Theoretic Electric Vehicle Decision Making",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4271\/14-13-01-0002"
   },
   {
-    "Title":"The Shapley Value in Networks with Segments And Information Diffusion: A Two-Stage Model With Information Overload",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.4984656"
-  },
-  {
-    "Title":"Too much of a good thing? Why the AFL\u2019s media overload is damaging the game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.64628\/aa.k5x9tjgev"
-  },
-  {
-    "Title":"Design Method and Performance Analysis of High Overload Permanent Magnet Synchronous Motor",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tie.2026.3663731"
-  },
-  {
-    "Title":"THE ROLE OF PHYSICAL EDUCATION IN PREVENTING STRESS AND PSYCHOLOGICAL OVERLOAD AMONG UNIVERSITY STUDENTS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33514\/1694-7851-2025-4\/1-275-282"
-  },
-  {
     "Title":"Neuroadaptive game design for cognitive enhancement",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7155578225"
-  },
-  {
-    "Title":"The Uncomfortable Brain: A Unified Model of Homeostasis, Thresholds, and Allostatic Overload",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.20264795"
   },
   {
     "Title":"Mastering the Game: How Level Structure and Game Elements Shape Competency Acquisition",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7196929808"
   },
   {
@@ -303,7 +201,7 @@ const papers = {
   {
     "Title":"Video Game Programming with Python to Develop Logical Thinking in High School: A Methodological Proposal to Counter Cognitive Overload in the Age of Artificial Intelligence.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21203\/rs.3.rs-10944131\/v1"
   },
   {
@@ -311,18 +209,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7236917988"
-  },
-  {
-    "Title":"Lean 4 formalization of \"Game-theoretic Regulated Decentralized Coordination for Airspace Sector Overload Mitigation\" (arXiv:2511.13770)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7248214772"
-  },
-  {
-    "Title":"Game Strategic Behavior Under Conditions of Risk and Uncertainty",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4684-5682-0_48"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

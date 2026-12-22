@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"Survey of Available Artificial Intelligence Technologies for Addition Into Delta3D",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/openalex.org\/W1562140212"
   },
   {
@@ -81,7 +81,7 @@ const papers = {
   {
     "Title":"Application of the Finite State Machine to Simulation Training System",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/openalex.org\/W2376282483"
   },
   {
@@ -93,7 +93,7 @@ const papers = {
   {
     "Title":"Design and task analysis for a game-based shiphandling simulator using an open source game engine (DELTA3D)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/openalex.org\/W334850620"
   },
   {
@@ -105,7 +105,7 @@ const papers = {
   {
     "Title":"Design of a Ship Handling Game-based Simulator Using Delta3D Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/openalex.org\/W768403132"
   }
 ]}

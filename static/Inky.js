@@ -3,26 +3,14 @@ const papers = {
   {
     "Title":"Critical Modding: A Design Framework for Exploring Representation in Games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Inky",
     "Link":"https:\/\/openalex.org\/W3195008321"
-  },
-  {
-    "Title":"Effects of the Use of Arsenic in Agriculture. Poisoned Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/00000441-184907000-00100"
   },
   {
     "Title":"Analysing dialog systems in story-driven games",
     "Citations":0,
     "Game Engine - Actual":"Godot, Ink",
     "Link":"https:\/\/openalex.org\/W7139349228"
-  },
-  {
-    "Title":"Remaking the Red Death: An Interactive Fiction Post-mortem",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7165295036"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

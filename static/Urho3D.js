@@ -3,13 +3,13 @@ const papers = {
   {
     "Title":"An Exploratory Approach for Game Engine Architecture Recovery",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x, Godot, Urho3D",
     "Link":"https:\/\/doi.org\/10.1109\/gas59301.2023.00009"
   },
   {
     "Title":"Game Engine Comparative Anatomy",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-20212-4_8"
   },
   {

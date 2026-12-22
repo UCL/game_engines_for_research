@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Mitigating Cowardice for Reinforcement Learning Agents in Combat Scenarios",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"M.U.G.E.N",
     "Link":"https:\/\/doi.org\/10.1109\/cog51982.2022.9893546"
   },
   {

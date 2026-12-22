@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Beyond the Casual: Situating Ambient and Cultural Play",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9781137301420_11"
-  },
-  {
     "Title":"Beyond militarism?",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

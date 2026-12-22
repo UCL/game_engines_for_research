@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"RAZVOJ IGRE S LWJGL BIBLIOTEKOM",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LWJGL",
     "Link":"https:\/\/openalex.org\/W2936685792"
   },
   {

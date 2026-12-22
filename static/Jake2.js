@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Re-engineering jake2 to work on a grid using the GridGain Middleware",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Jake2",
     "Link":"https:\/\/openalex.org\/W1828368977"
   },
   {

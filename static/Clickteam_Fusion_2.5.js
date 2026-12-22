@@ -9,13 +9,13 @@ const papers = {
   {
     "Title":"\u8dd1\u9177\u904a\u6232\u300a\u70cf\u560e\u6bd4\u524c\u6bcd\u300b\u5275\u4f5c\u8ad6\u8ff0\u8207\u539f\u4f4f\u6c11\u5143\u7d20\u5728\u6578\u4f4d\u904a\u6232\u8a2d\u8a08\u4e4b\u61c9\u7528",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Clickteam Fusion 2.5",
     "Link":"https:\/\/openalex.org\/W2545021536"
   },
   {
     "Title":"THE RELEVANCE OF DEVELOPING CRITICAL THINKING IN FUTURE CYBERSPORTS SPECIALISTS THROUGH THE STUDY OF THE DISCIPLINE \u201cCOMPUTER GAMING THEORY\u201d USING THE CLICKTEAM FUSION 2.5 PROGRAM",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Clickteam Fusion 2.5",
     "Link":"https:\/\/doi.org\/10.31392\/udu-nc.series15.2025.05k(191).08"
   },
   {

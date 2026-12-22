@@ -1,22 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Electrocardiograms You Need to Know: Tricyclic Antidepressant Toxicity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.eem.0000360598.63891.63"
-  },
-  {
     "Title":"Voodoo software and boundary objects in game development: How developers collaborate and conflict with game engines and art tools",
     "Citations":80,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1177\/1461444817715020"
-  },
-  {
-    "Title":"Dead salmon and voodoo correlations: should we be sceptical about functional MRI?",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/brain\/awx180"
   },
   {
     "Title":"Active voodoo dolls: a vision based input device for nonrigid control",
@@ -27,13 +15,13 @@ const papers = {
   {
     "Title":"The Time Machine and the Voodoo Doll: Exploring Customized Computer Game Controllers and Their Influence on the Experience of Play",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-73426-8_8"
   },
   {
     "Title":"The Time Machine and the Voodoo Doll: Exploring Customized Computer Game Controllers and Their Influence on the Experience of Play",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3186593655"
   },
   {
@@ -43,28 +31,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jesp.2015.10.009"
   },
   {
-    "Title":"Medical Cultures, Therapeutic Properties, and Laws in Global History",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/713990"
-  },
-  {
-    "Title":"Vampires and Zombies: Transcultural Migrations and Transnational Interpretations",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14325\/mississippi\/9781496804747.001.0001"
-  },
-  {
     "Title":"The norwegian approach to peace : an analysis of the norwegian conflict preventive involvement between Haiti and the Dominican Republic",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2256659931"
-  },
-  {
-    "Title":"Revisiting the Transatlantic 1920s: Vincent Sheean vs. Malcolm Cowley",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/ahr\/118.1.46"
   },
   {
     "Title":"Examining the Effect of Threatened Masculinity on Gun Violence",
@@ -91,58 +61,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2184163708"
   },
   {
-    "Title":"\u201cChina 1 USA 0\u201d: A Former Ebola Provider's Explanation Why the United States is Falling Behind in the Global Health Arena",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7205\/milmed-d-16-00203"
-  },
-  {
-    "Title":"Designing for the play instinct: gamification, collective voodoo and mumbo jumbo",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2890341504"
-  },
-  {
-    "Title":"Hyper-Casual Simulation Video Games May Not Be Original Enough to Enjoy Copyright Protection, but Game Cloning Could Still Be Prevented by Relying on Unfair Competition: Voodoo v Rollic Games and Hero Games (Tribunal Judiciaire De Paris, 4 September 2020)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3175403816"
-  },
-  {
     "Title":"Illusion of Control in a Virtual Reality Setting",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1037\/e627782009-001"
   },
   {
-    "Title":"Surviving the End of the World: A Mathematical Model of the Zombie Apocalypse",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2274008833"
-  },
-  {
-    "Title":"Revenge body: a novel and a defence of the english literature canon in an era of hypertextual abundance.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3097222592"
-  },
-  {
     "Title":"Racing Simulacra? A Personal Prehistory of Racing Sims",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5204\/mcj.1728"
-  },
-  {
-    "Title":"SHAMAN\u2019S MELISMA IN KAZAKH STORIES",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55808\/1999-4214.2024-4.22"
-  },
-  {
-    "Title":"The Hard Question of Squishy Machines",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.1785"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

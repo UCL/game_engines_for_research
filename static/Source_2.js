@@ -1,34 +1,16 @@
 const papers = { 
  "data": [
   {
-    "Title":"DESIGN OF A GAME BASED LEARNING EXPERIENCE: ESCAPE ROOM IN ENVIRONMENTAL AND OCCUPATIONAL OPTOMETRY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21125\/iceri.2020.1318"
-  },
-  {
     "Title":"The Implementation of Game Pair Coupon Exchange (PCE) Towards the Results of Learning Reading and Writing Mandarin Course",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2991\/978-2-38476-038-1_42"
   },
   {
-    "Title":"40 Concussions in the National Football League: Using Data to Improve Game Safety National Football League (NFL), concussions in Concussions in National Football League",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1055\/b-0045-209412"
-  },
-  {
     "Title":"AN ARTICLE ON DATAMINING IN GAMES AND THE SCHEMA SYSTEM",
     "Citations":0,
     "Game Engine - Actual":"Source 2",
     "Link":"https:\/\/doi.org\/10.31435\/ijitss.4(48).2025.4474"
-  },
-  {
-    "Title":"Descriptive analysis of managerial structures and information processing",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W772372286"
   },
   {
     "Title":"Desenvolvimento e valida\u00e7\u00e3o do protocolo de autocuidado em doen\u00e7a falciforme (PAUT@-DF) para apoio educacional aos jovens pelo Aplicativo M\u00f3vel Globin",
@@ -41,12 +23,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7224067904"
-  },
-  {
-    "Title":"The mixed-branch threshold for scalar discounted feedback Nash equilibria",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25027133"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

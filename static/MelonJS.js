@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Programming HTML5 games using the MelonJS framework",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"melonJS, Phaser",
     "Link":"https:\/\/openalex.org\/W7128336863"
   },
   {
@@ -23,12 +23,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1525431713"
-  },
-  {
-    "Title":"Pembuatan Game \u201cUnyil The Explorer\u201d Berbasis Html5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2182231692"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"LLM-Guided Procedural Content Generation: A Multi-Engine 3D Level Generation Framework",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, O3DE, Godot, Castle Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/acroset70960.2026.11742338"
   },
   {

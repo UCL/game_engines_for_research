@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"An optimal solution for implementing a specific 3D web application",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js, Babylon.js",
     "Link":"https:\/\/openalex.org\/W2558124234"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"za2Play.svg data links 1 million point cloud player character 3D engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24387954"
   },
   {
@@ -35,12 +35,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21850564"
-  },
-  {
-    "Title":"River Manatee Dash",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23422045"
   },
   {
     "Title":"WebGL: Up and Running",
@@ -63,13 +57,13 @@ const papers = {
   {
     "Title":"A framework for browser-based Multiplayer Online Games using WebGL and WebSocket",
     "Citations":59,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.1109\/icmt.2011.6001673"
   },
   {
     "Title":"Utilization of Three.JS and Unity to Make A Webgl API to Perform 3D Immersiveness In Web",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js, Unity",
     "Link":"https:\/\/doi.org\/10.15864\/ajec.3405"
   },
   {
@@ -81,32 +75,20 @@ const papers = {
   {
     "Title":"Game Development Topics: A Tag-Based Investigation on Game Development Stack Exchange",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Various",
     "Link":"https:\/\/doi.org\/10.3390\/app122110750"
   },
   {
     "Title":"WebGL-Based Game Engine",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-10-8201-6_2"
-  },
-  {
-    "Title":"The Struggle of the Rubiniumite Wars",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1017619719"
   },
   {
     "Title":"Impaired Vision Simulation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/openalex.org\/W2942055633"
-  },
-  {
-    "Title":"Application Development I",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003356608-2"
   },
   {
     "Title":"The creation of 'Uvira's Pot', a virtual reality puzzle to promote engagement with archaeological research.",
@@ -129,13 +111,13 @@ const papers = {
   {
     "Title":"Generation of STEAM-Based Games with Augmented Reality",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-17933-3_1"
   },
   {
     "Title":"Assessment of visuospatial working memory using virtual reality: Design of the Corsi Cubes video game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.47307\/gmc.2026.134.s2.3"
   },
   {
@@ -207,13 +189,13 @@ const papers = {
   {
     "Title":"Can 3D\/4D Spatial Representation Beat Test-Time Compute? Zero-CoT Three.js Scene Graphs Outperform 345,000-Token Reasoning on 2D Grids and Eliminate Spatial Drift",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.23765597"
   },
   {
     "Title":"Evaluasi Komparatif Implementasi Finite State Automata dan Logika Kontrol Konvensional dalam Arsitektur Game Berbasis Three.js",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.17509\/jatikom.v9i2.1622"
   },
   {
@@ -273,7 +255,7 @@ const papers = {
   {
     "Title":"Educational web games in natural and exact science.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/openalex.org\/W7248729313"
   },
   {

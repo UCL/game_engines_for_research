@@ -1,64 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"The Howieson's Poort fauna from Sibudu Cave: Documenting continuity and change within Middle Stone Age industries.",
-    "Citations":40,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jhevol.2017.03.002"
-  },
-  {
-    "Title":"The Still Bay and pre-Still Bay Fauna from Sibudu Cave: Taphonomic and Taxonomic Analysis of the Macromammal Remains from the Wadley Excavations",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s41982-019-0021-6"
-  },
-  {
-    "Title":"Lyn : a story of prostitution",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1522497815"
-  },
-  {
-    "Title":"Northern Light, volume 3, number 8",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7210510166"
-  },
-  {
-    "Title":"Introduction:",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/complitstudies.51.1.0001"
-  },
-  {
-    "Title":"Born to Roam: Tracking the Drama of Earth's Ungulate Migrations",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/biosci\/biac096"
-  },
-  {
-    "Title":"A Tale of Two Theories",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/style.57.1.0090"
-  },
-  {
-    "Title":"Computerized Breeding for Color Mutations",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2602880611"
-  },
-  {
     "Title":"Autopoetic essay: Attempting the living in poetic text",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.54375\/001\/l7ftqjvm1m"
-  },
-  {
-    "Title":"Thinking together",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003663454-3"
   },
   {
     "Title":"Summary of the 1987 Fall Meeting",

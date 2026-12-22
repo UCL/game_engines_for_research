@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"A Video Game Improves Behavioral Outcomes in Adolescents and Young Adults With Cancer: A Randomized Trial",
     "Citations":983,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1542\/peds.2007-3134"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"An open trial assessment of \"The Number Race\", an adaptive computer game for remediation of dyscalculia.",
     "Citations":413,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1186\/1744-9081-2-20"
   },
   {
@@ -37,15 +37,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.chb.2016.05.005"
   },
   {
-    "Title":"Effects of Reducing Children's Television and Video Game Use on Aggressive Behavior: A Randomized Controlled Trial",
-    "Citations":303,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1001\/archpedi.155.1.17"
-  },
-  {
     "Title":"Effectiveness of a Binocular Video Game vs Placebo Video Game for Improving Visual Functions in Older Children, Teenagers, and Adults With Amblyopia: A Randomized Clinical Trial",
     "Citations":174,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1001\/jamaophthalmol.2017.6090"
   },
   {
@@ -69,31 +63,19 @@ const papers = {
   {
     "Title":"InsuOnline, a Serious Game to Teach Insulin Therapy to Primary Care Physicians: Design of the Game and a Randomized Controlled Trial for Educational Validation",
     "Citations":78,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/resprot.2431"
   },
   {
     "Title":"Neural correlates of video game empathy training in adolescents: a randomized trial",
     "Citations":76,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/s41539-018-0029-6"
-  },
-  {
-    "Title":"Video game distraction and anesthesia mask practice reduces children's preoperative anxiety: A randomized clinical trial",
-    "Citations":75,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/jspn.12272"
-  },
-  {
-    "Title":"How do we win? The GAME CHANGER trial",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.cmicom.2026.105174"
   },
   {
     "Title":"A pilot randomized, controlled trial of an active video game physical activity intervention.",
     "Citations":66,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1037\/hea0000302"
   },
   {
@@ -101,12 +83,6 @@ const papers = {
     "Citations":61,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1097\/sla.0b013e31825b3912"
-  },
-  {
-    "Title":"Incentive-Based Game for Allaying Preoperative Anxiety in Children: A Prospective, Randomized Trial",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1213\/ane.0000000000003717"
   },
   {
     "Title":"Impact of Pediatric Mobile Game Play on Healthy Eating Behavior: Randomized Controlled Trial",
@@ -145,22 +121,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1186\/1471-244x-6-48"
   },
   {
-    "Title":"Psychological paradox of game software trial",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.im.2018.01.002"
-  },
-  {
     "Title":"Transformational Game Trial in Nutrition Education",
     "Citations":13,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.14221\/ajte.2020v45n4.2"
-  },
-  {
-    "Title":"Equity and power in a cooperative trial-and-error game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2527344964"
   },
   {
     "Title":"Research on educational game design of the blank trial procedure",
@@ -175,34 +139,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2976349416"
   },
   {
-    "Title":"PEMBUATAN GAME 2D MULTIPLAYER SHOOTING \u201cBERZEKER\u2019S TRIAL\u201d PADA PLATFORM PC",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24912\/jiksi.v8i1.11465"
-  },
-  {
     "Title":"The trial of galileo: a game of motion graphs",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/2658537.2662977"
   },
   {
-    "Title":"Color game--trial of a preventive method",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2410908112"
-  },
-  {
     "Title":"Avoiding Trial-and-Error based Elements for Game Scripting",
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.7583\/jkgs.2014.14.6.19"
-  },
-  {
-    "Title":"Trial of Information Education using Easy Imperfect Information Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2274285024"
   },
   {
     "Title":"Trial by Fire: Beginning the Game Designer's Journey",
@@ -235,39 +181,15 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7748\/ncyp2013.06.25.5.4.s2"
   },
   {
-    "Title":"A trial-dependent N-player game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/l4np7p.2"
-  },
-  {
     "Title":"Review of: \"A trial-dependent game with N-player\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.32388\/vi591n"
   },
   {
-    "Title":"Review of: \"A trial-dependent game with N-player\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/llnfu1"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent N-player game\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/h65i3r"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent N-player game\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/r5tpgz"
-  },
-  {
     "Title":"Mixed-Initiative Trial Design for Video Game Quests",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.5388457"
   },
   {
@@ -279,7 +201,7 @@ const papers = {
   {
     "Title":"Designing and evaluating the effectiveness of a serious game for safe administration of blood transfusion: A randomized controlled trial",
     "Citations":209,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.nedt.2017.04.027"
   },
   {
@@ -291,7 +213,7 @@ const papers = {
   {
     "Title":"A Randomized Trial of Binocular Dig Rush Game Treatment for Amblyopia in Children Aged 7 to 12 Years",
     "Citations":144,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.ophtha.2018.10.032"
   },
   {
@@ -303,7 +225,7 @@ const papers = {
   {
     "Title":"Game-based training improves the surgeon\u2019s situational awareness in the operation room: a randomized controlled trial",
     "Citations":84,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s00464-017-5456-6"
   },
   {
@@ -317,12 +239,6 @@ const papers = {
     "Citations":33,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/47807"
-  },
-  {
-    "Title":"Advertising Placement in Digital Game Design Influences Children\u2019s Choices of Advertised Snacks: A Randomized Trial",
-    "Citations":55,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jand.2019.07.017"
   },
   {
     "Title":"A Video-Game-Based Oral Health Intervention in Primary Schools\u2014A Randomised Controlled Trial",
@@ -345,26 +261,14 @@ const papers = {
   {
     "Title":"Game-based learning to improve diagnostic accuracy: a pilot randomized-controlled trial",
     "Citations":20,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1515\/dx-2023-0133"
-  },
-  {
-    "Title":"Biofeedback vs. game scores for reducing trunk compensation after stroke: a randomized crossover trial",
-    "Citations":41,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/10749357.2017.1394633"
   },
   {
     "Title":"Training Working Memory in Adolescents Using Serious Game Elements: Pilot Randomized Controlled Trial",
     "Citations":28,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/games.8364"
-  },
-  {
-    "Title":"Interactions between attributions and beliefs at trial-by-trial level: Evidence from a novel computer game task",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pcbi.1009920"
   },
   {
     "Title":"Demo: Progressive-Adaptive Music Generator (PAMG) and the Trial Game",
@@ -377,18 +281,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/104687818001100309"
-  },
-  {
-    "Title":"The Big Game: Metaphor and Education in the Simpson Trial",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W246228089"
-  },
-  {
-    "Title":"Trial edition of the card game for disaster prevention education",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2887850966"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

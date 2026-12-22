@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Generic 3D RPG Game Engine \u2013 Core Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Core Engine",
     "Link":"https:\/\/openalex.org\/W3033376477"
   },
   {
@@ -79,27 +79,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.29007\/g8g8"
   },
   {
-    "Title":"Turn-Based Strategy in Ruby",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0471-8_5"
-  },
-  {
-    "Title":"The New Pattern of Market Competition in the Era of Digital Economy: The Driving Factors of Innovation and Entrepreneurship",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.62051\/ijgem.v4n3.06"
-  },
-  {
-    "Title":"Enhancing Blockchain Systems in Higher Education and Corporate Management- A Scientific Overview",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30954\/2348-7437.1.2025.8"
-  },
-  {
     "Title":"An Intent-Driven Agentic AI Framework for Contextual and Adaptive NPC Behavior",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21262790"
   },
   {

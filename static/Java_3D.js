@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.17977\/um034v29i2p190-197"
   },
   {
-    "Title":"Game design and development",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2396474781"
-  },
-  {
     "Title":"Using a didactic game engine to teach computer science",
     "Citations":1,
     "Game Engine - Actual":"enJine",

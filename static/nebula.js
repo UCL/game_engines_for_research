@@ -7,34 +7,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7135512287"
   },
   {
-    "Title":"Nebula: Reliable Low-latency Video Transmission for Mobile Cloud Gaming",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3485447.3512276"
-  },
-  {
     "Title":"O RPG Digital como forma de Divulgar o Patrim\u00f4nio Hist\u00f3rico-Cultural do Munic\u00edpio de Quixad\u00e1",
     "Citations":7,
     "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames.2024.240343"
   },
   {
-    "Title":"American Gods: Debunking the Symbolic Dimension of Early American Naturalism",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/21564795.44.1.03"
-  },
-  {
     "Title":"Implementation of DirectX 11 Rendering Engine in Nebula",
     "Citations":1,
     "Game Engine - Actual":"Nebula",
     "Link":"https:\/\/openalex.org\/W2890525474"
-  },
-  {
-    "Title":"Cover Picture: Redox\u2010Responsive Porphyrin\u2010Based Molecular Tweezers (Chem. Eur. J. 25\/2012)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/chem.201290101"
   },
   {
     "Title":"An Extendible Simulation Game to Promote Team Spirit on Mobile Computing Devices",
@@ -59,24 +41,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Nebula",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-60960-613-8.ch008"
-  },
-  {
-    "Title":"From How Do You Do, Dolores",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/0961754x-11236792"
-  },
-  {
-    "Title":"O devir do lugar na (des)montagem de espa\u00e7os",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7120367533"
-  },
-  {
-    "Title":"Nebula of chaos: a didactic proposal to approach the law of universal gravitation through a board game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7155457567"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

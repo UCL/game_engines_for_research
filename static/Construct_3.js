@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"Pembuatan Game Kuis Fiqih Dengan Menggunakan Construct 3 Di MA Sukamiskin",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.32672\/jnkti.v6i5.6676"
   },
   {
@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"ConstructRL: A Reinforcement Learning Framework for the Construct Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct",
     "Link":"https:\/\/doi.org\/10.1109\/cog67430.2026.11778684"
   },
   {
@@ -81,13 +81,13 @@ const papers = {
   {
     "Title":"Game-Based Learning to Teach Body Safety for Early Childhood",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.22146\/jnteti.v15i2.21729"
   },
   {
     "Title":"Game Adventure of Cakra Versi Cerita Rakyat Indonesia Sebagai Media Pembelajaran Interaktif",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.57152\/malcom.v5i1.1879"
   },
   {
@@ -105,25 +105,25 @@ const papers = {
   {
     "Title":"PERANCANGAN MEDIA PEMBELAJARAN BERBASIS GAME EDUKASI MENGGUNAKAN CONSTRUCT 3 PADA MATA PELAJARAN IPAS",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.24127\/ilmukomputer.v6i1.8360"
   },
   {
     "Title":"PERANCANGAN GAME EDUKASI MATEMATIKA DASAR BERBASIS CONSTRUCT 3 DALAM MENINGKATKAN PEMAHAMAN SISWA TERHADAP KONSEP MATEMATIKA SECARA EFEKTIF",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.36040\/jati.v9i1.12589"
   },
   {
     "Title":"Pengembangan dan Evaluasi Usability Game Edukasi CODTYPE sebagai Media Latihan Sintaks HTML",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7171346652"
   },
   {
     "Title":"RANCANG BANGUN EDUFARM KIDZ SEBAGAI MEDIA INTERAKTIF UNTUK PEMBELAJARAN SECARA DARING MENGGUNAKAN CONSTRUCT 3",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.36040\/jati.v9i3.13386"
   },
   {
@@ -159,13 +159,13 @@ const papers = {
   {
     "Title":"Pengembangan Game Edukasi Matematika untuk Meningkatkan Kemampuan Berpikir Komputasional Siswa Kelas VII",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.31941\/delta.v13i2.7471"
   },
   {
     "Title":"The Fabrique: A Pathfinding Algorithm in a Mobile Game Developed Using Construct 3*",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.31763\/iota.v5i2.915"
   },
   {
@@ -189,7 +189,7 @@ const papers = {
   {
     "Title":"OPTIMIZATION OF JAVANESE LANGUAGE LEARNING THROUGH STORY ADVENTURE GAME",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.33005\/tekmapro.v20i2.936"
   },
   {
@@ -237,19 +237,19 @@ const papers = {
   {
     "Title":"Game Edukasi Pembelajaran IPA Siswa Kelas 6 SD Berbasis Android \"Science Stump\"",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7218209507"
   },
   {
     "Title":"Pendampingan Pembuatan Produk Video Game Dengan Construct 3 pada Siswa Sekolah Tingkat Menengah Atas",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.21460\/sendimasvi2021.v6i1.74"
   },
   {
     "Title":"Pengembangan Gim Berbasis Web Menggunakan Construct 3 bagi Anak-Anak untuk Belajar Logika Pemrograman",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.12962\/j23373539.v13i1.123171"
   },
   {
@@ -267,7 +267,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME EDUKASI \u201cLINGED MATH\u201d PADA MATERI LINGKARAN SMP",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.24269\/ed.v8i1.2664"
   },
   {
@@ -289,15 +289,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.37339\/e-komtek.v7i2.1432"
   },
   {
-    "Title":"Pembuatan Gim Endless Fight \"Steal My Cheese\" Menggunakan Construct 3",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33005\/scan.v18i1.3603"
-  },
-  {
     "Title":"Implementation of Speech Commands on Construct 3 In Developing A Renewable Energy Gamification",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.1109\/ies55876.2022.9888330"
   },
   {
@@ -327,13 +321,13 @@ const papers = {
   {
     "Title":"Workshop Pembelajaran Logika Pemrograman Menggunakan Construct 3 di SMA BOPKRI 1 Yogyakarta",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.24167\/patria.v1i1.12725"
   },
   {
     "Title":"Fuzzy Logic in Decision Support Systems Using Linear Equations in Construct 3 Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.58602\/jaiti.v1i2.43"
   },
   {
@@ -381,7 +375,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME INTERAKTIF PEMBELAJARAN PUEBI DENGAN METODE GDLC",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7125889240"
   },
   {
@@ -405,7 +399,7 @@ const papers = {
   {
     "Title":"Cr\u00e9er un jeu s\u00e9rieux en sant\u00e9 : retour d\u2019exp\u00e9rience d\u2019un professionnel de sant\u00e9 qui a utilis\u00e9 Construct 3 pour d\u00e9velopper un outil de pr\u00e9vention des chutes \u00e0 l\u2019h\u00f4pital",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.1016\/j.kine.2026.02.017"
   },
   {
@@ -417,7 +411,7 @@ const papers = {
   {
     "Title":"Development of An Educational Alphabet Game for Early Childhood Using Construct 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.35877\/jetech4179"
   },
   {
@@ -453,7 +447,7 @@ const papers = {
   {
     "Title":"Teacher Competency Training in Developing Construct 3 Educational Games for the English MGMP of Lima Puluh Kota",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7216385559"
   },
   {
@@ -489,13 +483,13 @@ const papers = {
   {
     "Title":"Aplikasi Game Kuis Interaktif Berbasis Android untuk Pembelajaran Bahasa Inggris",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7220536743"
   },
   {
     "Title":"PENGEMBANGAN GAME EDUKASI IPA \u2018RAINFOREST RUSH\u2019 SEBAGAI MEDIA PEMBELAJARAN BERBASIS CONSTRUCT 3 UNTUK MENINGKATKAN LITERASI DIGITAL SISWA KELAS V SEKOLAH DASAR",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.51878\/edutech.v6i4.15814"
   },
   {
@@ -561,7 +555,7 @@ const papers = {
   {
     "Title":"Optimasi Pengembangan Snake Game Menggunakan Metode Iterative Development Untuk Melatih Keterampilan Motorik Anak-Anak",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.58794\/santi.v4i2.776"
   },
   {
@@ -573,7 +567,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Simulasi Interaktif Pencegahan Pencemaran Ekosistem Laut Dalam Tujuan Berkelanjutan SDG Ke 14",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.69693\/ijmst.v4i3.13048"
   },
   {
