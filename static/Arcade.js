@@ -69,7 +69,7 @@ const papers = {
   {
     "Title":"Towards generating arcade game rules with VGDL",
     "Citations":60,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cig.2015.7317941"
   },
   {
@@ -81,7 +81,7 @@ const papers = {
   {
     "Title":"Finite state machine for retro arcade fighting game development",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.11591\/ijict.v14i1.pp102-110"
   },
   {
@@ -355,12 +355,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2948133697"
   },
   {
-    "Title":"A study on the same regulation of arcade game and non-arcade game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22397\/wlri.2019.35.3.259"
-  },
-  {
     "Title":"Batman forever, the arcade game : jeu vid\u00e9o",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -561,7 +555,7 @@ const papers = {
   {
     "Title":"IMPLEMENTASI SPEECH RECOGNITION PADA GAME ARCADE DAN CARD & BOARD",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3179053460"
   },
   {

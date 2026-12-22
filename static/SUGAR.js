@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.59236\/emro.v7i1a2360"
   },
   {
-    "Title":"Families, food, and pester power: beyond the blame game?",
-    "Citations":160,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/cb.217"
-  },
-  {
     "Title":"New-Generation Glucokinase Activators: Potential Game-Changers in Type 2 Diabetes Treatment",
     "Citations":39,
     "Game Engine - Actual":"Unknown",
@@ -207,7 +201,7 @@ const papers = {
   {
     "Title":"Blood Sugar Balance",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1525\/abt.2023.85.5.270"
   },
   {
@@ -343,12 +337,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/104687818301400412"
   },
   {
-    "Title":"Sugar and Spice, and Everything Nice: Exploring Prosocial Development Through Infancy and Early Childhood",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/978-2-88919-516-9"
-  },
-  {
     "Title":"Institutionalized Rent-Seeking: The Case of Sugar Imports at the Indonesia-Malaysia Land Border",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -457,12 +445,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3157162994"
   },
   {
-    "Title":"Analysis of the optimal length of harvest season in the Australian sugar industry using a stochastic differential game of timing",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W32344599"
-  },
-  {
     "Title":"13 Homogeneously catalyzed conversion of sugars, sugar derivatives and oils to platform and specialty chemicals",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -479,12 +461,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9780203154618-18"
-  },
-  {
-    "Title":"A game changer for all suckers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/sj.bdj.2017.1117"
   },
   {
     "Title":"High risk pesticides in sugar beet protection",
@@ -541,12 +517,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.31937\/ijnmt.v13i1.4787"
   },
   {
-    "Title":"Can We Trust AI Agents in the Supermarket? Sugar Content Inference from Product Images",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2608.12359"
-  },
-  {
     "Title":"Sugar Rush: project 2. Transition in escapism",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -557,12 +527,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7219315828"
-  },
-  {
-    "Title":"Come and Learn About Imo Isomalto Oligosaccharide - A Widely Used Starch Sugar",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23993742"
   },
   {
     "Title":"Playful mathematics learning: Beyond early childhood and sugar-coating",

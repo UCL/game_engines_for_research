@@ -187,22 +187,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/1913795"
   },
   {
-    "Title":"Cornucopia Or Zero-Sum Game: The Epistemology of Sustainability",
-    "Citations":77,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798216418221.ch-002"
-  },
-  {
     "Title":"Evolution as a zero-sum game for energy",
     "Citations":50,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2752042235"
-  },
-  {
-    "Title":"Zero-sum game theory model for segmenting skin regions",
-    "Citations":40,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.imavis.2020.103925"
   },
   {
     "Title":"Carbon Neutrality and Bioenergy: A Zero-Sum Game?",
@@ -395,12 +383,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2970325491"
-  },
-  {
-    "Title":"A Zero-Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2971534347"
   },
   {
     "Title":"The Zero Sum Game",

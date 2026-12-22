@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"South Carolina Education Lottery scratch-off ticket game rules and guidelines scratch-off game no. 1522 \"Emerald green\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198509800"
-  },
-  {
     "Title":"The epidemiology and effects of video game addiction: A systematic review and meta-analysis",
     "Citations":149,
     "Game Engine - Actual":"Unknown",
@@ -61,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2605.14211"
   },
   {
-    "Title":"Toward Covert Quantum Computing",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2605.14325"
-  },
-  {
     "Title":"Pengaruh Implementasi Game-Based Learning Terhadap Motivasi Belajar Siswa Pada Jenjang Pendidikan Dasar Di Indonesia",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -99,7 +87,7 @@ const papers = {
   {
     "Title":"Serious games and eating behaviors: A systematic review of the last 5 years (2018\u20132022)",
     "Citations":32,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3389\/fnut.2022.978793"
   },
   {
@@ -187,12 +175,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2991\/978-94-6463-234-7_83"
   },
   {
-    "Title":"Emerald Cities in the Age of Obama: A New Social Compact between Labor and Community",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3206052610"
-  },
-  {
     "Title":"Enhancing the Inference Skills of Selected AP (Araling Panlipunan)-Grade 7 Students at OCABIS (Old Cabalan Integrated School): A Study Utilizing the Snake and Ladder Board Game",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -269,12 +251,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7135\/upo9780857284006.017"
-  },
-  {
-    "Title":"A Field Trial Comparing 20 Different Rootzone Mixes of Various Organic and Inorganic Amendments",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2134\/ats-2013-0018bc"
   },
   {
     "Title":"Pokemon Emerald: Prima Official Game Guide",

@@ -199,18 +199,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3027752172"
   },
   {
-    "Title":"Strategi pembelajaran dalam meningkatkan kemampuan tarjamah ayat al-Qur'an siswa kelas XI pada mata pelajaran ilmu tafsir di MANU Mojosari Nganjuk",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3092315916"
-  },
-  {
-    "Title":"'The Game' that stopped two nations: Development and diplomacy in the case of the 2015 New Zealand All Black's and Manu Samoa rugby test match in Samoa",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/apv.12304"
-  },
-  {
     "Title":"Notes and News",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

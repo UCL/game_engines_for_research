@@ -109,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tcomm.2023.3266833"
   },
   {
-    "Title":"Offense and defense between streamers and customers in live commerce marketing: Protection motivation and information overload",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0305585"
-  },
-  {
     "Title":"Math Learning Environment with Game-Like Elements: An Experimental Framework",
     "Citations":29,
     "Game Engine - Actual":"Unknown",

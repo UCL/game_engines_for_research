@@ -121,18 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.13130\/2283-3927\/9995"
   },
   {
-    "Title":"Rela\u00e7\u00e3o entre indicadores de desidrata\u00e7\u00e3o e a modula\u00e7\u00e3o auton\u00f4mica de atletas profissionais de futsal masculino",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3035863262"
-  },
-  {
-    "Title":"The life of a sportsman",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.29459"
-  },
-  {
     "Title":"PROCESI I PRODHIMIT T\u00cb QUM\u00cbSHTIT T\u00cb KONDENSUAR T\u00cb \u00cbMB\u00cbLSUAR",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

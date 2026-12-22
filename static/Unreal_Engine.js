@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/segah.2011.6165430"
   },
   {
-    "Title":"Unreal Engine Game Development Blueprints",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2563981743"
-  },
-  {
     "Title":"Unreal Engine 4 Game Development Essentials",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
@@ -301,12 +295,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1810960314"
   },
   {
-    "Title":"First-Person Shooter Game Development using Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2364771046"
-  },
-  {
     "Title":"Pembuatan Game \u201cLabirin Escape\u201d Berbasis Unreal Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -341,12 +329,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2990435895"
-  },
-  {
-    "Title":"Documentation of designing a turn-based strategy multiplayer game using unreal engine = dokumentasi perancangan permainan turn-based strategy multiplayer dengan unreal engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3005376300"
   },
   {
     "Title":"Jumping AI for Unreal Engine",
@@ -495,7 +477,7 @@ const papers = {
   {
     "Title":"Development of an interactive educational VR game in Unreal Engine 5 \/ Unity",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7219363669"
   },
   {

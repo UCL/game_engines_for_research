@@ -223,18 +223,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3150844088"
   },
   {
-    "Title":"Roblox Services",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0026-9_7"
-  },
-  {
-    "Title":"AN OVERVIEW ON: A GAME TECHNOLOGY USING ROBLOX STUDIO",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.56726\/irjmets51992"
-  },
-  {
     "Title":"Analysis of Creativity Differences Among Roblox Creators Utilizing Game GenAI",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"SnapCheck: Automated Testing for Snap! Programs",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Snap!",
     "Link":"https:\/\/doi.org\/10.1145\/3430665.3456367"
   },
   {
@@ -89,12 +89,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2746465136"
-  },
-  {
-    "Title":"Stomp-tap-clap-snap : a game for promoting conceptual place value and listening skills",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2994302249"
   },
   {
     "Title":"The tap clap and snap interactive challenge: An auditory feedback semi\u2010game to improve classroom engagement",
@@ -225,7 +219,7 @@ const papers = {
   {
     "Title":"Designing a Co-located Collaborative Cross-device Game for Ad Hoc Social Settings",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3689050.3706004"
   },
   {
@@ -249,7 +243,7 @@ const papers = {
   {
     "Title":"Photogeist: an augmented reality photography game",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1501750.1501818"
   },
   {
@@ -479,12 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.37134\/jvt.vol5.2.3.2024"
-  },
-  {
-    "Title":"Project CHECO Southeast Asia Report. COMBAT SNAP (AIM-9J Southeast Asia Introduction)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W59052002"
   },
   {
     "Title":"Efficacy of a Digital Game-Based Intervention for Children With Clinical and Subclinical Attention-Deficit\/Hyperactivity Disorder: An 8-Week Randomized Controlled Trial (Preprint)",

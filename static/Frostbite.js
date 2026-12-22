@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"Generating Real Time Reflections by Ray Tracing Approximate Geometry",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/openalex.org\/W2537106317"
   },
   {
@@ -113,12 +113,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/2775280.2775282"
-  },
-  {
-    "Title":"Slush Mountain by B. R. Lie",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20361\/g2w03v"
   },
   {
     "Title":"Per-face parameterization for Texture Mapping of Geometry in Real-Time",

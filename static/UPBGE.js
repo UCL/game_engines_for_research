@@ -7,18 +7,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7220619252"
   },
   {
-    "Title":"Dangerous Dave (3D Somaa Edition) Range Engine 1.6 & Godot (DR) 2D Game - Archive by Blouto",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19476857"
-  },
-  {
-    "Title":"Blouto Camel 2026 V1.0 - Includes Flougo Game v2.5 (Open Source Assets for UPBGE)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19476711"
-  },
-  {
     "Title":"Development of a 3D Platformer Game for a Pseudo-Holographic Gaming Console",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

@@ -61,12 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.58459\/icce.2023.1400"
   },
   {
-    "Title":"New Great Game and Silk Road diplomacy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003142423-6"
-  },
-  {
     "Title":"Shot-Silk Retina",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -181,12 +175,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W806956723"
   },
   {
-    "Title":"TRADITIONAL SPORTS AND GAMES ALONG THE SILK ROADS",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34685\/hi.2019.1.1.006"
-  },
-  {
     "Title":"Thailand's Kra Canal Proposal and China's Maritime Silk Road: Between Fantasy and Reality?",
     "Citations":22,
     "Game Engine - Actual":"Unknown",
@@ -233,12 +221,6 @@ const papers = {
     "Citations":15,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/03068374.2011.605601"
-  },
-  {
-    "Title":"China\u2019s Grand Strategy: Weaving a New Silk Road to Global Primacy",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798400625732"
   },
   {
     "Title":"Kashgar: Oasis City on China's Old Silk Road",
@@ -319,12 +301,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-13-7693-1_1"
   },
   {
-    "Title":"A Review of Silk Farming Automation Using Artificial Intelligence, Machine Learning, and Cloud-Based Solutions",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-99-6346-1_9"
-  },
-  {
     "Title":"Central Asia: Geopolitics and \u201cNew Great Game\u201d",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -335,12 +311,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/19445571.2020.2151123"
-  },
-  {
-    "Title":"The Last Secrets of the Silk Road",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W612275382"
   },
   {
     "Title":"Ligament-to-bone Interface Tissue Regeneration Using a Functionalized Biphasic Silk Fibroin Scaffold",
@@ -401,12 +371,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.53277\/2519-2442-2021.2-03"
-  },
-  {
-    "Title":"The Tripolar Great Game in the IOR Competition, Cooperation or Acute Confrontation",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3197383659"
   },
   {
     "Title":"Study on the Withdrawal Way of Silk Road Fund under the Belt and Road Initiative Based on Game Theory Model",
@@ -493,12 +457,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.30958\/ajhis.10-2-4"
   },
   {
-    "Title":"Central Asia\u2019s Regionalism Dilemma: Which Silk Road?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.62422\/978-81-968539-1-4-069"
-  },
-  {
     "Title":"An Exploration of China\u2019s New South China Sea Strategy from the Perspective of the 21st-Century Maritime Silk Road",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -515,12 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.36948\/ijfmr.2025.v07i04.51452"
-  },
-  {
-    "Title":"The GREAT GAME redux: Economic and political development options for Pakistan",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.64336\/001c.146291"
   },
   {
     "Title":"Finding the Sea Silk: An Underwater Archaeological RPG System for Interactive Maritime Heritage Exploration in Museum Environments",

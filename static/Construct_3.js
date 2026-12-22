@@ -309,7 +309,7 @@ const papers = {
   {
     "Title":"RANCANG BANGUN GAME EDUKASI COVID-19 2 DIMENSI PIXEL ART MENGGUNAKAN CONSTRUCT 3",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.7171047"
   },
   {

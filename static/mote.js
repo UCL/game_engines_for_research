@@ -73,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/aje.12742"
   },
   {
-    "Title":"The Ways and Words of the Hunt: Notes on Sir Gawain and the Green Knight, The Master of Game, Sir Tristrem, Pearl, and Saint Erkenwald",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/25094332"
-  },
-  {
     "Title":"Autoethnography, Phenomenology and Hermeneutics",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
@@ -239,12 +233,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2261794133"
-  },
-  {
-    "Title":"Subjektivitet i film: en kognitiv teoretisk tiln\u00e6rming",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2477825134"
   },
   {
     "Title":"Er olje og gass kontroversielt i geofagsundervisningen? : et casestudie av arrangementet PetroChallenge",

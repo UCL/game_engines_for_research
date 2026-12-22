@@ -241,12 +241,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.15373\/22778160\/august2014\/81"
   },
   {
-    "Title":"Introduction to Game Development: Using Processing",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9781942270645"
-  },
-  {
     "Title":"Twitching Laborious Play or: How Game-Streaming Changes Modes of Playing",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -345,7 +339,7 @@ const papers = {
   {
     "Title":"Building a Frame-Based Cyber Security Learning Game",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-10-7850-7_4"
   },
   {
@@ -437,12 +431,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2301514601"
-  },
-  {
-    "Title":"The Stability of Contracts and Credit Evolution:A Frame Model",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2361382044"
   },
   {
     "Title":"The Game of Relief Relations between Central and Local Government in 1931 Flood",

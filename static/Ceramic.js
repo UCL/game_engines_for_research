@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Building Interactive Environments for 3D Models with three.js (Part 2)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46430\/phen0137"
-  },
-  {
     "Title":"Are low- and high-loss glass\u2013ceramic optical fibers possible game changers?",
     "Citations":19,
     "Game Engine - Actual":"Unknown",
@@ -83,12 +77,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s10437-026-09662-y"
-  },
-  {
-    "Title":"Additive Manufacturing of Lithium Disilicate with the LCM Process for Classic and Non-Prep Veneers: Preliminary Technical and Clinical Case Experience",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/ma15176034"
   },
   {
     "Title":"Development and characterization of electrochemical hydrogen sensors using different fabrication techniques",
@@ -379,12 +367,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2388127672"
   },
   {
-    "Title":"The Games We Play, Qualitative And Quantitative Assessment From A 9 12 Engineering Camp",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18260\/1-2--3566"
-  },
-  {
     "Title":"Mie Kongo Interview",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -393,7 +375,7 @@ const papers = {
   {
     "Title":"Game-engine based design system for mass customization",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1201\/9781315198101-21"
   },
   {

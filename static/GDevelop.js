@@ -129,7 +129,7 @@ const papers = {
   {
     "Title":"Interactive Learning: The Earthquake Emergency Kit Game for Children Aged 9-11",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.18290\/rns2025.0041"
   },
   {
@@ -189,7 +189,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN DESAIN GAME EDUKASI \u2018GRAPHEIN GO!\u2019 BERBASIS GDEVELOP 5 MENGGUNAKAN METODE RAPID APPLICATION DEVELOPMENT (RAD)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7219162758"
   },
   {

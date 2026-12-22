@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s41982-019-0021-6"
   },
   {
-    "Title":"RECENT ADVANCES AND FUTURE PROSPECTS OF NON-INVASIVE INSULIN DELIVERY SYSTEMS",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22159\/ijap.2019v11i2.31338"
-  },
-  {
     "Title":"From livestock to game farming : farmers understandings of land use changes, sustainable agriculture and biodiversity conservation in the Ubuntu Municipality, South Africa",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
@@ -49,22 +43,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7210510166"
   },
   {
-    "Title":"Courts : a text\/reader",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W639405672"
-  },
-  {
     "Title":"More on: glycoprotein VI oligomerization: a novel concept of platelet inhibition",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1538-7836.2007.02714.x"
-  },
-  {
-    "Title":"Pediatric Palliative Care: More Complex & Difficult Than for Adults",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.cot.0000292277.96386.e2"
   },
   {
     "Title":"The Passive Gaze and Hyper-Immunised Spectators: The Politics of Theatrical Live-Broadcasting",
@@ -91,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5325\/style.57.1.0090"
   },
   {
-    "Title":"Yes, we did it!",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1022932181"
-  },
-  {
     "Title":"Computerized Breeding for Color Mutations",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -115,22 +91,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W418879203"
   },
   {
-    "Title":"Annotated bibliography: DRGs: evaluating the experience",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0168-8510(88)90030-9"
-  },
-  {
     "Title":"NANOS News",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1097\/00041327-200303000-00062"
-  },
-  {
-    "Title":"Po\u00e9tiques filmiques dans la po\u00e9sie contemporaine (domaines fran\u00e7ais et \u00e9tats-unien)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.70675\/afa627b2zf0b4z47dfzb673z29d28ab9ae8b"
   },
   {
     "Title":"Jack Dorsey: Power, Politics, and the Path Ahead",
@@ -161,12 +125,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7211185573"
-  },
-  {
-    "Title":"Northern Light, volume 3, number 17",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7211188146"
   },
   {
     "Title":"Northern Light, volume 1, number 6",

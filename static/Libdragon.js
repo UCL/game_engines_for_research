@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Legend of Elya: a transformer language model running on a Nintendo 64",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Libdragon",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21435982"
   }
 ]}

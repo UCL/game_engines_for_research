@@ -465,7 +465,7 @@ const papers = {
   {
     "Title":"Perancangan Game Arsitektur Komputer dengan Skema Cerita dalam Bentuk Visual Novel",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7219169204"
   },
   {

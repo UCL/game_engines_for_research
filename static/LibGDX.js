@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Static Program Analysis for Identifying Energy Bugs in Graphics-Intensive Mobile Apps",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/doi.org\/10.1109\/mascots.2016.28"
   },
   {
@@ -23,12 +23,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2265583259"
-  },
-  {
-    "Title":"Libgdx Cross-platform Game Development Cookbook",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2239342887"
   },
   {
     "Title":"The development of \u201cI Sangging Lobangkara\u201d balinese folklore as an android based game",
@@ -249,7 +243,7 @@ const papers = {
   {
     "Title":"Development of an AI-Powered Computer Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W7219274585"
   },
   {

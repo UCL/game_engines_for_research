@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1086\/184701"
   },
   {
-    "Title":"The hydrogen shell game - Pulsational instabilities in hydrogen shell-burning planetary nebula nuclei",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/166832"
-  },
-  {
     "Title":"Comparing Social and Print Media News Headlines: A Critical Discourse Analysis",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -53,12 +47,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5204\/mcj.718"
-  },
-  {
-    "Title":"Notes on Hilbert's 16th: experiencing Viro's theory",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1310.1865"
   },
   {
     "Title":"American Gods: Debunking the Symbolic Dimension of Early American Naturalism",
@@ -101,12 +89,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2365821673"
-  },
-  {
-    "Title":"Narz\u0119dzia j\u0119zykowe w sytuacji ekstremalnej. Stanis\u0142awa Lema fantastyczne \u015bwiaty ze s\u0142\u00f3w",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.11649\/ch.2012.012"
   },
   {
     "Title":"An Extendible Simulation Game to Promote Team Spirit on Mobile Computing Devices",

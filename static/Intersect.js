@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1386\/tear.14.3.197_1"
   },
   {
-    "Title":"Playworks: A practical reflection on performance art as a means to intersect play and work",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1386\/jaws_00037_1"
-  },
-  {
     "Title":"Introduction to Game Design, Development, and Criticism (GAME 201T)",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -173,12 +167,6 @@ const papers = {
     "Citations":29,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2168\/lmcs-8(3:9)2012"
-  },
-  {
-    "Title":"This Is Not a Game: Violent Video Games, Sacred Space, and Ritual",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17077\/2168-569x.1439"
   },
   {
     "Title":"A past that never was: historical poaching in Game of Thrones fans\u2019 Tumblr practices",
@@ -373,12 +361,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.28925\/2414-0325.2024.162"
   },
   {
-    "Title":"The rules of the game: the political location of women in northwestern Zambia",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2232923877"
-  },
-  {
     "Title":"Tragic Oedipus, Precarious Oedipus: Inheritance, Legacy and Crisis\u2019 Imaginary in Game of Thrones",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -427,12 +409,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.1.1137.2409"
   },
   {
-    "Title":"BALL IN THE LIGHT OF THE CONCEPT OF THE GAME J. HUIZINGA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2947280739"
-  },
-  {
     "Title":"Enchanted Fusion: Bringing Together Game Play and Gender",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -447,7 +423,7 @@ const papers = {
   {
     "Title":"Multiplayer Game-Based Language Learning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-7998-9732-3.ch021"
   },
   {
@@ -563,12 +539,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/icpies69888.2026.11650910"
-  },
-  {
-    "Title":"On the equilibrium structure of some problems in game theory and economics",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5525\/gla.thesis.86219"
   },
   {
     "Title":"Behind the \u201cGame Changer\u201d Spectacle",

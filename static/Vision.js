@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.25210"
   },
   {
-    "Title":"Global vision to understand the game situations in modern basketball",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7752\/jpes.2014.04075"
-  },
-  {
     "Title":"Generating Racing Game Commentary from Vision, Language, and Structured Data",
     "Citations":38,
     "Game Engine - Actual":"Unknown",
@@ -539,12 +533,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.12968\/eyed.2004.6.6.16008"
-  },
-  {
-    "Title":"Seoul Olympic game. 6. Hi-vision. 1. Program production.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3169\/itej1978.43.141"
   },
   {
     "Title":"Game development - From the vision to the final product",

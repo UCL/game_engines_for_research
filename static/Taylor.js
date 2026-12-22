@@ -313,12 +313,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/00107519608222157"
   },
   {
-    "Title":"Football and Its Fans: Supporters and their Relations with the Game, 1885-1985. By Rogan Taylor (Leicester: Leicester University Press, 1992. viii plus 198 pp.)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/jsh\/27.4.866"
-  },
-  {
     "Title":"All done by mirrors: reflectivity in the novels of Elizabeth Taylor (1912-75)",
     "Citations":1,
     "Game Engine - Actual":"Unknown",

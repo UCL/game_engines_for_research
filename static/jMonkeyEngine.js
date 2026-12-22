@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"Tvorba 3D her pomoc\u00ed jMonkeyEngine 3.0",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"jMonkeyEngine",
     "Link":"https:\/\/openalex.org\/W2468923343"
   },
   {

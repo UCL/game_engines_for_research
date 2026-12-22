@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3748522.3779910"
   },
   {
-    "Title":"Energy Drinks",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1542\/pir.34.2.55"
-  },
-  {
     "Title":"Automated Multi-cloud Operations and Container Orchestration",
     "Citations":31,
     "Game Engine - Actual":"Unknown",
@@ -125,12 +119,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.3476646"
-  },
-  {
-    "Title":"BUYING SKINS: Cultural intermediaries, value, and the localisation of Australian digital games in China",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3196128381"
   },
   {
     "Title":"Upland game birds",

@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Dermal Exposure to Organophosphorus Compounds in Home Video Game Controllers",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/envhealth.5c00065"
-  },
-  {
     "Title":"Jargon alert: Zero-sum game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -77,12 +71,6 @@ const papers = {
     "Citations":21,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1126\/sciadv.ado6864"
-  },
-  {
-    "Title":"The rise of the subscription model in the video game console industry: Unveiling the commercial consequences for platform owners and video game sellers",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ijresmar.2025.02.006"
   },
   {
     "Title":"Fine and coarse dust radiative impact during an intense Saharan dust outbreak over the Iberian Peninsula \u2013 short-wave direct radiative effect",
@@ -445,12 +433,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2610397600"
   },
   {
-    "Title":"A fleck. A piece of dust. A smudge. Stain, spot, blur. (Listening for the outside: angels, messages, and ...).",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2909020633"
-  },
-  {
     "Title":"The evolution of images during the Lebanese civil war in Nathalie Abi-Ezzi\u2019s A girl made of dust and Zeina Abirached\u2019s A game for swallows -",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -503,12 +485,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/oso\/9780195111132.003.0021"
-  },
-  {
-    "Title":"Fluid-medium Spinal Endoscopy: The Game-changer and Likely Future of Minimally Invasive Spine Surgery",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4103\/joss.joss_16_24"
   },
   {
     "Title":"When the Dust Settles: Financing the Future of Land Reclamation",
@@ -569,12 +545,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.asr.2026.12.023"
-  },
-  {
-    "Title":"Greetings, Game Maker",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-2827-1_1"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

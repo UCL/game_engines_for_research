@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tvt.2014.2355594"
   },
   {
-    "Title":"Formalization, Transparency, and Collusion in Open-Source Game Theory",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.33193"
-  },
-  {
     "Title":"Playing a quantum game with a corrupted source",
     "Citations":101,
     "Game Engine - Actual":"Unknown",
@@ -137,12 +131,6 @@ const papers = {
     "Citations":36,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-24418-6_5"
-  },
-  {
-    "Title":"The source coding game",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tit.1971.1054577"
   },
   {
     "Title":"A low-Cost, Open-Source, BCI- VR Game Control Development Environment Prototype for Game Based Neurorehabilitation",
@@ -189,7 +177,7 @@ const papers = {
   {
     "Title":"Open source computer game application: An empirical analysis of quality concerns",
     "Citations":19,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.entcom.2017.04.001"
   },
   {
@@ -325,12 +313,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-23456-9_42"
   },
   {
-    "Title":"Game theoretic analysis of camera source identification",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/apsipa.2013.6694150"
-  },
-  {
     "Title":"Modeling Multi-source Information Diffusion: A Graphical Evolutionary Game Approach",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -425,12 +407,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2276418935"
-  },
-  {
-    "Title":"The source code shell game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2296735480"
   },
   {
     "Title":"Game Development Using An Open Source Engine (Game Development Series)",

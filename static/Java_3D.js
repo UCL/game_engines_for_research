@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Investigating the Impact of Mental Stress on Electrocardiological Signals through the Use of Virtual Reality",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Java 3D",
     "Link":"https:\/\/doi.org\/10.3390\/technologies12090159"
   },
   {

@@ -55,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/0020-8833.00190"
   },
   {
-    "Title":"Externality, ideology and sphere of influence",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ejpoleco.2026.102868"
-  },
-  {
     "Title":"Perceptual Illusions and Military Realities: The Nuclear Arms Race",
     "Citations":57,
     "Game Engine - Actual":"Unknown",
@@ -291,7 +285,7 @@ const papers = {
   {
     "Title":"The HOPE project\u2014A case study on the development of a serious game to increase pediatric cancer patients\u2019 motivation",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/b978-0-443-15248-1.00001-1"
   },
   {
@@ -383,12 +377,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1515\/auk-1987-1-202"
-  },
-  {
-    "Title":"Stability and the lack of control",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/cbo9780511551598.007"
   },
   {
     "Title":"Influential Cultural Determinants of American Decision-Making in the Foreign Policy Realm",
@@ -563,12 +551,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.18254\/s207987840037189-6"
-  },
-  {
-    "Title":"Economic Decoupling as a Readiness Signaling Device",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/00220027261426878"
   },
   {
     "Title":"Skill Acquisition in Team Sport",

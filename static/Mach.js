@@ -229,12 +229,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/acc.1997.611859"
   },
   {
-    "Title":"Socially desirable responding on the Machiavellianism scale: Response bias or construct?",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25669\/9qk4-9pmr"
-  },
-  {
     "Title":"Investigating the Effects of Trend Lines with the Microworld GridRail",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -271,12 +265,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2808100993"
   },
   {
-    "Title":"Pieces of Quantum Information and Quantum Logical Gates",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-04471-8_2"
-  },
-  {
     "Title":"Komparace vybran\u00fdch parametr\u016f hern\u00edho v\u00fdkonu v modifikovan\u00fdch form\u00e1ch fotbalu",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -299,12 +287,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7135699079"
-  },
-  {
-    "Title":"Influence the performance of the center and versatile volleyball player on the results of matches in the top contest",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135935916"
   },
   {
     "Title":"AI agents: a game changer in ophthalmology?",

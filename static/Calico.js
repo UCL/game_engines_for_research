@@ -67,12 +67,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2609411771"
   },
   {
-    "Title":"Digital Gaming and L2 English among Swedish Youths",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W270476689"
-  },
-  {
     "Title":"Proverbs.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

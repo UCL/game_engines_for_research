@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-94-015-8767-9"
   },
   {
-    "Title":"Hypermodern Video Games as Emblems of Empire or How the Gaming Multitude Adapts to Hypermodernity",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1555412020961849"
-  },
-  {
     "Title":"Meta-Literacy in Gameworlds",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
@@ -89,12 +83,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/ar.25325"
-  },
-  {
-    "Title":"Digitally driven new product development: an involved contemporary innovation case",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/ijppm-09-2019-0448"
   },
   {
     "Title":"How are Agile project management practices consistent with a creative work environment : an exploratory study within the international video-game industry",
@@ -187,12 +175,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W144746039"
   },
   {
-    "Title":"Solving infinite games on trees with back-edges",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1488979651"
-  },
-  {
     "Title":"\"In transit\" : la place vide de l'installation appr\u00e9hend\u00e9e de visu dans son contexte",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -263,12 +245,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17077\/0003-4827.2811"
-  },
-  {
-    "Title":"Pr\u00e9sentation Du Colloque Jeu Vid\u00e9o Et Sant\u00e9 Psychosociale",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.1247082"
   },
   {
     "Title":"Emptiness Of Alternating Parity Tree Automata Using Games With Imperfect Information",
@@ -377,12 +353,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7250554112"
-  },
-  {
-    "Title":"Low temperature cooking of game meat - influence on food safety and product quality",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7252503230"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -85,12 +85,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.euroneuro.2017.12.099"
   },
   {
-    "Title":"100 animated feature films",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.49-0172"
-  },
-  {
     "Title":"Taking the Reins: Emergence of the Director-Choreographer",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

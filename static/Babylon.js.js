@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"Comparative Analysis of Web Game Frameworks for Non-Gaming Interactive Web Applications",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser, Three.js, Babylon.js",
     "Link":"https:\/\/openalex.org\/W7169740007"
   },
   {

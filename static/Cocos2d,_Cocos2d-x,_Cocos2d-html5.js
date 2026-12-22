@@ -117,7 +117,7 @@ const papers = {
   {
     "Title":"Strategy2D: Turn-based Strategy Video Game Engine for Mobile Devices",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d-x, Strategy2D",
     "Link":"https:\/\/openalex.org\/W1943213013"
   },
   {
@@ -163,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0262-3"
   },
   {
-    "Title":"Penerapan Action RPG pada Perangkat Mobile Berbasiskan iOS",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21512\/comtech.v2i2.2957"
-  },
-  {
     "Title":"Physics, Sprites, and Animation with the cocos2d-iPhone Framework",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -201,7 +195,7 @@ const papers = {
   {
     "Title":"Pembuatan Game Ksatria Wasis Gamelan Jawa BerbasiiOS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d",
     "Link":"https:\/\/openalex.org\/W1595394620"
   },
   {

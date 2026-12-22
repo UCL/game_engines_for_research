@@ -501,7 +501,7 @@ const papers = {
   {
     "Title":"Knowledge translation in a digital game for promotion of female autonomy in labor and childbirth",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W7120769282"
   },
   {
@@ -513,7 +513,7 @@ const papers = {
   {
     "Title":"Development of a Text-Based Computer Game to Support Zoology Education",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W7135801163"
   },
   {

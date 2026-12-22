@@ -135,7 +135,7 @@ const papers = {
   {
     "Title":"Virtual reality simulation using stereoscopic vision and motion tracking",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W1172963018"
   },
   {
@@ -249,7 +249,7 @@ const papers = {
   {
     "Title":"Application of Unity Shader in Character Rendering: A Case Study on Dota Ogre Mag",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.2991\/978-94-6463-370-2_44"
   },
   {

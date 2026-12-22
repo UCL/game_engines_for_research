@@ -169,12 +169,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s0899-8256(03)00054-x"
   },
   {
-    "Title":"The Partnered Core of a Game without Side Payments",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1006\/jeth.1996.0091"
-  },
-  {
     "Title":"On the core of the multicommodity flow game",
     "Citations":30,
     "Game Engine - Actual":"Unknown",

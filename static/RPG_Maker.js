@@ -117,7 +117,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN GAME EDUKATIF BERBASIS RPG MAKER XP SEBAGAI MEDIA PEMBELAJARAN AKUNTANSI",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker XP",
     "Link":"https:\/\/doi.org\/10.21831\/jpai.v12i1.5165"
   },
   {
@@ -267,7 +267,7 @@ const papers = {
   {
     "Title":"Pelatihan Pembuatan Game Edukasi Berbasis Android Berbantuan RPG Maker bagi Siswa SMA Islam Al-Azhar 5 Cirebon",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/doi.org\/10.19105\/pjce.v2i2.3840"
   },
   {
@@ -561,7 +561,7 @@ const papers = {
   {
     "Title":"Kajian Literatur Pengenalan dan Pencegahan Emosi Menggunakan Mekanisme Koping Menggunakan Game RPG Maker MV.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MV",
     "Link":"https:\/\/openalex.org\/W7215430388"
   },
   {

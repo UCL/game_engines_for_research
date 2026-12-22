@@ -135,7 +135,7 @@ const papers = {
   {
     "Title":"Impact of Pediatric Mobile Game Play on Healthy Eating Behavior: Randomized Controlled Trial",
     "Citations":51,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/15717"
   },
   {
@@ -305,12 +305,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.32388\/l4np7p.2"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent game with N-player\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/ms3nso"
   },
   {
     "Title":"Review of: \"A trial-dependent game with N-player\"",

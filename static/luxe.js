@@ -59,12 +59,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7162054107"
-  },
-  {
-    "Title":"Paradise of the Pacific, vol. 29, no. 12 1916-12",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7211384262"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

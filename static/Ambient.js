@@ -115,12 +115,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2196\/32282"
   },
   {
-    "Title":"In-car Ambient Displays for Safety Driving Gamification",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2676690.2676701"
-  },
-  {
     "Title":"Digital Cultural Heritage Experience in Ambient Intelligence",
     "Citations":24,
     "Game Engine - Actual":"Unknown",
@@ -159,7 +153,7 @@ const papers = {
   {
     "Title":"Towards Building Virtual Community for Ambient Assisted Living",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/pdp.2008.28"
   },
   {
@@ -171,7 +165,7 @@ const papers = {
   {
     "Title":"Augmenting remote trading card play with virtual characters used in animation and game stories-Towards persuasive and ambient transmedia storytelling",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2261357919"
   },
   {

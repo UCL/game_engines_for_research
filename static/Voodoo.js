@@ -157,12 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1017\/cbo9781139031127.014"
   },
   {
-    "Title":"A Study on the Mimesis Type of the Costume in MMORPG Diablo 3",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7233\/jksc.2014.64.3.126"
-  },
-  {
     "Title":"Surviving the End of the World: A Mathematical Model of the Zombie Apocalypse",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

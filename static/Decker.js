@@ -127,12 +127,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/jwmg.22281"
   },
   {
-    "Title":"Who Owns the View? Chicago Cubs v. Rooftop Owners, or Chicago National League Ball Club, Inc. v. Sky Box on Waveland, L.L.C.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W194058601"
-  },
-  {
     "Title":"Breathing Games: Promoting Respiratory Health Through Co-creation",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -155,12 +149,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W230198218"
-  },
-  {
-    "Title":"Author response: The interpretation of computational model parameters depends on the context",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7554\/elife.75474.sa2"
   },
   {
     "Title":"Gettin Outta the Game: Trajectories, Triggers, Turning Points and Tugs in Gang Disengagement and Desistance",
@@ -239,12 +227,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5204\/mcj.2136"
-  },
-  {
-    "Title":"Free Communication\/Poster - Body Composition",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1249\/01.mss.0000433718.94610.b5"
   },
   {
     "Title":"\u2026From the Editor",

@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Videojuego educativo sobre introducci\u00f3n a la programaci\u00f3n",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Adventure Game Studio",
     "Link":"https:\/\/openalex.org\/W1793498447"
   },
   {

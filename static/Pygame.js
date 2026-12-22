@@ -465,14 +465,8 @@ const papers = {
   {
     "Title":"Integration of large language models in game development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/openalex.org\/W7131032944"
-  },
-  {
-    "Title":"Jhoon: First-Person Retro Inspired Raycasting Game in Python and Pygame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19561259"
   },
   {
     "Title":"Ematere The Game",

@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2531356153"
   },
   {
-    "Title":"Abused athletes' perceptions of the coach-athlete relationship",
-    "Citations":377,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/17430430802591019"
-  },
-  {
     "Title":"Multi-point interactions with immersive omnidirectional visualizations in a dome",
     "Citations":92,
     "Game Engine - Actual":"Unknown",
@@ -71,12 +65,6 @@ const papers = {
     "Citations":18,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/aina.2010.180"
-  },
-  {
-    "Title":"War by other means: Mobile gaming and the 2014 Israel-Gaza Conflict",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0260210515000510"
   },
   {
     "Title":"Playhist: Play and Learn History. Learning with a Historical Game vs An Interactive Film",
@@ -147,7 +135,7 @@ const papers = {
   {
     "Title":"Design of Virtual Reality-Based Hippotherapy Simulator Exergaming Software and Its Controller for Rehabilitation of Children with Cerebral Palsy in Indonesia: An Engineering Concept",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3390\/designs6050076"
   },
   {
@@ -299,18 +287,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/b978-0-240-81194-9.50013-5"
-  },
-  {
-    "Title":"Long-Span Lattice Roof for the Nagoya Dome",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2749\/101686698780489090"
-  },
-  {
-    "Title":"A STUDY ON THE FIXTURE USAGE IN A LAVATORY OF THE MULTI-PURPOSE STADIUM : Part 3 Investigation of the real fixture usage conditions of the pro-baseball and the concert audience at a multi-purpose dome-T of Tokyo",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3130\/aija.63.57_1"
   },
   {
     "Title":"Correct weight? Analysing Australian football through a derivative global or cultural cringe model",

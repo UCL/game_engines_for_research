@@ -115,12 +115,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.60082\/2563-8505.1289"
   },
   {
-    "Title":"Religious Violence in Game of Thrones",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781119249450.ch14"
-  },
-  {
     "Title":"The CROWN Game: An open access phoneme identification task",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -271,12 +265,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.10366182"
   },
   {
-    "Title":"How NFT Lost Its Crown: The Rise and Fall of the Blockchain King",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5048544"
-  },
-  {
     "Title":"6 Indomitable Countesses: Katherine Swynford, Alice de Lacy and Resistance to the Crown",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -409,12 +397,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1021\/om970740p"
   },
   {
-    "Title":"\u2018Bolton Against All England for a Cool Hundred\u2019: Crown Green Bowls in South Lancashire, 1787\u20131914",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/17460263.2013.797009"
-  },
-  {
     "Title":"Corporate autonomy and institutional control: The crown corporation as a problem in organization design",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -437,12 +419,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/01973762.2023.2184234"
-  },
-  {
-    "Title":"Through an Anticolonial Looking Glass: On Restitution, Indigenismo, and Zapatista Solidarity in Raiders of the Lost Crown",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/aq.2018.0001"
   },
   {
     "Title":"Nature conservation in changing socio-political conditions at Londolozi Private Game Reserve",

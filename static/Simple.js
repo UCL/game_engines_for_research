@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/bf01766188"
   },
   {
-    "Title":"Chaos in learning a simple two-person game",
-    "Citations":289,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1073\/pnas.032086299"
-  },
-  {
     "Title":"The vetoers in a simple game with ordinal preferences",
     "Citations":233,
     "Game Engine - Actual":"Unknown",
@@ -191,12 +185,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.7727142"
-  },
-  {
-    "Title":"Corporatism, Monetary Policy and Macroeconomic Performance: A Simple Game Theoretic Analysis",
-    "Citations":72,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3440527"
   },
   {
     "Title":"Loss of monetary discretion in a simple dynamic policy game",
@@ -463,12 +451,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21236\/ada065263"
   },
   {
-    "Title":"A Simple First Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3711-2_1"
-  },
-  {
     "Title":"It's a Simple Game, Really",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -569,12 +551,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2509.06571"
-  },
-  {
-    "Title":"Differential game with simple motion",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7248299447"
   },
   {
     "Title":"Differential game with simple movement",

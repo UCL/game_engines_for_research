@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"Realistic vehicle driving simulator with dynamic terrain deformation",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.1109\/icma.2009.5246436"
   },
   {
@@ -99,7 +99,7 @@ const papers = {
   {
     "Title":"Design and Implementation of a Small Plant Scene Interactive Animation System Based on Delta3D Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.1109\/aeeca59734.2023.00137"
   },
   {

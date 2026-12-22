@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/jtaer21040117"
   },
   {
-    "Title":"A Game-Theory-Based Negotiation Model for Data-Driven Vendor Engagement and Profit Growth",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54660\/.ijfmr.2021.2.2.127-134"
-  },
-  {
     "Title":"The influential factors of business development among SMEs in the Food Industry of the GCC Region",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
@@ -173,12 +167,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.19595380"
-  },
-  {
-    "Title":"The Solution of 170 Unanswered Puzzles Across All Branches of Pure and Applied Mathematics via the 1155-Dimensional Tensor Mechanics of the Hamzah Equation.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19631913"
   },
   {
     "Title":"An Intent-Driven Agentic AI Framework for Contextual and Adaptive NPC Behavior",

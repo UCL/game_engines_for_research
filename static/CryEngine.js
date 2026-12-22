@@ -61,12 +61,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7112026230"
   },
   {
-    "Title":"Prototype for RPG-based Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7197183500"
-  },
-  {
     "Title":"An analysis of game engines",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

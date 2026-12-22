@@ -75,7 +75,7 @@ const papers = {
   {
     "Title":"ANALISIS PENINGKATAN ICT LITERACY SISWA MELALUI PENGGUNAAN GAME EDUKASI \u201cMATH TRIP\u201d BERBASIS ANDROID PADA MATERI KESEBANGUNAN",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.20527\/edumat.v11i2.16420"
   },
   {

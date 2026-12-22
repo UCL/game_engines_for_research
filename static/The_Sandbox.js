@@ -141,7 +141,7 @@ const papers = {
   {
     "Title":"A Study on Game Teaching in Python Programming Teaching for Middle School",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-2449-3_8"
   },
   {
@@ -233,12 +233,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.9790\/7388-0702026770"
-  },
-  {
-    "Title":"Digital Heterotopias in the Metaverse: The (g)Ender Gallery by Cat Haines",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54103\/ai\/19764"
   },
   {
     "Title":"Minecraft Economics: A Study of Wealth Inequality in a Virtual World",
@@ -409,22 +403,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7221425246"
   },
   {
-    "Title":"The Sandbox, The memory game, Chris Forsberg, Andrew Ference and The WTF line",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221430072"
-  },
-  {
     "Title":"Exclusive franchise license to use the 'Sandbox VR' trademarks, processes and system to operate a business which operates facilities, game rooms and holodecks to offer live-action, hyperreality experiences, including virtual reality and physical adventures with a full body tracking system.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.34675\/l42060"
-  },
-  {
-    "Title":"Reshaping Play: A Minecraft-Based Study of Augmented Reality Sandbox Video Game Interaction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1609\/aiide.v22i1.43596"
   },
   {
     "Title":"Applied Identity Physics: The Sandbox Baseline Diagnostic Framework \u2014 Identifying Mentally Enabled (ME) \/ High-Resolution Internal Simulation (HRIS) Cognition Through Digital Play Artifacts",
@@ -533,12 +515,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18834176"
-  },
-  {
-    "Title":"Video games help push the boundaries of AI",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1073\/pnas.2618819123"
   },
   {
     "Title":"Theta-Star Governed AGI: The Lock, the Door, and the Horizon",

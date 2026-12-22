@@ -313,12 +313,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2903543192"
   },
   {
-    "Title":"A Q-Learning-Based Approximate Solving Algorithm for Vehicular Route Game",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/su141912033"
-  },
-  {
     "Title":"Q-Ary Ulam-Renyi Game with Constrained Lies",
     "Citations":2,
     "Game Engine - Actual":"Unknown",

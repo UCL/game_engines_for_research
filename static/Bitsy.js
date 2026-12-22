@@ -103,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_4"
   },
   {
-    "Title":"Storytelling for Video Games Using Bitsy: A Guide for Aspiring Designers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3"
-  },
-  {
     "Title":"Getting Started with Bitsy",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

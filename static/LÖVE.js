@@ -415,12 +415,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/9781003607212-12"
   },
   {
-    "Title":"A Love of the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9798216513032.ch02"
-  },
-  {
     "Title":"Good game \/ i love you",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -455,12 +449,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1353\/ten.1994.0017"
-  },
-  {
-    "Title":"A game at love, and other plays",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W607431198"
   },
   {
     "Title":"The Game of Love: Troubadour Wordplay.Laura Kendrick",
@@ -509,12 +497,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.58680\/ej197614808"
-  },
-  {
-    "Title":"They Died in the Game of Love.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2907827198"
   },
   {
     "Title":"Mr Samson, or the game of love",

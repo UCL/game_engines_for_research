@@ -307,12 +307,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2016039.2016049"
   },
   {
-    "Title":"Harvest Survive : Game Mechanics of Unity 2D Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3163538812"
-  },
-  {
     "Title":"2D Game Development with Unity",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -459,7 +453,7 @@ const papers = {
   {
     "Title":"GAME EDUKASI GEOGRAFI MENGGUNAKAN UNITY",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W3171971644"
   },
   {
@@ -467,12 +461,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.33564\/ijeast.2024.v09i01.025"
-  },
-  {
-    "Title":"2D Unity Game (\u201cKailius\u201d)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55248\/gengpi.6.0625.2280"
   },
   {
     "Title":"Board game realization using unity engine",

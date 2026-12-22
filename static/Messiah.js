@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.66774\/etc_5503_317"
   },
   {
-    "Title":"The phantom of chance: from fortune to randomness in seventeenth-century French literature",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.49-6768"
-  },
-  {
     "Title":"After the Messianic Idea",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -83,12 +77,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17951\/nh.2019.4.158-172"
-  },
-  {
-    "Title":"Apologetics and Antiquity: Book of Mormon Reception, 1830\u20131844",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/24736031.48.4.01"
   },
   {
     "Title":"Exploring the Explorer",
@@ -251,12 +239,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17846\/pa.2019.20.1.21-56"
-  },
-  {
-    "Title":"Poszthumanizmus a Vide\u00f3 J\u00e1t\u00e9kokban: Detroit: Become Human",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7197579459"
   },
   {
     "Title":"Vers un nouveau comparatisme",

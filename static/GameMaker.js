@@ -135,7 +135,7 @@ const papers = {
   {
     "Title":"Reinforcing student understanding of linked list operations in a game",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.1109\/fie.2015.7344132"
   },
   {
@@ -231,7 +231,7 @@ const papers = {
   {
     "Title":"Identifying relevant characteristics for the development of a hyper-casual game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker, Godot, Unreal Engine, Unity",
     "Link":"https:\/\/doi.org\/10.23939\/sisn2022.12.255"
   },
   {
@@ -445,12 +445,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2373-4_15"
   },
   {
-    "Title":"6. The broken toy tactic: Clockwork worlds and activist games",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9789048535200-007"
-  },
-  {
     "Title":"Making games and apps in introductory computer science (abstract only)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -507,7 +501,7 @@ const papers = {
   {
     "Title":"Permainan Simulasi Bisnis LalapanDengan Pemodelan Finite State Machine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W3090538624"
   },
   {

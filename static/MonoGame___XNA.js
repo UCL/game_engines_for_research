@@ -555,7 +555,7 @@ const papers = {
   {
     "Title":"Moteur 3D,Systeme de navigation dans une sc\u00e8ne 3D avec XNA Game studio.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W7135341867"
   },
   {

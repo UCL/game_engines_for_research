@@ -387,7 +387,7 @@ const papers = {
   {
     "Title":"Usability Evaluation of the RehabMarket: A CAVE-Based Game for Stroke Rehabilitation",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/segah57547.2023.10253765"
   },
   {
@@ -467,12 +467,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2282682951"
-  },
-  {
-    "Title":"The Loving of the Game: A Study of Basketry in the Mammoth Cave Area",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2600552089"
   },
   {
     "Title":"Small and Large Cave Bears",

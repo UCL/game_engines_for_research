@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"An innovative design approach to build virtual environment systems",
     "Citations":28,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"JADE",
     "Link":"https:\/\/doi.org\/10.1145\/769953.769970"
   },
   {
@@ -47,12 +47,6 @@ const papers = {
     "Citations":19,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/2371316.2371324"
-  },
-  {
-    "Title":"JADE: a board game to teach software ergonomics",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55612\/s-5002-056-002"
   },
   {
     "Title":"JGOMAS: game-oriented multi-agent system based on jade",

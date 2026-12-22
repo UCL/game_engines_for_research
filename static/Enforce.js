@@ -93,14 +93,8 @@ const papers = {
   {
     "Title":"Sensor networks as video game input devices",
     "Citations":32,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1328202.1328210"
-  },
-  {
-    "Title":"A cartel maintenance framework to enforce cooperation in wireless networks with selfish users",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/twc.2008.061014"
   },
   {
     "Title":"Strategies that enforce linear payoff relationships under observation errors in Repeated Prisoner\u2019s Dilemma game",
@@ -167,12 +161,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.36227\/techrxiv.172668503.39089769\/v1"
-  },
-  {
-    "Title":"How to use Rosen's normalised equilibrium to enforce a socially desirable Pareto efficient solution",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1533011726"
   },
   {
     "Title":"The Need for Permission, the Power to Enforce, and Duality in Cooperative Games with a Hierarchy",
@@ -497,12 +485,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2370081338"
-  },
-  {
-    "Title":"State, Anarchy and Game Theory",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9781403900838_1"
   },
   {
     "Title":"Game Theory\u2019s Exclusion of Tactical Surprise",

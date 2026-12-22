@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Analysis of Game Engine Architecture Framework",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine, Unity",
     "Link":"https:\/\/doi.org\/10.22819\/kscg.2015.28.3.007"
   },
   {

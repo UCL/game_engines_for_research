@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"RANCANG BANGUN GAME EDUKASI COVID-19 2 DIMENSI PIXEL ART MENGGUNAKAN CONSTRUCT 3",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.7171047"
   },
   {
@@ -295,12 +295,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3120020673"
   },
   {
-    "Title":"A study on the characteristic of each age through the formative elements of pixel art game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3120622575"
-  },
-  {
     "Title":"2D and Pixel Art Animation",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -317,12 +311,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.46799\/syntax-idea.v5i10.2644"
-  },
-  {
-    "Title":"Pixel Dungeon - Turn Based Game With Unity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4389775955"
   },
   {
     "Title":"Pixel-Perfect Collision Detection",
@@ -459,7 +447,7 @@ const papers = {
   {
     "Title":"Perancangan dan Implementasi Sistem Gameplay pada Game Pixel Art Jejak Pagaruyung sebagai Media Interaktif Pengenalan Budaya Minangkabau",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.58578\/aldyas.v5i3.11586"
   },
   {
@@ -485,12 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2991\/978-2-38476-603-1_15"
-  },
-  {
-    "Title":"Evaluating Human- and Generative-AI-Created Pixel-Art Game Characters: Production History, Authorship Attribution, and Anticipated Player Experience",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.7544280"
   },
   {
     "Title":"PENGEMBANGAN GAME EDUKASI PIXEL ADVENTURE \u201cTANTANGAN MASTERMIND MATEMATIKA: THE QUEST FOR NUMERIA\u201d SEBAGAI ALAT BANTU PEMBELAJARAN MATEMATIKA DI KELAS X",

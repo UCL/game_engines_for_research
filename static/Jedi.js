@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7160471082"
   },
   {
-    "Title":"Kahoot Trivia: Anime and Manga",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7160476156"
-  },
-  {
     "Title":"Spatial Dramaturgy and Narrative Design in Contemporary Video Games: A Comparative Case Study of Star Wars Jedi: Survivor, Hogwarts Legacy, and Uncharted 4: A Thief's End",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -269,12 +263,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3239\/9783656560296"
-  },
-  {
-    "Title":"Adobe Imagestyler: In Depth",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W901181829"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

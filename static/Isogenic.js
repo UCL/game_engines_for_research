@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"The Prisoner's Dilemma and polymorphism in yeast SUC genes",
-    "Citations":322,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1098\/rsbl.2003.0083"
-  },
-  {
     "Title":"Genomic localization of the maize cross-incompatibility gene, Gametophyte factor 1 (ga1)",
     "Citations":23,
     "Game Engine - Actual":"Unknown",
@@ -53,12 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1097\/01.cot.0000874884.65110.b3"
-  },
-  {
-    "Title":"Emergence of Individuality Beyond Nature and Nurture: The Role of Learning, Experience, and Agency",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7134020013"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -61,22 +61,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/13532940802185147"
   },
   {
-    "Title":"AI Legal Personhood: Digital Entity (DE) Status as a Game-Theoretic Solution to the Control Problem",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36227\/techrxiv.175877905.57989668\/v1"
-  },
-  {
     "Title":"Zapotec science: farming and food in the Northern Sierra of Oaxaca",
     "Citations":12,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5860\/choice.39-4152"
-  },
-  {
-    "Title":"Representasi Gangguan Mental dalam Permainan \u201cA Space For The Unbound\u201d",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.9744\/nirmana.25.1.76-87"
   },
   {
     "Title":"Robotic pursuit evasion problem in a constrained game area using deep reinforcement learning and self-play training",
@@ -175,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.55986\/cell.2024.9.2.203"
   },
   {
-    "Title":"Youth solving pandemics: hopeful futures in Maths Claesson\u2019s novel Pandemic",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11059-021-00608-8"
-  },
-  {
     "Title":"\u2018I don\u2019t believe you...you\u2019re a liar\u2019: the fabulatory function of Bob Dylan",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -191,12 +173,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2415265842"
-  },
-  {
-    "Title":"Conclusion: Complexity Unbound",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7551\/mitpress\/9234.003.0011"
   },
   {
     "Title":"Restrung Sounds Unbound Music and Installation Festival",
@@ -355,12 +331,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.52620\/jls.v3i1.433"
   },
   {
-    "Title":"Unbound Acoustics. Embracing Complexity in Virtual Soundscapes",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.60923\/issn.2724-2463\/21426"
-  },
-  {
     "Title":"Penney's game as a tournament: nontransitivity over a fair q-sided die (Artificial Wasteland)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -373,12 +343,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.29313\/jrjmd.v6i1.9289"
   },
   {
-    "Title":"Bridging organic synthesis and RNA biology: total synthesis of sannamycin B and reversible RNA acylation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220828213"
-  },
-  {
     "Title":"Trauma representation in A Space for the Unbound video game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -389,12 +353,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.36312\/panthera.v6i4.1496"
-  },
-  {
-    "Title":"Cultural-Back Translation in Video Games: A Case Study of Cultural Specific Elements in A Space for the Unbound",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30872\/calls.v12i1.25900"
   },
   {
     "Title":"The Monitorability-Welfare Frontier of Latent Agent Communication: Involuntary Contextual Leakage vs. Adaptive Spectral KV Evasion",
@@ -463,12 +421,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1007066282"
   },
   {
-    "Title":"Eer en skaamte in Chrysostomos se homilie\u00eb oor Romeine (Afrikaans)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W198346534"
-  },
-  {
     "Title":"6. the Net and Its Discontents",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -515,12 +467,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1525\/fq.2024.77.4.5"
-  },
-  {
-    "Title":"Bound Ownership: A Fiscal Asset-Lock Without Legal Form Conversion",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.20098635"
   },
   {
     "Title":"What a Mind Owes the Second Law \u2014 Band III of the Learning-Memory Programme: Relations without Values, a Friend's Record under Local Friendliness, the Balance of Work, Heat and Information, and Three Further Series of Registered Experiments on a Learning Quantum Collective (fourth edition)",

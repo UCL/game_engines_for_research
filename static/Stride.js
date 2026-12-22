@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/23259671241274137"
   },
   {
-    "Title":"Tall and Fall Versus Drop and Drive Strategy in College Baseball Pitchers for Velocity and Elbow Valgus Torque.",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/03635465241279406"
-  },
-  {
     "Title":"Smartphone usage during walking decreases the positive persistency in gait cycle variability.",
     "Citations":13,
     "Game Engine - Actual":"Unknown",
@@ -65,12 +59,6 @@ const papers = {
     "Citations":22,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1055\/a-1062-6475"
-  },
-  {
-    "Title":"The practical application of a method of analysing the variability of within-step accelerations collected via athlete tracking devices.",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/02640414.2019.1699987"
   },
   {
     "Title":"Effects of Vitamin D and Calcium Fortified Yogurts on Gait, Cognitive Performances, and Serum 25-Hydroxyvitamin D Concentrations in Older Community-Dwelling Females: Results from the GAit, MEmory, Dietary and Vitamin D (GAME-D2) Randomized Controlled Trial.",
@@ -149,12 +137,6 @@ const papers = {
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/jsen.2021.3075151"
-  },
-  {
-    "Title":"THE CHANGES ON MECHANICAL WORK OF THE LOWER LIMB JOINTS DURING BASEBALL PITCHING IN A SIMULATED GAME",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7600\/jspfsm.59.225"
   },
   {
     "Title":"Fine Motor Serious Game Training Improves Gait in Parkinson\u2019s Disease: A Pilot Study",
@@ -415,12 +397,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-96-4880-1_40"
   },
   {
-    "Title":"Afcon group stage: a stride forward for the African game despite low scoring",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.64628\/aaj.pp7wavesx"
-  },
-  {
     "Title":"Effect Of Pitch Repetition On Lower Limb Joint Power During A Single Simulated Pitching Outing",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -431,12 +407,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.33915\/etd.11001"
-  },
-  {
-    "Title":"Circle Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003591863-9"
   },
   {
     "Title":"Cloud Gaming Cybersecurity and Privacy Challenges: A Systematic Literature Review with STRIDE-Based Threat Analysis",
@@ -563,12 +533,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14945\/00001758"
-  },
-  {
-    "Title":"Beyond the sweet spot",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/1536513.1536518"
   },
   {
     "Title":"Approach kinematics of the jump shot in handball among national level handball players",

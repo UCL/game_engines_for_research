@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9780429029592-4"
   },
   {
-    "Title":"Despot: The game that looks back",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7557\/23.7912"
-  },
-  {
     "Title":"Works for December 11, 2025 - What Would Jesus Do in 2025? - Robert A. Heinlein",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

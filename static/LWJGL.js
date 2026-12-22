@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"Utveckling av terr\u00e4ng och partikeleffekter med Lightweight Java Game Library (LWJGL)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LWJGL",
     "Link":"https:\/\/openalex.org\/W1529265153"
   },
   {

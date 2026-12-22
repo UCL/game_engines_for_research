@@ -97,18 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/1364574"
   },
   {
-    "Title":"Deer Carrying Capacity in Mid\u2010Rotation Pine Plantations of Mississippi",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2193\/2009-362"
-  },
-  {
-    "Title":"The distribution of the Pine marten (Martes tnartes) in the Republic of Ireland",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1365-2907.1983.tb00265.x"
-  },
-  {
     "Title":"Grazing potential on lodgepole pine clearcuts in Montana",
     "Citations":19,
     "Game Engine - Actual":"Unknown",
@@ -143,12 +131,6 @@ const papers = {
     "Citations":18,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3133\/wsp2006"
-  },
-  {
-    "Title":"MORTALITY CAUSED BY ARMILLARIA ROOT ROT, PERIDERMIUM RUSTS AND OTHER DESTRUCTIVE AGENTS IN LODGEPOLE PINE REGENERATION",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5558\/tfc40350-3"
   },
   {
     "Title":"Relationship Between Game Species and Landscape Structure in the SE of Spain",
@@ -209,12 +191,6 @@ const papers = {
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1578322357"
-  },
-  {
-    "Title":"Management of White-Tailed Deer and Ponderosa Pine",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jof\/54.4.238"
   },
   {
     "Title":"Satellite imagery can predict bird species occupancy and inform multispecies management in pine savannas",
@@ -349,12 +325,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W816400343"
   },
   {
-    "Title":"Response of Northern Bobwhite to Longleaf Pine Ecosystem Enhancement Through the State Wildlife Grant Program",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7290\/nqsp08gj35"
-  },
-  {
     "Title":"A qualitative analysis of the southern pine beetle's wildlife impact.",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -401,12 +371,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.35691\/jbm.0202.0124"
-  },
-  {
-    "Title":"Subterranean Clover on Southern Pine Range: Potential Benefits to Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3899200"
   },
   {
     "Title":"Pine Regenerated Via Somatic Embryogenesis",

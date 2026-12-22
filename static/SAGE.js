@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10515-026-00635-8"
   },
   {
-    "Title":"ANALISIS VISUAL PADA KARAKTER AGENT SAGE DALAM GAME VALORANT",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7216592147"
-  },
-  {
     "Title":"Case study \u2014 critical analysis of the educational game 56 Sage Street",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -131,12 +125,6 @@ const papers = {
     "Citations":71,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/jwmg.417"
-  },
-  {
-    "Title":"How Predation Risk Affects the Temporal Dynamics of Avian Leks: Greater Sage Grouse versus Golden Eagles",
-    "Citations":87,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/380419"
   },
   {
     "Title":"The SAGE handbook of leadership",
@@ -355,12 +343,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3174402116"
   },
   {
-    "Title":"STATISTICAL STUDY OF VIDEO GAME EFFECTS ON CHILDREN'S",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1553946817"
-  },
-  {
     "Title":"Game theory and planning: some perspectives",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -545,12 +527,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3133\/dr1234"
-  },
-  {
-    "Title":"SAGE: Switch-Aware Graph Planning Integrated with Gated Exploration on Unseen States for RTS Micromanagement",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1609\/aiide.v22i1.43561"
   },
   {
     "Title":"Data from: Greater sage-grouse (Centrocercus urophasianus) microsatellite genotypes and sample metadata, Northeastern Wyoming (2017\u20132023)",

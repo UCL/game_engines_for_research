@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"2D-pelidemon tekeminen Defold-pelimoottorilla",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Defold",
     "Link":"https:\/\/openalex.org\/W7245370708"
   },
   {

@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3665463.3678806"
   },
   {
-    "Title":"Dermal Exposure to Organophosphorus Compounds in Home Video Game Controllers",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/envhealth.5c00065"
-  },
-  {
     "Title":"Flame Badges and Virtual Pets: Gamified Sociality on Douyin",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -391,12 +385,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/jhtt-10-2024-0701"
   },
   {
-    "Title":"VIDEO GAMES AND A CULTURE OF CONFLICT",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/17482790802327699"
-  },
-  {
     "Title":"Front Quenching in the G-equation Model Induced by Straining of Cellular Flow",
     "Citations":13,
     "Game Engine - Actual":"Unknown",
@@ -455,12 +443,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2526082158"
-  },
-  {
-    "Title":"II.\u2014On the Cause and Cure of Cataract",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0080456800031598"
   },
   {
     "Title":"Book Review: Dave Zirin, Game Over: How Politics Has Turned the Sports World Upside Down",

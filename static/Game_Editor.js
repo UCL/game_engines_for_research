@@ -231,7 +231,7 @@ const papers = {
   {
     "Title":"Development of Mobile Serious Game for Self-assessment as Base for a Game-Editor for Teachers",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-40216-1_8"
   },
   {
@@ -309,7 +309,7 @@ const papers = {
   {
     "Title":"Design and development of end user development platform for mobile games using social media",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W107505848"
   },
   {
@@ -381,7 +381,7 @@ const papers = {
   {
     "Title":"Visualization development for 'Code RedMobile': a location based scenario training tool for firefighters",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Crysis Wars SDK (Sandbox2)",
     "Link":"https:\/\/openalex.org\/W2339925317"
   },
   {

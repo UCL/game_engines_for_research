@@ -87,7 +87,7 @@ const papers = {
   {
     "Title":"MEMBANGUN SIDE SCROLLING GAME FLYING ENGGANG BERBASIS ANDROID DENGAN GODOT ENGINE",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.46984\/inf-wcd.1234"
   },
   {
@@ -137,12 +137,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0190-7"
-  },
-  {
-    "Title":"Sams teach yourself, Godot Engine game development in 24 hours",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2991229954"
   },
   {
     "Title":"An Application of Game Theory to Beckett\u2019s Waiting for Godot and Endgame",
@@ -256,12 +250,6 @@ const papers = {
     "Title":"Game development using the Godot engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7162368061"
-  },
-  {
-    "Title":"Game development using the Godot engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7162370802"
   },
   {
@@ -317,12 +305,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.30604\/jti.v7i2.665"
-  },
-  {
-    "Title":"Educational Materials for Game Development in the Godot Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220133995"
   },
   {
     "Title":"Pemograman Game Save The Homeland Menggunakan Godot Engine Studio",
@@ -409,12 +391,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.35784\/jcsi.5428"
   },
   {
-    "Title":"Introducing Godot: Why Migrate?",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5908-5_1"
-  },
-  {
     "Title":"Writing Shaders in Godot",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -457,12 +433,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-95-6963-2_13"
   },
   {
-    "Title":"Dangerous Dave (3D Somaa Edition) Range Engine 1.6 & Godot (DR) 2D Game - Archive by Blouto",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19476857"
-  },
-  {
     "Title":"Dangerous Dave 2D (Somaa) 2026: Official Open-Source Game & 2D Assets (Godot 3)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -501,7 +471,7 @@ const papers = {
   {
     "Title":"Vendor lock-in in vr game engines: a structured comparison of unity, unreal engine, and godot",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, Godot",
     "Link":"https:\/\/doi.org\/10.7148\/2026-0755"
   },
   {

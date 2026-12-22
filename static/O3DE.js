@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Capsule: Efficient Player Isolation for Datacenters",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"O3DE",
     "Link":"https:\/\/doi.org\/10.1145\/3721250.3742988"
   },
   {

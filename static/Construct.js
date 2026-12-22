@@ -67,12 +67,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2735230418"
   },
   {
-    "Title":"Development of 2D Game with Construct 2",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.23919\/mipro.2019.8756702"
-  },
-  {
     "Title":"Game Development with Construct 2",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
@@ -345,7 +339,7 @@ const papers = {
   {
     "Title":"Game Education Construct 2 : Generation Z Science Learning Solutions",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.24815\/jipi.v7i4.35052"
   },
   {
@@ -375,7 +369,7 @@ const papers = {
   {
     "Title":"Design and Build Desktop-Based Educational Game Save The Wildlife \"With Game Engine Construct 2: Design and Build Desktop-Based Educational Game Save The Wildlife \"With Game Engine Construct 2",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W3204085669"
   },
   {
@@ -453,7 +447,7 @@ const papers = {
   {
     "Title":"Using Freeware to Construct a Game-Based Learning System",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-16732-4_41"
   },
   {

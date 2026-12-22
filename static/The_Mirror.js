@@ -129,7 +129,7 @@ const papers = {
   {
     "Title":"Playing the mirror game in virtual reality with an autonomous character",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/s41598-022-25197-z"
   },
   {
@@ -339,20 +339,8 @@ const papers = {
   {
     "Title":"Me behind the mirror: a video game reflecting school bullying",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.17760\/d20420742"
-  },
-  {
-    "Title":"\u201cLittle person\u201d of the Don Aminado in the mirror of the short parody-story",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4301353980"
-  },
-  {
-    "Title":"The Syrian Crisis: Seeing Through the Mirror Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-26716-1_9"
   },
   {
     "Title":"One-armed bandit problem and the mirror descent algorithm",
@@ -431,12 +419,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7221383194"
-  },
-  {
-    "Title":"Seeing trauma in the Mirror: Childhood sexual abuse and bodily expression in adulthood",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.chiabu.2026.108391"
   },
   {
     "Title":"Through the Mirror: A Narrative-Driven Serious Game for Visual Accessibility Education",

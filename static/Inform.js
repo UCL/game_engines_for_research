@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Utilizing Game Analytics to Inform and Validate Digital Game-based Assessment with Evidence-centered Game Design: A Case Study",
     "Citations":45,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s40593-020-00202-6"
   },
   {
@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"A Serious Game to Inform Young Citizens on Canal Water Maintenance",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-34350-7_38"
   },
   {
@@ -279,7 +279,7 @@ const papers = {
   {
     "Title":"Understanding Clinician Experiences with Game-Based Interventions for Autistic Children to Inform a Future Game Platform Focused on Improving Motor Skills",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3772363.3799014"
   },
   {
@@ -391,12 +391,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3389\/fcosc.2025.1604967"
   },
   {
-    "Title":"Studying Gaming Literacies: Theories to Inform Classroom Practice",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1163\/9789004429840"
-  },
-  {
     "Title":"Monitoring Eurasian Woodcock (Scolopax rusticola) with Pointing Dogs in Italy to Inform Evidence-Based Management of a Migratory Game Species",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -441,7 +435,7 @@ const papers = {
   {
     "Title":"Continuous and Unobtrusive Capture of User-Player Behaviour and Experience to Assess and Inform Game Design and Development",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2188215682"
   },
   {
@@ -483,7 +477,7 @@ const papers = {
   {
     "Title":"93. PICA: an \u2018agri-game\u2019 on yield sampling to inform winegrowers of the value of spatial data",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3920\/978-90-8686-916-9_93"
   },
   {

@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Comparative Analysis of Web Game Frameworks for Non-Gaming Interactive Web Applications",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser, Three.js, Babylon.js",
     "Link":"https:\/\/openalex.org\/W7169740007"
   },
   {
@@ -131,18 +131,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003356608-2"
-  },
-  {
-    "Title":"Application Development II",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003356608-3"
-  },
-  {
-    "Title":"Application Development I",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003357445-2"
   },
   {
     "Title":"The creation of 'Uvira's Pot', a virtual reality puzzle to promote engagement with archaeological research.",
@@ -311,12 +299,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24680214"
-  },
-  {
-    "Title":"Building Interactive Environments for 3D Models with three.js (Part 2)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46430\/phen0137"
   },
   {
     "Title":"3D modeling software and modern web technologies in Computer game development",

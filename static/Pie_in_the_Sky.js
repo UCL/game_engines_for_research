@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1890\/1540-9295-7.2.63"
   },
   {
-    "Title":"Falling Off a Tightrope: Compromise and Accomodation in The War Between Creationism and Evolution",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1641\/0006-3568(2000)050[0926:foatca]2.0.co;2"
-  },
-  {
     "Title":"Some Government Skin in the Game: How to Encourage New Technology",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

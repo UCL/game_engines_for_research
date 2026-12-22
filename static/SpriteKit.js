@@ -67,18 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2310-9_1"
   },
   {
-    "Title":"Adding Particle Effects to Your Game with Emitter Nodes",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2310-9_6"
-  },
-  {
-    "Title":"Transitioning Between Scenes",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2310-9_8"
-  },
-  {
     "Title":"Adding Points and Sound",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2407888578"
   },
   {
-    "Title":"The Control of Trypanosomiasis by entomological Means",
-    "Citations":51,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0007485300022161"
-  },
-  {
     "Title":"Bionomics of Tsetse and other parasitological notes in the Gold Coast",
     "Citations":23,
     "Game Engine - Actual":"Unknown",
@@ -323,18 +317,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2568827853"
-  },
-  {
-    "Title":"Emozioni e inclusione nel co-design a scuola",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2603275227"
-  },
-  {
-    "Title":"O jogo po\u00e9tico nas Sete Cabe\u00e7as de Eucana\u00e3 Ferraz: beleza e monstruosidade",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2615222972"
   },
   {
     "Title":"Lo spazio pedagogico del 'come se'. Morfologia narrativa tra oralit\u00e0 e digitalit\u00e0",

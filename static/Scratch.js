@@ -225,7 +225,7 @@ const papers = {
   {
     "Title":"PENSAMENTO COMPUTACIONAL: A CONSTRU\u00c7\u00c3O DO JOGO PAC-MAN NO SCRATCH",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.36524\/dect.v13i1.2455"
   },
   {
@@ -433,22 +433,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7198144024"
   },
   {
-    "Title":"South Carolina Education Lottery Scratch-Off Ticket Game Rules and Guidelines: Scratch-Off Game Number 1555 \"7-11-21+\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198230398"
-  },
-  {
     "Title":"South Carolina Education Lottery Scratch-Off Game Rules and Guidelines: Scratch-Off No. 1651 \"Lady Jumbo Bucks Crossword\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7198419281"
-  },
-  {
-    "Title":"South Carolina Education Lottery scratch-off ticket game rules and guidelines scratch-off game no. 1522 \"Emerald green\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198509800"
   },
   {
     "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off game no. 1505 \"Stacks of green\"",
@@ -479,12 +467,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7200063513"
-  },
-  {
-    "Title":"South Carolina Education Lottery Scratch-Off Ticket Game Rules and Guidelines: Scratch-Off Game Number 1553 \"Power 777\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7200688802"
   },
   {
     "Title":"South Carolina Education Lottery scratch-off ticket game rules and guidelines scratch-off game no. 1526 \"Bonus match\"",
@@ -555,7 +537,7 @@ const papers = {
   {
     "Title":"Desain Game Belajar Membaca Mengeja untuk PAUD dengan menggunakan Website Scratch",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/openalex.org\/W7215485206"
   },
   {

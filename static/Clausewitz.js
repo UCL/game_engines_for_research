@@ -175,12 +175,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32855\/1930-014x.1218"
   },
   {
-    "Title":"Clausewitz, Jomini och Starcraft II",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2991903102"
-  },
-  {
     "Title":"Clausewitz: On Poker (Clausewitz was a TA). How Today's Leaders Can Use Poker to Better Prepare Tomorrow's Warriors",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -209,12 +203,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22480\/revunifa.1985.1.562"
-  },
-  {
-    "Title":"Doctrine and Initiative in Organized Conflict",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-83709-8_9"
   },
   {
     "Title":"The rise of hybrid war : a study on the transformation of international security and the allied powers` future conflict environments",

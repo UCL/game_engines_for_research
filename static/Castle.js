@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Our Princess Is in Another Castle: A Review of Trends in Serious Gaming for Education",
     "Citations":1113,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.3102\/0034654312436980"
   },
   {
@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"Wu's castle: teaching arrays and loops in a game",
     "Citations":43,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1384271.1384337"
   },
   {
@@ -89,12 +89,6 @@ const papers = {
     "Citations":20,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/00725560.1974.9648716"
-  },
-  {
-    "Title":"Storming the Castle: The Battle for Postal Reform in Japan",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/ssjj\/jyl002"
   },
   {
     "Title":"Recreating Sheffield\u2019s Medieval Castle In Situ using Outdoor Augmented Reality",
@@ -187,12 +181,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/11944577_29"
   },
   {
-    "Title":"The Castle on the Hill",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1006\/redy.2000.0094"
-  },
-  {
     "Title":"Tutbury castle: Recovering a period site",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -205,22 +193,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/iaict59002.2023.10205947"
   },
   {
-    "Title":"Using Castle and Assault Maps for Guiding Opening and Middle Game Play in Shogi",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2469001289"
-  },
-  {
     "Title":"GAME EDUKASI ANTI KORUPSI \u201cCORRUPTION CASTLE\u201d SEBAGAI SOSIALISASI UNDANG-UNDANG PEMBERANTASAN TINDAK PIDANA KORUPSI",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3128093055"
-  },
-  {
-    "Title":"Can Socially Critical 'K-Content' Change the World? : The Divided Signs of   and ",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20879\/kjjcs.2022.66.6.009"
   },
   {
     "Title":"Rates and controls of footpath erosion in Giant's Castle Game Reserve, KwaZulu \/ Natal Drakensberg.",
@@ -281,18 +257,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2309678503"
-  },
-  {
-    "Title":"Analysis of Win-Win Game About \"Empty Castle Stratagem",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2354832445"
-  },
-  {
-    "Title":"Stories not written : Italo Calvino\u2019s the castle of crossed destinies.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2369022872"
   },
   {
     "Title":"Castle Warriors HD - Review",
@@ -365,12 +329,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781003081456-8"
-  },
-  {
-    "Title":"The Grail is in Another Castle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003255475-36"
   },
   {
     "Title":"Crap Game on \"Rheingold\" Castle for background",
@@ -479,12 +437,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1344\/svmma2021.18.2"
-  },
-  {
-    "Title":"STE(A)M EDUCATION AND ESCAPE ROOM IN FIRST GRADE THROUGH THE GAME \u201eTALE OF THE LOCKED CASTLE\u201c TO STIMULATE STEM SKILLS AND CREATIVITY",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7131951109"
   },
   {
     "Title":"Destroy The Castle: A 3D Magic Carpet-like Game",

@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"Scalable Dynamic Synthetic Environments using a Next Generation Game Architecture",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3041589020"
   },
   {

@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1098\/rsif.2025.1319"
   },
   {
-    "Title":"Randomisation, and an old enigma of card play",
-    "Citations":38,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3605473"
-  },
-  {
     "Title":"Helicobacter pylori associated Asian enigma: Does diet deserve distinction?",
     "Citations":53,
     "Game Engine - Actual":"Unknown",
@@ -157,12 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5753\/sbgames.2024.241107"
   },
   {
-    "Title":"Decrypting enigma: utilizing \u201cThe Imitation Game\u201d to analyze the impact of abstraction order on team development comprehension",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/jole-08-2024-0102"
-  },
-  {
     "Title":"The Mystery and Enigma of Balance: A Cross-Scale Study from Animal Tail Structures, Human Vestibular Systems to Galactic Dynamics Models",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -179,12 +167,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/cyber.2003.1253442"
-  },
-  {
-    "Title":"The Theory That Would Not Die: How Bayes' Rule Cracked the Enigma Code, Hunted Down Russian Submarines, and Emerged Triumphant from Two Centuries of Controversy",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12987\/9780300175097"
   },
   {
     "Title":"The Kosher Con Game: Who's Keeping Kosher in Prison?",
@@ -253,12 +235,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2399221930"
   },
   {
-    "Title":"The imitation game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2414224479"
-  },
-  {
     "Title":"Enigma on the Board: Chess-Based Steganography for Secure Communication",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -275,12 +251,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2478\/bgs-2024-0004"
-  },
-  {
-    "Title":"MORAL VALUE FROM THE CHARACTER OF ALAN TURING IN \u201cTHE IMITATION GAME\u201d MOVIE",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37110\/jell.v6i1.115"
   },
   {
     "Title":"Hustler Fund: A Benediction or an Enigma Implementation and Economic Empowerment of Recipients in Uasin Gishu County",
@@ -391,12 +361,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.34117\/bjdv7n12-605"
   },
   {
-    "Title":"The Enigma of the Raven",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315158624-6"
-  },
-  {
     "Title":"The Exquisite Corpse: A Game of Objective Chance",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -479,12 +443,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.2.29110.66885"
-  },
-  {
-    "Title":"Unlocking an Enigma: Shylock: Unveiling the Complexities of Shylock",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7216907259"
   },
   {
     "Title":"Ultimatum Game: an Enigma for Mathematics, Psychology and Neurological Sciences",

@@ -11,18 +11,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.35870\/ijmsit.v2i2.699"
-  },
-  {
-    "Title":"Computer game - realtime strategy inspired by Starcraft",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7197410273"
-  },
-  {
-    "Title":"JOGO DA FORCA: PARTE GR\u00c1FICA DO JOGO DA FORCA DESENVOLVIDO EM PYTHON",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220136398"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

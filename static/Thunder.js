@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/0308518x16678851"
   },
   {
-    "Title":"Lightning safety campaigns - USA experience",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/iclp.2012.6344289"
-  },
-  {
     "Title":"Hunting in the jungle with gun and guide after large game; adapted from \"Les animaux sauvages,\" by Warren F. Kellogg ...",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -47,12 +41,6 @@ const papers = {
     "Citations":24,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/rmu.2014.1"
-  },
-  {
-    "Title":"If all is cozy, what isn\u2019t? Some conceptual problems regarding cozy games",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.71265\/ebqz9m33"
   },
   {
     "Title":"Aroma Release of Olfactory Displays Based on Audio-Visual Content",
@@ -71,12 +59,6 @@ const papers = {
     "Citations":13,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1552005094"
-  },
-  {
-    "Title":"The design of The waste land",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W614627668"
   },
   {
     "Title":"Mansfield\u2019s \u2018Writing Game\u2019 and World War One",
@@ -271,12 +253,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/b22247-10"
   },
   {
-    "Title":"Fornnordisk mytologi i dataspel : En kvalitativ inneh\u00e5llsanalys av God of War\u2019s gestaltning av fornnordisk mytologi",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3094826818"
-  },
-  {
     "Title":"The Waste Land",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -385,12 +361,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7145836016"
   },
   {
-    "Title":"GAMERS' MOTIVATION FOR MAKING MICROTRANSACTIONS IN THE GAMES THEY PLAY: A CASE STUDY OF THE SMALL DISCORD WAR THUNDER COMMUNITY IN INDONESIA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25498824"
-  },
-  {
     "Title":"Desain dan Implementasi Wearable Vest Pendeteksi Pose Gerakan Menghindar Pada Game Boxing \u201cThunder Ray\u201d Berbasis Sensor MPU-6050 Menggunakan Metode Random Forest",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -401,18 +371,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-33805-1_17"
-  },
-  {
-    "Title":"A comparative perceptual evaluation of thunder synthesis techniques",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7245535378"
-  },
-  {
-    "Title":"In the Fields of the Thunder Lord, Playing the Apalachee Ball Game: Archaeological and Ideological Evidence for Its Antiquity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W787671073"
   },
   {
     "Title":"BLOOD & THUNDER CLASSICS, VOL. 2",
@@ -509,12 +467,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2767951495"
-  },
-  {
-    "Title":"Promoting Innovation to Prevent the Internet from Becoming a Wasteland",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2991959019"
   },
   {
     "Title":"The child sexual abuse scandal at Pennsylvania State University: Coach Joe Paterno, from idolatry to shame",

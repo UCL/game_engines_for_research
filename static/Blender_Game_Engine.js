@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Perancangan Game FPS (First Person Shooter) Police Personal Training",
     "Citations":25,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.35793\/jtek.v5i1.11490"
   },
   {
@@ -93,7 +93,7 @@ const papers = {
   {
     "Title":"Cognitive agent and its implementation in the blender game engine environment",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.1109\/cihli.2013.6613258"
   },
   {
@@ -173,12 +173,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2729195456"
-  },
-  {
-    "Title":"Dise\u00f1o de m\u00f3dulos Python para Game Engine de Blender",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2900949015"
   },
   {
     "Title":"Achieving reuse in casual game developers - A Blender Game Engine approach?",
@@ -327,7 +321,7 @@ const papers = {
   {
     "Title":"Real-Time Sensor Servoing using Line-of-Sight Path Generation and Tool Orientation Control",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W653074727"
   },
   {

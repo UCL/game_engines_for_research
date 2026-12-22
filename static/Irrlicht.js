@@ -59,12 +59,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W405666839"
-  },
-  {
-    "Title":"Behavior Oriented Multiplayer Online Role Playing Game: The Study and Implementation of The Graphics Systems",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W95455945"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

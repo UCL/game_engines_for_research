@@ -169,12 +169,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7216016942"
   },
   {
-    "Title":"PENGGUNAAN MEDIA MONOPOLI PANCASILA UNTUK MENINGKATKAN PEMAHAMAN NILAI \u2013 NILAI PANCASILA DI SMP NU SUMENEP",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220269248"
-  },
-  {
     "Title":"Pengaruh Kebiasaan Bermain Game Dan Konsep Diri Terhadap Kemampuan Pemecahan Masalah Matematika di SMP NU 1 Hasyim Asy\u2019ari Tarub",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -361,12 +355,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W224851886"
   },
   {
-    "Title":"Improving The Seventh Graders Student Speaking Ability Of Smp Nu Putri Nawa Kartika KudusIn 2015\/2016academic YearBy Using \u201cBola Bekel\u201d (Traditional Game)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2519924653"
-  },
-  {
     "Title":"The Speaking Ability Of The Eighth Grade StudentsOf Mts Nu Mazro\u2019atul Huda Karanganyar Demak In Academic Year 2015\/2016Taught By Using Zip Zap Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -453,7 +441,7 @@ const papers = {
   {
     "Title":"Pengaruh Edu Dbd Game Terhadap Pengetahuan Siswa SMP NU Sunan Kalijogo Kepanjen Kabupaten Malang",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.33085\/jkg.v7i3.6264"
   },
   {
