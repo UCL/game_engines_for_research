@@ -8,7 +8,7 @@ def get_relevancy_statistics(engine_name: str, publications_df: pd.DataFrame):
     :param engine_name: the engine name
     :param publications_df: a dataframe of publications
     :returns: a tuple of the number of read publications and the number
-        of those that are relevant
+        of those that are relevant, not counting any that are unsure
     """
 
     papers = publications_df[
@@ -16,7 +16,7 @@ def get_relevancy_statistics(engine_name: str, publications_df: pd.DataFrame):
     ]
     read_papers = papers[papers["Comment"] != "Not reviewed yet"]
 
-    return len(read_papers), int(read_papers["Relevant"].sum())
+    return len(read_papers), int((read_papers["Relevant"] == "Yes").sum())
 
 
 if __name__ == "__main__":

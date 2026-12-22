@@ -30,10 +30,13 @@ def work_to_paper(work: dict) -> dict:
         "DOI": (work["doi"] or NO_DOI).removeprefix("https://doi.org/"),
         "Title": work["display_name"] or "Title not found",
         "Citations": work["cited_by_count"],
-        "Relevant": True,  # all relevant until checked otherwise
+        "Relevant": "Not reviewed",  # Yes, No or Unsure after review
         "Comment": "Not reviewed yet",  # Free text comment
         "Game Engines - Search": [],
-        "Game Engine - Actual": "Unknown",  # Update this after review
+        # Update these after review, see review_instructions.md
+        "Game Engine - Actual": "Unknown",
+        "Use": None,
+        "Purpose": None,
         "Cited Relevant Papers": None,
     }
 

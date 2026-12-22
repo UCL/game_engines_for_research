@@ -91,7 +91,7 @@ def update_game_engine_page(engine: pd.Series, publications: pd.DataFrame) -> in
     # unreviewed papers without an openalex id are left over from pubmed searches
     papers_df = publications[
         publications["Game Engines - Search"].map(lambda names: engine_name in names)
-        & publications["Relevant"]
+        & (publications["Relevant"] != "No")
         & (
             publications["OpenAlex ID"].notna()
             | (publications["Comment"] != "Not reviewed yet")
