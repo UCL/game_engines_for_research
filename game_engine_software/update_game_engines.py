@@ -5,6 +5,7 @@ import os
 
 from bs4 import BeautifulSoup
 
+from game_engine_software.aliases import engine_key
 from game_engine_software.common import get_url, get_url_as_json
 
 
@@ -29,15 +30,28 @@ def update_game_engine_list_from_wikipedia(
         with open(wiki_cache_file, "w") as f:
             json.dump(body, f)
 
+    _add_new_engines(filename, [engine.get(name_key) for engine in game_engines])
+
+
+def _add_new_engines(filename: str, engine_names: list[str]):
+    """Adds engines to filename, skipping any already there under the same name
+    or a known alias.
+
+    :param: a file to read/write to
+    :param: The names of the engines to add
+    """
     try:
         games_df = pd.read_json(filename)
     except ValueError:
         games_df = pd.DataFrame()
 
-    for i, engine in enumerate(game_engines):
-        engine_name = engine.get(name_key)
-        if games_df.empty or len(games_df[games_df["Name"] == engine_name]) == 0:
-            # paper not in database
+    known = set() if games_df.empty else {engine_key(n) for n in games_df["Name"]}
+
+    for engine_name in engine_names:
+        key = engine_key(engine_name)
+        if key not in known:
+            # engine not in database
+            known.add(key)
             print(f"Adding {engine_name} to database")
             new_game = pd.DataFrame(
                 {
@@ -53,8 +67,6 @@ def update_game_engine_list_from_wikipedia(
             games_df = pd.concat([games_df, new_game])
 
     games_df.to_json(filename, indent=2, orient="records")
-
-    return
 
 
 def _use_cache(cache_filename: str, max_age=24 * 3600):
@@ -125,27 +137,4 @@ def update_game_engine_list_from_ged(filename: str, name_key="Engine"):
         with open(ged_cache_file, "w") as f:
             json.dump([game_engines], f)
 
-    try:
-        games_df = pd.read_json(filename)
-    except ValueError:
-        games_df = pd.DataFrame()
-
-    for i, engine in enumerate(game_engines):
-        engine_name = engine.get(name_key)
-        if games_df.empty or len(games_df[games_df["Name"] == engine_name]) == 0:
-            # paper not in database
-            print(f"Adding {engine_name} to database")
-            new_game = pd.DataFrame(
-                {
-                    "Name": engine_name,
-                    "PubMed citations": "-",
-                    "PubMed game citations": "-",
-                    "Relevancy and read papers.": "-",
-                    "PubMed Link": "",
-                    "PubMed Game Link": "",
-                    "Paper IDs": [[]],
-                }
-            )
-            games_df = pd.concat([games_df, new_game])
-
-    games_df.to_json(filename, indent=2, orient="records")
+    _add_new_engines(filename, [engine.get(name_key) for engine in game_engines])
