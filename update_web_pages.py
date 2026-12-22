@@ -3,7 +3,9 @@ import pandas as pd
 
 def update_main_page(games_df):
     # we don't want to show the paper IDs on our table
-    games_main_df = games_df.drop("Paper IDs", axis=1)
+    games_main_df = games_df.drop(
+        columns=["Paper IDs", "OpenAlex Paper IDs"], errors="ignore"
+    )
 
     with open("src/index.html", "r") as filein:
         html = filein.read()
