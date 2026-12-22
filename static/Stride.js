@@ -483,7 +483,7 @@ const papers = {
   {
     "Title":"Little Learning Machines: Real-Time Deep Reinforcement Learning as a Casual Creativity Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7239659272"
   },
   {

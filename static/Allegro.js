@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7209231585"
   },
   {
-    "Title":"The Appeal of the Mystery",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1540-6245.2011.01470.x"
-  },
-  {
     "Title":"ANALISIS TEKNIK DALAM LAGU ROMANCE DE AMOUR PADA INSTRUMEN GITAR KLASIK",
     "Citations":2,
     "Game Engine - Actual":"Unknown",

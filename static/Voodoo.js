@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"Does playing video games with violent content temporarily increase aggressive inclinations? A pre-registered experimental study",
     "Citations":79,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.jesp.2015.10.009"
   },
   {
@@ -161,12 +161,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7233\/jksc.2014.64.3.126"
-  },
-  {
-    "Title":"Art: Only Human",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1136\/bmj.319.7222.1443"
   },
   {
     "Title":"Surviving the End of the World: A Mathematical Model of the Zombie Apocalypse",

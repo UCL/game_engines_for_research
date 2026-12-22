@@ -295,12 +295,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.36989\/didaktik.v9i3.1453"
   },
   {
-    "Title":"Le Roi est nu ! La musique au sein des jeux vid\u00e9o \u00e0 monde ouvert",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2908936422"
-  },
-  {
     "Title":"Efektivitas penggunaan model cooperative learning tipe Teams Games Tournament (TGT) berbantu game edukasi berbasis multimedia terhadap hasil belajar biologi materi animalia invertebrata kelas X di MA NU Nurul Huda Kota Semarang tahun 2018\/2019",
     "Citations":1,
     "Game Engine - Actual":"Unknown",

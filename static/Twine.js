@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"Using Twine as a Therapeutic Writing Tool for Creating Serious Games",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-45841-0_8"
   },
   {
@@ -129,7 +129,7 @@ const papers = {
   {
     "Title":"Platformisation in game development",
     "Citations":81,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Twine",
     "Link":"https:\/\/doi.org\/10.14763\/2020.4.1515"
   },
   {
@@ -279,7 +279,7 @@ const papers = {
   {
     "Title":"Narrative Game Mechanics and Interactive Fiction",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-04028-4_32"
   },
   {
@@ -423,7 +423,7 @@ const papers = {
   {
     "Title":"Proceedings of the CUNY Games Conference 4.0: The Interactive Course",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine, Unity",
     "Link":"https:\/\/openalex.org\/W2913489598"
   },
   {

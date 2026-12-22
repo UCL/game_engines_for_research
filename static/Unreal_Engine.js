@@ -51,7 +51,7 @@ const papers = {
   {
     "Title":"Game Engine (Unity, Unreal Engine)",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.3169\/itej.71.353"
   },
   {
@@ -503,12 +503,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.56622\/sentineljournal.v6i2.79"
-  },
-  {
-    "Title":"Implementation of a Multiplayer Two-Player Game in Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7197939725"
   },
   {
     "Title":"Game Arcade Adaptive Menggunakan Unreal Engine 4",

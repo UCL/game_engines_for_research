@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/9781003441984-1"
   },
   {
-    "Title":"Building Basic Gameplay Mechanisms",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003441984-6"
-  },
-  {
     "Title":"Planning \u201cTools\u201d for 2D Action-Adventures",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

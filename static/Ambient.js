@@ -163,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-30538-5_18"
   },
   {
-    "Title":"Environmental Enforcement with Endogenous Ambient Monitoring",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10640-004-1514-3"
-  },
-  {
     "Title":"Towards Building Virtual Community for Ambient Assisted Living",
     "Citations":15,
     "Game Engine - Actual":"Unknown",
@@ -363,7 +357,7 @@ const papers = {
   {
     "Title":"Ambient Displays and Game Design Patterns for Social Learning",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2163435811"
   },
   {

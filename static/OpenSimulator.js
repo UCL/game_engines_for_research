@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"SUSTAINABLE CITY: A SERIOUS GAME IN CARDBOARD AND 3D VIRTUAL VERSIONS TO ENGAGE STUDENTS IN SUSTAINABILITY TOPICS",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.21125\/inted.2021.0891"
   },
   {

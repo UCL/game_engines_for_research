@@ -355,12 +355,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W848882842"
   },
   {
-    "Title":"Queen-of-the-Mountain: A Game I Can Play",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25892\/nprb-h038"
-  },
-  {
     "Title":"Hypotensive Resuscitation in Penetrating Trauma: Rules of the Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -445,12 +439,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/ehjci\/jez319.101"
   },
   {
-    "Title":"Data-driven Tracing Method of Overload of Transmission Network Equipment",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1088\/1755-1315\/546\/5\/052001"
-  },
-  {
     "Title":"Non-Cooperative MDS Coding Game In CSMA Wireless Networks",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -473,12 +461,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781351002905"
-  },
-  {
-    "Title":"XACT Audio, Rumble, and More: Sensory Overload",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-0980-5_8"
   },
   {
     "Title":"Virtual Machine Migration Based on Coalition Formation Game",

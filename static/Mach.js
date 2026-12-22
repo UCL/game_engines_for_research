@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1037\/0021-9010.65.1.81"
   },
   {
-    "Title":"Machiavellian people\u2019s success results from monitoring their partners",
-    "Citations":116,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.paid.2012.03.005"
-  },
-  {
     "Title":"Neural correlates of Machiavellian strategies in a social dilemma task",
     "Citations":114,
     "Game Engine - Actual":"Unknown",
@@ -137,12 +131,6 @@ const papers = {
     "Citations":17,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2514\/6.2004-6511"
-  },
-  {
-    "Title":"Machiavellianism in Japan: A Longitudinal Study",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0022022179104009"
   },
   {
     "Title":"Quantum information technology with Sagnac interferometer: interaction-free measurement, quantum key distribution and quantum secret sharing",

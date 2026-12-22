@@ -37,18 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3837\/tiis.2015.10.002"
   },
   {
-    "Title":"An Alternative Quantization Protocol for the History Dependent Parrondo Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.0806.1544"
-  },
-  {
-    "Title":"Hip, Groin & Thigh Pain In A Semi-professional Football Player",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1249\/01.mss.0000386361.10527.81"
-  },
-  {
     "Title":"Indeterminate Thyroid Cancer: Molecular Testing Changing Game, but Specific Rules Unclear",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

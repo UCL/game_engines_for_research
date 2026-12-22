@@ -235,12 +235,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7208\/chicago\/9780226677309.003.0003"
   },
   {
-    "Title":"Game Writing Remotely",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9780429196539-10"
-  },
-  {
     "Title":"Faculty Opinions recommendation of Why not lie? Costs enforce honesty in an experimental signalling game.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -293,12 +287,6 @@ const papers = {
     "Citations":132,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/s1874-8651(08)60075-7"
-  },
-  {
-    "Title":"Rules of social exchange: Game theory, individual differences and psychopathology",
-    "Citations":92,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.neubiorev.2008.09.008"
   },
   {
     "Title":"Game theoretic analysis of multiparty access control in online social networks",
@@ -563,12 +551,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/oso\/9780199965038.003.0012"
-  },
-  {
-    "Title":"Counter-terrorism analysis using cooperative game theory",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2101.01079"
   },
   {
     "Title":"Indonesia's Effort to Enforce the Sovereign Right in the North Natuna Sea amid the South China Sea Conflict",

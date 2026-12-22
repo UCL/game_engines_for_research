@@ -343,12 +343,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7130780277"
   },
   {
-    "Title":"Deconstruction of Gender Values: A Sign Structure Analysis of the Indonesian Video Game \u201cA Space for the Unbound\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2991\/978-94-6239-612-8_10"
-  },
-  {
     "Title":"Framing Prediction in High Energy Physics: Epistemic Shifts and Scientific Practices",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

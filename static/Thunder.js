@@ -109,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/02773945.2021.1877802"
   },
   {
-    "Title":"In Pursuit of the Lord's Resistance Army: How to Deter Illegal Resource Extraction by Ugandan Forces",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2979\/africatoday.59.1.27"
-  },
-  {
     "Title":"Pessimism in T.S. Eliot's Poem \u201cThe Waste \u2013 Land\u201d",
     "Citations":3,
     "Game Engine - Actual":"Unknown",

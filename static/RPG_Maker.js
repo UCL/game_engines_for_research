@@ -409,12 +409,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3126870186"
   },
   {
-    "Title":"PERANCANGAN GAME RAISE OF THE PRINCE OFLIGHT MENGGUNAKAN RPG MAKER VXACE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W102374676"
-  },
-  {
     "Title":"Rancang Bangun Game Wirausaha Muda Berbasis RPG Maker VX",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

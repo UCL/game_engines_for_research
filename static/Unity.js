@@ -309,7 +309,7 @@ const papers = {
   {
     "Title":"Interactive Beating Drum Unity Game",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.5954\/icarob.2023.os4-1"
   },
   {
@@ -321,7 +321,7 @@ const papers = {
   {
     "Title":"Game Engine (Unity, Unreal Engine)",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine",
     "Link":"https:\/\/doi.org\/10.3169\/itej.71.353"
   },
   {

@@ -95,12 +95,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7209379019"
-  },
-  {
-    "Title":"bingo blitz free credits 2015",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209814356"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

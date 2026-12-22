@@ -61,12 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7554\/elife.69748.sa0"
   },
   {
-    "Title":"Decision letter: Sex differences in learning from exploration",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7554\/elife.69748.sa1"
-  },
-  {
     "Title":"Title not found",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

@@ -523,12 +523,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7131602711"
   },
   {
-    "Title":"LLMS ARE GLASS BOXES: A GAME-THEORETIC FRAMEWORK FOR REVERSE-ENGINEERING HIDDEN OBJECTIVES FROM MODEL OUTPUTS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.6162446"
-  },
-  {
     "Title":"Interactive Augmented Reality Game Development Using Lens Studio",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

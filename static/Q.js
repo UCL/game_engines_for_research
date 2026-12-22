@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tcsii.2022.3161655"
   },
   {
-    "Title":"Nonzero-Sum Pursuit-Evasion Game Control for Spacecraft Systems: A Q-Learning Method",
-    "Citations":88,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/taes.2023.3235873"
-  },
-  {
     "Title":"Interaction state Q-learning promotes cooperation in the spatial prisoner's dilemma game",
     "Citations":75,
     "Game Engine - Actual":"Unknown",
@@ -137,12 +131,6 @@ const papers = {
     "Citations":27,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1802.05944"
-  },
-  {
-    "Title":"A game characterisation of tree-like Q-Resolution size",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jcss.2016.11.011"
   },
   {
     "Title":"An empirical study of Q&A websites for game developers",
@@ -279,7 +267,7 @@ const papers = {
   {
     "Title":"Improving Computer Game Bots' behavior using Q-Learning",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2107859978"
   },
   {

@@ -397,12 +397,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/0305215x.2017.1378876"
   },
   {
-    "Title":"Herbicide Treatment of Browse on a Big-Game Winter Range in Northern Idaho",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3797894"
-  },
-  {
     "Title":"A Checklist of the Plants of Ndumu Game Reserve, North-eastern Zululand",
     "Citations":14,
     "Game Engine - Actual":"Unknown",

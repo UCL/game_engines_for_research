@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3389\/fnhum.2013.00337"
   },
   {
-    "Title":"A Frame for the Literature on M-learning",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.sbspro.2015.04.747"
-  },
-  {
     "Title":"Multi-Agent Reinforcement Learning for a Random Access Game",
     "Citations":17,
     "Game Engine - Actual":"Unknown",

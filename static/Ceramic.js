@@ -481,12 +481,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003016359-2"
   },
   {
-    "Title":"Manly Men, Heroic Hunters",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003016359-6"
-  },
-  {
     "Title":"Roman Oil Lamp (Low Poly)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

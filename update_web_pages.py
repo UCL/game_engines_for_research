@@ -4,6 +4,7 @@ import re
 import pandas as pd
 
 MAIN_HEADING = "A list of game engines and OpenAlex citation counts"
+AI_REVIEW = "AI review: "  # at the start of comments on papers reviewed by AI
 
 
 def get_page_name(engine_name: str) -> str:
@@ -117,6 +118,45 @@ def update_game_engine_page(engine: pd.Series, publications: pd.DataFrame) -> in
     return len(papers)
 
 
+def update_reviewed_page(publications: pd.DataFrame) -> int:
+    """Writes a page with the review results of all reviewed papers, most
+    relevant first.
+
+    :returns: the number of reviewed papers
+    """
+    reviewed = publications[publications["Comment"] != "Not reviewed yet"]
+    reviewed = reviewed.sort_values(
+        "Relevant",
+        key=lambda column: column.map({"Yes": 0, "Unsure": 1, "No": 2}),
+        kind="stable",
+    )
+    # some comments are a list of notes
+    comments = [
+        "; ".join(comment) if isinstance(comment, list) else comment
+        for comment in reviewed["Comment"]
+    ]
+
+    papers = pd.DataFrame(
+        {
+            "Title": [clean_title(title) for title in reviewed["Title"]],
+            "Relevant": list(reviewed["Relevant"]),
+            "Game Engine": list(reviewed["Game Engine - Actual"]),
+            "Use": list(reviewed["Use"]),
+            "Purpose": list(reviewed["Purpose"]),
+            "Comment": [comment.removeprefix(AI_REVIEW) for comment in comments],
+            "Reviewed by": [
+                "AI" if comment.startswith(AI_REVIEW) else "Person"
+                for comment in comments
+            ],
+            "Link": [get_paper_link(paper) for _, paper in reviewed.iterrows()],
+        }
+    )
+    write_page("reviewed_papers", "reviewed_papers.js", "Review results")
+    write_script("reviewed_papers", "papers", papers, "src/script_papers.js")
+
+    return len(papers)
+
+
 if __name__ == "__main__":
     games_df = pd.read_json("data/game_engine.db")
     publications_df = pd.read_json("data/game_engine_papers.db")
@@ -132,4 +172,5 @@ if __name__ == "__main__":
     for index, engine in games_df.iterrows():
         count += update_game_engine_page(engine, publications_df)
 
+    print("Got ", update_reviewed_page(publications_df), " reviewed papers.")
     print("Got ", count, " matches for ", len(publications_df), " publications.")

@@ -9,8 +9,8 @@
     "Game Engines - Search":[
       "Anvil"
     ],
-    "Game Engine - Actual":"None",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2020684557"
@@ -25,8 +25,8 @@
     "Game Engines - Search":[
       "Anvil"
     ],
-    "Game Engine - Actual":"None",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2119036788"
@@ -1046,8 +1046,8 @@
       "Java 3D"
     ],
     "Game Engine - Actual":"Java 3D",
-    "Use":null,
-    "Purpose":null,
+    "Use":"serious game",
+    "Purpose":"health",
     "Cited Relevant Papers":[
       "https:\/\/www.researchgate.net\/publication\/228820017_Virtual_reality_rehabilitation_for_all_Vivid_GX_versus_Sony_PlayStation_II_EyeToy",
       "https:\/\/doi.org\/10.2522\/ptj.20080062",

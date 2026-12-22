@@ -385,12 +385,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5035\/nishiseisai.54.488"
   },
   {
-    "Title":"Perancangan Interior MMORPG Game Gathering Centre dengan Konsep The City of Heroes",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2520682059"
-  },
-  {
     "Title":"Adapting the OpenRelativity toolkit to multi-perspective dome projection",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

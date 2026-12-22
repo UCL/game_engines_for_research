@@ -73,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.23817\/lingtreff.29-16"
   },
   {
-    "Title":"Game-Based English Learning for Young Learners: A Systematic Review",
-    "Citations":68,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30998\/jedu.v1i3.4752"
-  },
-  {
     "Title":"Design of an Impulse-Debriefing-Spiral for Simulation Game Facilitation",
     "Citations":53,
     "Game Engine - Actual":"Unknown",
@@ -291,7 +285,7 @@ const papers = {
   {
     "Title":"Systemic NPC-Side Branching in Linear AAA Video Game Stories",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-81538-7_2"
   },
   {

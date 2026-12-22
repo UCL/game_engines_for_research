@@ -273,7 +273,7 @@ const papers = {
   {
     "Title":"Practice of Sandbox Game in Higher Education Based on Graphic and Game Programming Environment",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-50729-9_51"
   },
   {
@@ -291,7 +291,7 @@ const papers = {
   {
     "Title":"The Impact of College Students' Self-efficacy of Career Decision-Making through Group Sandbox Games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2383643616"
   },
   {

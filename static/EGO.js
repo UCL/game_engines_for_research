@@ -109,12 +109,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1569448928"
   },
   {
-    "Title":"A Study on The Correlation Between Ego-state and Five Factor Model for Game Character's Personality",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.9708\/jksci.2015.20.1.075"
-  },
-  {
     "Title":"Effects of Hyperactivity Tendency and Ego-Resiliency on Smartphone Game Overflow Among Young Children",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -473,12 +467,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3015950370"
-  },
-  {
-    "Title":"\u25fe Attachment Theory and Threat to Self- Concept (Ego)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b17830-11"
   },
   {
     "Title":"Analysis of Game Documentary - Focused on Indie Game: The Movie",

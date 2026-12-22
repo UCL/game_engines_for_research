@@ -381,7 +381,7 @@ const papers = {
   {
     "Title":"Perancangan Game Edukasi Fisika Untuk Siswa Kelas VII Menggunakan Ren'Py",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18373582"
   },
   {
