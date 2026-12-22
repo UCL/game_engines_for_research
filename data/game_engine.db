@@ -25,7 +25,7 @@
     "Name":"A-Frame (VR)",
     "PubMed citations":0,
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"A-Frame-(VR)\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"A-Frame-(VR)\"+and+\"game\"",
     "Paper IDs":[
@@ -1097,7 +1097,7 @@
     "Name":"Creation Engine",
     "PubMed citations":0,
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Creation-Engine\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Creation-Engine\"+and+\"game\"",
     "Paper IDs":[
@@ -1570,7 +1570,7 @@
     "Name":"EGO",
     "PubMed citations":20889,
     "PubMed game citations":"20889",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 2",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"EGO\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"EGO\"+and+\"game\"",
     "Paper IDs":[
@@ -1732,7 +1732,7 @@
     "Name":"Enforce",
     "PubMed citations":7178,
     "PubMed game citations":"7178",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 3",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Enforce\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Enforce\"+and+\"game\"",
     "Paper IDs":[
@@ -3295,7 +3295,7 @@
     "Name":"jMonkeyEngine",
     "PubMed citations":0,
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"jMonkeyEngine\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"jMonkeyEngine\"+and+\"game\"",
     "Paper IDs":[
@@ -4310,7 +4310,7 @@
     "Name":"OpenSimulator",
     "PubMed citations":5,
     "PubMed game citations":"5",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 1",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OpenSimulator\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OpenSimulator\"+and+\"game\"",
     "Paper IDs":[
@@ -4907,7 +4907,7 @@
     "Name":"Q",
     "PubMed citations":232953,
     "PubMed game citations":"232953",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 3",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Q\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Q\"+and+\"game\"",
     "Paper IDs":[
@@ -5092,7 +5092,7 @@
     "Name":"Ren'Py",
     "PubMed citations":25,
     "PubMed game citations":"25",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 1",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Ren'Py\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Ren'Py\"+and+\"game\"",
     "Paper IDs":[
@@ -5404,7 +5404,7 @@
     "Name":"RPG Maker",
     "PubMed citations":0,
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"RPG-Maker\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"RPG-Maker\"+and+\"game\"",
     "Paper IDs":[
@@ -6276,7 +6276,7 @@
     "Name":"Stride",
     "PubMed citations":11036,
     "PubMed game citations":"11036",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Stride\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Stride\"+and+\"game\"",
     "Paper IDs":[
@@ -6416,7 +6416,7 @@
     "Name":"Three.js",
     "PubMed citations":1,
     "PubMed game citations":"1",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"100% of 1",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Three.js\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Three.js\"+and+\"game\"",
     "Paper IDs":[
@@ -6613,7 +6613,7 @@
     "Name":"Twine",
     "PubMed citations":655,
     "PubMed game citations":"655",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"25% of 4",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Twine\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Twine\"+and+\"game\"",
     "Paper IDs":[
@@ -6804,7 +6804,7 @@
     "Name":"Unity",
     "PubMed citations":24781,
     "PubMed game citations":"24781",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"50% of 2",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unity\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unity\"+and+\"game\"",
     "Paper IDs":[
@@ -6944,7 +6944,7 @@
     "Name":"Unreal Engine",
     "PubMed citations":61,
     "PubMed game citations":"61",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 2",
     "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unreal-Engine\"",
     "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unreal-Engine\"+and+\"game\"",
     "Paper IDs":[
@@ -8395,7 +8395,7 @@
     "Name":"Allegro",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -8435,7 +8435,7 @@
     "Name":"Ambient",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 2",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -9115,7 +9115,7 @@
     "Name":"Castle",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -9349,7 +9349,7 @@
     "Name":"Ceramic",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -9879,7 +9879,7 @@
     "Name":"Crown",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -10162,7 +10162,7 @@
     "Name":"DOME",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -11075,7 +11075,7 @@
     "Name":"FNA",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 2",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -11214,7 +11214,7 @@
     "Name":"GB Studio",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -11912,7 +11912,7 @@
     "Name":"Kool",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -12207,7 +12207,7 @@
     "Name":"Mach",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 2",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -12963,7 +12963,7 @@
     "Name":"Nu",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -13175,7 +13175,7 @@
     "Name":"Overload",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 3",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -14836,7 +14836,7 @@
     "Name":"Snap!",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -15373,7 +15373,7 @@
     "Name":"Taylor",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 2",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -15672,7 +15672,7 @@
     "Name":"The Sandbox",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 2",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -15789,7 +15789,7 @@
     "Name":"Thunder",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -16017,7 +16017,7 @@
     "Name":"Trial",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -16188,7 +16188,7 @@
     "Name":"Unbound",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 1",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
@@ -16633,7 +16633,7 @@
     "Name":"Voodoo",
     "PubMed citations":"-",
     "PubMed game citations":"-",
-    "Relevancy and read papers.":"-",
+    "Relevancy and read papers.":"0% of 2",
     "PubMed Link":"",
     "PubMed Game Link":"",
     "Paper IDs":[
