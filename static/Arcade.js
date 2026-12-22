@@ -7,18 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.46880\/mtk.v10i2.3104"
   },
   {
-    "Title":"PERANCANGAN GAME ANIMASI ARCADE PERANG JEDI BERBASIS FLASH",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33143\/jics.vol5.iss1.511"
-  },
-  {
-    "Title":"\u201cJukung Banjar\u201d Game Arcade 2D Berbasis Web",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33654\/jpl.v14i2.882"
-  },
-  {
     "Title":"A Review on Developing an Arcade Game Machine and an Arcade Game using Raspberry Pi and Pygame",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -29,18 +17,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0196-9_24"
-  },
-  {
-    "Title":"Project 10: Do-It-Yourself Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0028-5_29"
-  },
-  {
-    "Title":"Arcade-style Game Using the Unity Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198668329"
   },
   {
     "Title":"Coin-Operated Americans: Rebooting Boyhood at the Video Game Arcade",
@@ -65,12 +41,6 @@ const papers = {
     "Citations":60,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cig.2015.7317941"
-  },
-  {
-    "Title":"Pac-Man Conquers Academia: Two Decades of Research Using a Classic Arcade Game",
-    "Citations":60,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tg.2017.2737145"
   },
   {
     "Title":"Finite state machine for retro arcade fighting game development",
@@ -235,12 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/cnn53494.2021.9580220"
   },
   {
-    "Title":"Modernizing the classic brick-breaking arcade game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22271\/allresearch.2018.v4.i10e.11460"
-  },
-  {
     "Title":"PEMBUATAN ARCADE GAME \u201cGUESS THE ALPHABET!\u201d BERBASIS ANDROID",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -275,12 +239,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2286340326"
-  },
-  {
-    "Title":"Legal Issues and Improvements surrounding the Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5392\/jkca.2016.16.03.415"
   },
   {
     "Title":"Commodore 64 Assembly Language Arcade Game Programming",
@@ -319,22 +277,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2909585671"
   },
   {
-    "Title":"VGA based arcade game (ZART)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2910230580"
-  },
-  {
     "Title":"Payback - A Revenge Arcade Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2948133697"
-  },
-  {
-    "Title":"Batman forever, the arcade game : jeu vid\u00e9o",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3005694941"
   },
   {
     "Title":"Joystick-Producers of Arcade Game Culture",
@@ -365,12 +311,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.24912\/jiksi.v8i2.11535"
-  },
-  {
-    "Title":"Pong Arcade Game Cabinet",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10274276"
   },
   {
     "Title":"The Arcade Game Machine (and Beyond)",
@@ -405,7 +345,7 @@ const papers = {
   {
     "Title":"Game Analysis using Blockly Programming MakeCode arcade",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"MakeCode Arcade",
     "Link":"https:\/\/doi.org\/10.31763\/iota.v6i1.1111"
   },
   {
@@ -449,12 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W965009995"
-  },
-  {
-    "Title":"Rainbow Arcade: Over 30 Years of Queer Video Game History",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.34944\/a51v-q039"
   },
   {
     "Title":"PEMBUATAN GAME MOBILE ARCADE \u201cCOVID GO AWAY\u201d BER PLATFORM ANDROID",
@@ -515,12 +449,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003465775-17"
-  },
-  {
-    "Title":"\u201cFun Zone\u201d: A PC-Based Arcade Simulator Game Application",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.procs.2025.09.015"
   },
   {
     "Title":"Kitty Cat: A Platformer Game Design using Makecode Arcade",

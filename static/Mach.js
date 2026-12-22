@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s0167-4870(01)00067-8"
   },
   {
-    "Title":"Advances in Photonic Gas Sensors Operating in the VIS\u2013NIR Spectrum: Structures, Materials, and Performance",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/s26051568"
-  },
-  {
     "Title":"Near-optimal no-regret learning for correlated equilibria in multi-player general-sum games",
     "Citations":104,
     "Game Engine - Actual":"Unknown",
@@ -95,12 +89,6 @@ const papers = {
     "Citations":16,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1467-8659.2011.01991.x"
-  },
-  {
-    "Title":"Robust Failure Detection for Reentry Vehicle Attitude Control Systems",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2514\/2.4461"
   },
   {
     "Title":"Computationalism: Still the Only Game in Town",
@@ -205,12 +193,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3760\/cma.j.issn.1674-6554.2011.08.020"
   },
   {
-    "Title":"Robust thrust estimation for aerospace vehicle reaction control systems",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/acc.1997.611859"
-  },
-  {
     "Title":"Investigating the Effects of Trend Lines with the Microworld GridRail",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -227,18 +209,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W127401795"
-  },
-  {
-    "Title":"Analysis of preference of the MMORPG playing character based on personality types",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22819\/kscg.2015.28.1.014"
-  },
-  {
-    "Title":"Spotlight on \u201cUltralow crosstalk Nanosecond-scale Nested 2x2 Mach-Zehnder Silicon Photonic Switch\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2808100993"
   },
   {
     "Title":"Komparace vybran\u00fdch parametr\u016f hern\u00edho v\u00fdkonu v modifikovan\u00fdch form\u00e1ch fotbalu",
@@ -263,18 +233,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7135699079"
-  },
-  {
-    "Title":"AI agents: a game changer in ophthalmology?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s41433-026-04543-9"
-  },
-  {
-    "Title":"A policy-navigation framework for exploring hydrogen integration pathways in Great Britain towards net zero",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.enpol.2026.115535"
   },
   {
     "Title":"\u793e\u4f1a\u884c\u52d5\u306e\u6587\u5316\u30fb\u5236\u5ea6\u7684\u57fa\u76e4\uff1a\u5317\u5927Wave3",
@@ -311,18 +269,6 @@ const papers = {
     "Citations":142,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.ast.2019.05.058"
-  },
-  {
-    "Title":"The philosophy of science : an encyclopedia",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1588762622"
-  },
-  {
-    "Title":"Active Boattailing and Aerodynamic Control Fins for Maneuvering Weapons",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2514\/6.2004-2696"
   },
   {
     "Title":"Liability of Media Companies for the Violent Content of Their Products Marketed to Children",
@@ -397,18 +343,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1576676987"
   },
   {
-    "Title":"High Assurance Life and Death.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W163268309"
-  },
-  {
-    "Title":"On the Synthetic Aspect of Mathematics",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s003181910004599x"
-  },
-  {
     "Title":"An\u00e0lisi i quantificaci\u00f3 de les accions i el temps de joc en l'hoquei sobre patins en equips de l'OK Lliga",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -421,22 +355,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/b19671-12"
   },
   {
-    "Title":"Phase B: Preliminary Design \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/b19671-11"
-  },
-  {
     "Title":"A ragdoll-less approach to physical animations of characters in vehicles",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/3306307.3328146"
-  },
-  {
-    "Title":"LENNARDS PERFECT SKILL CONTROL CO. LD.V.JOHN HENRY HOLLOWAY AND SAMPSON NOVELTY CO. LD.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/rpc\/46.11.353"
   },
   {
     "Title":"Development of a flight simulator for lowend computers",
@@ -467,12 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1137\/24m1699917"
-  },
-  {
-    "Title":"MA PH\u01af\u01a0NG L\u1ea0C TH\u01af \u2014 Di\u1ec5n ca l\u1ee5c b\u00e1t \u00b7 H\u00e0 \u0110\u1ed3, B\u00e1t qu\u00e1i, \u0111\u1ea1i s\u1ed1 v\u00e0 \u0111\u1ed1i x\u1ee9ng",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25144666"
   },
   {
     "Title":"BA TAY M\u1ed8T NH\u1ecaP \u2014 Di\u1ec5n ca V\u0103n \u2013 Th\u01a1 \u00b7 CPU, GPU, QPU v\u00e0 t\u1ea7ng trung gian \u0111i\u1ec1u ph\u1ed1i t\u00e1c v\u1ee5 lai",

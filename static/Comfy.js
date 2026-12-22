@@ -7,22 +7,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.70593\/978-81-982935-1-0"
   },
   {
-    "Title":"The Fry chronicles",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W659252655"
-  },
-  {
     "Title":"Jogos digitais : uma experi\u00eancia de aprendizagem de l\u00edngua inglesa em uma escola p\u00fablica",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14393\/ufu.di.2017.404"
-  },
-  {
-    "Title":"Light-Air-Portals: Visual Notes on Differential Mobility",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.132"
   },
   {
     "Title":"Perancangan Interior Re-Desain Kaza Bowling Center Di Surabaya",
@@ -65,12 +53,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3200416220"
-  },
-  {
-    "Title":"Digital Games as a Source of English Vocabulary for Finnish Writers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9783110733945-006"
   },
   {
     "Title":"Secured Merchant Payment Using Biometric Transactions",

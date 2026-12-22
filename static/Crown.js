@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s0022-5193(85)80288-5"
   },
   {
-    "Title":"Perception of Agrobacterium tumefaciens flagellin by FLS2XL confers resistance to crown gall disease",
-    "Citations":90,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s41477-019-0578-6"
-  },
-  {
     "Title":"A hybrid artificial intelligence algorithm for fault diagnosis of hot rolled strip crown imbalance",
     "Citations":44,
     "Game Engine - Actual":"Unknown",
@@ -43,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/anie.200805566"
   },
   {
-    "Title":"Challengers are Coming for Nvidia's Crown: In AI's Game of Thrones, Don't Count Out the Upstarts",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/mspec.2024.10705376"
-  },
-  {
     "Title":"Foresight in a Game of Leadership",
     "Citations":19,
     "Game Engine - Actual":"Unknown",
@@ -59,12 +47,6 @@ const papers = {
     "Citations":16,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2625040575"
-  },
-  {
-    "Title":"Unconventional Gas in Argentina: will it become a game changer?",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26889\/9781784670702"
   },
   {
     "Title":"Using Mission US: For Crown or Colony? to Develop Historical Empathy and Nurture Ethical Thinking",
@@ -241,12 +223,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2991\/978-94-6463-256-9_94"
   },
   {
-    "Title":"Simple Low Poly Crown (for Global Game Jam 2020)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10379674"
-  },
-  {
     "Title":"Robb Stark's Crown (Game of Thrones)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -275,12 +251,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3800965.3834489"
-  },
-  {
-    "Title":"Who wears the crown : an entire new game.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7204368449"
   },
   {
     "Title":"The Crown 1957-10-16",
@@ -317,12 +287,6 @@ const papers = {
     "Citations":39,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.25405\/ncl.34418010"
-  },
-  {
-    "Title":"Queerying consent: Romantic relationship scripts, rape myths, and the \u2018sex game gone wrong\u2019",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/13634607251372223"
   },
   {
     "Title":"Woody vegetation damage by the African elephant during severe drought at Pongola Game Reserve, South Africa",
@@ -373,40 +337,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1021\/om970740p"
   },
   {
-    "Title":"Corporate autonomy and institutional control: The crown corporation as a problem in organization design",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1754-7121.1991.tb01464.x"
-  },
-  {
-    "Title":"Reconfiguring the Omweso Board Game: Performing Narratives of Buganda Material Culture",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/afar_a_00460"
-  },
-  {
     "Title":"Colonization of the Crown: Hunting, Class, and the Creation of Glacier National Park, 1885-1915",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W791313422"
   },
   {
-    "Title":"Nintendo Switch-ing Genders: Bowsette and the Potentiality of Transgender Video Game Mechanics",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/01973762.2023.2184234"
-  },
-  {
     "Title":"Nature conservation in changing socio-political conditions at Londolozi Private Game Reserve",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1157991315"
-  },
-  {
-    "Title":"The Chess Game and Prospero's Epilogue in The Tempest",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/notesj\/gju247"
   },
   {
     "Title":"Bitches Be Crazy: Patriarchal Weaponization of Mental Distress in Game of Thrones",
@@ -433,12 +373,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.19030\/ajbe.v3i3.393"
   },
   {
-    "Title":"PROTECTING THE CROWN OF THE CONTINENT ECOSYSTEM: A HISTORY OF CONSERVATION IN THE BLACKFOOT AND SWAN VALLEYS, MONTANA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2573554349"
-  },
-  {
     "Title":"[HBO's] Watch Game of Thrones Season 8 Episode 1 Online",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -461,12 +395,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1468-229x.1987.tb01467.x"
-  },
-  {
-    "Title":"Suitability of multifunction mobile devices for registration of accounting data of game animals",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4301860216"
   },
   {
     "Title":"Application of Computer Aided Technology in Kindergarten Interior Design Under the \u201cNew Crown\u201d Epidemic",

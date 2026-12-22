@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Development of flame retardant slow release insecticides paint and testing its efficacy for four years against dengue and malaria vectors.",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s41598-024-80554-4"
-  },
-  {
     "Title":"Sacred fantasy in Game of Thrones",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -25,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1609\/aaai.v37i7.25996"
   },
   {
-    "Title":"Trusted Computing vs. Advanced Persistent Threats: Can a Defender Win This Game?",
-    "Citations":104,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/uic-atc.2013.80"
-  },
-  {
     "Title":"Geochemometric approach to groundwater quality and health risk assessment of heavy metals of Yankari Game Reserve and its environs, Northeast Nigeria",
     "Citations":65,
     "Game Engine - Actual":"Unknown",
@@ -45,7 +33,7 @@ const papers = {
   {
     "Title":"Development of the hockey player exertion game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Flame",
     "Link":"https:\/\/openalex.org\/W7219562613"
   },
   {
@@ -85,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18178\/ijeetc.13.3.200-213"
   },
   {
-    "Title":"Flame and Fortune: The Connection Between Toxic Behavior and In-game Purchasing in Multiplayer Online Games",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3665463.3678806"
-  },
-  {
     "Title":"Flame Badges and Virtual Pets: Gamified Sociality on Douyin",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -121,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-54226-3_14"
   },
   {
-    "Title":"Evaluation of lipid profiles in selected fresh and dry-cured game meats: a comparative approach",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.46419\/vs.56.3.10"
-  },
-  {
     "Title":"Environmental Game Design as Activism \/\/ El dise\u00f1o del juego medioambiental como activismo",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -149,12 +125,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5286\/raltr.2012018"
-  },
-  {
-    "Title":"From Spark to Flame -- Radical Innovations from Cataclysmic Events in Medical Education",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15694\/mep.2020.000132.1"
   },
   {
     "Title":"A Study on the Development of a VR Game to Experience the Fire Evacuation and its Effect Analysis",
@@ -187,18 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-13-7948-2_4"
   },
   {
-    "Title":"Playing The Game? Sport And The Two Koreas",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1163\/ej.9789004180192.i-356.98"
-  },
-  {
-    "Title":"[Slingshot John Milligan shoots out a candle's flame]",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2261770101"
-  },
-  {
     "Title":"Flying with a game controller: RC through an Intel Edison",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -213,7 +171,7 @@ const papers = {
   {
     "Title":"2-D Diffusion Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4231\/d37h1dn67"
   },
   {
@@ -233,12 +191,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W378588604"
-  },
-  {
-    "Title":"Passing the Flame of Care : A Study of Shitu (Master-Apprentice) Social Relationship in Chinese Video Games Based on the Examination of JX3",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32920\/23154014"
   },
   {
     "Title":"Flame Fundamentals",
@@ -307,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.combustflame.2022.112073"
   },
   {
-    "Title":"Analysis of Sulfur Compounds by Capillary Column Gas Chromatography with Sulfur Chemiluminescence Detection",
-    "Citations":92,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/chromsci\/28.1.24"
-  },
-  {
     "Title":"Harnessing Logistic Industries and Warehouses With Autonomous Carebot for Security and Protection: A Smart Protection Approach",
     "Citations":27,
     "Game Engine - Actual":"Unknown",
@@ -343,22 +289,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9780203728376-13"
   },
   {
-    "Title":"An improved volleyball premier league algorithm based on sine cosine algorithm for global optimization problem",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s00366-020-00962-8"
-  },
-  {
     "Title":"Existence of an Effective Burning Velocity in a Cellular Flow for the Curvature G-Equation Proved Using a Game Analysis",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s12220-023-01523-3"
-  },
-  {
-    "Title":"Front Quenching in the G-equation Model Induced by Straining of Cellular Flow",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s00205-014-0751-z"
   },
   {
     "Title":"Study links TiO2 nanoparticles with potential for brain-cell damage | News Briefs: Ozone, traffic, and developing countries ` Solar power cuts pollution ` Nanotechnology-based consumer products ` U.S. streams faring poorly | Are red blood cells defenseless against smaller nanoparticles? | Still life with nanoparticles | Bacteria may break down popular flame retardant to produce toxics | Capturing \"real-world\" aircraft emissions | Large carbon sequestration project planned to enhance oil recovery | Mercury model at the top of its game? | Perspective: Mis-lead",
@@ -403,18 +337,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2362466519"
   },
   {
-    "Title":"Constructing the Subject? Emmy Ball-Hennings\u2019s Autobiographical Texts",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9780230287440_16"
-  },
-  {
-    "Title":"Playing for cultural authority: Soviet TV professionals and the Game Show in the 1950s and 1960s",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2526082158"
-  },
-  {
     "Title":"Book Review: Dave Zirin, Game Over: How Politics Has Turned the Sports World Upside Down",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -425,12 +347,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W24137031"
-  },
-  {
-    "Title":"High Times 1(4) November 1971",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2551512620"
   },
   {
     "Title":"2P1-J17 Object Recognition Using Real Time Templates",
@@ -473,12 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9780080494265-7"
-  },
-  {
-    "Title":"Friday Night Lights",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jaac.2022.09.434"
   },
   {
     "Title":"Audio",

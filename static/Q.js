@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tcyb.2020.2970969"
   },
   {
-    "Title":"Unified reinforcement Q-learning for mean field game and control problems",
-    "Citations":115,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s00498-021-00310-1"
-  },
-  {
     "Title":"Analysis of Q-Learning Like Algorithms Through Evolutionary Game Dynamics",
     "Citations":94,
     "Game Engine - Actual":"Unknown",
@@ -55,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/jiot.2020.3038554"
   },
   {
-    "Title":"Q-Learning Based Physical-Layer Secure Game Against Multiagent Attacks",
-    "Citations":64,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/access.2019.2910272"
-  },
-  {
     "Title":"A game-theoretic method based on Q-learning to invalidate criminal smart contracts",
     "Citations":50,
     "Game Engine - Actual":"Unknown",
@@ -73,15 +61,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1088\/2632-072x\/ad3f65"
   },
   {
-    "Title":"A tripartite intervention-conflict game with frequency-adjusted Q-learning",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.apm.2026.117072"
-  },
-  {
     "Title":"Q' Game - An Interactive Game Developed for Teaching Quantum Computing Basics",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/dcas69364.2026.11545119"
   },
   {
@@ -175,12 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s00500-020-04820-z"
   },
   {
-    "Title":"Q(\u03bb)-learning fuzzy controller for the homicidal chauffeur differential game",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/med.2012.6265646"
-  },
-  {
     "Title":"Q-Ary Ulam-R\u00e9nyi Game with Weighted Constrained Lies",
     "Citations":13,
     "Game Engine - Actual":"Unknown",
@@ -259,12 +235,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2901756050"
   },
   {
-    "Title":"Using Q-learning and Estimation of Role in Werewolf Game",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2955403522"
-  },
-  {
     "Title":"Q&A: End-game winner",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -273,7 +243,7 @@ const papers = {
   {
     "Title":"Q-Learning with Na\u00efve Bayes Approach Towards More Engaging Game Agents",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/idap.2018.8620897"
   },
   {
@@ -433,18 +403,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2104.02765"
   },
   {
-    "Title":"Playing mini-Hanabi card game with Q-learning",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3166861612"
-  },
-  {
-    "Title":"Q-ary Ulam-R\u00e9nyi game with constrained lies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.endm.2005.07.038"
-  },
-  {
     "Title":"Augmented Reality Ludo Board Game with Q-Learning on Handheld",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -453,7 +411,7 @@ const papers = {
   {
     "Title":"Augmented Reality Ludo Board Game with Q-Learning on Handheld",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-23161-2_490"
   },
   {
@@ -527,12 +485,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.71590\/1992\/64372"
-  },
-  {
-    "Title":"Game Coordination Control of Two Intersections Based on Q-Learning Algorithm",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2361384339"
   },
   {
     "Title":"On the Game Phenomenon in The True Story of Ah Q",

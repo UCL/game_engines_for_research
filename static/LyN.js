@@ -31,22 +31,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/003754977702900515"
   },
   {
-    "Title":"Corporate Governance impresa familiare e processi innovativi: un tentativo di analisi empirica.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2287260727"
-  },
-  {
     "Title":"Northern Light, volume 3, number 8",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7210510166"
-  },
-  {
-    "Title":"The Passive Gaze and Hyper-Immunised Spectators: The Politics of Theatrical Live-Broadcasting",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/jcde-2015-0024"
   },
   {
     "Title":"Introduction:",

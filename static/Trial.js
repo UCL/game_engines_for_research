@@ -45,7 +45,7 @@ const papers = {
   {
     "Title":"A neurofeedback video game (MindLight) to prevent anxiety in children: A randomized controlled trial",
     "Citations":240,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.chb.2016.05.005"
   },
   {
@@ -77,12 +77,6 @@ const papers = {
     "Citations":100,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2196\/jmir.8148"
-  },
-  {
-    "Title":"Effects of board game play on nursing students\u2019 medication knowledge: A randomized controlled trial",
-    "Citations":60,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.nepr.2022.103412"
   },
   {
     "Title":"InsuOnline, a Serious Game to Teach Insulin Therapy to Primary Care Physicians: Design of the Game and a Randomized Controlled Trial for Educational Validation",
@@ -117,7 +111,7 @@ const papers = {
   {
     "Title":"An Online Spaced-Education Game for Global Continuing Medical Education: A Randomized Trial",
     "Citations":61,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1097\/sla.0b013e31825b3912"
   },
   {
@@ -141,7 +135,7 @@ const papers = {
   {
     "Title":"Designing productively negative experiences with serious game mechanics: Qualitative analysis of game-play and game design in a randomized trial",
     "Citations":49,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.compedu.2018.08.017"
   },
   {
@@ -149,18 +143,6 @@ const papers = {
     "Citations":44,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3928\/01913913-20210108-02"
-  },
-  {
-    "Title":"Drug trial for Alzheimer\u2019s disease is a game changer",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/d41586-023-00393-7"
-  },
-  {
-    "Title":"Pilot Randomized Controlled Trial of the GO Game Intervention on Cognitive Function",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1533317517753362"
   },
   {
     "Title":"Randomized Controlled Trial of a Perceptual Training Game for Tinnitus Therapy",
@@ -243,7 +225,7 @@ const papers = {
   {
     "Title":"Avoiding Trial-and-Error based Elements for Game Scripting",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.7583\/jkgs.2014.14.6.19"
   },
   {
@@ -325,12 +307,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32388\/bqpnhr"
   },
   {
-    "Title":"Review of: \"A trial-dependent game with N-player\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/t6a8tk"
-  },
-  {
     "Title":"Review of: \"A trial-dependent N-player game\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -341,12 +317,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.32388\/h65i3r"
-  },
-  {
-    "Title":"Review of: \"A trial-dependent N-player game\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/xjg81d"
   },
   {
     "Title":"Review of: \"A trial-dependent N-player game\"",
@@ -367,28 +337,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.32388\/y8rqx6"
   },
   {
-    "Title":"Review of: \"A trial-dependent N-player game\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32388\/zphgzb"
-  },
-  {
-    "Title":"Measures to Improve Trial Enrollment: It's Game Time!",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jchf.2024.08.006"
-  },
-  {
     "Title":"Mixed-Initiative Trial Design for Video Game Quests",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.5388457"
-  },
-  {
-    "Title":"Trial and Course of Badminton Game Analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7146580127"
   },
   {
     "Title":"Effects of adaptive scaffolding on performance, cognitive load and engagement in game-based learning: a randomized controlled trial",
@@ -415,15 +367,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.ophtha.2018.10.032"
   },
   {
-    "Title":"Video-Game\u2013Based Exercises for Older People With Chronic Low Back Pain: A Randomized Controlledtable Trial (GAMEBACK)",
-    "Citations":113,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/ptj\/pzy112"
-  },
-  {
     "Title":"Prosocial video game as an intimate partner violence prevention tool among youth: A randomised controlled trial",
     "Citations":85,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.chb.2018.12.028"
   },
   {
@@ -465,7 +411,7 @@ const papers = {
   {
     "Title":"Use of In-Game Rewards to Motivate Daily Self-Report Compliance: Randomized Controlled Trial",
     "Citations":45,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/11683"
   },
   {
@@ -493,12 +439,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2196\/games.8364"
   },
   {
-    "Title":"A game for smokers: A preliminary naturalistic trial in a psychiatric hospital",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.pec.2007.10.006"
-  },
-  {
     "Title":"Interactions between attributions and beliefs at trial-by-trial level: Evidence from a novel computer game task",
     "Citations":12,
     "Game Engine - Actual":"Unknown",
@@ -507,7 +447,7 @@ const papers = {
   {
     "Title":"Demo: Progressive-Adaptive Music Generator (PAMG) and the Trial Game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3677996.3678296"
   },
   {
@@ -515,12 +455,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/104687818001100309"
-  },
-  {
-    "Title":"PREVENT-VT trial: game changer of ischemic ventricular tachycardia therapy?",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10840-022-01422-7"
   },
   {
     "Title":"The Big Game: Metaphor and Education in the Simpson Trial",

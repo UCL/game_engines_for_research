@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"1-Tetra and 1-Octa: Foundational Units of the Hedroboros Building System",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24615175"
-  },
-  {
     "Title":": A Computer-Searched Catalogue of Loops, Arches, Domes and Spheres from 1-Tetra and 1-Octa.",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -29,12 +23,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/ejoc.202000223"
-  },
-  {
-    "Title":"Examine Critically Conglomerate Mergers and How Do They Impede Competition in the Marketplace. The 'Blame Game' and What Should Proceed.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.2377733"
   },
   {
     "Title":"Well-Defined N-Heterocyclic Carbenes\u2212Palladium(II) Precatalysts for Cross-Coupling Reactions",
@@ -101,12 +89,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2770364865"
-  },
-  {
-    "Title":"Preliminary studies on environmental pollutants in chamois and wild boar from Eastern Piedmont, Italy.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.13130\/2283-3927\/9995"
   },
   {
     "Title":"PROCESI I PRODHIMIT T\u00cb QUM\u00cbSHTIT T\u00cb KONDENSUAR T\u00cb \u00cbMB\u00cbLSUAR",

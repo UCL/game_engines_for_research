@@ -19,34 +19,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jecp.2021.105303"
   },
   {
-    "Title":"Young children enforce social norms selectively depending on the violator\u2019s group affiliation",
-    "Citations":436,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.cognition.2012.06.004"
-  },
-  {
     "Title":"Zero-Determinant Strategies in Iterated Public Goods Game",
     "Citations":150,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1038\/srep13096"
   },
   {
-    "Title":"Humans choose representatives who enforce cooperation in social dilemmas through extortion",
-    "Citations":74,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/ncomms10915"
-  },
-  {
     "Title":"To enforce or not to enforce? The use of collaborative interfaces to promote social skills in children with high functioning autism spectrum disorder",
     "Citations":68,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1177\/1362361312451526"
-  },
-  {
-    "Title":"Information Acquisition in a Tax Compliance Game.",
-    "Citations":82,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2308\/tar-9403090168"
   },
   {
     "Title":"Chasing and catching \u201cbad guys\u201d: The game warden's prey",
@@ -175,12 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/coase.2014.6899359"
   },
   {
-    "Title":"Only Two Types of Strategies Enforce Linear Payoff Relationships Under Observation Errors in Repeated Prisoner\u2019s Dilemma Games",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/isal_a_00156"
-  },
-  {
     "Title":"Emotions enforce fairness norms (a simple model of strong reciprocity)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -247,22 +223,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1140\/epjb\/e2008-00099-7"
   },
   {
-    "Title":"An Incentive Mechanism of Incorporating Supervision Game for Federated Learning in Autonomous Driving",
-    "Citations":112,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tits.2023.3297996"
-  },
-  {
     "Title":"Evolutionary Game Model between Governments and Core Enterprises in Greening Supply Chains",
     "Citations":132,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/s1874-8651(08)60075-7"
-  },
-  {
-    "Title":"Game theoretic analysis of multiparty access control in online social networks",
-    "Citations":64,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/2613087.2613097"
   },
   {
     "Title":"Agricultural land fragmentation in Iran: Application of game theory",
@@ -271,22 +235,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.landusepol.2020.105049"
   },
   {
-    "Title":"Game theoretic analysis of security in mobile ad hoc networks",
-    "Citations":67,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1919048710"
-  },
-  {
     "Title":"Zero-determinant strategy: An underway revolution in game theory",
     "Citations":33,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1088\/1674-1056\/23\/7\/078905"
-  },
-  {
-    "Title":"A simple game-theoretic approach to checkonly QVT Relations",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10270-011-0198-8"
   },
   {
     "Title":"Co-creative Game Design as Participatory Alternative Media",
@@ -317,12 +269,6 @@ const papers = {
     "Citations":27,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.21236\/ada435221"
-  },
-  {
-    "Title":"Game theoretic approaches to some air pollution regulation problems",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0038-0121(74)90005-6"
   },
   {
     "Title":"Evolutionary Game Analysis on Environmental Pollution Problem",
@@ -361,12 +307,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icpr.2018.8545827"
   },
   {
-    "Title":"The Unbroken Telephone Game: Keeping Swarms Connected",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.65109\/nwbg9862"
-  },
-  {
     "Title":"Corruption and intermediaries A game theoretical approach",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -383,12 +323,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/s003060530003595x"
-  },
-  {
-    "Title":"International Environmental Agreements and Game Theory",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-20853-9_20"
   },
   {
     "Title":"Game Theory for International Accords",
@@ -413,12 +347,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/s0002-9343(00)00729-4"
-  },
-  {
-    "Title":"Game Insight: A Game-Based Approach with Emphasis on Acknowledging and Addressing Differences between Players' Abilities",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003298298-7"
   },
   {
     "Title":"Survival Game Assisted Tactical Helmets",
@@ -461,18 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2370081338"
-  },
-  {
-    "Title":"Game Theory\u2019s Exclusion of Tactical Surprise",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781351311649-36"
-  },
-  {
-    "Title":"Regulatory Capacity in a Game of Asymmetric Regulation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5613071"
   },
   {
     "Title":"Deep Learning Approach Towards T-Rex Game",

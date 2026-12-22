@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/gem.2019.8901975"
   },
   {
-    "Title":"Story Mode: The Creative Writer\u2019s Guide to Narrative Video Game Design",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350301405"
-  },
-  {
     "Title":"Effects of sex and birth order on sex-role development and intelligence among kindergarten children.",
     "Citations":57,
     "Game Engine - Actual":"Unknown",
@@ -97,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_8"
   },
   {
-    "Title":"Building an Environment with Tiles",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_4"
-  },
-  {
     "Title":"Getting Started with Bitsy",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -115,22 +103,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_7"
   },
   {
-    "Title":"Exits and Endings",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_6"
-  },
-  {
     "Title":"Building Your Game World",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-89335-3_5"
-  },
-  {
-    "Title":"Game Poems",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7137703794"
   },
   {
     "Title":"SACAR LA VOZ - INTERNATIONAL PERSPECTIVES ON CHILDREN'S VIDEO GAME DESIGN",

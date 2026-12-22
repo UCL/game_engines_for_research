@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Hydration, Eating Attitudes and Behaviors in Age and Weight-Restricted Youth American Football Players",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/nu13082565"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

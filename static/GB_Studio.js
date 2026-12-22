@@ -13,34 +13,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/9781003441984"
   },
   {
-    "Title":"Building Sprites, Tilesets, and Backgrounds",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003441984-8"
-  },
-  {
     "Title":"Introduction",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003441984-1"
   },
   {
-    "Title":"Planning \u201cTools\u201d for 2D Action-Adventures",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003441984-4"
-  },
-  {
     "Title":"Creating Scenes, Dialogue, NPCs, and Cutscenes",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003441984-10"
-  },
-  {
-    "Title":"Downloading and Installing GB Studio and Related Software",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003441984-2"
   },
   {
     "Title":"Fragmented Agency and Narrative Multiplicity: Crafting Existential Dread in Deadeus",
@@ -53,12 +35,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3983\/twc.2026.2937"
-  },
-  {
-    "Title":"Precrna Rupa (Too Black of a Hole)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7165327954"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

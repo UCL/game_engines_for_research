@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7551\/mitpress\/7909.001.0001"
   },
   {
-    "Title":"Design of an efficient ambient WiFi energy harvesting system",
-    "Citations":231,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1049\/iet-map.2012.0129"
-  },
-  {
     "Title":"Microbiological conditions of meats from large game animals and birds",
     "Citations":156,
     "Game Engine - Actual":"Unknown",
@@ -63,7 +57,7 @@ const papers = {
   {
     "Title":"Persuading older adults to socialize and exercise through ambient games",
     "Citations":34,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4108\/icst.pervasivehealth.2012.248704"
   },
   {
@@ -115,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/1101149.1101313"
   },
   {
-    "Title":"Ambient Lights Influence Perception and Decision-Making",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fpsyg.2018.02685"
-  },
-  {
     "Title":"Ambient Adventures: Teaching ChatGPT on Developing Complex Stories",
     "Citations":13,
     "Game Engine - Actual":"Unknown",
@@ -147,7 +135,7 @@ const papers = {
   {
     "Title":"Ambient educational mini-games",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2254556.2254722"
   },
   {
@@ -201,7 +189,7 @@ const papers = {
   {
     "Title":"Generating Ambient Behaviors in Computer Role-Playing Games",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/11590323_4"
   },
   {
@@ -277,28 +265,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/iecbes48179.2021.9398802"
   },
   {
-    "Title":"Ambient inspections in environmental enforcement: an extension",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1482151583"
-  },
-  {
-    "Title":"LightPlay: Using an External Ambient Lighting Strip for Video Game Indicators",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3549504"
-  },
-  {
     "Title":"Exploration of the Impact of Ambient Lighting on Immersion in Virtual Environments across Different Game Genres through Scales, Eye-Tracking and EEG",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cipae64326.2024.00120"
-  },
-  {
-    "Title":"Co-present and Ambient Play",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9781137469816_5"
   },
   {
     "Title":"Escape!: An Indoor Location-based Horror Game Using Indirect Ambient Cues",
@@ -309,7 +279,7 @@ const papers = {
   {
     "Title":"socio-ec(h)o: Ambient Intelligence and Gameplay",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2005i1.113"
   },
   {
@@ -321,7 +291,7 @@ const papers = {
   {
     "Title":"Using an RFID game to phenomenologically test a theoretical systemic model for describing ambient games",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2009i1.367"
   },
   {
@@ -333,13 +303,13 @@ const papers = {
   {
     "Title":"An investigation of ambient gameplay",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.13140\/2.1.2808.7688"
   },
   {
     "Title":"Creating Virtual Humans with Game Engines for Evaluate Ambient Assisted Living Scenarios",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-40114-0_12"
   },
   {
@@ -447,7 +417,7 @@ const papers = {
   {
     "Title":"URP-Based Shell Volumetric Fur Rendering with Multi-Layer Transparency and Ambient Occlusion: Optimization and Style Adaptation for Real-Time Game Graphics",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.71222\/b1e4hb44"
   },
   {
@@ -489,7 +459,7 @@ const papers = {
   {
     "Title":"Sound intensity gradients in an ambient intelligence audio display",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1125451.1125597"
   },
   {
@@ -515,12 +485,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1609\/aiide.v3i1.18788"
-  },
-  {
-    "Title":"Revisiting the Ambient Sounds of Tomb Raider",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1525\/jsmg.2024.5.1.39"
   },
   {
     "Title":"Orchestrating and Choreographing Distributed Self-Explaining Ambient Applications",

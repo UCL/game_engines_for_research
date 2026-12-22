@@ -19,18 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.31539\/jpjo.v7i1.6387"
   },
   {
-    "Title":"Antique Images in Contemporary Russian Easel Sculpture: Problem of Interpretation",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18688\/aa155-8-89"
-  },
-  {
-    "Title":"Non-invasive Analysis of the Pigment Palette Used by the Renaissance Painter Sofonisba Anguissola",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-17594-7_21"
-  },
-  {
     "Title":"CONTEMPORARY ASPECTS IN THE FORMING OF THE ARCHITECTURAL AND ART ENVIRONMENT OF THE CITY",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -47,12 +35,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.1443097"
-  },
-  {
-    "Title":"Texas golf legends",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W573289020"
   },
   {
     "Title":"Bondespelet: En analys a\u03bd Pehr H\u00f6rbergs skulpturverk",

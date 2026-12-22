@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Unbound Brain-to-Plasma Partition Coefficient, Kp,uu,brain\u2014a Game Changing Parameter for CNS Drug Discovery and Development",
-    "Citations":156,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11095-022-03246-6"
-  },
-  {
     "Title":"Molecular Communication Is the Internet of Brain Missing Key: A Comprehensive Overview of Background Technologies and the Generic Framework",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -23,12 +17,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7127782351"
-  },
-  {
-    "Title":"OpenADMET-ExpansionRx blind challenge data",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21504732"
   },
   {
     "Title":"Learning programming with serious games",
@@ -211,34 +199,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7588\/worllitetoda.93.2.0087"
   },
   {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-65806-9_1"
-  },
-  {
-    "Title":"WHAT\u2019S MY LINE? Game Shows and the Quest for an Authentic Self",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14325\/mississippi\/9781496825384.003.0002"
-  },
-  {
     "Title":"Pixels and Presence: How \u201cA Space For The Unbound\u201d Creates Immersion Through Cultural Details",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5220\/0013333300004557"
-  },
-  {
-    "Title":"Core Drive Analysis of Need for Speed Series Using Octalysis Framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/csase63707.2025.11054033"
-  },
-  {
-    "Title":"TRANSLATION STRATEGIES AND ACCURACY OF CONNOTATIVE NOUN PHRASES IN \u201cA SPACE FOR THE UNBOUND\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32722\/jla.v2i1.7834"
   },
   {
     "Title":"TRANSLATION STRATEGIES AND ACCURACY OF CONNOTATIVE NOUN PHRASES IN \u201cA SPACE FOR THE UNBOUND\u201d",
@@ -295,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-11706-9_5"
   },
   {
-    "Title":"Joy Beyond the World, Poignant as Grief: Fantasy as a Literature of Continuance",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7160970961"
-  },
-  {
     "Title":"End of Memories: Coming-of-Age, Love, Loss, and Friendship. Ludonarrative Writing in Indie Games about Asia-Pacific",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -325,12 +283,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21943921"
   },
   {
-    "Title":"Konstruksi Makna Budaya Jawa melalui Tanda Visual dalam Game A Space for the Unbound",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29313\/jrjmd.v6i1.9289"
-  },
-  {
     "Title":"Deiksis pada Cerita dalam Gim Video Buatan Indonesia A Space for the Unbound",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -347,18 +299,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-17632-1_1"
-  },
-  {
-    "Title":"Do birds differentially distribute antimicrobial proteins within clutches of eggs?",
-    "Citations":92,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/beheco\/arn019"
-  },
-  {
-    "Title":"\u5e95\u7ebf\u5171\u751f\u8303\u5f0f:\u5bf9\u7b49\u4e3b\u4f53\u4e0b\u7684\u5546\u4e1a\u666e\u60e0\u673a\u5236\u4e0e\u79cd\u7fa4\u6f14\u5316\u5747\u8861 The Paradigm of Bottom-Line Symbiosis: Commercial Inclusive Mechanism and Population Evolutionary Equilibrium under Equal Subjects",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23975940"
   },
   {
     "Title":"Structural biology: The transformational era",
@@ -391,12 +331,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/0740277513482565"
   },
   {
-    "Title":"Laina Farhat-Holzman: WORLDCHANGERS: Ten Inventions That Changed Everything.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1031999735"
-  },
-  {
     "Title":"6. the Net and Its Discontents",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -421,22 +355,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/j.1540-6563.1998.tb01399.x"
   },
   {
-    "Title":"Here We Are: My Friendship with Philip Roth",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/resoamerlitestud.43.1-2.0277"
-  },
-  {
     "Title":"An Expansive View",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1525\/fq.2024.77.4.5"
-  },
-  {
-    "Title":"What a Mind Owes the Second Law \u2014 Band III of the Learning-Memory Programme: Relations without Values, a Friend's Record under Local Friendliness, the Balance of Work, Heat and Information, and Three Further Series of Registered Experiments on a Learning Quantum Collective (fourth edition)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.22736832"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

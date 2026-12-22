@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Benchmark data and code: RealityKit versus a visually calibrated Metal renderer on Apple silicon",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RealityKit",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.23771154"
   },
   {

@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3758\/s13428-013-0412-4"
   },
   {
-    "Title":"The Body Speaks: Using the Mirror Game to Link Attachment and Non-verbal Behavior",
-    "Citations":55,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fpsyg.2018.01560"
-  },
-  {
     "Title":"Would you like to play together? Adults\u2019 attachment and the mirror game",
     "Citations":50,
     "Game Engine - Actual":"Unknown",
@@ -67,12 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10894-015-0017-2"
   },
   {
-    "Title":"The acquisition of socio-motor improvisation in the mirror game",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.humov.2015.12.005"
-  },
-  {
     "Title":"A novel cognitive architecture for a human-like virtual player in the mirror game",
     "Citations":32,
     "Game Engine - Actual":"Unknown",
@@ -89,12 +77,6 @@ const papers = {
     "Citations":29,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/tcyb.2017.2671456"
-  },
-  {
-    "Title":"Movement Synchrony in the Mirror Game",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10919-020-00341-3"
   },
   {
     "Title":"Adaptive tracking control of a virtual player in the mirror game",
@@ -119,12 +101,6 @@ const papers = {
     "Citations":18,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/ecc.2016.7810289"
-  },
-  {
-    "Title":"Modulation in the mirror neuron system when action prediction is not satisfied",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/ejn.12850"
   },
   {
     "Title":"Playing the mirror game in virtual reality with an autonomous character",
@@ -159,7 +135,7 @@ const papers = {
   {
     "Title":"Bunce Island: Through the Mirror \u2013 Epic Games\u2019 MetaHumans and the trans-Atlantic slave trade",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1080\/14788810.2023.2208989"
   },
   {
@@ -167,12 +143,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3389\/fnhum.2024.1401494"
-  },
-  {
-    "Title":"Playing the mirror game with a humanoid: Probing the social aspects of switching interaction roles",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/roman.2017.8172437"
   },
   {
     "Title":"\"Diana frente al espejo\": Una propuesta de videojuego para la prevenci\u00f3n de la violencia de pareja entre j\u00f3venes",
@@ -223,18 +193,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/09670731111125934"
   },
   {
-    "Title":"The Mirror Game: Reflections of Young Canadians in Dennis Foon's Child Advocacy Drama",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1597498648"
-  },
-  {
-    "Title":"The Russian-Ukrainian Crisis and Behind, Energy Policy in the Mirror of Eurasian Game of Geopolitics",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32725\/det.2014.018"
-  },
-  {
     "Title":"Quitting the Game Auden's The Sea and the Mirror",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -265,12 +223,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1489970427"
   },
   {
-    "Title":"Bridging the Gap between Individuality and Joint Improvisation in the Mirror Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1611.05443"
-  },
-  {
     "Title":"The mirror-game of the four",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -289,12 +241,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.13110\/fairtalerevi.17.1.0035"
   },
   {
-    "Title":"The Place of Law in the Mirror Game of Politics in Nigeria",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24940\/ijird\/2021\/v10\/i2\/feb21025"
-  },
-  {
     "Title":"It is the Time to Depart from the Mirror Game in the Rhetoric of Economics \u0644\u0642\u062f\u0652 \u0622\u0646\u064e \u0627\u0644\u0623\u0648\u0627\u0646\u064f \u0644\u0644\u062a\u0651\u064e\u062e\u0644\u0651\u064f\u0635\u0650 \u0645\u0646 \u0644\u064f\u0639\u0628\u0629\u0650 \u0627\u0644\u0645\u0631\u0622\u0629\u0650 \u0641\u064a \u0627\u0644\u062e\u0637\u0627\u0628\u0629 \u0639\u0646 \u0639\u0644\u0645\u0650 \u0627\u0644\u0627\u0642\u062a\u0635\u0627\u062f",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -311,12 +257,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14712\/25704893.2021.2"
-  },
-  {
-    "Title":"The Face in the Mirror: Joyce\u2019s Ulysses and the Lookingglass Shakespeare",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315597508-9"
   },
   {
     "Title":"Me behind the mirror: a video game reflecting school bullying",
@@ -377,12 +317,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18828436"
-  },
-  {
-    "Title":"From the Mirror Circle to Dark Matter: A New Mathematics of Reality",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21212582"
   },
   {
     "Title":"The Game of Power from Innocence to Deception a Critical Study of Hamid Al-Aqabi's The Mirror",
@@ -475,28 +409,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.30853\/filnauki.2019.2.35"
   },
   {
-    "Title":"From Maidens to Mugs: The Motif of the Mirror in the Works of Nikolai Gogol'",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00085006.2009.11092613"
-  },
-  {
-    "Title":"Making mirrors: sensorimotor experience directs activation of the mirror system (Commentary on Catmur et al.)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1460-9568.2008.06468.x"
-  },
-  {
     "Title":"Sound Reflections in an audio-based game for visually impaired children",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W909687944"
-  },
-  {
-    "Title":"Representing - the Lamp or the Mirror? : An Assessment of the Representational Dimension of Linguistic Practice",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2466538680"
   },
   {
     "Title":"Combination of simple mirrors \u2013 childish game or useful tool?",

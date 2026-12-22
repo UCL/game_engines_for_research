@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W222242553"
   },
   {
-    "Title":"Pie in the Sky",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2339903520"
-  },
-  {
     "Title":"A Simple Method to Show the Economic and Educational Value of Wildlife and Wildlands",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -53,12 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1142\/s1793930519000230"
-  },
-  {
-    "Title":"The game for Ukraine (May 1920)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003367444-9"
   },
   {
     "Title":"The Value of a Patient's Story",

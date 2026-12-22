@@ -105,7 +105,7 @@ const papers = {
   {
     "Title":"Virtual Tours for the Dissemination of Architectural Heritage. The Almud\u00edn of Valencia",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-93749-6_110"
   },
   {
@@ -147,7 +147,7 @@ const papers = {
   {
     "Title":"An Approach Towards Understanding Game Participants and Creating an Immersive, Interactive and Engaging Narrative in Modern Video Game Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.4988046"
   },
   {

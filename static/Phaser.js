@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"Designing and Implementing a Mobile Web-based Math Game with Good and Stable Performance",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W2728464026"
   },
   {
@@ -71,12 +71,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-36701-5_4"
-  },
-  {
-    "Title":"\u201cJukung Banjar\u201d Game Arcade 2D Berbasis Web",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33654\/jpl.v14i2.882"
   },
   {
     "Title":"Realizaci\u00f3n de un entorno de desarrollo para programas 2D basado en Phaser",
@@ -117,7 +111,7 @@ const papers = {
   {
     "Title":"Optimization of graphical performance in a motion-based web game : Improving design and implementation of a game measured by frame rate",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/openalex.org\/W2728508368"
   },
   {
@@ -151,12 +145,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3036190613"
   },
   {
-    "Title":"Introduction to Phaser",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6059-3_2"
-  },
-  {
     "Title":"Enemies and Permadeath",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -165,7 +153,7 @@ const papers = {
   {
     "Title":"Benchmarking de motores de jogos 2D",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser, L\u00d6VE",
     "Link":"https:\/\/openalex.org\/W3204877230"
   },
   {
@@ -213,7 +201,7 @@ const papers = {
   {
     "Title":"Finite State Machine and Behavior Tree Comparison for NPC AI in a 2D Browser Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Phaser",
     "Link":"https:\/\/doi.org\/10.1109\/icitcom70739.2026.11714412"
   },
   {
@@ -269,12 +257,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7248296762"
-  },
-  {
-    "Title":"Real-time multiplayer game development with phaser framework.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7248334662"
   },
   {
     "Title":"Real-time multiplayer game development with phaser framework.",

@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10639-019-10087-1"
   },
   {
-    "Title":"Python, PyGame and Raspberry Pi Game Development",
-    "Citations":21,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2517-2"
-  },
-  {
     "Title":"Beginning Game Development with Python and Pygame",
     "Citations":19,
     "Game Engine - Actual":"Unknown",
@@ -145,12 +139,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.29103\/game.v1i3.16905"
   },
   {
-    "Title":"Exploring the World of Game Development: A Python-based Space Shooter Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22214\/ijraset.2023.54416"
-  },
-  {
     "Title":"Using game design to enhance the learning motivation of programming courses",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -183,7 +171,7 @@ const papers = {
   {
     "Title":"Airguard Ai: Revolutionizing Air Cargo Inspection through Pygame and YOLOv8 Simulation",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.36948\/ijfmr.2024.v06i02.17980"
   },
   {
@@ -201,7 +189,7 @@ const papers = {
   {
     "Title":"Study and Research on Raspberry PI 2 Model B Game Design and Development",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-10-3932-4_50"
   },
   {
@@ -211,15 +199,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-3608-3_36"
   },
   {
-    "Title":"Building Games with Pygame",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-40336-1_21"
-  },
-  {
     "Title":"Comparing 2D game in Lua with game engine of love and in python with pygame",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"L\u00d6VE, Pygame",
     "Link":"https:\/\/doi.org\/10.46501\/ijmtst061269"
   },
   {
@@ -313,12 +295,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6812-4_21"
   },
   {
-    "Title":"Project 10: Do-It-Yourself Arcade Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0028-5_29"
-  },
-  {
     "Title":"StarshipMeteors pygame",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -347,12 +323,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4108\/eai.2-12-2022.2328047"
-  },
-  {
-    "Title":"AIM TRAINER GAME",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.56726\/irjmets41808"
   },
   {
     "Title":"StarshipMeteors Pygame",
@@ -447,7 +417,7 @@ const papers = {
   {
     "Title":"AI-Driven Gesture and Voice-Controlled Car Racing Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.1109\/icdsaai69492.2026.11505212"
   },
   {
@@ -465,7 +435,7 @@ const papers = {
   {
     "Title":"Benchmarking Pygame vs. Tkinter: Performance and Code Complexity in Python GUI Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/doi.org\/10.1109\/asiancomnet68615.2025.11579729"
   },
   {
@@ -477,7 +447,7 @@ const papers = {
   {
     "Title":"EKSPLORASI KETERAMPILAN COMPUTATIONAL THINKING MELALUI PELATIHAN CODING PYTHON DAN PENGEMBANGAN GAME DENGAN PYGAME",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame",
     "Link":"https:\/\/openalex.org\/W7216010371"
   },
   {
@@ -489,7 +459,7 @@ const papers = {
   {
     "Title":"Permainan matematika kognitif menggunakan integrasi pygame dan pygzero di SMA Negeri Rongga Bandung Barat",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Pygame, Pygame Zero",
     "Link":"https:\/\/openalex.org\/W7219247336"
   },
   {
@@ -509,12 +479,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7223516466"
-  },
-  {
-    "Title":"Development of a 2D Pixel Art Side-Scroller Game \"Sekiro but Sideways\" using PyGame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7224708237"
   },
   {
     "Title":"Design and development of an autonomous agent for the board game \u201cHive\u201d.",

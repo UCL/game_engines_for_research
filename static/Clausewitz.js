@@ -3,20 +3,8 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
-  },
-  {
-    "Title":"War Machine: The Rationalisation of Slaughter In The Modern Age",
-    "Citations":306,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/j.ctt1dszxr9"
-  },
-  {
-    "Title":"War Games: A History of War on Paper",
-    "Citations":91,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7551\/mitpress\/7995.001.0001"
   },
   {
     "Title":"Heuristics and Biases in Military Decision Making",
@@ -61,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/oso\/9780197644836.001.0001"
   },
   {
-    "Title":"Geniuses Dare to Ride Their Luck: Clausewitz\u2019s Card Game Analogies",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55540\/0031-1723.3224"
-  },
-  {
     "Title":"Privatisering av Forsvaret: hvor g\u00e5r grensen?",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -95,12 +77,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W278356911"
-  },
-  {
-    "Title":"The Gamification of War, and The Military Edutainment Complex.A study of the reformation of warfare and the organisation of play post-September 11th 2001",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2970692748"
   },
   {
     "Title":"Finesse: A Short Theory of War",

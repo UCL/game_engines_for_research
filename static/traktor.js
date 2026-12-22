@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.52985\/insyst.v4i1.191"
   },
   {
-    "Title":"APLIKASI GAME TRAKTORMENGGUNAKAN FLASH",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2000369175"
-  },
-  {
     "Title":"Level 4 \u2013 Teach like a Game-Designer",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

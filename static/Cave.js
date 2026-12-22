@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21125\/inted.2022.2022"
   },
   {
-    "Title":"J. Baudrillard in the Plato's cave : an ontological game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7163727904"
-  },
-  {
     "Title":"Evaluating Display Fidelity and Interaction Fidelity in a Virtual Reality Game",
     "Citations":504,
     "Game Engine - Actual":"Unknown",
@@ -65,12 +59,6 @@ const papers = {
     "Citations":212,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.quaint.2011.03.019"
-  },
-  {
-    "Title":"Hearth-side socioeconomics, hunting and paleoecology during the late Lower Paleolithic at Qesem Cave, Israel",
-    "Citations":203,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jhevol.2010.10.006"
   },
   {
     "Title":"Cellular automata for real-time generation of infinite cave levels",
@@ -163,12 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/vr.2017.7892342"
   },
   {
-    "Title":"Intensification of small game resources at Klissoura Cave 1 (Peloponnese, Greece) from the Middle Paleolithic to Mesolithic",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.quaint.2011.10.019"
-  },
-  {
     "Title":"Middle Paleolithic Prey Choice Inferred from a Natural Pitfall Trap: Rantis Cave, Israel",
     "Citations":42,
     "Game Engine - Actual":"Unknown",
@@ -189,7 +171,7 @@ const papers = {
   {
     "Title":"Entering Aladdin's cave: Developing an app for children with Down syndrome",
     "Citations":37,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1111\/jcal.12246"
   },
   {
@@ -235,12 +217,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.54097\/ctmezv16"
   },
   {
-    "Title":"Cave bear palaeoecology and stable isotopes : checking the rules of the game",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3406\/mhnly.2004.1413"
-  },
-  {
     "Title":"Cave Sites, Faunal Analysis, and Big-Game Hunters of the Great Basin: A Caution",
     "Citations":19,
     "Game Engine - Actual":"Unknown",
@@ -249,7 +225,7 @@ const papers = {
   {
     "Title":"Game Engine Technology in Cultural Heritage Digitization Application Prospect\u2013Taking the Digital Cave of the Mogao Caves in China as an Example",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-61047-9_11"
   },
   {
@@ -301,12 +277,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/j.1502-3885.2006.tb01118.x"
   },
   {
-    "Title":"Small cave bear (U. ex gr. savini-rossicus) as a game species of prehistoric man",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20874\/2071-0437-2021-53-2-1"
-  },
-  {
     "Title":"Health Care Mergers and Acquisitions: Implications of Robbers Cave Realistic Conflict Theory and Prisoner\u2019s Dilemma Game Theory",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -327,14 +297,8 @@ const papers = {
   {
     "Title":"Gamifying Shooting Training in Cave Automatic Virtual Environment (CAVE)",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icicyta57421.2022.10037856"
-  },
-  {
-    "Title":"\u2018Turn back from this cave\u2019: The weirdness of Beginner\u2019s Guide",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1386\/jgvw_00006_1"
   },
   {
     "Title":"The Cellular Automaton Method for Cave Generation",
@@ -451,22 +415,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2282682951"
   },
   {
-    "Title":"Small and Large Cave Bears",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2174\/9781681085302117020006"
-  },
-  {
     "Title":"Insert Awesome Game Name Here",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2765505238"
-  },
-  {
-    "Title":"Implementasi Artificial Ant Colony Algorithm (AACA) pada Pembangkit Labirin Dinamis untuk Game 2D berbasis Android \u2018Ant Cave\u2019",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2893118171"
   },
   {
     "Title":"1 \/ The Cave and the Horizon",
@@ -495,7 +447,7 @@ const papers = {
   {
     "Title":"Creation of an Immersive Game for a CAVE Environment, around the Rhine Castles 3D and 4D Models",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.5194\/isprs-archives-xlviii-m-9-2025-565-2025"
   },
   {
@@ -535,12 +487,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.46500\/83536017-022"
   },
   {
-    "Title":"Hunting Strategies and Game Exploitation Organization in the Magdalenian: An Integrated Approach Based on Mortality Profiles and Stable Isotopes at Chaves Cave (Huesca, Spain)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/oa.70154"
-  },
-  {
     "Title":"BEING \u201cIN THE GAME\u201d",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -567,7 +513,7 @@ const papers = {
   {
     "Title":"Escaping Dunhuang Cave 736: An Embodied AR Game for Experiencing Dunhuang Dance Postures",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3829342.3838219"
   }
 ]}

@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5860\/choice.27-0229"
   },
   {
-    "Title":"Moodophilia: A Response to No\ufffdl Carroll and Margaret Moore",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1540-594x.2007.00264.x"
-  },
-  {
     "Title":"Aesthetics : A Reader in Philosophy of the Arts",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -41,12 +35,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.55041\/isjem04948"
-  },
-  {
-    "Title":"MENGEMBANGKAN GAME MAGIC LINE BERBASIS ANDROID MENGGUNAKAN ALGORITMA A*",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7217307402"
   },
   {
     "Title":"1254-UC Interactive Game Hub & Engagement Analysis for the Carters Lake Visitor Center",

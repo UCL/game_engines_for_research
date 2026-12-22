@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Hand Cricket Game Application Using Computer Vision",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.58399\/pspd6084"
   },
   {
@@ -37,15 +37,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-33466-5_15"
   },
   {
-    "Title":"We live here: Games, third places and the information architecture of the future",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/bult.2006.1720320608"
-  },
-  {
     "Title":"A mixed-paradigm component architecture for implementing web-based game servers",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1515\/comp-2016-0004"
   },
   {
@@ -69,7 +63,7 @@ const papers = {
   {
     "Title":"Interactive TV by Text-To-Vision",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/cw.2013.78"
   },
   {
@@ -99,7 +93,7 @@ const papers = {
   {
     "Title":"Isee-resistance : using in silico experimental evolution to sensitize providers on antibiotic resistance",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Aevol",
     "Link":"https:\/\/openalex.org\/W2740020020"
   },
   {
@@ -107,12 +101,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.29007\/g8g8"
-  },
-  {
-    "Title":"MODELLING & SIMULATION HYBRID WARFARE Researches, Models and Tools for Hybrid Warfare and Population Simulation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15167\/di-bella-paolo_phd2020-05-22"
   },
   {
     "Title":"Turn-Based Strategy in Ruby",
@@ -125,12 +113,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.62051\/ijgem.v4n3.06"
-  },
-  {
-    "Title":"Research Hotspots and Trends of Dual-Channel Supply Chain in the Digital Context\u2014A CiteSpace-Based Visual Analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12677\/ecl.2025.1451554"
   },
   {
     "Title":"Research on Dynamic System Optimization Path of Carbon Emission Reduction in Cross Industry Alliance Based on Game Model",
@@ -151,22 +133,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.30954\/2348-7437.1.2025.8"
   },
   {
-    "Title":"(1).The Solution of 170 Unanswered Puzzles Across All Branches of Pure and Applied Mathematics via the 1155-Dimensional Tensor Mechanics of the Hamzah Equation.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19595380"
-  },
-  {
     "Title":"An Intent-Driven Agentic AI Framework for Contextual and Adaptive NPC Behavior",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.21262790"
-  },
-  {
-    "Title":"dfeen87\/GameGenie-X: V2 Full Patch Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21433733"
   },
   {
     "Title":"AutoBus - Computer Vision-Driven Autonomous Agent for Decision-Making in Complex Game Environments",

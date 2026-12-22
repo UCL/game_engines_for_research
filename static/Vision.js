@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"Training of Hand Rehabilitation Using Low Cost Exoskeleton and Vision-Based Game Interface",
     "Citations":88,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s10846-018-0966-6"
   },
   {
@@ -97,22 +97,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.25210"
   },
   {
-    "Title":"Generating Racing Game Commentary from Vision, Language, and Structured Data",
-    "Citations":38,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18653\/v1\/2021.inlg-1.11"
-  },
-  {
     "Title":"Automated game testing using computer vision methods",
     "Citations":33,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/asew52652.2021.00024"
-  },
-  {
-    "Title":"Enhanced temporal resolution of vision in action video game players",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.neuroimage.2023.119906"
   },
   {
     "Title":"Humanoid robot learning and game playing using PC-based vision",
@@ -139,12 +127,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/sist61555.2024.10629276"
   },
   {
-    "Title":"Computer Vision for Chess Game Automation",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-95197-8_3"
-  },
-  {
     "Title":"A Robust Vision Module for Humanoid Robotic Ping-Pong Game",
     "Citations":10,
     "Game Engine - Actual":"Unknown",
@@ -159,7 +141,7 @@ const papers = {
   {
     "Title":"TreeHeaven: a table game using vision-based gesture recognition",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2030031.2030037"
   },
   {
@@ -219,7 +201,7 @@ const papers = {
   {
     "Title":"Stereo vision based 3D game interface",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1117\/12.832628"
   },
   {
@@ -285,7 +267,7 @@ const papers = {
   {
     "Title":"Hand Cricket Game Application Using Computer Vision",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.58399\/pspd6084"
   },
   {
@@ -299,12 +281,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1664279283"
-  },
-  {
-    "Title":"VISION SYSTEM AND GAME \u2013 STRATEGIES FOR ROBOTSOCCER",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3182\/20050703-6-cz-1902.01371"
   },
   {
     "Title":"Evaluation of vision training using 3D play game",
@@ -355,12 +331,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3169\/itej1978.43.144"
   },
   {
-    "Title":"A Vision Beyond the Blame Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2515325015"
-  },
-  {
     "Title":"Sensor and vision aided labyrinth game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -395,12 +365,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7212349295"
-  },
-  {
-    "Title":"Use of game sports to improve students 'vision",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30890\/2567-5273.2021-17-04-033"
   },
   {
     "Title":"Game vision",
@@ -477,7 +441,7 @@ const papers = {
   {
     "Title":"Bee prepared: Simulating bee vision in an educational game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cgames.2011.6000350"
   },
   {
@@ -485,12 +449,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2019.2326"
-  },
-  {
-    "Title":"Intelligent Human-machine Game System Based on Machine Vision",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icot56925.2022.10008165"
   },
   {
     "Title":"Game Theory and Its Applications in Imaging and Vision",

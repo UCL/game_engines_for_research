@@ -1,15 +1,9 @@
 const papers = { 
  "data": [
   {
-    "Title":"Assessing community-based tourism in Kampung Luanti Baru and Kampung Kuantan using social network analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1241983282"
-  },
-  {
     "Title":"Educational Innovation Through FLOSS Serious Gaming",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Luanti",
     "Link":"https:\/\/doi.org\/10.1002\/9781394372591.ch11"
   },
   {

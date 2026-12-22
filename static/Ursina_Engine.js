@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"A relativistic simulator in python",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ursina Engine",
     "Link":"https:\/\/doi.org\/10.1051\/epjconf\/202636507006"
   },
   {

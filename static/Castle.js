@@ -99,7 +99,7 @@ const papers = {
   {
     "Title":"Secure Candy Castle - A Prototype for Privacy-Aware mHealth Apps",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/mdm.2016.64"
   },
   {
@@ -127,15 +127,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/digitalheritage.2015.7419504"
   },
   {
-    "Title":"PERANCANGAN DAN IMPLEMENTASI FINITE STATE MACHINE PADA GAME \u201cCASTLE OF ILLUSION\u201d",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2916646123"
-  },
-  {
     "Title":"Game amusement & CRM: Castle Scharfenstein AR case study",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/gcce.2014.7031173"
   },
   {
@@ -283,12 +277,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2939333873"
   },
   {
-    "Title":"The Princess Doesn\u2019t Leave the Castle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315748825-4"
-  },
-  {
     "Title":"CASTLE : a video game for lateral thinking training",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -325,22 +313,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3193584433"
   },
   {
-    "Title":"My Home Is (Not Always) My Castle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003081456-8"
-  },
-  {
     "Title":"Crap Game on \"Rheingold\" Castle for background",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31096\/wua044-vms_612a_box_4"
-  },
-  {
-    "Title":"Who's the King of the Castle?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003300465-15"
   },
   {
     "Title":"Medieval castle.",
@@ -361,12 +337,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.10339965"
   },
   {
-    "Title":"Bramber Castle (Cardboard)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10358010"
-  },
-  {
     "Title":"UK Castle",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -385,12 +355,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.10307371"
   },
   {
-    "Title":"Castle Wall A",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10274647"
-  },
-  {
     "Title":"Castle Wall B",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -407,12 +371,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.21154\/amaluna.v3i2.4135"
-  },
-  {
-    "Title":"Exploding the Castle: Rethinking How Video Games & Game MechanicsCan Shape the Future of Education",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/978-1-68123-937-8"
   },
   {
     "Title":"Using Castle Maps for Guiding Opening and Middle Game Play in Shogi",
@@ -481,15 +439,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003626251-69"
   },
   {
-    "Title":"On Game Boards and Washing Stones at Arsur: The Biography of Neglected Artefacts from a Crusader Castle",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00766097.2026.2650077"
-  },
-  {
     "Title":"Development of a Turku Castle serious game : a gamified approach to local history",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7163478124"
   },
   {

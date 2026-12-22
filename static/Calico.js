@@ -3,14 +3,8 @@ const papers = {
   {
     "Title":"Design and application of an AI- and AR-enhanced serious game for interactive learning in the Blue Calico Museum in China",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/s41598-026-45304-8"
-  },
-  {
-    "Title":"Fancy dresses described; or, What to wear at fancy balls",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5479\/sil.91783.39088002240836"
   },
   {
     "Title":"Fish Bulletin 122. The Kelp Bass (Paralabrax clathratus) and Its Fishery, 1947\u20131958",
@@ -21,7 +15,7 @@ const papers = {
   {
     "Title":"The effects of immersion in virtual reality environment on oral English learning for Chinese university students",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.46690\/elder.2024.01.02"
   },
   {
@@ -41,12 +35,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.12681\/eadd\/14239"
-  },
-  {
-    "Title":"Scenes from a dancer's life, part one: 1910\u20131919",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/01472529208569101"
   },
   {
     "Title":"Flakes, Breaks and the First Americans",

@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3082105762"
   },
   {
-    "Title":"AN INVESTIGATION OF THE RELATIONSHIP BETWEEN 36-72 MONTHLY CHILDREN\u2019S SCREEN TIME AND THEIR BEHAVIORAL PROBLEMS AND EMOTION REGULATION SKILLS: A CASE STUDY IN TURKEY",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7108000200"
-  },
-  {
     "Title":"Alien and Philosophy: I Infest, Therefore I Am",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
@@ -95,24 +89,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/00028533.1996.11978003"
-  },
-  {
-    "Title":"Progress in multi-agent systems research",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0269888900003040"
-  },
-  {
-    "Title":"Effective Planning for Conflicting Situations for Ubiquitous Sensor Network Environments",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5772\/9657"
-  },
-  {
-    "Title":"Connecting the public to wildlife",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/jwmg.22281"
   },
   {
     "Title":"Breathing Games: Promoting Respiratory Health Through Co-creation",
@@ -187,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1086\/693153"
   },
   {
-    "Title":"Gangs and Spirituality: Global Perspectives R. Deuchar. Basingstoke: Palgrave Macmillan (2018) 267pp. \u20ac139.99hb ISBN 978\u20103\u2010319\u201078899\u20109",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/hojo.12313"
-  },
-  {
     "Title":"Battle Over Black Bears: Investigating Perceptions of the Black Bear Hunting Referendums in Maine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -211,22 +181,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/joe.21558"
   },
   {
-    "Title":"Selected References",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/978-1-80117-514-220221014"
-  },
-  {
     "Title":"Neuroeconomics and Patient-centred Healthcare",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5334\/ijic.icic22265"
-  },
-  {
-    "Title":"Editor's evaluation: The interpretation of computational model parameters depends on the context",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7554\/elife.75474.sa0"
   },
   {
     "Title":"Decision letter: The interpretation of computational model parameters depends on the context",

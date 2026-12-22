@@ -1,22 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Video Games and Higher Education: What Can \u201cCall of Duty\u201d Teach Our Students?",
-    "Citations":36,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fpsyg.2012.00210"
-  },
-  {
     "Title":"High-Pressure Synthesis of Pnictogen Nitrides",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1021\/acs.accounts.5c00309"
-  },
-  {
-    "Title":"The efficacy of translocation as a tool to augment populations of Gambel's quail",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/jwmg.22359"
   },
   {
     "Title":"Sins of the Father: Schenker, Schenkerism and Ewell's On Music Theory",
@@ -31,40 +19,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2523\/iptc-19764-ms"
   },
   {
-    "Title":"Striking Iron: The Art of African Blacksmiths",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/afar_a_00393"
-  },
-  {
     "Title":"Representative testing of personal protection equipment",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W898722672"
   },
   {
-    "Title":"Dominant Warrior: An Objective Force at War in 2015",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2994268950"
-  },
-  {
-    "Title":"Assassin\u2019s Creed, An Analysis",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-08234-9_334-1"
-  },
-  {
     "Title":"The 5th anniversary of the \u201cCrimean spring\u201d and the problems of integration of Crimea into the political system of Russia",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31119\/pe.2019.6.2.1"
-  },
-  {
-    "Title":"PADDED HEADGEAR IN CONTACT FOOTBALL \u2013 INERTIA OR MOMENTUM?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1136\/bjsports-2016-097372.195"
   },
   {
     "Title":"Dungeon Master and the Rise of Real-Time 3D",

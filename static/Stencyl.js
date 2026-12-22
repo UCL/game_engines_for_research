@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"ADDRESSING EARLY SCHOOL LEAVING AND DISENGAGEMENT FROM EDUCATION THROUGH SERIOUS GAMES' CO-DESIGN",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Stencyl",
     "Link":"https:\/\/doi.org\/10.12753\/2066-026x-15-101"
   },
   {
@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"Stencyl u razvoju mobilne aplikacije",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Stencyl",
     "Link":"https:\/\/openalex.org\/W2802047277"
   },
   {

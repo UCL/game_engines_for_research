@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"OSS Scripting System for Game Development in Rust",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-75251-4_5"
   },
   {

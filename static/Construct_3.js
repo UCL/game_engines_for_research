@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Pengembangan Pengembangan Game Edukasi Berbasis Deep Learning Berbantuan Construct 3 di Sekolah Menengah Atas pada Materi Laju Reaksi",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.21009\/jrpk.152.10"
   },
   {
@@ -61,12 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.46880\/mtk.v10i2.3104"
   },
   {
-    "Title":"Aplikasi Game 2D Menggunakan Construct 3 Berbasis Android",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.58794\/santi.v5i2.794"
-  },
-  {
     "Title":"ConstructRL: A Reinforcement Learning Framework for the Construct Game Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -75,7 +69,7 @@ const papers = {
   {
     "Title":"2D Game Editor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7135727172"
   },
   {
@@ -135,13 +129,13 @@ const papers = {
   {
     "Title":"The Waste Sorting Education Media: An Innovation with Android-based Game",
     "Citations":19,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.23887\/jppp.v7i3.67226"
   },
   {
     "Title":"Development of Basic Mathematics Educational Game Based on Construct 3 as an Effective Interactive Learning Solution",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.35877\/jetech2631"
   },
   {
@@ -153,7 +147,7 @@ const papers = {
   {
     "Title":"MEDIA PEMBELAJARAN BERBASIS GAME PUZZLE MENINGKATKAN KETERAMPILAN BACA DAN TULIS USIA 4-6 TAHUN",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.36341\/rabit.v8i2.3473"
   },
   {
@@ -453,7 +447,7 @@ const papers = {
   {
     "Title":"Pengembangan Game Edukasi \u201cAksara Swara\u201d sebagai Media Pembelajaran Huruf Vokal Aksara Jawa Berbasis Construct 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.28918\/logiclink.v3i1.08"
   },
   {
@@ -483,7 +477,7 @@ const papers = {
   {
     "Title":"AIGO: Literasi AI dan Etika Penggunaannya Berbasis Construct 3 dengan Metode GDLC",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7220093827"
   },
   {
@@ -513,7 +507,7 @@ const papers = {
   {
     "Title":"Interactive Educational Game for Cognitive and Language Development of Early Childhood Based on Android Using Construct 3",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/openalex.org\/W7221225697"
   },
   {
@@ -537,7 +531,7 @@ const papers = {
   {
     "Title":"Efektivitas Game Edukasi \u201cTransform.It\u201d untuk Meningkatkan Kemampuan Pemecahan Masalah Siswa pada Materi Transformasi Geometri",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.54259\/diajar.v5i1.7053"
   },
   {

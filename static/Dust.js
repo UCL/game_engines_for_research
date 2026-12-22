@@ -37,18 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/9781119203278"
   },
   {
-    "Title":"The Herschel Exploitation of Local Galaxy Andromeda (HELGA): IV. Dust scaling relations at sub-kpc resolution",
-    "Citations":74,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1051\/0004-6361\/201423534"
-  },
-  {
-    "Title":"Impact of mineral dust on shortwave and longwave radiation: evaluation of different vertically resolved parameterizations in 1-D radiative transfer computations",
-    "Citations":63,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5194\/acp-19-523-2019"
-  },
-  {
     "Title":"The Exquisite Corpse: Chance and Collaboration in Surrealism's Parlor Game",
     "Citations":84,
     "Game Engine - Actual":"Unknown",
@@ -73,22 +61,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1126\/sciadv.ado6864"
   },
   {
-    "Title":"Fine and coarse dust radiative impact during an intense Saharan dust outbreak over the Iberian Peninsula \u2013 short-wave direct radiative effect",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5194\/acp-25-3213-2025"
-  },
-  {
     "Title":"Dust and bullets: Stable isotopes and GPS tracking disentangle lead sources for a large avian scavenger",
     "Citations":43,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.envpol.2020.115022"
-  },
-  {
-    "Title":"Predicting of dust storm source by combining remote sensing, statistic-based predictive models and game theory in the Sistan watershed, southwestern Asia",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s40333-021-0023-3"
   },
   {
     "Title":"Resolution of Internal conflicts for conservation of the Hour Al-Azim wetland using AHP-SWOT and game theory approach",
@@ -113,12 +89,6 @@ const papers = {
     "Citations":20,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5194\/acp-22-1921-2022"
-  },
-  {
-    "Title":"Predicting the dust events frequency around a degraded ecosystem and determining the contribution of their controlling factors using gradient boosting-based approaches and game theory",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11356-021-17265-0"
   },
   {
     "Title":"How to optimize dust pollution control in opencast coal mines: Analysis of a joint social regulation model based on evolutionary game theory",
@@ -165,7 +135,7 @@ const papers = {
   {
     "Title":"Design and Implementation of a Serious Game to Make Construction Workers Aware of Exposure to Silica Dust in the Workplace",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-61814-8_7"
   },
   {
@@ -205,22 +175,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5445\/ir\/1000092736"
   },
   {
-    "Title":"A Study on the Educational Effectiveness of Fine Dust Particle Preventive Board Game Developed for Children",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7583\/jkgs.2016.16.6.101"
-  },
-  {
     "Title":"5 De Niro\u2019s Game",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1515\/9780748643431-009"
-  },
-  {
-    "Title":"Thulium Fiber Laser: game changer or marketing hype?",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48193\/revistamexicanadeurologa.v83i1.1013"
   },
   {
     "Title":"The World Trade Center attack and cancer: a waiting game",
@@ -241,34 +199,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.15666\/aeer\/0904_399410"
   },
   {
-    "Title":"Malathion Dust for the Control of Lice On Domestic Game Birds",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jee\/52.4.774"
-  },
-  {
     "Title":"Berries, Bones, and Blades: Reconstructing Late Paleoindian Subsistence Economies at Dust Cave, Alabama",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2236570371"
   },
   {
-    "Title":"THE HIGH STAKES GAME OF KEEPING TABS.",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W567506277"
-  },
-  {
     "Title":"Geopolymer Concrete by using Fly Ash, GGBS, Quarry Dust and 10mm Aggregate",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.35940\/ijrte.f7369.038620"
-  },
-  {
-    "Title":"Busting Loose From the Money Game: Mind-Blowing Strategies for Changing the Rules of a Game You Can't Win",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W627586459"
   },
   {
     "Title":"Rrrring & Play: Using a Rotary Dial Telephone as Game Controller",
@@ -301,15 +241,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s12517-022-10602-8"
   },
   {
-    "Title":"The Happiness Game| The Happiness Game: Notes on the Katz Canon",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1857122589"
-  },
-  {
     "Title":"Game pengenalan sifat wajib Allah menggunakan metode Fuzzy Decision Tree",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2740334231"
   },
   {
@@ -345,7 +279,7 @@ const papers = {
   {
     "Title":"Monster Cleaner: a serious game to learn cleaning",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.29007\/d9rm"
   },
   {
@@ -353,12 +287,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-06465-4_3"
-  },
-  {
-    "Title":"Game Plans for Athletes with Hearing Loss",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1044\/leader.ftr7.09172004.23"
   },
   {
     "Title":"Comparison of game addiction prevalence rates between MMOFPS players and MMORPG players. A case of EVE Online and DUST 514",
@@ -391,12 +319,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/b978-0-240-80822-2.50032-6"
   },
   {
-    "Title":"The Miniature Game Bird... Butlon Quail",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2601218129"
-  },
-  {
     "Title":"Oldest-ever dust shines a light on early universe",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -427,22 +349,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/ju.0000000000002105.04"
   },
   {
-    "Title":"This game is far from over",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/mpot.2021.3125627"
-  },
-  {
     "Title":"Case Study\u2014Worlds Narrative: Dust: A Tale of the Wired West",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9780080474861-26"
-  },
-  {
-    "Title":"Birdcraft : a field book of two hundred song, game, and water birds",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.31451"
   },
   {
     "Title":"A PERSONAL VOLUMETRIC AIR SAMPLER - GAME CHANGER FOR ALLERGIC RHINOCONJUNCTIVITIS",
@@ -455,12 +365,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/oso\/9780195111132.003.0021"
-  },
-  {
-    "Title":"When the Dust Settles: Financing the Future of Land Reclamation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.5107751"
   },
   {
     "Title":"Acquired Savant: Brain\u2011Immune Reset, Game\u2011Primed Plasticity, and External Bio\u2011Topo Cues",

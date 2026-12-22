@@ -73,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-78637-7_1"
   },
   {
-    "Title":"Middle Kingdom on the Margins:",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/complitstudies.50.2.0228"
-  },
-  {
     "Title":"Electrocardiograms You Need to Know: Brugada Syndrome",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -107,18 +101,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5040\/9781501302640.0022"
-  },
-  {
-    "Title":"Upland game birds",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.14837"
-  },
-  {
-    "Title":"Impostures",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/0961754x-10046697"
   },
   {
     "Title":"What It\u2019s Actually About",
@@ -165,7 +147,7 @@ const papers = {
   {
     "Title":"Integration testing in Bevy, a Rust-based ECS game engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Bevy",
     "Link":"https:\/\/openalex.org\/W7133067432"
   },
   {
@@ -193,12 +175,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/gem72276.2026.11746981"
   },
   {
-    "Title":"light-show",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24518306"
-  },
-  {
     "Title":"AIVERSE agent-development history dataset",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -207,7 +183,7 @@ const papers = {
   {
     "Title":"Indie Game Development Engines, Asset Tools and AI Licensing Catalog (2026)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot, Unity, Unreal Engine, Bevy",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.25168612"
   },
   {

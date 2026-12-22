@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Player-Centred Game Design: Experiences in Using Scenario Study to Inform Mobile Game Design.",
     "Citations":132,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1259884213"
   },
   {
@@ -103,12 +103,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3177407365"
   },
   {
-    "Title":"Creating Concept Sketches for Game Developers : Sketches that inform and inspire",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2617917662"
-  },
-  {
     "Title":"How Does Match-Fixing Inform Computer Game Security? (Transcript of Discussion)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -141,7 +135,7 @@ const papers = {
   {
     "Title":"Game Design Narrative for Learning: Appropriating Adventure Game Design Narrative Devices and Techniques for the Design of Interactive Learning Environments",
     "Citations":462,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s11423-006-8806-y"
   },
   {
@@ -163,22 +157,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/1555412015591900"
   },
   {
-    "Title":"Publishing in accounting journals: A fair game?",
-    "Citations":193,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.aos.2008.08.003"
-  },
-  {
     "Title":"Scorekeeping in a Language Game",
     "Citations":172,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/0195032047.003.0013"
-  },
-  {
-    "Title":"Shared Control for Game Accessibility: Understanding Current Human Cooperation Practices to Inform the Design of Partial Automation Solutions",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3772318.3791080"
   },
   {
     "Title":"Cognitive Radio game for secondary spectrum access problem",
@@ -213,7 +195,7 @@ const papers = {
   {
     "Title":"Mental Health Professionals\u2019 Views on Gaming to Inform Game-Based Interventions: Qualitative Cross-Sectional Study",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.2196\/69236"
   },
   {
@@ -225,7 +207,7 @@ const papers = {
   {
     "Title":"Analyzing gameplay data to inform feedback loops in The Radix Endeavor",
     "Citations":59,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.compedu.2017.03.015"
   },
   {
@@ -255,7 +237,7 @@ const papers = {
   {
     "Title":"Using a role-playing game to inform the development of land-use models for the study of a complex socio-ecological system",
     "Citations":59,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.agsy.2009.10.002"
   },
   {
@@ -271,34 +253,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.25304\/rlt.v27.2093"
   },
   {
-    "Title":"Inform: Efficient Information-Theoretic Analysis of Collective Behaviors",
-    "Citations":42,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/frobt.2018.00060"
-  },
-  {
     "Title":"Representation of Invisible Disability: Exploring the Lived Experience of Teenagers with ADHD to Inform Game Design",
     "Citations":18,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/3685276"
   },
   {
-    "Title":"Game-as-teacher: Modification by adaptation in learning through game-play",
-    "Citations":42,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/18377122.2011.9730348"
-  },
-  {
     "Title":"Using Design Fiction to Inform Shape-Changing Interface Design and Use",
     "Citations":28,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/14606925.2017.1352913"
-  },
-  {
-    "Title":"Simulation and Game-Theoretic Analysis of an Attacker-Defender Game",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-34266-0_8"
   },
   {
     "Title":"Creating Interactive Fiction with Inform 7",
@@ -343,12 +307,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s12310-025-09785-8"
   },
   {
-    "Title":"Savanna Life \u2013 evaluating board game players\u2019 revealed preferences to inform conservation and development planning in the Greater Serengeti-Mara Ecosystem",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fcosc.2025.1604967"
-  },
-  {
     "Title":"Monitoring Eurasian Woodcock (Scolopax rusticola) with Pointing Dogs in Italy to Inform Evidence-Based Management of a Migratory Game Species",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -363,7 +321,7 @@ const papers = {
   {
     "Title":"Exploring the Potential of Using a Text-Based Game to Inform Simulation Models of Risky Migration Decisions",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1177\/10468781241242925"
   },
   {
@@ -407,12 +365,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-92182-8_8"
-  },
-  {
-    "Title":"Betting on a brand: How can trust game experiments inform a brand trust research agenda?",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/cb.2132"
   },
   {
     "Title":"From Course Creation to Final Examination: Using Video Game Concepts to Inform the Writing Classroom",
@@ -517,22 +469,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1037\/cep0000406.supp"
   },
   {
-    "Title":"Using the game can\u2019t stop to inform the novel behavioural state of near-loss.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1037\/cep0000406"
-  },
-  {
     "Title":"NLP methods to inform Marketing Strategy",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7217904303"
-  },
-  {
-    "Title":"Wicked game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25405\/ncl.34251102"
   },
   {
     "Title":"Understanding Children\u2019s Expectations And Preferences For A Dog-Themed Exercise Game: A Qualitative Study To Inform Mobile Game Design For 9\u201314-Year-Olds",

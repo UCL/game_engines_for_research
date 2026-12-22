@@ -25,24 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/arts9040131"
   },
   {
-    "Title":"PERANCANGAN GAME ANIMASI ARCADE PERANG JEDI BERBASIS FLASH",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33143\/jics.vol5.iss1.511"
-  },
-  {
-    "Title":"Jediism: The Most Popular Online Virtual Religion",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-56502-6_5"
-  },
-  {
-    "Title":"Promoting Justice, Equity, Diversity and Inclusion (JEDI) through Game-Based Approach (GBA) in Physical Education",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003298298-20"
-  },
-  {
     "Title":"Star Wars Jedi Knight \u2013 Jedi Academy: a jornada do her\u00f3i no video game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -89,18 +71,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7160471082"
-  },
-  {
-    "Title":"Spatial Dramaturgy and Narrative Design in Contemporary Video Games: A Comparative Case Study of Star Wars Jedi: Survivor, Hogwarts Legacy, and Uncharted 4: A Thief's End",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.7051855"
-  },
-  {
-    "Title":"Jedi Knight II: Jedi Outcast (PC) - 1:29:35 - David Spickermann",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209546486"
   },
   {
     "Title":"Escape game : du casse-t\u00eate \u00e0 l\u2019immersif",
@@ -239,12 +209,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2026i4.2905"
-  },
-  {
-    "Title":"David Fincher.: Hg. v. Frank Schnell. Berlin: Bertz 2002 (film. 11). 272 S. 774 Fotos\/Bildsequenzen. ISBN 3-929470-81-0. Preis: \u20ac 20,50\/sfr 35,90.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7220239904"
   },
   {
     "Title":"Identifying and Assessing Overtourism at Film-Induced Tourism Destinations: Developing an Indicator-Based Framework",

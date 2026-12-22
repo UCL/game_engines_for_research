@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3389\/fpls.2016.00205"
   },
   {
-    "Title":"Development of the biomechanical system of the flax stem: Mutual game of primary and secondary growth",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.indcrop.2023.117979"
-  },
-  {
     "Title":"Fall Foods of Sharp-Tailed Grouse in Minnesota",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
@@ -41,12 +35,6 @@ const papers = {
     "Citations":11,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2276664895"
-  },
-  {
-    "Title":"Fish Oil and Inflammation \u2014 A Fresh Look",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3899\/jrheum.161551"
   },
   {
     "Title":"Learning collocations with FLAX apps",
@@ -85,12 +73,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2188721860"
   },
   {
-    "Title":"Fully bio-based fiber reinforced thermoplastics can now challenge polypropylene composites",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.repl.2021.02.008"
-  },
-  {
     "Title":"The Valley of Issa (Excerpt from the Novel)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -109,12 +91,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2613173076"
   },
   {
-    "Title":"Calendar-song tradition of Middle Shchara in the context of the ethnographical borderland",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33398\/2523-4846-2018-14-1-74-86"
-  },
-  {
     "Title":"The forests of New Hampshire : an address before the New Hampshire Fish and Game League, delivered at their annual meeting at Manchester, April 5, 1883",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -125,12 +101,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781003131533-5"
-  },
-  {
-    "Title":"The quick, brown fox jumps over a lazy dog",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3154734246"
   },
   {
     "Title":"[Baker, William George], 1864-1929 :Ruapehu from the Maori Pa at Patea. [ca 1900]",
@@ -163,12 +133,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1038\/097061a0"
   },
   {
-    "Title":"Shaping the future of agricultural economy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29235\/1818-9806-2022-9-33-49"
-  },
-  {
     "Title":"Assessment of the level of competition in the flax market in Russia and Western Siberia",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -185,12 +149,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.21603\/2308-4057-2025-2-652"
-  },
-  {
-    "Title":"The Donkey and the Boat: Reinterpreting the Mediterranean Economy, 950\u20131180. By ChrisWickham. Oxford and New York: Oxford University Press. 2023. xl + 795 pp. \u00a340\/$55. ISBN 978 0 19 885648 1.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/emed.12758"
   },
   {
     "Title":"The numbers game - 50 - 5,000",

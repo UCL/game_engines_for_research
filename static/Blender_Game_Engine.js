@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"Flocking Implementation for the Blender Game Engine",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W1547244532"
   },
   {
@@ -99,7 +99,7 @@ const papers = {
   {
     "Title":"Improving the performance of skeletal mesh animations in the Blender game engine",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2177104923"
   },
   {
@@ -135,7 +135,7 @@ const papers = {
   {
     "Title":"Blender Game Engine per la creazione di contenuti museali: i games del Museo dei Ferri Taglienti di Scarperia (FI)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/doi.org\/10.3301\/rol.2015.47"
   },
   {
@@ -165,13 +165,13 @@ const papers = {
   {
     "Title":"Developing a training tool prototype for INACHUS: the Smart Triage system in a game-based approach using the Blender Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2613352969"
   },
   {
     "Title":"Stereoscopic Previz in the Blender Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2729195456"
   },
   {
@@ -215,12 +215,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7248345214"
-  },
-  {
-    "Title":"The Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3127-1_11"
   },
   {
     "Title":"New Approaches to Exciting Exergame-Experiences for People with Motor Function Impairments",
@@ -267,7 +261,7 @@ const papers = {
   {
     "Title":"Virtual Reality Visualization for Photogrammetric 3D Reconstructions of Cultural Heritage",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-13969-2_21"
   },
   {
@@ -303,7 +297,7 @@ const papers = {
   {
     "Title":"Plataforma m\u00e9dica para el entorno de videojuego terap\u00e9utico \"Blexer\"",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W2915377209"
   },
   {
@@ -441,7 +435,7 @@ const papers = {
   {
     "Title":"Sistema 3D para el estudio macrosc\u00f3pico y microsc\u00f3pico del cuerpo animal",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Blender Game Engine",
     "Link":"https:\/\/openalex.org\/W4406295600"
   },
   {

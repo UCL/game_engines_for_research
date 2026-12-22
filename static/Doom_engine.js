@@ -16,12 +16,6 @@ const papers = {
     "Title":"3D Shooters for Doom",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4060-0_5"
-  },
-  {
-    "Title":"3D Shooters for Doom",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4798-2_5"
   },
   {
@@ -33,7 +27,7 @@ const papers = {
   {
     "Title":"The engine behind Agentic DOOM (engine page, PDF)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Agentic DOOM",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24400724"
   }
 ]}

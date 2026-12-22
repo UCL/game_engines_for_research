@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Instructional and Gaming Elements: What Are They and Where Do They Intersect?",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1017\/cbo9781107280137.004"
   },
   {
@@ -61,18 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781315201306-6"
   },
   {
-    "Title":"Gaming The Comic Book: Turning The Page on How Comics and Videogames Intersect as Interactive, Digital Experiences",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2931167896"
-  },
-  {
-    "Title":"Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.1869"
-  },
-  {
     "Title":"Intersectionality Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -91,12 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003668411-24"
   },
   {
-    "Title":"Waiting Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7248048590"
-  },
-  {
     "Title":"Never give up, never surrender: Game live streaming, neoliberal work, and personalized media economies",
     "Citations":135,
     "Game Engine - Actual":"Unknown",
@@ -111,7 +93,7 @@ const papers = {
   {
     "Title":"Digital Game-Based Learning: Foundations, Applications, and Critical Issues",
     "Citations":48,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1093\/acrefore\/9780190264093.013.1438"
   },
   {
@@ -121,22 +103,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.25040378"
   },
   {
-    "Title":"Two Can Play at That Game: Social Media Opportunities in Azerbaijan for Government and Opposition",
-    "Citations":40,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W65342536"
-  },
-  {
     "Title":"Reflexive water governance and efficiency in tourism hospitality operations in Dinokeng game reserve South Africa",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s43621-025-02145-1"
-  },
-  {
-    "Title":"Schmidt\u2019s game, fractals, and numbers normal to no base",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4310\/mrl.2010.v17.n2.a10"
   },
   {
     "Title":"Pseudo-finite hard instances for a student-teacher game with a Nisan-Wigderson generator",
@@ -181,12 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s44020-022-00022-2"
   },
   {
-    "Title":"Telomere Induced Senescence: End Game Signaling",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2174\/1566524053586563"
-  },
-  {
     "Title":"Rethinking the policing of homelessness: navigating the urban \u2018game\u2019 as social peacekeepers",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
@@ -209,12 +173,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/cplx.20308"
-  },
-  {
-    "Title":"Performance meets games: considering interaction strategies in game design",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/14626268.2013.808963"
   },
   {
     "Title":"Demo overview-Matryoshka: design of NDN multiplayer online game",
@@ -241,12 +199,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2478\/s11533-014-0420-3"
   },
   {
-    "Title":"A game of chutes and ladders: Gender and aspirational resources during the COVID\u201019 pandemic",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/socf.13045"
-  },
-  {
     "Title":"Toward a Systemic Perspective on Game Studies: Mapping the Macro, Meso, and Micro Fields of Influence in Virtual Game Environments",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -257,12 +209,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2512.18468"
-  },
-  {
-    "Title":"Dimensions of Game Music History",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315681047-12"
   },
   {
     "Title":"Fun By Design: The Game Design Activity and Its Iterative Process as (Playful) Learning Practices",
@@ -403,12 +349,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.37075\/iscwe.2023.04"
   },
   {
-    "Title":"Covariation of Video Game Cognitive Effort and Pupil Diameter",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-94-009-4406-0_77"
-  },
-  {
     "Title":"Video Games and Mental Health. Perspectives of Psychology and Game Design",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -419,12 +359,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7126793287"
-  },
-  {
-    "Title":"Mean Field Game and Machine Learning Basis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-91859-9_2"
   },
   {
     "Title":"From Checklists to Playability: A systematic mapping of player reviews to the Game Accessibility Guidelines",
@@ -457,12 +391,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.26153\/tsw\/64020"
   },
   {
-    "Title":"Psychometric Validation of the Game Experience Questionnaire (GEQ) Among Adolescents",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26803\/ijlter.25.6.42"
-  },
-  {
     "Title":"More Than a Game: Football, Identity, and the Politics of Belonging",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -479,12 +407,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/14626268.2026.2692347"
-  },
-  {
-    "Title":"A Non-Cooperative Game-Based Optimization Strategy for Distributed Power Trading Among Aggregators",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icpies69888.2026.11650910"
   },
   {
     "Title":"Behind the \u201cGame Changer\u201d Spectacle",

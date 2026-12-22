@@ -85,12 +85,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3649921.3650017"
   },
   {
-    "Title":"Playing nice in the sandbox: On the role of heterogeneity, trust and cooperation in common-pool resources",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0237870"
-  },
-  {
     "Title":"Artefacts: Minecraft meets collaborative interactive evolution",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -117,7 +111,7 @@ const papers = {
   {
     "Title":"Development of algebra learning game media by integrating metaverse technology for interactive mathematics learning",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"The Sandbox",
     "Link":"https:\/\/doi.org\/10.1063\/5.0308788"
   },
   {
@@ -153,7 +147,7 @@ const papers = {
   {
     "Title":"Reinventing Design Education with the Power of Innovative Game Design",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"The Sandbox",
     "Link":"https:\/\/doi.org\/10.1016\/j.procir.2024.04.022"
   },
   {
@@ -161,12 +155,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.25029\/od.2013.32.5"
-  },
-  {
-    "Title":"Scaling Technoliberalism for Massively Multiplayer Online Games",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4101\/jvwr.v10i3.7264"
   },
   {
     "Title":"MineLlama: Llama with Retrieval-Augmented Generation as A Decision Maker in Minecraft",
@@ -179,18 +167,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1097\/01.chi.0000313970.01502.aa"
-  },
-  {
-    "Title":"The Sandbox Rules for Plastic Surgery",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/prs.0b013e31817749cc"
-  },
-  {
-    "Title":"Exploring how technological and social drivers affect the experience of co-creation in the video game industry",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2788734284"
   },
   {
     "Title":"Proceedings of the 2008 ACM SIGGRAPH symposium on Video games",
@@ -209,12 +185,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1386\/jgvw.7.2.203_1"
-  },
-  {
-    "Title":"Elements of The Epic Theatre in Edward Albee's The Sandbox",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26436\/hjuoz.2013.1.1.86"
   },
   {
     "Title":"Web 3.0 Business Model Canvas of Metaverse Gaming Platform, The Sandbox",
@@ -247,12 +217,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/1183316.1183317"
   },
   {
-    "Title":"Games of Edward Albee",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14288\/1.0104138"
-  },
-  {
     "Title":"The Impact of College Students' Self-efficacy of Career Decision-Making through Group Sandbox Games",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -263,12 +227,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7583\/jkgs.2017.17.3.107"
-  },
-  {
-    "Title":"Playing \"Well\" in the Sandbox: Strategies for designing and implementing employee wellness programs with faculty",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3036446332"
   },
   {
     "Title":"Implementacija dinami\u010dkog klijentskog su\u010delja za umre\u017eene igre u oblaku na operacijskom sustavu Android",

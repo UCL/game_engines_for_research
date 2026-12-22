@@ -31,40 +31,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/j.1365-2664.2009.01661.x"
   },
   {
-    "Title":"Trouble in Paradise: Indigenous Populations, Anthropological Policies, and Biodiversity Conservation in Manu National Park, Peru",
-    "Citations":114,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/10549810903548153"
-  },
-  {
-    "Title":"Deer Preference for Juniper Forage and Volatile Oil Treated Foods",
-    "Citations":84,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3808357"
-  },
-  {
     "Title":"Whose Time Is It? The Pluralization of Time and the Global Condition, 1870s\u20131940s",
     "Citations":78,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/ahr\/118.5.1376"
   },
   {
-    "Title":"Introduction: Histories of the Future and the Futures of History",
-    "Citations":47,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/ahr\/117.5.1402"
-  },
-  {
     "Title":"Volume discounting coordinates a supply chain effectively when demand is sensitive to both price and sales effort",
     "Citations":41,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.cor.2012.04.014"
-  },
-  {
-    "Title":"Selectivity of Predator Control Techniques in South Texas",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/3800053"
   },
   {
     "Title":"Cock fighting all over the world",
@@ -103,12 +79,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7223610747"
   },
   {
-    "Title":"Brown Romantics: Poetry and Nationalism in the Global Nineteenth Century",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/00267929-8351623"
-  },
-  {
     "Title":"Rugby revealed : reaching your rugby potential : featuring advice from over 100 of the world's top players and coaches",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -119,12 +89,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W417402819"
-  },
-  {
-    "Title":"RedAgent: An Autonomous, Market-based Supply-Chain Management Agent for the Trading Agents Competition",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-540-33876-5_5"
   },
   {
     "Title":"La place du \"Manuscrit trouv\u00e9 \u00e0 Saragosse\" dans l'oeuvre cin\u00e9matographique de Wojciech Jerzy Has",
@@ -149,12 +113,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2604585643"
-  },
-  {
-    "Title":"Microscopy & Microanalysis 2018 in Baltimore, Maryland",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s1551929517001249"
   },
   {
     "Title":"Microscopy & Microanalysis 2018",
@@ -185,12 +143,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/s0030605300006608"
-  },
-  {
-    "Title":"Recently Patented Inventions",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/scientificamerican05021903-341"
   },
   {
     "Title":"Journal of Diabetes NEWS",
@@ -227,12 +179,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7112140380"
-  },
-  {
-    "Title":"Rainforest mammal fauna.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7157517168"
   },
   {
     "Title":"ReWilding AI: The radical mattering of narrative ecologies via immersive and distributed intelligence",

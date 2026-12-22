@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"The Superpowers' Dilemma: Can Game Theory Improve the U.S.\u2010Soviet Negotiating Relationship?",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1571-9979.1986.tb00378.x"
-  },
-  {
     "Title":"Playing the Generals' Game: Superpowers, Self-Limiting, and Strategic Emerging Technologies",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -29,12 +23,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7139660969"
-  },
-  {
-    "Title":"Collusion and the Nuclear Nonproliferation Regime",
-    "Citations":150,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/682080"
   },
   {
     "Title":"A real driver of US\u2013China trade conflict: The Sino\u2013US competition for global hegemony and its implications for the future",
@@ -193,12 +181,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/14682745.2019.1581767"
   },
   {
-    "Title":"The Value of Art in BioShock",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781118915899.ch2"
-  },
-  {
     "Title":"Afghanistan \u2013 the \u201cgreat game\u201d without end?",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -235,12 +217,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.15804\/ppsy202446"
   },
   {
-    "Title":"The Uzbek Wild Card in the New Great Game in Central Asia",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1353\/reg.2015.0013"
-  },
-  {
     "Title":"Playing Entrepreneurship as a Memorable Experience for All Sorts of Talented Warriors",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -271,12 +247,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7290\/ijns050107"
   },
   {
-    "Title":"Under whose flag? The race to dominate natural resources: an examination of the evolving power dynamics of superpowers and flag protectionism on global trade and maritime security",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24052\/ijmcs\/v01is01\/art-1"
-  },
-  {
     "Title":"Dynamics of a trilateral game of influence: Interactions between major powers\u2019 foreign policy instruments and the behavior of weaker states",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -293,12 +263,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9780429308123-11"
-  },
-  {
-    "Title":"Hegemonic Stability Theory and Artificial Intelligence",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-19-4877-0_6"
   },
   {
     "Title":"Problem of Cooperation in Stag Hunt Game: Great Power Politics in the Covid-19 Pandemic",
@@ -325,12 +289,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18778\/1641-4233.22.04"
   },
   {
-    "Title":"Game Theory and the Metaphor of Chess in the late Cold War Period",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3082897809"
-  },
-  {
     "Title":"The Logic of Deterrence",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -341,12 +299,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1607871980"
-  },
-  {
-    "Title":"Threats and Deterrence",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/b978-0-12-125455-1.50011-8"
   },
   {
     "Title":"HISTORICALLY THEMED CHESS GAME",
@@ -421,12 +373,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-349-10864-0_9"
   },
   {
-    "Title":"Sri Lanka-China Proximity and India's Concerns",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003402961-8"
-  },
-  {
     "Title":"The global context of North Pacific security",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -443,12 +389,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4000\/qds.5090"
-  },
-  {
-    "Title":"Khosrow I\u2019s Foreign Policy and 6th century Yemen: A Hotbed of Religious Tensions and International Commerce",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5206\/mirror.v44i1.17073"
   },
   {
     "Title":"The dynamics of academic interest in the Great Game in foreign historical science in the second half of the XX \u2014 early XXI centuries.",
@@ -479,18 +419,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/qce65121.2025.20547"
-  },
-  {
-    "Title":"The war that never was",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W621263952"
-  },
-  {
-    "Title":"Soviet-American Interaction at the Final Sessions of the III United Nations Conference on the Law of the Sea (1981\u20141982) in the Assessments of the U. S. Side",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18254\/s207987840037189-6"
   },
   {
     "Title":"Skill Acquisition in Team Sport",

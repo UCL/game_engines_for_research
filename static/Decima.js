@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -47,12 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18072359"
-  },
-  {
-    "Title":"Japanese Figures in the Video Game Industry: Hideo Kojima (III)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19035565"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

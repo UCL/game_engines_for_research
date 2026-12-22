@@ -1,28 +1,10 @@
 const papers = { 
  "data": [
   {
-    "Title":"Does self-love lead to love for others? A story of narcissistic game playing.",
-    "Citations":541,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1037\/0022-3514.83.2.340"
-  },
-  {
-    "Title":"Eat prey and love: Game\u2010meat consumption and attitudes toward hunting",
-    "Citations":145,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/wsb.208"
-  },
-  {
     "Title":"Finding love in online games: Social interaction, parasocial phenomenon, and in-game purchase intention of female game players",
     "Citations":102,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.chb.2023.107681"
-  },
-  {
-    "Title":"A Game of Love for Women: Social Support in Otome Game Mr. Love: Queen\u2019s Choice in China",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/3613904.3642306"
   },
   {
     "Title":"For the Love of the Game: Game- Versus Lecture-Based Learning With Generation Z Patients",
@@ -85,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-47181-5_4"
   },
   {
-    "Title":"The Game of Love and Death",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2696165740"
-  },
-  {
     "Title":"Love is a Cueing Game: Cue Kitchen - Game Design Report",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -133,28 +109,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2480096601"
   },
   {
-    "Title":"I love\u201cthat\u201dgame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2523387443"
-  },
-  {
     "Title":"I love this game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2567267439"
-  },
-  {
-    "Title":"The Game of Love and Death",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2587768622"
-  },
-  {
-    "Title":"The Love Game A Spoken Word",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2617832787"
   },
   {
     "Title":"Love in game theory",
@@ -193,12 +151,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2911790489"
   },
   {
-    "Title":"The Game Can't Love You Back",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2918103074"
-  },
-  {
     "Title":"The Game of Love",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -220,19 +172,7 @@ const papers = {
     "Title":"The Game of Love",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2971115135"
-  },
-  {
-    "Title":"The Game of Love",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2971158584"
-  },
-  {
-    "Title":"The Game of Love",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2976534071"
   },
   {
     "Title":"The Fateful Game of Love",
@@ -313,12 +253,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1515\/9780791478622-007"
   },
   {
-    "Title":"Night: Playing the Game of Love",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/jj.18253317.9"
-  },
-  {
     "Title":"For Love of the Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -367,12 +301,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7206805874"
   },
   {
-    "Title":"For Love of the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7206858923"
-  },
-  {
     "Title":"For the Love of the Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -403,22 +331,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W98184748"
   },
   {
-    "Title":"War a Game for Love and Honor",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1525\/curh.1915.2.4.780"
-  },
-  {
     "Title":"The Game of Love: Troubadour Wordplay (review)",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1353\/ten.1994.0017"
-  },
-  {
-    "Title":"The Game of Love: Troubadour Wordplay.Laura Kendrick",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/2863607"
   },
   {
     "Title":"The game of love: Troubadour Wordplay (review)",
@@ -451,18 +367,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5860\/choice.26-0819"
   },
   {
-    "Title":"Playing with Affection. Essays on Game Love",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2727014381"
-  },
-  {
-    "Title":"The Language Game: Assassins, Love, Nudes, Grammar...",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.58680\/ej197614808"
-  },
-  {
     "Title":"Mr Samson, or the game of love",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -473,12 +377,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14325\/mississippi\/9781496825384.003.0003"
-  },
-  {
-    "Title":"5. Love Game and Masquerade: Dal\u00ed\/Lorca",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9781782045427-008"
   },
   {
     "Title":"Chapter 5 FOR LOVE OF THE GAME",
@@ -493,22 +391,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5771\/9781442238978-19"
   },
   {
-    "Title":"For love of the game : a novel",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W646923355"
-  },
-  {
     "Title":"9 \u201cThe Everlasting Love of the Game\u201d",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5876\/9781607320111.c011"
-  },
-  {
-    "Title":"LOVE OF THE GAME + SPORTS IN ENGLAND",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.82444\/warw.33570934"
   },
   {
     "Title":"\u738b\u680e\u946b I Love This Game",

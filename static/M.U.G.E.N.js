@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Creating AI Characters for Fighting Games Using Genetic Programming",
     "Citations":42,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"M.U.G.E.N",
     "Link":"https:\/\/doi.org\/10.1109\/tciaig.2016.2642158"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"M-WAYANG INDONESIA (Studi Mengenai Manipulasi Game Engine M.U.G.E.N. Menjadi Game Wayang Bernilai Edukasi)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"M.U.G.E.N",
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.2.21431.83365"
   },
   {

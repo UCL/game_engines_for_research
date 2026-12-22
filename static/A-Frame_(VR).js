@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/13501763.2014.914629"
   },
   {
-    "Title":"Broadcast2Pitch: Game State Reconstruction from Unconstrained Soccer Videos",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/wacv61042.2026.00436"
-  },
-  {
     "Title":"On Educational Game Design: Building Blocks of Flow Experience",
     "Citations":131,
     "Game Engine - Actual":"Unknown",
@@ -29,12 +23,6 @@ const papers = {
     "Citations":69,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/09557571.2021.1968794"
-  },
-  {
-    "Title":"Creative freedoms: longitudinality and game-based research with teenagers",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/etpc-09-2025-0219"
   },
   {
     "Title":"Terminological Ambiguity: Game and Simulation",
@@ -77,18 +65,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5962\/bhl.title.119905"
-  },
-  {
-    "Title":"The scaling of game-changer business models to address societal grand challenges",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/mbr-07-2024-0130"
-  },
-  {
-    "Title":"Framing the ultimatum game: the contribution of simulation",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fnhum.2013.00337"
   },
   {
     "Title":"Vision-Based Game Interface Using Human Gesture",
@@ -155,12 +131,6 @@ const papers = {
     "Citations":9,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-89222-9_21"
-  },
-  {
-    "Title":"What's in a Frame? On Demand Effects and Trust in Experimental Studies",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.1024476"
   },
   {
     "Title":"FPSSeer: Visual analysis of game frame rate data",
@@ -299,12 +269,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.3390\/proceedings2020054047"
-  },
-  {
-    "Title":"Semiotika Logo Video Game The Last Story",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24821\/dkv.v8i2.1635"
   },
   {
     "Title":"Spiel mit mir. Die Konstruktion von Geschlecht und Professionalit\u00e4t in Organisationen \u2013 eine Rahmenanalyse",
@@ -463,12 +427,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18524\/2307-4558.2017.28.115856"
   },
   {
-    "Title":"A Frame Analysis on Sports VR(Virtual Reality) Contents of Newspaper Reports",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26446\/kjlrp.2018.12.42.4.119"
-  },
-  {
     "Title":"Hello, Game Graphics",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -515,12 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-78269-5_16"
-  },
-  {
-    "Title":"A cross-sectoral look at the use of a frame game to set strategic agendas for urban resilience",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7134738937"
   },
   {
     "Title":"AI Gesture-Based Game Assistant with Real-Time Hand Tracking",

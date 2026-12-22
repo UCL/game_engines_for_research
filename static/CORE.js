@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s1874-8651(08)60075-7"
   },
   {
-    "Title":"The assignment game I: The core",
-    "Citations":2038,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf01753437"
-  },
-  {
     "Title":"The Game Experience Questionnaire",
     "Citations":843,
     "Game Engine - Actual":"Unknown",
@@ -55,18 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1137\/0118049"
   },
   {
-    "Title":"The Newsvendor Game Has a Nonempty Core",
-    "Citations":142,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1006\/game.2001.0854"
-  },
-  {
-    "Title":"Core and Peripheral Criteria of Video Game Addiction in the Game Addiction Scale for Adolescents",
-    "Citations":89,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1089\/cyber.2014.0509"
-  },
-  {
     "Title":"Gamers\u2019 confidants: Massively Multiplayer Online Game participation and core networks in China",
     "Citations":83,
     "Game Engine - Actual":"Unknown",
@@ -91,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/0899-8256(90)90017-o"
   },
   {
-    "Title":"The core of an m-sided assignment game",
-    "Citations":62,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/0899-8256(91)90017-9"
-  },
-  {
     "Title":"Core Techniques and Algorithms in Game Programming",
     "Citations":64,
     "Game Engine - Actual":"Unknown",
@@ -117,14 +93,8 @@ const papers = {
   {
     "Title":"Instructional objectives to core-gameplay: a serious game design technique",
     "Citations":34,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2658537.2658696"
-  },
-  {
-    "Title":"Human core duplicon gene families: game changers or game players?",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/bfgp\/elz016"
   },
   {
     "Title":"Core HTML5 Canvas: Graphics, Animation, and Game Development",
@@ -151,46 +121,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s00500-010-0632-9"
   },
   {
-    "Title":"A Game Theoretic Approach For Core Resilience",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24963\/ijcai.2020\/480"
-  },
-  {
-    "Title":"Characterization of the extreme core allocations of the assignment game",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0899-8256(03)00054-x"
-  },
-  {
-    "Title":"On the core of the multicommodity flow game",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.dss.2004.08.003"
-  },
-  {
     "Title":"An axiomatization of the core of a cooperative game",
     "Citations":27,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/0165-1765(86)90155-2"
   },
   {
-    "Title":"On the core of the multicommodity flow game",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/779928.779940"
-  },
-  {
     "Title":"The positive core of a cooperative game",
     "Citations":21,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s00182-009-0208-z"
-  },
-  {
-    "Title":"Sequential stochastic core of a cooperative stochastic programming game",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.orl.2013.05.001"
   },
   {
     "Title":"The Inner Core of an n-Person Game",
@@ -209,24 +149,6 @@ const papers = {
     "Citations":13,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1901.02166"
-  },
-  {
-    "Title":"The sigma-core of a cooperative game",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf02568374"
-  },
-  {
-    "Title":"External Assistance Techniques That Target Core Game Tasks for Balancing Game Difficulty",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3389\/fcomp.2020.00017"
-  },
-  {
-    "Title":"A Game Theoretic Approach For k-Core Minimization",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.65109\/cryt3038"
   },
   {
     "Title":"On the Core of the Assignment Game",
@@ -301,12 +223,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1586096514"
   },
   {
-    "Title":"Core HTML5 2D Game Programming",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2226129020"
-  },
-  {
     "Title":"The research about game storytelling list -Based on 4 core elements of game-",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -323,12 +239,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.mathsocsci.2016.06.002"
-  },
-  {
-    "Title":"Core of Convex Stochastic Cooperative Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2385145903"
   },
   {
     "Title":"\u03c4-Core of repeated fuzzy cooperative game",
@@ -409,15 +319,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5324\/h0f9e633"
   },
   {
-    "Title":"D5.1 Cultural Game Jam Kit Core Framework",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19596411"
-  },
-  {
     "Title":"Universal Logic Core for Board Game Simulation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7197124258"
   },
   {
@@ -473,18 +377,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W1588760660"
-  },
-  {
-    "Title":"A Principal's Optimal Double Extortion Empty Core Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.474201"
-  },
-  {
-    "Title":"Game-to-Game Increases in Core TemperatureDuring Rugby 7\u2019s World Series Tournaments",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1249\/01.mss.0000536197.08217.d2"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

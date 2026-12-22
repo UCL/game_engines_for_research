@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Development of flame retardant slow release insecticides paint and testing its efficacy for four years against dengue and malaria vectors.",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s41598-024-80554-4"
-  },
-  {
     "Title":"Your First Game from Scratch: The Pong Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -147,7 +141,7 @@ const papers = {
   {
     "Title":"Dragonfly: strengthening programming skills by building a game engine from scratch",
     "Citations":16,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Dragonfly",
     "Link":"https:\/\/doi.org\/10.1080\/08993408.2013.781840"
   },
   {
@@ -231,7 +225,7 @@ const papers = {
   {
     "Title":"Scratch Quiz Game Development using AppsGeyser",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.35870\/ijsecs.v2i2.797"
   },
   {
@@ -261,7 +255,7 @@ const papers = {
   {
     "Title":"Super Comrade Oriam: Creating a Video Game from Scratch",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W185284712"
   },
   {
@@ -333,7 +327,7 @@ const papers = {
   {
     "Title":"Gamification in Education: Implementing the Donuts Catcher Game Using Scratch",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/doi.org\/10.29103\/game.v1i4.18858"
   },
   {
@@ -451,18 +445,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7200828099"
   },
   {
-    "Title":"South Carolina Education Lottery scratch-off ticket game rules and guidelines scratch-off game no. 1502 \"bonus 9S\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7201291327"
-  },
-  {
-    "Title":"South Carolina Education Lottery Scratch-Off Ticket Game Rules and Guidelines: Scratch-Off No. 1679 \"Fivefold Lucky\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7201935700"
-  },
-  {
     "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off no. 1483 \"$30,000 bonus scratch\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -519,13 +501,13 @@ const papers = {
   {
     "Title":"Desain Game Pembelajaran Sinonim pada Anak SD Berbasis Website Scratch",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/openalex.org\/W7215526240"
   },
   {
     "Title":"Desain Game Menangkap Kata Benda Menggunakan Website Scratch",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Scratch",
     "Link":"https:\/\/openalex.org\/W7215596867"
   },
   {

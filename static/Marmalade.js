@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -13,22 +13,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.4133577"
   },
   {
-    "Title":"The 5% Solution: How do we make decisions in science?",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/evan.20304"
-  },
-  {
     "Title":"Ebullition in foliated surfaces versus gravitational clumping",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1111.5752"
-  },
-  {
-    "Title":"Vocabulary in Sir Gawain and the Green Knight",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3138\/flor.11.003"
   },
   {
     "Title":"Cross-platform mobile application testing",

@@ -3,14 +3,8 @@ const papers = {
   {
     "Title":"Exploiting the Clang AST for Analysis of C++ Applications",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Aleph One",
     "Link":"https:\/\/openalex.org\/W2186915334"
-  },
-  {
-    "Title":"Aleph One (game engine)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W111757241"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

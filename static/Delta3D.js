@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"A Game-Engine-Based Platform for Modeling and Computing Artificial Transportation Systems",
     "Citations":49,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.1109\/tits.2010.2103400"
   },
   {
@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"Game AI in Delta3D",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/doi.org\/10.1109\/cig.2007.368114"
   },
   {
@@ -69,7 +69,7 @@ const papers = {
   {
     "Title":"Virtual Environments for Hand Rehabilitation with Force Feedback",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-43518-3_44"
   },
   {
@@ -87,7 +87,7 @@ const papers = {
   {
     "Title":"Distributed Simulation of Underwater Warfare based on Standard Synthetic Environment",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Delta3D",
     "Link":"https:\/\/openalex.org\/W2741943654"
   },
   {

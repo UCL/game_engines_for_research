@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.16995\/pn.125"
   },
   {
-    "Title":"Excerpts From Lawrence\u2019s Letters",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-349-11067-4_2"
-  },
-  {
     "Title":"Critical Modding: A Design Framework for Exploring Representation in Games",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -25,15 +19,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/00000441-184907000-00100"
   },
   {
-    "Title":"Former student\u2010athlete turned entrepreneur traces his success to coaches, ADs",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/catl.31201"
-  },
-  {
     "Title":"Analysing dialog systems in story-driven games",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot, Ink",
     "Link":"https:\/\/openalex.org\/W7139349228"
   },
   {

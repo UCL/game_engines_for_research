@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"PENGARUH UNREAL ENGINE DALAM PERKEMBANGAN DUNIA GAME",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.56486\/jeis.vol2no2.226"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Unreal Engine, A 3D Game Engine",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-08234-9_537-1"
   },
   {
@@ -59,12 +59,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3188480161"
-  },
-  {
-    "Title":"Game Development Using Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55041\/ijsrem43909"
   },
   {
     "Title":"3d coop game using unreal engine",
@@ -99,7 +93,7 @@ const papers = {
   {
     "Title":"New Game Artificial Intelligence Tools for Virtual Mine on Unreal Engine",
     "Citations":31,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.3390\/app13106339"
   },
   {
@@ -107,12 +101,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.18327926"
-  },
-  {
-    "Title":"Perancangan Game Puzzle Labirin menggunakan Metode Game Development Life Cycle (GDLC) berbasis Unreal Engine",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.33096\/busiti.v3i1.582"
   },
   {
     "Title":"Blueprints Visual Scripting for Unreal Engine",
@@ -139,12 +127,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3551349.3560505"
   },
   {
-    "Title":"Shriek: A Role Playing Game Using Unreal Engine 4 and Behaviour Trees",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icnte51185.2021.9487723"
-  },
-  {
     "Title":"Creating a tabletop game prototype in unreal engine 4",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
@@ -159,7 +141,7 @@ const papers = {
   {
     "Title":"What\u2019s Inside Unreal Engine? - A Curious Gaze!",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.1145\/3452383.3452404"
   },
   {
@@ -185,18 +167,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31891\/2307-5732-2025-351-29"
-  },
-  {
-    "Title":"An Approach to Implementing a 3D Stealth Game in Unreal Engine",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/ecai65401.2025.11095495"
-  },
-  {
-    "Title":"Unreal Engine game development cookbook: over 40 recipes to accelerate the process of learning game design and solving development problems using Unreal Engine",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2522753783"
   },
   {
     "Title":"Unreal Engine 4 AI programming essentials : create responsive and intelligent game AI using Blueprints in Unreal Engine 4",
@@ -257,12 +227,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22214\/ijraset.2022.40800"
-  },
-  {
-    "Title":"APLIKASI GAME FIRST PERSON SHOOTING \\\"REXA INVASION\\\" MENGGUNAKAN UNREAL ENGINE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W137604010"
   },
   {
     "Title":"Teaching introductory game development with unreal engine: Challenges, strategies, and experiences",
@@ -343,22 +307,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.33564\/ijeast.2022.v06i09.035"
   },
   {
-    "Title":"Implementasi Animation Montage untuk Karakter Animasi Dalam Game di Unreal Engine 4",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47927\/jikb.v14i2.686"
-  },
-  {
     "Title":"Game Development Using Unreal Engine A Case Study of ToonTanks",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.5191813"
-  },
-  {
-    "Title":"Game Audio with Unreal Engine and Metasound",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.14236\/ewic\/eva2025.55"
   },
   {
     "Title":"Game Development Concepts in C++: Elevate Your Skills with Unreal Engine",
@@ -369,7 +321,7 @@ const papers = {
   {
     "Title":"AI-Assisted Development of a C++ RTS Game in Unreal Engine 5",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7111840769"
   },
   {
@@ -435,7 +387,7 @@ const papers = {
   {
     "Title":"Perancangan Video Game Edukasi Sejarah Interaktif Berbasis Unreal Engine Didukung AI",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.56622\/sentineljournal.v6i2.79"
   },
   {
@@ -449,12 +401,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W7219363669"
-  },
-  {
-    "Title":"Development of the core of an adventure PC game on Unreal Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219511116"
   },
   {
     "Title":"Research on the performance of Unity and Unreal Engine game engines",
@@ -479,12 +425,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5040\/9781350865921"
-  },
-  {
-    "Title":"Unreal Engine 5 \u2013 Create A Zombie Survivor FPS Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350865976"
   },
   {
     "Title":"Marauder: Recovering Unreal Engine type mappings from game files alone",

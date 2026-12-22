@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -65,12 +65,6 @@ const papers = {
     "Citations":346,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/0024-6301(95)90326-7"
-  },
-  {
-    "Title":"Free and open source development practices in the game community",
-    "Citations":215,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/ms.2004.1259221"
   },
   {
     "Title":"Source models of network game traffic",
@@ -229,12 +223,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3014259915"
   },
   {
-    "Title":"An Information Source Selection Model Based on Evolutionary Game Theory",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.amc.2020.125362"
-  },
-  {
     "Title":"Game-theory strategies for open-source Infrastructure-as-Code",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -269,12 +257,6 @@ const papers = {
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/tit.2011.2145730"
-  },
-  {
-    "Title":"Game-Theoretic Energy Source Allocation Mechanism in Smart-Grids",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/energycon53164.2022.9830219"
   },
   {
     "Title":"The community game: learning open source development through participatory exercise",
@@ -403,12 +385,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2362298113"
   },
   {
-    "Title":"Discuss on the Value Source of Olympic Game Economy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2365434140"
-  },
-  {
     "Title":"Game Analysis of Carbon Emission Reduction of China's Industrial Source",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -461,12 +437,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W572218947"
-  },
-  {
-    "Title":"\"How To: Open Source Hardware\" Board Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.17811560"
   },
   {
     "Title":"Two-Dimensional Game: Source Code",

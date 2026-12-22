@@ -7,22 +7,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18178\/ijiet.2023.13.3.1843"
   },
   {
-    "Title":"Ogilvy and Taylor Post-Game Press - UAH 11\/09\/08",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2789263800"
-  },
-  {
     "Title":"GAME CHANGER: Taylor Guitars",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/jj.25814213.8"
-  },
-  {
-    "Title":"Play Between Worlds: Exploring Online Game Culture",
-    "Citations":1597,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7551\/mitpress\/5418.001.0001"
   },
   {
     "Title":"The possession game? A comparative analysis of ball retention and team success in European and international football, 2007\u20132010",
@@ -53,12 +41,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.23817\/lingtreff.29-16"
-  },
-  {
-    "Title":"NON-TAYLOR DIFFERENTIAL GAMING PATTERN ECLIPSE ATTACK ON BLOCKCHAIN NODE",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.20998\/2522-9052.2026.1.12"
   },
   {
     "Title":"Mathematics for 3D game programming and computer graphics",
@@ -121,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/0040-5809(83)90032-1"
   },
   {
-    "Title":"The Tragedy of the Commons as a Voting Game",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/cbo9781107360174.010"
-  },
-  {
     "Title":"Taylor Expansion as a Monad in Models of DiLL",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
@@ -163,12 +139,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.59638\/ashlition.v2i1.882"
   },
   {
-    "Title":"From boardroom to bunker: How Fred Taylor changed the game of golf forever",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1744935907084010"
-  },
-  {
     "Title":"Player Perspective: Using Computer Game Engines for 3D Cartography",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -187,22 +157,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2187936155"
   },
   {
-    "Title":"Review: T.L. Taylor, Play between Worlds: Exploring Online Game Culture. Cambridge, MA: MIT Press, 2006. 264. pp. ISBN-10: 0262201631 (hbk) \u00a319.95; ISBN-13: 9780262201636 (hbk) \u00a319.95",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/1367549407088330"
-  },
-  {
     "Title":"Taylor Swift \u2013 od skromnej \u201edziewczyny z s\u0105siedztwa\u201d do bohaterki postfeministycznego \u015bwiata",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14746\/se.2015.36.8"
-  },
-  {
-    "Title":"Chemical signalling systems: the rules of the game",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1677\/joe.0.1350001"
   },
   {
     "Title":"A note on the Replicator Equations of dynamical game theory",
@@ -253,18 +211,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W624264179"
   },
   {
-    "Title":"The IQ Game. By H. F. Taylor. (Pp. 276; \u00a318.95.) Harvester Press: Brighton. 1981.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s003329170004352x"
-  },
-  {
-    "Title":"Game Theory and Strategy (Philip D. Straffin); Mathematics and Politics (Alan D. Taylor)",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1137\/1038146"
-  },
-  {
     "Title":"The \u2018game of life\u2019",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -299,12 +245,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/0022250x.2015.1022281"
-  },
-  {
-    "Title":"Defence diplomacy: is the game worth the candle?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2259768727"
   },
   {
     "Title":"Book review: 'Play between worlds: exploring online game culture', by T. L. Taylor",
@@ -355,12 +295,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2938783315"
   },
   {
-    "Title":"Watch Me Play: Twitch and the Rise of Game Live Streaming by T. L. Taylor (review)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2969427282"
-  },
-  {
     "Title":"Three Game Changers in Rheumatoid Arthritis Treatment",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -389,12 +323,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/4072196"
-  },
-  {
-    "Title":"Composite Graphics and Game Space",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781003222262-5"
   },
   {
     "Title":"The blame game - individuals vs organisations",
@@ -437,12 +365,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003534624-13"
-  },
-  {
-    "Title":"Game with time and the infinite",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/actrade\/9780197761380.003.0008"
   },
   {
     "Title":"\"Love's a Game, Wanna Play?\" Games in and around Taylor Swift's Music",
@@ -503,12 +425,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.59236\/emro.v18i5a6450"
-  },
-  {
-    "Title":"Parking Behavior at Planned Events and Its Impact on Road Safety: Policy Insights from Taylor Swift Concerts and a Football Game in Florida",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/03611981261475644"
   },
   {
     "Title":"Leader Allocation Strategies in Game-Driven Distributed Formation",

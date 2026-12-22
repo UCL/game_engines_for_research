@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.52842\/conf.ecaade.2021.2.273"
   },
   {
-    "Title":"The new great game in Central Asia post 2014: The US \u201cNew Silk Road\u201d strategy and Sino-Russian rivalry",
-    "Citations":99,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.postcomstud.2013.03.005"
-  },
-  {
     "Title":"Competition for pipeline export routes in the Caspian region: The new Great Game of the new Silk Road?",
     "Citations":31,
     "Game Engine - Actual":"Unknown",
@@ -47,12 +41,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3122683780"
-  },
-  {
-    "Title":"Silk Road, Great Game or Soft Underbelly? The New US-Russia Relationship and Implications for Eurasia",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780203497104.ch5"
   },
   {
     "Title":"Develop and Analysis of Educational Board Game  on Cultural Cognition",
@@ -113,12 +101,6 @@ const papers = {
     "Citations":91,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/s11430-021-9929-x"
-  },
-  {
-    "Title":"Re-centering Central Asia: China\u2019s \u201cNew Great Game\u201d in the old Eurasian Heartland",
-    "Citations":102,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/s41599-018-0125-5"
   },
   {
     "Title":"CPEC & BRI regional game changers: security and geopolitical implications in Pakistan",
@@ -193,34 +175,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1515\/9780295745312"
   },
   {
-    "Title":"Building the Silk Road Economic Belt: Challenges in Central Asia",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17863\/cam.1523"
-  },
-  {
     "Title":"Japan on the Silk Road: Encounters and Perspectives of Politics and Culture in Eurasia",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1163\/9789004274310"
-  },
-  {
-    "Title":"A social-leverage mechanism on the Silk Road: the private emergence of institutions in central Asia, from the 7th to the 9th century",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s1744137416000291"
-  },
-  {
-    "Title":"Port investment along the Maritime Silk Road considering mutual selections of the industries planned for transfer and recipient countries with location advantage",
-    "Citations":14,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/03088839.2022.2145618"
-  },
-  {
-    "Title":"SILK ROADS, GREAT GAMES AND CENTRAL ASIA",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/03068374.2011.605601"
   },
   {
     "Title":"Kashgar: Oasis City on China's Old Silk Road",
@@ -233,12 +191,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/j.ocecoaman.2025.107665"
-  },
-  {
-    "Title":"Taking in a game: a history of baseball in Asia",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.40-0979"
   },
   {
     "Title":"The Making of the Finnish Polar Silk Road: Status in Spring 2019",
@@ -277,12 +229,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/math10061006"
   },
   {
-    "Title":"Beijing Sets the Rules of the Game Governing Global Capitalism: An Essay",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4236\/ojbm.2025.133120"
-  },
-  {
     "Title":"The Central Asia\u2013Afghanistan Relationship: From Soviet Intervention to the Silk Road Initiatives",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -311,12 +257,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1080\/19445571.2020.2151123"
-  },
-  {
-    "Title":"Ligament-to-bone Interface Tissue Regeneration Using a Functionalized Biphasic Silk Fibroin Scaffold",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-02913-9_17"
   },
   {
     "Title":"\u201eNEW SILK ROAD\u201d \u2013 CHALLENGES AND PERSPECTIVES",
@@ -479,12 +419,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W572446480"
-  },
-  {
-    "Title":"Pink Silk Dress\/Butterfly (image 2)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7110487317"
   },
   {
     "Title":"The Rising of Energy Economics in the Silk Road Periphery and Competition on Energy: Potential, Strategies and the New Great Game",

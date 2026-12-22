@@ -39,7 +39,7 @@ const papers = {
   {
     "Title":"Problems, Solutions and Perspectives of Automated Transfer of Game Scenes between Game Engines",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine, Unigine",
     "Link":"https:\/\/doi.org\/10.26907\/1562-5419-2025-28-2-213-243"
   },
   {

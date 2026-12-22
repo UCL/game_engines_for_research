@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3423-4"
   },
   {
-    "Title":"Game development with unity",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W589244474"
-  },
-  {
     "Title":"Unity 2D Game Development",
     "Citations":21,
     "Game Engine - Actual":"Unknown",
@@ -65,12 +59,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3007104308"
-  },
-  {
-    "Title":"Game in Unity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135733628"
   },
   {
     "Title":"Using Unity 3D to facilitate mobile augmented reality game development",
@@ -145,12 +133,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2339843477"
   },
   {
-    "Title":"Unity in action: multiplatform game development in C# with Unity 5",
-    "Citations":38,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2809592098"
-  },
-  {
     "Title":"PEMBUATAN GAME BALAP KELINCI DENGAN UNITY BERBASIS ANDROID",
     "Citations":31,
     "Game Engine - Actual":"Unknown",
@@ -171,7 +153,7 @@ const papers = {
   {
     "Title":"Adaptive artificial intelligence in RPG-game on the Unity game engine",
     "Citations":22,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2910352551"
   },
   {
@@ -179,12 +161,6 @@ const papers = {
     "Citations":19,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2249563731"
-  },
-  {
-    "Title":"Pro Unity Game Development with C#",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6745-4"
   },
   {
     "Title":"Using Unity to Teach Game Development",
@@ -343,12 +319,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2792814047"
   },
   {
-    "Title":"2D MULTIPLAYER GAME DEVELOPMENT USING UNITY",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3013862812"
-  },
-  {
     "Title":"Game architectures in Unity projects",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -379,40 +349,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2562945611"
   },
   {
-    "Title":"Creation of Game : Unity game for PC platform",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2624479079"
-  },
-  {
-    "Title":"Pengembangan Asymmetrical Cooperative Multiplayer Game Dengan Unity Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2802303900"
-  },
-  {
-    "Title":"Kahem\u00f5\u00f5tmeline mobiilim\u00e4ng Unity m\u00e4ngumootori abil. 2D Mobile Game with the Help of Unity Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2885905649"
-  },
-  {
     "Title":"Racing game using Unity",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2891144221"
-  },
-  {
-    "Title":"Unity 2017 Mobile Game Development",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2891849058"
-  },
-  {
-    "Title":"\"Vaporware\": A Unity Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2922646410"
   },
   {
     "Title":"Mobile Game Development using Unity game engine",
@@ -427,12 +367,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3112667997"
   },
   {
-    "Title":"Independent game development with Unity game engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3167310185"
-  },
-  {
     "Title":"GAME EDUKASI GEOGRAFI MENGGUNAKAN UNITY",
     "Citations":0,
     "Game Engine - Actual":"Unity",
@@ -443,12 +377,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.33564\/ijeast.2024.v09i01.025"
-  },
-  {
-    "Title":"Board game realization using unity engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7115280084"
   },
   {
     "Title":"Constructing a 3D Game with UNITY 3D Game Engine",
@@ -497,12 +425,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7162380513"
-  },
-  {
-    "Title":"Arcade-style Game Using the Unity Game Engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198668329"
   },
   {
     "Title":"Game development in Unity",

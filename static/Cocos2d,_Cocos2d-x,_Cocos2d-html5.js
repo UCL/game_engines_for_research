@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2991\/icmmcce-17.2017.143"
   },
   {
-    "Title":"Razvoj ve\u010dplatformske igre z igralnim pogonom Cocos2d-x",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2766205465"
-  },
-  {
     "Title":"Design and Development of Mobile Games By Cocos2d-X Game Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -73,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/gas59301.2023.00009"
   },
   {
-    "Title":"Pro iOS 5 Augmented Reality",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3913-0"
-  },
-  {
     "Title":"PENGEMBANGAN APLIKASI BELAJAR MENULIS ALFABET DAN ANGKA UNTUK PERANGKAT MOBILE BERBASIS ANDROID DAN IOS MENGGUNAKAN FRAMEWORK COCOS2",
     "Citations":11,
     "Game Engine - Actual":"Unknown",
@@ -97,15 +85,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2291679741"
   },
   {
-    "Title":"Learn iPhone and iPad cocos2d Game Development",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3304-6"
-  },
-  {
     "Title":"Jogos educacionais: uma contribui\u00e7\u00e3o para o ensino de teste de software",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Cocos2d, Construct 2",
     "Link":"https:\/\/doi.org\/10.11606\/d.55.2017.tde-06032017-142147"
   },
   {
@@ -337,12 +319,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4417-2_3"
   },
   {
-    "Title":"Getting Started",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3304-6_2"
-  },
-  {
     "Title":"Introduction",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -359,12 +335,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_1"
-  },
-  {
-    "Title":"Scrolling with Joy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4417-2_7"
   },
   {
     "Title":"Kobold2D Introduction",
@@ -407,12 +377,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3814-0_3"
-  },
-  {
-    "Title":"Introduction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3304-6_1"
   },
   {
     "Title":"Optimisation of Rendering Performance of Adobe After Effects Film Effects Based on GPU Acceleration and Task Scheduling Algorithm",

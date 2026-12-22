@@ -13,22 +13,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1561566394"
   },
   {
-    "Title":"Second-screen theory: From the democratic surround to the digital enclosure",
-    "Citations":51,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W100333740"
-  },
-  {
     "Title":"Censusing Pheasants by Detonations",
     "Citations":12,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/3796196"
-  },
-  {
-    "Title":"The metropolitan name game: The pathways to place naming shaping metropolitan regions",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0308518x16678851"
   },
   {
     "Title":"Hunting in the jungle with gun and guide after large game; adapted from \"Les animaux sauvages,\" by Warren F. Kellogg ...",
@@ -53,12 +41,6 @@ const papers = {
     "Citations":10,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/j.ctt1d9nm8w"
-  },
-  {
-    "Title":"Avast Ye Wasteland: Reflections on America\u2019s Most Famous Exercise in \u201cPublic Interest\u201d Piracy",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1552005094"
   },
   {
     "Title":"Mansfield\u2019s \u2018Writing Game\u2019 and World War One",
@@ -139,22 +121,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/2933583"
   },
   {
-    "Title":"Broadcasting Industry Ethics, the First Amendment and Televised Violence",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5070\/lr891027020"
-  },
-  {
     "Title":"No Minor Accomplishment: The Revival of New Jersey Professional Baseball",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.36019\/9780813544694"
-  },
-  {
-    "Title":"Spectators' Behavior at Minor League Hockey Games: An Exploratory Study",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2466\/pms.1986.63.2.803"
   },
   {
     "Title":"The Waste Land by T.S. Eliot as a modern epic",
@@ -187,12 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2745234.2746993"
   },
   {
-    "Title":"MINUTES AIRPORT ADVISORY COMMITTEE MEETING",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2154188904"
-  },
-  {
     "Title":"The Parade Square",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -209,12 +173,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2383098979"
-  },
-  {
-    "Title":"Rules for a Good Game of Life--Best Messages for Civilization",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15406\/jpcpy.2015.02.00099"
   },
   {
     "Title":"NASCAR Thunder 2002: Prima's Official Strategy Guide",
@@ -283,12 +241,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/j.ctt2204rg1.8"
   },
   {
-    "Title":"The Invisible World.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4311029061"
-  },
-  {
     "Title":"Chanting Cupcake",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -299,12 +251,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31250\/2618-8600-2023-2(20)-139-162"
-  },
-  {
-    "Title":"The Principal People: Traditions of Harmony and Sharing",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5149\/northcarolina\/9781469673417.003.0003"
   },
   {
     "Title":"Null Subjects",
@@ -319,40 +265,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.63485\/y81xy-3n353"
   },
   {
-    "Title":"The Football Programme a History and Guide",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W641602566"
-  },
-  {
     "Title":"Seminole",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7134592427"
   },
   {
-    "Title":"Virtual Game Economies: A Study of Inflation in Online Games",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.6164351"
-  },
-  {
     "Title":"IM- (prefix)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7135543343"
-  },
-  {
-    "Title":"Sensor Data Mining System with Multiagent Approach for Meteorological Data and Pachinko System",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7145577186"
-  },
-  {
-    "Title":"\u300e\u8352\u5730\u300f\u306e\u30d2\u30a2\u30b7\u30f3\u30b9\u5a18",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7145836016"
   },
   {
     "Title":"Desain dan Implementasi Wearable Vest Pendeteksi Pose Gerakan Menghindar Pada Game Boxing \u201cThunder Ray\u201d Berbasis Sensor MPU-6050 Menggunakan Metode Random Forest",
@@ -365,18 +287,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-032-33805-1_17"
-  },
-  {
-    "Title":"BLOOD & THUNDER CLASSICS, VOL. 2",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.25772\/x2ps-hx20"
-  },
-  {
-    "Title":"The Young Man Betrothed to a Statue: Additional Note",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/457238"
   },
   {
     "Title":"Liturgists and Dance in the Twelfth Century: The Witness of John Beleth and Sicard of Cremona",
@@ -395,18 +305,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2982597491"
-  },
-  {
-    "Title":"\"The Organic Law of a Great Commonwealth\": The Framing of the South Dakota Constitution",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W213622092"
-  },
-  {
-    "Title":"Ultrasonic",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/41939074"
   },
   {
     "Title":"Artistic research and the \"Butterfly effect\"",
@@ -451,12 +349,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2565300625"
   },
   {
-    "Title":"Kevin Johnson's Power Play",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2767951495"
-  },
-  {
     "Title":"Book reviews",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -467,12 +359,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/obo\/9780199791286-0356"
-  },
-  {
-    "Title":"Proteomic Analysis of COVID-19 Infection",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-032-22340-1_7"
   },
   {
     "Title":"Chop Suey",

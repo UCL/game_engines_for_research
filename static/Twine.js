@@ -69,13 +69,13 @@ const papers = {
   {
     "Title":"High School Matters: Game On: Writing with Twine in a Secondary English Language Arts Classroom",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.58680\/ej202332222"
   },
   {
     "Title":"Twine as a Training Tool for E-Resource Troubleshooting",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W2943296522"
   },
   {
@@ -153,7 +153,7 @@ const papers = {
   {
     "Title":"Gamification Using a Choose-Your-Own-Adventure Type Platform to Augment Learning and Facilitate Student Engagement in Marketing Education",
     "Citations":34,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.63963\/001c.150583"
   },
   {
@@ -165,7 +165,7 @@ const papers = {
   {
     "Title":"\u201cHer story was complex\u201d: A Twine workshop for ten- to twelve-year-old girls",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1177\/2042753016689635"
   },
   {
@@ -177,7 +177,7 @@ const papers = {
   {
     "Title":"Learning and Reflecting Upon Ethical Frameworks Through Narrative Game Design",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1007\/s11528-025-01147-0"
   },
   {
@@ -253,12 +253,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2979\/tur.2022.a902160"
   },
   {
-    "Title":"Story Mode: The Creative Writer\u2019s Guide to Narrative Video Game Design",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350301405"
-  },
-  {
     "Title":"Creating a Choose-Your-Own-Adventure Library Orientation: The Process of Using a Text-based, Interactive Storytelling Tool to Take your Orientation Virtual",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
@@ -291,7 +285,7 @@ const papers = {
   {
     "Title":"IMPROVING DECISION-MAKING IN NURSING STUDENTS THROUGH INTERACTIVE FICTION USING \"TWINE\" SOFTWARE",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2020.1973"
   },
   {
@@ -303,7 +297,7 @@ const papers = {
   {
     "Title":"Gamifica\u00e7\u00e3o para o aprendizado: projeto e desenvolvimento de um text-based game voltado para o ensino de Hist\u00f3ria sobre o Brasil colonial",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W3157872545"
   },
   {
@@ -339,7 +333,7 @@ const papers = {
   {
     "Title":"Digital Storytelling Project on Library Anxiety",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/openalex.org\/W2528463549"
   },
   {
@@ -363,19 +357,19 @@ const papers = {
   {
     "Title":"Designing a Serious Game \u201cEvents\u201d and Investigating the Effectiveness in Modifying Confirmation Bias: A Single Subject Study",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1109\/isgs49501.2019.9046991"
   },
   {
     "Title":"How tools shape the game authoring process",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine, TextureWriter, Scrivener",
     "Link":"https:\/\/openalex.org\/W3095215007"
   },
   {
     "Title":"Adventures in TwineSpace: An Augmented Reality Story Format for Twine",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-22298-6_32"
   },
   {
@@ -435,7 +429,7 @@ const papers = {
   {
     "Title":"The sustainable development goals, Dante and non-linear game play",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.4337\/9781800886001.00011"
   },
   {
@@ -477,7 +471,7 @@ const papers = {
   {
     "Title":"Text-Based Adventure Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-96-7131-1_32"
   },
   {

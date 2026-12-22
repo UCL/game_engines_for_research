@@ -81,7 +81,7 @@ const papers = {
   {
     "Title":"Gamification of Computer Science Algorithms",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.1145\/3641555.3705033"
   },
   {
@@ -95,18 +95,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-10-8201-6_2"
-  },
-  {
-    "Title":"Learning HTML5 Game Programming: Build Online Games with Canvas, SVG, and WebGL",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2429897407"
-  },
-  {
-    "Title":"Conquering JavaScript",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781003357445"
   },
   {
     "Title":"The Struggle of the Rubiniumite Wars",
@@ -189,7 +177,7 @@ const papers = {
   {
     "Title":"\u041f\u0420\u041e\u0413\u0420\u0410\u041c\u041d\u0410 \u0421\u0418\u0421\u0422\u0415\u041c\u0410 \u0414\u041b\u042f \u0421\u0418\u041c\u0423\u041b\u042f\u0426\u0406\u0407 \u0424\u0406\u0417\u0418\u0427\u041d\u0418\u0425 \u0415\u0424\u0415\u041a\u0422\u0406\u0412 \u0423 \u041c\u0415\u0425\u0410\u041d\u0406\u0426\u0406 \u0406\u0413\u041e\u0420",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/doi.org\/10.65237\/2336-3630-2026-7(1)-7"
   },
   {
@@ -205,12 +193,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7169703348"
   },
   {
-    "Title":"Queue Simulator: British Mode: A First-Person Simulation of Standing About, Correctly v3",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21824452"
-  },
-  {
     "Title":"GAME - find out where on Earth",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -223,22 +205,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5334\/jors.585"
   },
   {
-    "Title":"A Multidisciplinary Formal Proof of the Global Sexiness Maximum of Matthew Arthur Carlo",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.22343790"
-  },
-  {
     "Title":"The Carlo Deduction on Why the Bee Gees Are the Masters of Harmony",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.22459665"
-  },
-  {
-    "Title":"The Cognitive Mechanics of Terminal Boredom, the Fallout 4 Horizon, and the Humperdinckian Seagull Closure",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.22784283"
   },
   {
     "Title":"SPLAT! A Web3D Platform for Exploring Intangible Cultural Heritage through Interactive Storytelling and 3D Visualization",
@@ -315,7 +285,7 @@ const papers = {
   {
     "Title":"Interactive 3d graphics in a virtual learning environment.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Three.js",
     "Link":"https:\/\/openalex.org\/W7248373217"
   },
   {

@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2615839458"
   },
   {
-    "Title":"Ho-bak-go-nu and Game of Alignment",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3009259926"
-  },
-  {
     "Title":"Video of NU Pep Band songs, rehearsal and at basketball game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -53,18 +47,6 @@ const papers = {
     "Citations":31,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.29407\/jsp.v8i1.1057"
-  },
-  {
-    "Title":"Pendampingan Penggunaan Game Edukasi Wayground Sebagai Media Evaluasi Pembelajaran Interaktif Pada Siswa Kelas III di MI Muslimat NU Palangka Raya",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59837\/jpmba.v4i4.4433"
-  },
-  {
-    "Title":"Nominal games and full abstraction for the nu-calculus",
-    "Citations":60,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/lics.2004.1319609"
   },
   {
     "Title":"A Game Semantics of Local Names and Good Variables",
@@ -121,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.37329\/kamaya.v8i3.4672"
   },
   {
-    "Title":"Pengembangan Video Interaktif Tema Selalu Berhemat Energi Untuk Mengetahui Kemampuan Literasi SD NU Sleman Yogyakarta",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31603\/edukasi.v14i2.8061"
-  },
-  {
     "Title":"Stag hunt game-based approach for cooperative UAVs",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -135,7 +111,7 @@ const papers = {
   {
     "Title":"Pengembangan bahan ajar Al-Qur\u2019An Hadis berbasis game di MI Ma\u2019Arif NU Nogosari Pandaan Pasuruan",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2615308041"
   },
   {
@@ -163,22 +139,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.24905\/cakrawala.v11i1.102"
   },
   {
-    "Title":"DINAMIKA EMOSI REMAJA KETERGANTUNGAN GAME ONLINE",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36761\/kagangakomunika.v5i1.2687"
-  },
-  {
     "Title":"PERANCANGAN GAME BERHITUNG UNTUK ANAK USIA 4-6 TAHUN PADA TK MUSLIMAT NU 09 PENANGGULAN KENDAL",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.32764\/saintekbu.v10i1.157"
-  },
-  {
-    "Title":"Penerapan Permainan Puzzel Terhadap Kemampuan Mengenal Angka di TK Muslimat NU 42 Tarbiyatul Masyithoh",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55943\/jipmukjt.v5i2.247"
   },
   {
     "Title":"Penggunaan Aplikasi Kamus Sinonim Antonim Sebagai Media Pembelajaran di MTs. Al-Hijrah Nu Medan",
@@ -197,12 +161,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2277523695"
-  },
-  {
-    "Title":"Pengembangan Permainan Kasbols untuk Pembelajaran Pendidikan Jasmani Olahraga dan Kesehatan bagi Siswa MTs NU Ungaran Tahun 2010",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2332096455"
   },
   {
     "Title":"The crying game: het sentimentalisme van de Verlichting",
@@ -231,7 +189,7 @@ const papers = {
   {
     "Title":"\u2018Stop nu met pesten!\u2019: Een \u2018serious game\u2019- interventie voor ouders, leraren en begeleiders van kinderen met een beperking.",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2615119278"
   },
   {
@@ -331,12 +289,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2527989139"
   },
   {
-    "Title":"The effectiveness of our live game in the teaching writing of recount text (an experimental research at eighth grade students of MTs NU 01 Cepiring Kendal in the academic year of 2015\/2016)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2573069242"
-  },
-  {
     "Title":"The use of writing picture game to improve students\u2019 understanding on simple future tense : a classroom action research at the eleventh grade of SMK Ma\u2019arif NU 01 Semarang in the academic year 2015\/2016",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -405,14 +357,8 @@ const papers = {
   {
     "Title":"Adaptief gamen door goed game design",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W573596160"
-  },
-  {
-    "Title":"Vad g\u00f6r och k\u00e4nner du just nu?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7113663425"
   },
   {
     "Title":"PENGENALAN DAN PELATIHAN KODE PEMROGRAMAN MELALUI GAME CODECOMBAT SMK MA\u2019ARIF NU 1 CILONGOK",
@@ -469,12 +415,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7215579570"
   },
   {
-    "Title":"Implementation of a Traditional Kentongan Game Center-Based Learning Model to Improve Early Childhood Musical Intelligence at the Nu Roudlotut Tholibin Muslimat Kindergarten and the Nu Al Rohmah Muslimat Kindergarten",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7216890421"
-  },
-  {
     "Title":"DEVELOPING MONOPOLY GAME TO IMPROVE STUDENT\u2019S WRITING SKILL OF X CLASS TKJ SMK MA\u2019ARIF NU DORO",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -491,12 +431,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7220481982"
-  },
-  {
-    "Title":"Photo of Jannah Bell and Lyla Washere in NU Pep Band at hockey game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7221418318"
   },
   {
     "Title":"Photo of Victoria Dominguez in NU Pep Band at a basketball game in Matthews Arena",

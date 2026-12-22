@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.59188\/eduvest.v5i9.51391"
   },
   {
-    "Title":"ASH: Agents that Self-Hone in Long-Horizon Worlds",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2605.14211"
-  },
-  {
     "Title":"Pengaruh Implementasi Game-Based Learning Terhadap Motivasi Belajar Siswa Pada Jenjang Pendidikan Dasar Di Indonesia",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -127,12 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/978-1-83867-447-220201010"
   },
   {
-    "Title":"The space of flows, the rules of play, and sustainable urban design: The sustainability game as a tool of critical pedagogy in higher education",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/1467630010307093"
-  },
-  {
     "Title":"Revitalization of an amateur sports field with emerald grass",
     "Citations":9,
     "Game Engine - Actual":"Unknown",
@@ -149,18 +137,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1108\/s2045-0605(2011)0000001016"
-  },
-  {
-    "Title":"Increasing Student Engagement and Retention using Immersive Interfaces: Virtual Worlds, Gaming, and Simulation",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s2044-9968(2012)000006c017"
-  },
-  {
-    "Title":"Children's Choir as a Performing Phenomenon",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.31866\/2616-7581.2.2018.153380"
   },
   {
     "Title":"Enhancing the Inference Skills of Selected AP (Araling Panlipunan)-Grade 7 Students at OCABIS (Old Cabalan Integrated School): A Study Utilizing the Snake and Ladder Board Game",
@@ -203,12 +179,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.16995\/intransition.11414"
-  },
-  {
-    "Title":"The effectiveness of information literacy online tutorials on student learning: A systematic review",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22061\/jte.2018.4047.1985"
   },
   {
     "Title":"Role of consumers\u2019 perception and attitude in car buying behaviour: A review",
@@ -259,30 +229,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.25205\/2410-7883-2020-2-407-416"
   },
   {
-    "Title":"Management game \"Emerald Forrest\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3206324369"
-  },
-  {
-    "Title":"Globalization and Emerging Issuesintrade Theory and policy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1574-8715(08)05021-5"
-  },
-  {
-    "Title":"Studies in Symbolic Interaction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s0163-2396(2012)0000038015"
-  },
-  {
-    "Title":"Critical Perspectives on Addiction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s1057-6290(2012)0000014015"
-  },
-  {
     "Title":"Kingpin",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -295,22 +241,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/s0573-8555(08)00216-2"
   },
   {
-    "Title":"Edited by",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0193-2306(08)00012-4"
-  },
-  {
     "Title":"Frontiers of economics and globalization",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1016\/s1574-8715(08)05020-3"
-  },
-  {
-    "Title":"Edited by",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0193-2306(08)00011-2"
   },
   {
     "Title":"\u00abMultigenre Convention\u00bb Through a Prism of US Popular Culture",
@@ -323,18 +257,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1108\/s1057-6290(2012)0000014017"
-  },
-  {
-    "Title":"Transforming Learning Environments: Strategies to Shape the Next Generation",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/s1479-3660(2012)0000016015"
-  },
-  {
-    "Title":"Contemporary and Emerging Issues in Trade Theory and Policy",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1574-8715(08)04031-1"
   },
   {
     "Title":"Conflict Management, Peace Economics and Development volume 5",
@@ -355,18 +277,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/oso\/9780195071634.003.0010"
   },
   {
-    "Title":"Worthy Wages in the Emerald City: Worker- and Director-Led Childcare Movements in Seattle, 1984\u20132006",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/15476715-11018489"
-  },
-  {
-    "Title":"Educational Escape Rooms for Information Literacy Development: A Scoping Review",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21203\/rs.3.rs-7474630\/v2"
-  },
-  {
     "Title":"Business Model Board Games as Experiential Tools for Entrepreneurial Learning: Global Bibliometric Evidence and Future Directions",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -377,12 +287,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1108\/s1041-7060(2010)0000015014"
-  },
-  {
-    "Title":"Conflict and Peace in South Asia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s1572-8323(08)05024-8"
   },
   {
     "Title":"Qualitative Evidence Synthesis of Juiciness Components in Educational Game Design: A Thematic Meta-Synthesis Using the MDA Framework",
@@ -419,12 +323,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.22646898"
-  },
-  {
-    "Title":"APPLYING GAME THEORY TO MANAGERIAL ACCOUNTING: A SYSTEMATIC REVIEW OF BUDGETING AND PERFORMANCE EVALUATION STUDIES",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7215623184"
   },
   {
     "Title":"Antioxidant Telange Coffee Drink: Blue brew, Better you",

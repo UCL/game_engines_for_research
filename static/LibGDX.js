@@ -15,14 +15,8 @@ const papers = {
   {
     "Title":"Rancang Bangun \"Chomical\": Game Tower Defense dengan Menerapkan Eksperimen Kimia Menggunakan Kerangka Kerja libGDX",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W2332903159"
-  },
-  {
-    "Title":"Learning Libgdx Game Development",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2265583259"
   },
   {
     "Title":"The development of \u201cI Sangging Lobangkara\u201d balinese folklore as an android based game",
@@ -33,7 +27,7 @@ const papers = {
   {
     "Title":"PEMBUATAN GAME \u2018MATH TASK\u2019 DENGAN METODE FUZZY TSUKAMOTO",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"LibGDX",
     "Link":"https:\/\/openalex.org\/W2781810165"
   },
   {
@@ -73,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-1500-5_2"
   },
   {
-    "Title":"Building a 3D game with LibGDX : learn how to build an exciting 3D game with LibGDX from scratch",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2612930499"
-  },
-  {
     "Title":"The Implementation of RPG Concept on Breakout Games Using LibGDX Framework",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -95,12 +83,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.15421\/40270636"
-  },
-  {
-    "Title":"Introduction to 3D Graphics and Games",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-3324-5_16"
   },
   {
     "Title":"The LibGDX Framework",
@@ -161,12 +143,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2767951225"
-  },
-  {
-    "Title":"Processo de desenvolvimento de um jogo digital para dispositivos m\u00f3veis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2772661699"
   },
   {
     "Title":"Android aplikacija logi\u010dke igre stabla i \u0161atori",

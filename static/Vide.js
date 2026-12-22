@@ -151,12 +151,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2621363307"
   },
   {
-    "Title":"Vide game editors and the choice of their business model",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3171945019"
-  },
-  {
     "Title":"Dickens and neurology",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -217,34 +211,16 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/iccicc46617.2019.9146041"
   },
   {
-    "Title":"\u201cPac-Man\u201d Mechanism for Moving Tiny Droplets",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1103\/physics.13.197"
-  },
-  {
     "Title":"Letter to the Editor in reply to: \u201cHardest-to-place kidney transplant outcomes in the United States\u201d (published in: Am J Transplant 2021; 21:3663-3672.)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/ajt.17043"
   },
   {
-    "Title":"Publications",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/crln.43.7.248"
-  },
-  {
     "Title":"Unveiling and Dedicating the Kinsman Monument",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17077\/0003-4827.2811"
-  },
-  {
-    "Title":"Emptiness Of Alternating Parity Tree Automata Using Games With Imperfect Information",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4293432954"
   },
   {
     "Title":"A Cooperative Game Approach to Integrated Healthcare",

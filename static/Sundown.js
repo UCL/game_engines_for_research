@@ -47,12 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1525\/california\/9780520267718.003.0003"
-  },
-  {
-    "Title":"On Account of Darkness: Shining Light on Race and Sport",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5406\/21558450.50.3.14"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.24043318"
   },
   {
-    "Title":"Development of the biomechanical system of the flax stem: Mutual game of primary and secondary growth",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.indcrop.2023.117979"
-  },
-  {
     "Title":"Promptable Game Models: Text-guided Game Simulation via Masked Diffusion Models",
     "Citations":39,
     "Game Engine - Actual":"Unknown",
@@ -55,15 +49,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/2072298.2071921"
   },
   {
-    "Title":"Group Theory: It's a SNAP",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5951\/mt.89.4.0342"
-  },
-  {
     "Title":"Snap & Play: Auto-Generated Personalized Find-the-Difference Game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/2668109"
   },
   {
@@ -83,12 +71,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2746465136"
-  },
-  {
-    "Title":"The tap clap and snap interactive challenge: An auditory feedback semi\u2010game to improve classroom engagement",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/medu.14334"
   },
   {
     "Title":"SNaP 2: The Evolution of a Board Game for Smart Nature Environments",
@@ -175,12 +157,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icdcs47774.2020.00060"
   },
   {
-    "Title":"Keeping an eye on the game: Eye gaze interaction with massively multiplayer online games and virtual communities for motor impaired users.",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1555521417"
-  },
-  {
     "Title":"`I'm gonna beat you!' SNAP!: an observational paradigm for assessing young children's disruptive behaviour in competitive play",
     "Citations":29,
     "Game Engine - Actual":"Unknown",
@@ -225,7 +201,7 @@ const papers = {
   {
     "Title":"The Development of Educational Application with Virtual Reality Placing Objects System Using Snap Zone Technology",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/dessert50317.2020.9125023"
   },
   {
@@ -241,22 +217,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/1501750.1501818"
   },
   {
-    "Title":"Detecting the Moment of Snap in Real-World Football Videos",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1609\/aaai.v27i2.18999"
-  },
-  {
     "Title":"Resource Rush: Towards An Open-Ended Programming Game",
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/bb48857.2019.8941215"
-  },
-  {
-    "Title":"Game Utilization and Performance Following RTP From ACL Reconstruction Does not Influence a Subsequent Second ACL Injury in National Football League Players",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.asmr.2021.07.002"
   },
   {
     "Title":"A Lightweight Game Jam Model to Evoke High School Girls' Talent in Computing",
@@ -297,7 +261,7 @@ const papers = {
   {
     "Title":"Game Development-Based Learning Approach to Teaching Programming in Upper Secondary Education: A Case Study",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Snap!",
     "Link":"https:\/\/doi.org\/10.55549\/epess.1381977"
   },
   {
@@ -317,18 +281,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-2740-3_8"
-  },
-  {
-    "Title":"What Does a Policy Network Learn After Mastering a Pong Game?",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-69456-6_18"
-  },
-  {
-    "Title":"Comparison of abundance and diversity of small mammals between the Wooded Grassland and Primary Forest in Pande Game Reserve, Tanzania",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48350\/151085"
   },
   {
     "Title":"Functional game programming in Java-based CS1",
@@ -359,12 +311,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-349-24986-2_4"
-  },
-  {
-    "Title":"Why people snap : an exploratory study of QR code marketing in Singapore.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2525977792"
   },
   {
     "Title":"THE INNER GAME OF LIFE",
@@ -415,12 +361,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3195480215"
   },
   {
-    "Title":"Some Lessons",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-94-010-0726-9_6"
-  },
-  {
     "Title":"Increased Snap Counts Were Not Seen Prior to Lisfranc Injuries in the National Football League",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -469,12 +409,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7131602711"
   },
   {
-    "Title":"Interactive Augmented Reality Game Development Using Lens Studio",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55041\/ijsrem60773"
-  },
-  {
     "Title":"A feasibility trial of digital game intervention in Chinese children vulnerable to ADHD",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -485,12 +419,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.32975741"
-  },
-  {
-    "Title":"Designing A Board Game For Early Detection Of Attention Deficit Hyperactivity Disorder (ADHD) Symptoms Among Kindergarten Students At Eka Dharma Surabaya",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37676\/jhph.v4i4.12178"
   },
   {
     "Title":"Feasibility, Safety, and Preliminary Outcome of Focus Run, a Game-Based Digital Therapeutic for Children with ADHD: A Prospective Single-Arm Pilot Study (Preprint)",

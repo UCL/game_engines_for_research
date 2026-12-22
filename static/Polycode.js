@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.18500\/2311-0740-2025-20-4-48-456-465"
   },
   {
-    "Title":"Language Game in Ergonymic Nominations: Provocativeness and Emotional and Communicative Reception",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.15826\/qr.2023.1.787"
-  },
-  {
     "Title":"Sociocultural Aspects of the Perception of Language Game Polycode Texts in the Space of a Modern City",
     "Citations":9,
     "Game Engine - Actual":"Unknown",
@@ -37,28 +31,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.24224\/2227-1295-2022-11-8-166-184"
   },
   {
-    "Title":"VISUAL AND VERBAL PRECEDENCE AS AN AESTHETIC-EVALUATION MARKER IN USER GENERATED CONTENT",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47475\/2949-3390-2025-5-1-332-339"
-  },
-  {
-    "Title":"Neologisms-hybrids in the texts of modern media communication",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21638\/spbu22.2022.303"
-  },
-  {
     "Title":"\u041a\u0430\u0440\u0442\u0443\u0448\u0438\u043d\u0430 \u0415.\u0410. \u0421\u0435\u043c\u0430\u043d\u0442\u0438\u043a\u0430 \u0430\u043d\u0433\u043b\u0438\u0446\u0438\u0437\u043c\u043e\u0432 \u0432 \u0440\u0443\u0441\u0441\u043a\u043e\u043c \u044f\u0437\u044b\u043a\u0435 \u0432 \u0430\u0441\u043f\u0435\u043a\u0442\u0435 \u044f\u0437\u044b\u043a\u043e\u0432\u043e\u0439 \u0438\u0433\u0440\u044b",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7256\/2454-0749.2018.3.26654"
-  },
-  {
-    "Title":"\u201cBe Aware of Dogs!\u201d in Context of Post-Folklore Linguistics",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24224\/2227-1295-2022-11-5-226-242"
   },
   {
     "Title":"Polycode Essence of Postmodern Comic Literary Text",
@@ -71,12 +47,6 @@ const papers = {
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.29025\/2079-6021-2022-3-183-195"
-  },
-  {
-    "Title":"CHESS NOTATION IN A POLYCODE TEXT (BASED ON THE GERMAN LANGUAGE)",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21638\/spbu33.2022.108"
   },
   {
     "Title":"Quiz show as a hybrid genre of media discourse",
@@ -191,12 +161,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.12737\/2587-9103-2026-15-5-86-95"
-  },
-  {
-    "Title":"\u041f\u043e\u043b\u0438\u043a\u043e\u0434\u043e\u0432\u043e\u0441\u0442\u044c \u0438\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0442\u0435\u043a\u0441\u0442\u0430 \u043a\u0430\u043a \u044f\u0432\u043b\u0435\u043d\u0438\u0435 \u0441\u0438\u043d\u043a\u0440\u0435\u0442\u0438\u0437\u043c\u0430",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7247362893"
   },
   {
     "Title":"Television Propaganda Infotainment: Conceptual and Pragmastylistic Dominants",

@@ -31,22 +31,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0415-3_5"
   },
   {
-    "Title":"An Introduction to Game Design: Game Design Concepts, Genres, Engines, and Techniques",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-0973-8_4"
-  },
-  {
     "Title":"Utveckling av terr\u00e4ng och partikeleffekter med Lightweight Java Game Library (LWJGL)",
     "Citations":0,
     "Game Engine - Actual":"LWJGL",
     "Link":"https:\/\/openalex.org\/W1529265153"
-  },
-  {
-    "Title":"Plo\u0161inov\u00e1 sk\u00e1kac\u00ed hra v prost\u0159ed\u00ed Internetu",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2736538244"
   },
   {
     "Title":"RAZVOJ IGRE S LWJGL BIBLIOTEKOM",

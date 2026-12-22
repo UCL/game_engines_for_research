@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"3D Game Editor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Nebula Device",
     "Link":"https:\/\/openalex.org\/W7135512287"
   },
   {
@@ -13,27 +13,15 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W655458534"
   },
   {
-    "Title":"Una propuesta para gamificar paso a paso sin olvidar el curr\u00edculum: modelo Edu-Game",
-    "Citations":64,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47197\/retos.v0i39.76808"
-  },
-  {
     "Title":"Nebula: Reliable Low-latency Video Transmission for Mobile Cloud Gaming",
     "Citations":54,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/3485447.3512276"
   },
   {
-    "Title":"The helium shell game - Nonradial g-mode instabilities in hydrogen-deficient planetary nebula nuclei",
-    "Citations":56,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/184701"
-  },
-  {
     "Title":"O RPG Digital como forma de Divulgar o Patrim\u00f4nio Hist\u00f3rico-Cultural do Munic\u00edpio de Quixad\u00e1",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames.2024.240343"
   },
   {
@@ -55,22 +43,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2890525474"
   },
   {
-    "Title":"Prostate cancer",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1136\/bmj.325.7365.664\/a"
-  },
-  {
     "Title":"Cover Picture: Redox\u2010Responsive Porphyrin\u2010Based Molecular Tweezers (Chem. Eur. J. 25\/2012)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/chem.201290101"
-  },
-  {
-    "Title":"The Opening Chapters of Nelson Estupinan Bass's Last Novel, Al Norte De Dios [Lucifer: The Other Son of God]",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W211395447"
   },
   {
     "Title":"Ethic Issues in Ender's Game",
@@ -103,28 +79,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/978-1-60960-613-8.ch008"
   },
   {
-    "Title":"Language Worlds: Empire and Undoing in Heaven\u2019s Vault",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7551\/mitpress\/13856.003.0008"
-  },
-  {
     "Title":"Perspectives",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/9781846157059.002"
-  },
-  {
-    "Title":"Woman-child",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/45225581"
-  },
-  {
-    "Title":"Between Science and Society: Charting the Space of Science Fiction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/style.57.3.0408"
   },
   {
     "Title":"From How Do You Do, Dolores",
@@ -137,12 +95,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7120367533"
-  },
-  {
-    "Title":"Wave Pools in France: Controversies Within Localised Political Fields",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-032-09377-6_2"
   },
   {
     "Title":"Nebula of chaos: a didactic proposal to approach the law of universal gravitation through a board game",

@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/medsci14030395"
   },
   {
-    "Title":"Flow and enjoyment beyond skill-demand balance: The role of game pacing curves and personality",
-    "Citations":104,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s11031-016-9549-7"
-  },
-  {
     "Title":"Recommender Systems for Online Video Game Platforms: the Case of STEAM",
     "Citations":85,
     "Game Engine - Actual":"Unknown",
@@ -93,7 +87,7 @@ const papers = {
   {
     "Title":"Math Learning Environment with Game-Like Elements: An Experimental Framework",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/ijgbl.2012040106"
   },
   {
@@ -107,12 +101,6 @@ const papers = {
     "Citations":21,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/jsyst.2017.2702109"
-  },
-  {
-    "Title":"Game-based data offloading scheme for IoT system traffic congestion problems",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1186\/s13638-015-0418-y"
   },
   {
     "Title":"My Little Robot: User Preferences in Game Agent Customization",
@@ -147,14 +135,8 @@ const papers = {
   {
     "Title":"Game-Based Learning Design Optimized for Cognitive Load",
     "Citations":10,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-031-25102-3_20"
-  },
-  {
-    "Title":"Keep Talking and Nobody Explodes: using gamification of cognitive overload to teach leadership and psychology concepts",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1108\/jole-05-2024-0066"
   },
   {
     "Title":"PADANAN PINTAR: TOWARDS A GAME-BASED APPROACH FOR REGULATING SENSORY AND EMOTIONAL OVERLOAD IN CHILDREN WITH ASD",
@@ -213,7 +195,7 @@ const papers = {
   {
     "Title":"Info Overload: A Cooperative Evacuation Game",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2407.09559"
   },
   {
@@ -345,7 +327,7 @@ const papers = {
   {
     "Title":"The Influence of Child and Game Characteristics on the Learning Progress of a Serious Game Stimulating Number Sense",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2513180603"
   },
   {
@@ -373,22 +355,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/ehjci\/jez319.101"
   },
   {
-    "Title":"Non-Cooperative MDS Coding Game In CSMA Wireless Networks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2010.05280"
-  },
-  {
     "Title":"Research of New Cloud Agent Game Model",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.23919\/ccc52363.2021.9550369"
-  },
-  {
-    "Title":"Panic Room: Experiencing Overload and Having Fun in the Process",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-07788-8_23"
   },
   {
     "Title":"Retaining Expert Knowledge: What to Keep in an Age of Information Overload",
@@ -451,12 +421,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.20264795"
   },
   {
-    "Title":"Workload-Oriented Computation Offloading Game for UAV-Assisted Mobile Edge Computing: A Game-Theoretic Approach",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/jiot.2026.3703809"
-  },
-  {
     "Title":"Mastering the Game: How Level Structure and Game Elements Shape Competency Acquisition",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -497,24 +461,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4684-5682-0_48"
-  },
-  {
-    "Title":"Determination of Multicast Routing Scheme for Traffic Overload in On-Line Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W798362492"
-  },
-  {
-    "Title":"An Educational Trading Card Game for a Medical Immunology Course",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/educsci15060768"
-  },
-  {
-    "Title":"Application of game theory and fictitious play in data placement",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icdfma.2008.4784417"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

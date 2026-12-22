@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"What Is Artificial Life Today, and Where Should It Go?",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/artl_e_00435"
-  },
-  {
     "Title":"INNOVATIONS: LSM Infomaster: A HyperCard CAI program on a Macintosh network",
     "Citations":5,
     "Game Engine - Actual":"Unknown",

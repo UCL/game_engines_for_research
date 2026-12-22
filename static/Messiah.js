@@ -37,22 +37,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/acprof:oso\/9780190255022.003.0001"
   },
   {
-    "Title":"Game Changer",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0740277512470934"
-  },
-  {
     "Title":"\u201cWhither Now and Why\u201d: Blackness and a Critical Thinking of Religious Studies in the 21st Century",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/rsr.17063"
-  },
-  {
-    "Title":"Reverend Albert Cleage Jr. and the Black Prophetic Tradition",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781978732957"
   },
   {
     "Title":"So Then They Are No More Twain, But One: An Exploration of Liminality",
@@ -85,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/41206150"
   },
   {
-    "Title":"\ud3ec\uc2a4\ud2b8\uc18c\ube44\uc5d0\ud2b8 \uc5ec\uc131\ubb38\ud559\uc5d0 \ub098\ud0c0\ub09c \uace0\ud1b5\uacfc \uad6c\uc6d0\uc758 \uc2dc\ud559",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2203987295"
-  },
-  {
     "Title":"\u904a\u6232\u8207\u5716\uff08\u5f62\uff09\u50cf\uff1a\u9ad8\u9054\u7f8e\u300a\u771f\u7406\u8207\u65b9\u6cd5\u300b\u4e4b\u85dd\u8853\u8a6e\u91cb\u5e95\u8a6e\u91cb",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -101,12 +83,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2268195502"
-  },
-  {
-    "Title":"THE MESSIAH OF WHITE HART LANE",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2280833451"
   },
   {
     "Title":"Revisiting Gabriel Knight. Troubled Hero and Unknowing Servant of the King of Kings",
@@ -205,18 +181,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7134533245"
   },
   {
-    "Title":"The Complex Character from the Perspective of Digital Game and Literature: Using Phainon in the Honkai: Star Rail as an Example",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54097\/0997gy87"
-  },
-  {
-    "Title":"The Messiah of Arrakis: the myth of the messianic figure in Frank Herbert's Dune (1965) and Dune: Messiah (1969)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7158430324"
-  },
-  {
     "Title":"Akarsz-e j\u00e1tszani? A gyermekj\u00e1t\u00e9k megjelen\u00edt\u00e9se Kosztol\u00e1nyi Dezs\u0151 k\u00f6lt\u00e9szet\u00e9ben \u00e9s a huszadik sz\u00e1zadi magyar irodalomban",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -251,12 +215,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7221579081"
-  },
-  {
-    "Title":"The Hundred Years' Trial: Law, Evolution, and the Long Shadow of Scopes v. Tennessee",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.56315\/pscf12-26gouzoules"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

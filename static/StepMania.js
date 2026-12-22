@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"The Effects of Haptics on Rhythm Dance Game Performance and Enjoyment",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"StepMania",
     "Link":"https:\/\/openalex.org\/W2916193500"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Adaptive System for StepMania 5 Students using Large Language Models",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"StepMania",
     "Link":"https:\/\/doi.org\/10.1109\/segah69272.2026.11653331"
   }
 ]}

@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/wlb3.01614"
   },
   {
-    "Title":"Cycles in voles and small game in relation to variations in plant production indices in Northern Sweden",
-    "Citations":117,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf00378761"
-  },
-  {
     "Title":"Infrared Scanning Techniques for Big Game Censusing",
     "Citations":84,
     "Game Engine - Actual":"Unknown",
@@ -43,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/00049158.1955.10675831"
   },
   {
-    "Title":"Data from: The effects of moose- and pine density on browsing damage in Swedish pine forests",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5061\/dryad.x3ffbg81f"
-  },
-  {
     "Title":"Winter habitat use by red and roe deer in pine-dominated forest",
     "Citations":64,
     "Game Engine - Actual":"Unknown",
@@ -59,18 +47,6 @@ const papers = {
     "Citations":33,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W127024747"
-  },
-  {
-    "Title":"Impact of environmental pollution on PCDD\/F and PCB bioaccumulation in game animals",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.envpol.2019.113159"
-  },
-  {
-    "Title":"Large game shooting in Thibet, the Himalayas, and northern India",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.46848"
   },
   {
     "Title":"USE OF DOGS TO REDUCE DAMAGE BY DEER TO A WHITE PINE PLANTATION",
@@ -187,12 +163,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.15942134"
   },
   {
-    "Title":"Game damage to forest trees",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17221\/2143-jfs"
-  },
-  {
     "Title":"Birds of the Kluane Game Sanctuary, Yukon Territory, and Adjacent Areas",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
@@ -203,12 +173,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2307\/1375821"
-  },
-  {
-    "Title":"A Tale of Big Game and Small Bugs",
-    "Citations":11,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1126\/science.285.5430.1022"
   },
   {
     "Title":"An Assessment of Antelope Browse Damage in a Pine Plantation and an Evaluation of Some Chemical Repellents",
@@ -253,12 +217,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2516818925"
   },
   {
-    "Title":"Lakota Hoops: Life and Basketball on Pine Ridge Indian Reservation",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.36019\/9781978804081"
-  },
-  {
     "Title":"Energetic Return Rates from Limber Pine Seeds",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -275,12 +233,6 @@ const papers = {
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14214\/sf.a9198"
-  },
-  {
-    "Title":"Development of the tree and shrub component and recovery techniques in a burnt pine forest, Castel Fusano, Rome",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3832\/efor0435-0040131"
   },
   {
     "Title":"VEGETAL RESPONSES AND BIG GAME VALUES AFTER THINNING REGENERATING LODGEPOLE PINE",
@@ -307,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/mpp.70018"
   },
   {
-    "Title":"Big Game Habitat Utilization in Noncommercially Thinned Ponderosa Pine in Custer State Park",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2585146145"
-  },
-  {
     "Title":"Simulating historical disturbance regimes and stand structures in old-forest ponderosa pine\/Douglas-fir forests",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -323,12 +269,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17221\/2179-jfs"
-  },
-  {
-    "Title":"Game Management of the wild ungulate populations in northeastern Poland",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W40313953"
   },
   {
     "Title":"Diversity and Ethnobotanical Importance of Pine Species from Sub-Tropical Forests, Azad Jammu and Kashmir",
@@ -359,12 +299,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W107220645"
-  },
-  {
-    "Title":"Observations of bears in relation to onset of the early big-game hunting and variations in pine cone production in Gardiner Ranger District, Montana",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W120883751"
   },
   {
     "Title":"Tending Spruce and Pine stands barked by game.",

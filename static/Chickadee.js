@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"A Winter Bird Community in Western New York",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/1931848"
-  },
-  {
-    "Title":"January Singing in the Black-Capped Chickadee",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/4080721"
-  },
-  {
     "Title":"Classical Spies: American Archaeologists with the OSS in World War II Greece",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -41,18 +29,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7209089751"
-  },
-  {
-    "Title":"Agroborealis, Vol. 39, No. 1 (Summer 2007)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209741822"
-  },
-  {
-    "Title":"Wild northern scenes; or, Sporting adventures with the rifle and the rod",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.25315"
   },
   {
     "Title":"Studying Native North American Literature: Nature\/Land Relationships and Native (Ojibwe) Ecologue in Louise Erdrich's Birchbark House Series",

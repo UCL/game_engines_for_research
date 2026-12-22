@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"ATTRACTING STORED OCTOPUS SPERM",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1242\/jeb.089359"
-  },
-  {
     "Title":"P(r)ose of Pain",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

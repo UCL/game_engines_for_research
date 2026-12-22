@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/00150517.1976.12430540"
   },
   {
-    "Title":"Through-the-needle microforceps biopsy: a powerful tool but for selected patients",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1055\/a-1243-0545"
-  },
-  {
     "Title":"EUS is trending!",
     "Citations":9,
     "Game Engine - Actual":"Unknown",

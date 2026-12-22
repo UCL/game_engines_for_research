@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Electromagnetic field visualization in virtual reality",
     "Citations":28,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1119\/1.5080224"
   },
   {

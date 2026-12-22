@@ -141,7 +141,7 @@ const papers = {
   {
     "Title":"PEMBUATAN GAME EDUKASI PENGOLAHAN SAMPAH DENGAN APLIKASI CONSTRUCT",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct",
     "Link":"https:\/\/openalex.org\/W3129768644"
   },
   {
@@ -273,13 +273,13 @@ const papers = {
   {
     "Title":"Using Cognitive Affective Interaction Model to Construct On-Line Game for Creativity",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/11736639_52"
   },
   {
     "Title":"Pengembangan Game Edukasi Untuk Anak Usia Dini Berbasis Mobile Menggunakan Construct 2",
     "Citations":15,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.32736\/sisfokom.v10i2.1140"
   },
   {
@@ -297,7 +297,7 @@ const papers = {
   {
     "Title":"Pengembangan Pengembangan Game Edukasi Berbasis Deep Learning Berbantuan Construct 3 di Sekolah Menengah Atas pada Materi Laju Reaksi",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.21009\/jrpk.152.10"
   },
   {
@@ -405,7 +405,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Kuis Berbasis Android Menggunakan Construct 2",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/doi.org\/10.35969\/inotek.v3i1.295"
   },
   {
@@ -423,7 +423,7 @@ const papers = {
   {
     "Title":"RANCANG BANGUN GAME PETUALANGAN SAVE ORANGUTAN BERBASIS ANDROID MENGGUNAKAN CONSTRUCT 2Build Design Adventure Game Save Orangutan Based on Android Using Construct 2",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W3189003893"
   },
   {
@@ -455,12 +455,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2391186009"
-  },
-  {
-    "Title":"PEMBUATAN GAME PINGUIN IN ACTION MENGGUNAKAN CONSTRUCT 2 BERBASIS HTML5",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2467460001"
   },
   {
     "Title":"Implementasi Interface, Scoring dan Timing Pada Game Menggunakan Game Engine Construct 2 (Studi Kasus: Game Cookurubukan)",
@@ -545,12 +539,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31004\/riggs.v4i2.1886"
-  },
-  {
-    "Title":"Aplikasi Game 2D Menggunakan Construct 3 Berbasis Android",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.58794\/santi.v5i2.794"
   },
   {
     "Title":"The Ordinal Annotation Game: How Construct Abstraction Shapes Crowdsourced Consensus",

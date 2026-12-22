@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/educsci15020112"
   },
   {
-    "Title":"The Design and Implementation of a Successful General Game Playing Agent",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W95097286"
-  },
-  {
     "Title":"The Structure of Games",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
@@ -51,7 +45,7 @@ const papers = {
   {
     "Title":"MSQUASH - An Exergame using the Playstation Move Controller",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.5220\/0003916304800484"
   },
   {
@@ -189,20 +183,14 @@ const papers = {
   {
     "Title":"Application of Image Recognition Technique in 3D-RPG Game Development",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2386431833"
   },
   {
     "Title":"Research Based on OGRE Particle System Rendering of Fireworks",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2394479215"
-  },
-  {
-    "Title":"An ethno1ogical study of the origin of hifukume",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5432\/jjpehss.kj00003392875"
   },
   {
     "Title":"SahinSim: a flight simulator for end-game simulations",
@@ -243,7 +231,7 @@ const papers = {
   {
     "Title":"Research of Battlefield Visualization Shadow Effects on Ogre",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-27287-5_78"
   },
   {

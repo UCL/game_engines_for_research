@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/1384271.1384338"
   },
   {
-    "Title":"XNA 3.0 Game Programming Recipes",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1856-2"
-  },
-  {
     "Title":"Microsoft XNA Unleashed: Graphics and Game Programming for Xbox 360 and Windows",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
@@ -23,12 +17,6 @@ const papers = {
     "Citations":14,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-1818-0"
-  },
-  {
-    "Title":"Microsoft XNA Game Studio 3.0 Unleashed",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W119902707"
   },
   {
     "Title":"Object Oriented Design through game development in XNA",
@@ -135,7 +123,7 @@ const papers = {
   {
     "Title":"Game Architecture for Business Simulation Games in XNA: The VTeam case",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W2184841446"
   },
   {
@@ -155,12 +143,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2744716632"
-  },
-  {
-    "Title":"Game Development with MonoGame: Build a 2D Game Using Your Own Reusable and Performant Game Engine",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-7771-3"
   },
   {
     "Title":"PENGEMBANGAN GAME BERBASIS PENGETIKAN DENGAN MENGGUNAKAN XNA GAME STUDIO",
@@ -253,22 +235,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2596947229"
   },
   {
-    "Title":"Tvorba hry v XNA game Studiu",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2788611184"
-  },
-  {
     "Title":"Introduction to Programming Through Game Development Using Microsoft Xna Game Studio",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2911770656"
-  },
-  {
-    "Title":"XNA 3.1 Game Development for Teens",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2913471946"
   },
   {
     "Title":"Video game development with 3D Studio Max and the XNA framework",
@@ -369,7 +339,7 @@ const papers = {
   {
     "Title":"Distributed Rendering for Interactive Multi-screen Visualization Environments Based on XNA Game Studio",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-38803-3_1"
   },
   {
@@ -487,12 +457,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2916998032"
   },
   {
-    "Title":"DirectX+XNA 3D\u30d7\u30ed\u30b0\u30e9\u30df\u30f3\u30b0\u5165\u9580 : 3D\u30d7\u30ed\u30b0\u30e9\u30df\u30f3\u30b0\u306e\u57fa\u790e(DirectX)\u3068\u5fdc\u7528(XNA)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W419959265"
-  },
-  {
     "Title":"Networking in XNA 2.0",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -509,12 +473,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3220-9_8"
-  },
-  {
-    "Title":"XNA Framework for Games and Applications",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3937-6_8"
   },
   {
     "Title":"\u30b2\u30fc\u30e0\u4f5c\u308a\u3067\u5b66\u3076Visual C# 2008\u5165\u9580 : XNA Game Studio 3.0\u5bfe\u5fdc",

@@ -5,12 +5,6 @@ const papers = {
     "Citations":18,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2951974374"
-  },
-  {
-    "Title":"Folding, Funding and Phyre - a tool-building quest to solve one of the biggest problems in science.",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22541\/au.151066669.93803977"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

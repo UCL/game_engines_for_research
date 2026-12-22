@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"A Novel Unity-based Realizer for the Realization of Conversational Behavior on Embodied Conversational Agents",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2780246870"
   },
   {
@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"CarDriver: Using Python and Panda3D to contruct a virtual environment for teaching driving",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Panda3D",
     "Link":"https:\/\/openalex.org\/W1849048310"
   },
   {

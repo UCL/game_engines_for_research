@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Masculine Pleasures as Normalized Practices: Character Design in the Video Game Industry",
-    "Citations":75,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/15554120211034760"
-  },
-  {
     "Title":"Electrocardiograms You Need to Know: Tricyclic Antidepressant Toxicity",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -93,7 +87,7 @@ const papers = {
   {
     "Title":"Social interaction and gamification with youth at risk of social exclusion: The technological approach of the Keystone project",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1016\/j.entcom.2022.100502"
   },
   {

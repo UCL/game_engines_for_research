@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Game-based learning with role-playing elements using RPG Maker MZ",
     "Citations":28,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.4995\/msel.2023.18975"
   },
   {
@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Development of a Game-Based Test Instrument Using RPG Maker MZ Software on Exponential Functional Materials",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker MZ",
     "Link":"https:\/\/doi.org\/10.7753\/ijcatr1201.1001"
   },
   {

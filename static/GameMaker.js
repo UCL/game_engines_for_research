@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"2D Game Editor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7135727172"
   },
   {
@@ -79,15 +79,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-642-03737-5_22"
   },
   {
-    "Title":"Story Mode: The Creative Writer\u2019s Guide to Narrative Video Game Design",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781350301405"
-  },
-  {
     "Title":"Game Changers: Everyday Gamemakers and the Development of the Video Game Industry",
     "Citations":69,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker, Unity, Construct 2",
     "Link":"https:\/\/openalex.org\/W2919378903"
   },
   {
@@ -99,7 +93,7 @@ const papers = {
   {
     "Title":"Games as an Artistic Medium: Investigating Complexity Thinking in Game-Based Art Pedagogy",
     "Citations":44,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.1080\/00393541.2013.11518915"
   },
   {
@@ -117,7 +111,7 @@ const papers = {
   {
     "Title":"The playful and reflective game designer",
     "Citations":20,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W2439968854"
   },
   {
@@ -153,13 +147,13 @@ const papers = {
   {
     "Title":"GameMath! Embedding Secondary Mathematics into a Game-making Curriculum",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.18260\/1-2--21418"
   },
   {
     "Title":"Learning and practicing decision structures in a game",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W2237946641"
   },
   {
@@ -177,7 +171,7 @@ const papers = {
   {
     "Title":"GAMEMAKER AS AN INSTRUMENT TO CREATE EDUCATIONAL RESOURCES BASED ON GAME ELEMENTS",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.21125\/edulearn.2020.1114"
   },
   {
@@ -233,18 +227,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.16923\/reb.v13i2.579"
-  },
-  {
-    "Title":"Pembuatan Game Tebak Tokoh Indonesia Berbasis Android Menggunakan Unity 3D",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2309344216"
-  },
-  {
-    "Title":"Mudah Membuat Game Profesional dengan Game Maker",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2568032050"
   },
   {
     "Title":"MOLOCH: Developing a German Expressionist Puzzle Game",
@@ -303,7 +285,7 @@ const papers = {
   {
     "Title":"Rancang Bangun Game Tema Sejarah Perjuangan Indonesia",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.22441\/fifo.2022.v14i2.006"
   },
   {
@@ -411,7 +393,7 @@ const papers = {
   {
     "Title":"Including serious games in the classroom",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W1590835186"
   },
   {
@@ -431,12 +413,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2373-4_14"
-  },
-  {
-    "Title":"Days are Numbered: Technical Report",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2805546913"
   },
   {
     "Title":"Talking to Your Server",
@@ -495,13 +471,13 @@ const papers = {
   {
     "Title":"Gamifying Introductory Programming: A Case Study of Planet Panic",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.21203\/rs.3.rs-7494093\/v1"
   },
   {
     "Title":"An Educational Videogame for a University-Level Introductory Programming Course",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.4018\/979-8-3373-4657-1.ch005"
   },
   {
@@ -531,13 +507,13 @@ const papers = {
   {
     "Title":"Designing an Interactive Educational Game for Class IV Students of Cahaya Azhari Primary School",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W7220062499"
   },
   {
     "Title":"eAnneMator: a Serious Game for Training Schoolchildren in Cardiopulmonary Resuscitation (Preprint)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/doi.org\/10.2196\/preprints.115707"
   },
   {

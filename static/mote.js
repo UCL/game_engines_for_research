@@ -61,12 +61,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1111\/josl.12248"
   },
   {
-    "Title":"Effects of humans and large carnivores on the survival of black\u2010backed jackals",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/aje.12742"
-  },
-  {
     "Title":"Autoethnography, Phenomenology and Hermeneutics",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
@@ -87,7 +81,7 @@ const papers = {
   {
     "Title":"Sensorium games: usability considerations for pervasive gaming",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/1085313.1085347"
   },
   {
@@ -147,7 +141,7 @@ const papers = {
   {
     "Title":"Learning through Virtual Environment",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.35940\/ijeat.f1062.0886s219"
   },
   {
@@ -199,12 +193,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1196495751"
   },
   {
-    "Title":"Game Theoretic Power Allocation for Sparsely Distributed Clusters of Wireless Sensor Networks",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W134546509"
-  },
-  {
     "Title":"\uc601\uc6c5\uc18c\uc124 \u3008\uc720\ucda9\ub82c\uc804\u3009\uc758 \uac8c\uc784 \uc2a4\ud1a0\ub9ac\ud154\ub9c1 \uc5f0\uad6c",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -241,18 +229,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2942088380"
   },
   {
-    "Title":"FAVORITE GAME OU A POESIA N\u00c3O CABE MAIS DENTRO DA VULVA DO POEMA",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22456\/2238-8915.97035"
-  },
-  {
-    "Title":"The mote in our neighbor's eye",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3087675658"
-  },
-  {
     "Title":"Projeto Pula-Carrapato: o jogo digital como forma de di\u00e1logo para a preven\u00e7\u00e3o em sa\u00fade de um p\u00fablico infantojuvenil",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -275,12 +251,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1111\/j.1540-6563.2001.tb01480.x"
-  },
-  {
-    "Title":"Book Reviews",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/07075332.1989.9640516"
   },
   {
     "Title":"The Exploration in Choice of Rural Pension Mode for the Elderly by Using Game Theory",
@@ -323,18 +293,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7236965616"
-  },
-  {
-    "Title":"Prosocial som metode for \u00e5 \u00f8ke psykologisk fleksibilitet",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7236969523"
-  },
-  {
-    "Title":"Hvorfor snakker alle om heterofile kvinner n\u00e5r de diskuterer den nye skeive hit-serien Heated Rivalry?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7238973812"
   },
   {
     "Title":"A strategy analysis of Nintendo - Executive summary",

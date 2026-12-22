@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/00000441-184907000-00100"
   },
   {
-    "Title":"The Sugar Daddy Game: How Wealthy Investors Change Competition in Professional Team Sports",
-    "Citations":72,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1628\/jite-2011-0002"
-  },
-  {
     "Title":"Introduction of the Sugar Glider, Petaurus breviceps, into Re-established Forest of the Tower Hill State Game Reserve, Vic.",
     "Citations":54,
     "Game Engine - Actual":"Unknown",
@@ -43,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jneb.2019.05.433"
   },
   {
-    "Title":"The Sugar-Pie Game: The Case of Non-Conforming Expectations",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/mel-2013-0017"
-  },
-  {
     "Title":"Sugar beets still in the game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -63,7 +51,7 @@ const papers = {
   {
     "Title":"Hybrid Game for dealing with changes in blood sugar level of children with Diabetes",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3048956108"
   },
   {
@@ -151,15 +139,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.gerinurse.2025.103579"
   },
   {
-    "Title":"Is there another player in the game of Rubisco regulation?",
-    "Citations":41,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/jxb\/46.special_issue.1245"
-  },
-  {
     "Title":"Narrative and Content Combine in a Learning Game for Virtual Heritage",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.15496\/publikation-3315"
   },
   {
@@ -207,7 +189,7 @@ const papers = {
   {
     "Title":"Building an education ecology on serious game design and development for the One Laptop Per Child and Sugar platforms: A service learning course builds a base for peer mentoring, Cooperative Education internships and sponsored research",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icegic.2010.5716882"
   },
   {
@@ -215,12 +197,6 @@ const papers = {
     "Citations":12,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1017\/s0030605300028544"
-  },
-  {
-    "Title":"Wild boar, Turkey\u2019s most sought-after big game",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1582152818"
   },
   {
     "Title":"Effect of Functional Strategies on Competitiveness of Sugar Industry in Western Kenya",
@@ -259,12 +235,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icalt.2019.00017"
   },
   {
-    "Title":"A \"Game Semantical\" Intuitionistic Realizability Validating Markov's Principle",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4230\/lipics.types.2013.24"
-  },
-  {
     "Title":"Do Dietary Patterns Differ with Video Game Usage in College Men?",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -285,7 +255,7 @@ const papers = {
   {
     "Title":"The Human Gut Game",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1525\/abt.2023.85.2.106"
   },
   {
@@ -323,12 +293,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.22004\/ag.econ.123762"
-  },
-  {
-    "Title":"Game Speed Industrial Revolution: the Ghost of Henry Ford Rises Again",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1581998798"
   },
   {
     "Title":"Impacts of U.S. Sugar Policy and the North American Free Trade Agreement in North American Sugar Containing Products",
@@ -371,12 +335,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2429812939"
-  },
-  {
-    "Title":"Winning the Sports Nutrition Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3004420689"
   },
   {
     "Title":"An Analysis of the Changes in Blood Sugar and Blood Lactate Concentration Before and After the Game in College Volleyball Players: Focused on the Changes by Position",
@@ -427,22 +385,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9780203154618-18"
   },
   {
-    "Title":"High risk pesticides in sugar beet protection",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2298\/zmspn0610157s"
-  },
-  {
     "Title":"DEVELOPMENT OF KOKAI SUGAR LEARNING MEDIA \"GAME OF LADDER SNAKE AND MAGIC BOX\" FOR CLASS XI HIGH SCHOOL",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.35457\/josar.v5i1.1738"
-  },
-  {
-    "Title":"Differences in Blood Sugar Response After Giving Cane Sugar and Palm Sugar on Submaximal Physical Activity: a Literature Study",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.55927\/eajmr.v4i3.50"
   },
   {
     "Title":"HOW CHANGINGING IN BLOOD SUGAR FROM PERSON TO PERSON IMPART INTEREST OF A PERSON FOR PLAYING BADMINTON GAME",

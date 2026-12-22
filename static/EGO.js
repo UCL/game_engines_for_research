@@ -19,18 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.jesp.2014.04.004"
   },
   {
-    "Title":"The Effects of Ego Identity and Partner Perception on a Prisoner's Dilemma Game",
-    "Citations":55,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00224545.1970.9919936"
-  },
-  {
-    "Title":"Does Self-Control Foster Generosity? Evidence from Ego Depleted Children",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.socec.2020.101652"
-  },
-  {
     "Title":"Game Projection and Robustness for Game-Theoretic Autonomous Driving",
     "Citations":12,
     "Game Engine - Actual":"Unknown",
@@ -133,24 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1353\/plo.2013.0009"
   },
   {
-    "Title":"\u201cGame Over, Man. Game Over\u201d: Understanding the Limitations of Ego-Centric Videogame Design and Analysis Through Adaptation of Alien",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2585067338"
-  },
-  {
-    "Title":"The Disparity of Reality Ego-identity and Cyber Ego-identity in Adolescent's Internet Game Addiction",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2992779709"
-  },
-  {
-    "Title":"To Become a 'Game Ego': On the phenomenological experience of being 'in game'",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3195658063"
-  },
-  {
     "Title":"The effect of ego-threat on decision-making in the ultimatum bargaining game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -181,22 +151,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1075\/hcp.81.09brd"
   },
   {
-    "Title":"Growth of Ego and Variation of Interrelation by The Intermediary of Squiggle Game in School Refusal",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7126008568"
-  },
-  {
     "Title":"Game in progress : virtuelle R\u00e4ume und Gemeinschaften am Beispiel von \"Ego-Shooter-Games\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5169\/seals-1103575"
-  },
-  {
-    "Title":"The Role of Parental Phubbing and Ego-Resilience in Adolescents\u2019 Tendency Toward Digital Game Addiction: A Neural Network Approach",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22098\/jpc.2025.18185.1341"
   },
   {
     "Title":"A Real-Time Game Theoretic Planner for Autonomous Two-Player Drone Racing",
@@ -253,22 +211,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3724\/sp.j.1041.2014.00841"
   },
   {
-    "Title":"Detecting Alter Ego Accounts using Social Media Mining",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.29207\/resti.v7i3.4919"
-  },
-  {
     "Title":"Task-involved versus Ego-Involved: Motivating children to exercise in a pervasive exergame",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/percomw.2011.5766922"
-  },
-  {
-    "Title":"An Introduction to Compatibility Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1142\/s1793005727500621"
   },
   {
     "Title":"Back translation reliability of TEOSQ in team game, individual game and gender category",
@@ -301,12 +247,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/036215379202200403"
   },
   {
-    "Title":"Study on Features of Software Cyborg in the Virtual Game -PS4 ocusing  Game-",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7230\/koscas.2015.41.279"
-  },
-  {
     "Title":"Study on environmental serious game design from the game UI\/UX",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -333,14 +273,8 @@ const papers = {
   {
     "Title":"Reflection and Expression in an Ego-Shooter Environment",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W1492105221"
-  },
-  {
-    "Title":"Graduate school: the board game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0960-9822(02)00402-5"
   },
   {
     "Title":"Vision based motion estimation method using Ego-Exo cameras",
@@ -397,18 +331,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4018\/978-1-7998-4087-9.ch005"
   },
   {
-    "Title":"The Ego that Dedicated to Freedom in the Poetic World of Bui Giang",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3202118686"
-  },
-  {
-    "Title":"Masters of the game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9781315641782-27"
-  },
-  {
     "Title":"Ego Depletion Decreases Trust in Economic Decision Making",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -421,28 +343,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003352600-7"
   },
   {
-    "Title":"3. Pierrot\/Lorca: Alter Ego for a Young Poet",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1515\/9781782045427-006"
-  },
-  {
     "Title":"Artificial Intelligence: The Misunderstood Game Determinism of the Indeterministic \u201cGame\u201d",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.54664\/xpzf4570"
-  },
-  {
-    "Title":"Federated Learning Incentive Mechanism Based on User Ego-Drive",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-44947-5_39"
-  },
-  {
-    "Title":"Does ego-depletion impair the ability to identify a self-control conflict?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54014\/4rgx-xnse"
   },
   {
     "Title":"Design and Game Thinking",
@@ -455,12 +359,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781003675099-16"
-  },
-  {
-    "Title":"Kdyby \u017eivot byl videohrou: hern\u00ed styl z perspektivy ego integrity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135697777"
   },
   {
     "Title":"The great Game",

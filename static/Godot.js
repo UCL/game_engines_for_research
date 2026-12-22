@@ -39,13 +39,13 @@ const papers = {
   {
     "Title":"Godot Reinforcement Learning Agents",
     "Citations":27,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2112.03636"
   },
   {
     "Title":"Implementasi Algoritma Fisher-Yates Shuffle Pada Game Edukasi Aksara Jawa Menggunakan Godot Engine",
     "Citations":19,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.30646\/tikomsin.v10i1.603"
   },
   {
@@ -103,12 +103,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.29303\/dielektrika.v10i2.345"
   },
   {
-    "Title":"PEMBUATAN STRATEGY GAME \u201cFRONTIER OF HELL\u201d MENGGUNAKAN GODOT GAME ENGINE",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24912\/jsstk.v1i2.31035"
-  },
-  {
     "Title":"CST-Godot: Bridging the Gap Between Game Engines and Cognitive Agents",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -159,7 +153,7 @@ const papers = {
   {
     "Title":"Aplikasi Game Edukasi ABC Space Typing menggunakan Godot Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.47047\/ct.v9i1.104"
   },
   {
@@ -167,18 +161,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3182174517"
-  },
-  {
-    "Title":"Godot Engine Game Development in 24 Hours, Sams Teach Yourself: The Official Guide to Godot 3.0 by Ariel Manzur & George Marques Programming",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3199246771"
-  },
-  {
-    "Title":"Godot Fundamentals",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-5908-5_2"
   },
   {
     "Title":"Why Learn Programming with the Godot Game Engine?",
@@ -203,12 +185,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7112049239"
-  },
-  {
-    "Title":"2D Platforming Game in Godot",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7112977714"
   },
   {
     "Title":"The implementation of procedural generation in puzzle adventure game development using godot engine",
@@ -265,12 +241,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7197083019"
   },
   {
-    "Title":"A platformer game in Godot engine",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198266123"
-  },
-  {
     "Title":"Turn based role playing game in Godot engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -285,7 +255,7 @@ const papers = {
   {
     "Title":"Development of an Educational 3D Video Game in the Godot Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7213571222"
   },
   {
@@ -299,12 +269,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7223453241"
-  },
-  {
-    "Title":"The process of 3D computer game development using Blender and Godot",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7224976299"
   },
   {
     "Title":"DESENVOLVIMENTO DE JOGOS UTILIZANDO A PLATAFORMA GODOT",
@@ -339,7 +303,7 @@ const papers = {
   {
     "Title":"Implementasi Finite State Machine dan Fisher-Yates Shuffle pada Game Platformer 2D Edukasi Berbasis Godot Engine",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.58602\/jaiti.v4i3.292"
   },
   {
@@ -363,7 +327,7 @@ const papers = {
   {
     "Title":"Capabilities of the Open-Source Godot Engine in Game Development Compared to Unity and Unreal Engine",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot, Unity, Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7132975592"
   },
   {
@@ -377,12 +341,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.35784\/jcsi.5428"
-  },
-  {
-    "Title":"Writing Shaders in Godot",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4457-9_18"
   },
   {
     "Title":"Getting to Know Godot",
@@ -435,7 +393,7 @@ const papers = {
   {
     "Title":"Adaptive Swarm Clustering Algorithm for Game AI Based on Reinforcement Learning Godot and Particle Swarm Optimization (RLGPSO)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.22219\/kinetik.v11i2.2480"
   },
   {
@@ -471,13 +429,13 @@ const papers = {
   {
     "Title":"IMPLEMENTATION OF GAME-BASED ENGLISH LEARNING FOR JUNIOR HIGH SCHOOL STUDENTS USING GODOT ENGINE 4",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.31851\/2fjhmj61"
   },
   {
     "Title":"Vergleichende Betrachtung der VR-Multiplayer Entwicklung in den Echtzeit-Game-Engines Unreal vs Godot",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot, Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7204743702"
   },
   {
@@ -507,7 +465,7 @@ const papers = {
   {
     "Title":"Perancangan Game Edukasi Kebersihan Lingkungan 2D Side-Scrolling Berbasis Godot Engine dengan Metode MDLC",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/openalex.org\/W7225685583"
   },
   {
@@ -519,7 +477,7 @@ const papers = {
   {
     "Title":"Pengembangan Game 3D Menggunakan Godot Engine: Pipeline Desain, Implementasi Gameplay, dan Otomatisasi Build",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Godot",
     "Link":"https:\/\/doi.org\/10.63447\/jikti.v4i1.2152"
   },
   {

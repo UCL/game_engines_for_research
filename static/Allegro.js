@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5753\/cbie.sbie.2016.1311"
   },
   {
-    "Title":"Game programming using the Allegro libraries",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1492882724"
-  },
-  {
     "Title":"GAME DOMINO JARINGAN MENGGUNAKAN DEV C",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -25,28 +19,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2941144335"
   },
   {
-    "Title":"A Brief Analysis of Brahms Violin Concerto in D Major, Op.77",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32629\/asc.v4i2.1459"
-  },
-  {
-    "Title":"Concert recording 1998-03-06",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7209231585"
-  },
-  {
     "Title":"ANALISIS TEKNIK DALAM LAGU ROMANCE DE AMOUR PADA INSTRUMEN GITAR KLASIK",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7220128268"
-  },
-  {
-    "Title":"Leonardo Gallery: Experiments in Art, Access and Technology",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/leon_a_02503"
   },
   {
     "Title":"Tinjauan Permainan Kesenian Irama Minang (KIM) Sebagai Budaya Masyarakat Minangkabau",
@@ -65,12 +41,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26565\/2227-1864-2021-89-03"
-  },
-  {
-    "Title":"INTERNATIONAL HEARING SOCIETY CONVENTION PREVIEW: \u2018Innovate like Edison\u2019 at IHS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.hj.0000405465.16012.45"
   },
   {
     "Title":"The birth of a style--the three markets",
@@ -95,12 +65,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781315299839-6"
-  },
-  {
-    "Title":"Review",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5325\/eugeoneirevi.39.2.0324"
   },
   {
     "Title":"La Bocce Vita",

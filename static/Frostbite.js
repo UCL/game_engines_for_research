@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"PENGARUH UNREAL ENGINE DALAM PERKEMBANGAN DUNIA GAME",
     "Citations":8,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/doi.org\/10.56486\/jeis.vol2no2.226"
   },
   {
@@ -79,15 +79,9 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3388767.3407314"
   },
   {
-    "Title":"Autobiography of Yoshitaka Tanimura",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1021\/acs.jpcb.1c08552"
-  },
-  {
     "Title":"Rendering the world of mirror's edge\u2122",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/doi.org\/10.1145\/2775280.2775285"
   },
   {
@@ -99,25 +93,13 @@ const papers = {
   {
     "Title":"Per-face parameterization for Texture Mapping of Geometry in Real-Time",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/openalex.org\/W359981018"
-  },
-  {
-    "Title":"Ice Hockey (Care of the Young Athlete)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1542\/peo_document551"
-  },
-  {
-    "Title":"Frozen in: Studying overwintering fish in an Arctic river",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/fshmag\/vuag022"
   },
   {
     "Title":"Knowledge Graphs for CI Failure Prediction Under Data Scarcity",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Frostbite",
     "Link":"https:\/\/openalex.org\/W7165077784"
   },
   {

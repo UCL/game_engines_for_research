@@ -19,22 +19,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2531356153"
   },
   {
-    "Title":"Multi-point interactions with immersive omnidirectional visualizations in a dome",
-    "Citations":92,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/1936652.1936657"
-  },
-  {
     "Title":"Resource defense in a group-foraging context",
     "Citations":95,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/beheco\/14.1.2"
-  },
-  {
-    "Title":"Cedric Price : the square book",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W612241149"
   },
   {
     "Title":"ANCIENT ARCHITECTURE IN VIRTUAL REALITY DOES IMMERSION REALLY AID LEARNING",
@@ -51,7 +39,7 @@ const papers = {
   {
     "Title":"Digital Dome versus Desktop Display in an Educational Game: Gates of Horus",
     "Citations":23,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/jgcms.2011010102"
   },
   {
@@ -63,7 +51,7 @@ const papers = {
   {
     "Title":"Human-Computer Interaction Experiments Immersive Virtual Reality Applications for the Mining Industry",
     "Citations":18,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.1109\/aina.2010.180"
   },
   {
@@ -75,7 +63,7 @@ const papers = {
   {
     "Title":"Real-Time Volumetric Cloudscapes",
     "Citations":14,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1201\/b21261-11"
   },
   {
@@ -105,7 +93,7 @@ const papers = {
   {
     "Title":"Measuring Game-Play Performance and Perceived Immersion in a Domed Planetarium Projection Environment",
     "Citations":12,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-540-74873-1_4"
   },
   {
@@ -157,12 +145,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/digitalheritage.2015.7413919"
   },
   {
-    "Title":"Note sur la faune magdal\u00e9nienne de l'abri Durif \u00e0 Enval (Vic-le-Comte, Puy-de-D\u00f4me)\/Note on the Magdalenian fauna of the Abri Durif at Enval (Vic-le-Comte, Puy-de-D\u00f4me)",
-    "Citations":12,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3406\/pal.1998.1142"
-  },
-  {
     "Title":"Animal Resource Use Related to Socioenvironmental Change among Mesa Verde Farmers",
     "Citations":7,
     "Game Engine - Actual":"Unknown",
@@ -193,12 +175,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.15706\/jksms.2023.24.3.019"
   },
   {
-    "Title":"Location in a Disk City with Consumer Concentration Around the Center",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s41464-018-0064-0"
-  },
-  {
     "Title":"Human-computer interaction experiments in an immersive virtual reality environment for e-learning applications",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -213,7 +189,7 @@ const papers = {
   {
     "Title":"An innovative breathing game applied with textile sensors",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/icegic.2010.5716880"
   },
   {
@@ -225,7 +201,7 @@ const papers = {
   {
     "Title":"Digital Dome versus Desktop Display in an Educational Game: Gates of Horus",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-4666-4018-4.ch002"
   },
   {
@@ -245,12 +221,6 @@ const papers = {
     "Citations":3,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1177\/1541931213601512"
-  },
-  {
-    "Title":"Game Theory Approach for Economic Cooperation and Sustainable Development: Optimization South Pars \u2013 North Dome Field between Iran and Qatar",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.35784\/preko.6111"
   },
   {
     "Title":"A STUDY ON THE FIXTURE USAGE IN A LAVATORY OF THE MULTIPURPOSE STADIUM : Part 2 Investigation of the real fixture usage conditions of the pro-baseball audiences at a multi-purpose dome and a single-purpose baseball ground",
@@ -343,12 +313,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2417386211"
   },
   {
-    "Title":"Epilogue Vincent and Leonardo",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9780230513693_11"
-  },
-  {
     "Title":"Adapting the OpenRelativity toolkit to multi-perspective dome projection",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -397,12 +361,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3049681448"
   },
   {
-    "Title":"The Comedy of the Sages",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9780429450624-2"
-  },
-  {
     "Title":"Out of Bounds Injury Tests Stadium Liability Limits",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -417,20 +375,14 @@ const papers = {
   {
     "Title":"Independent game development for immersive dome projection",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.17918\/etd-7120"
   },
   {
     "Title":"Game engines, photogrammetry and deep learning for Antarctic heritage visualization: 2020 Work-in-progress",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.13140\/rg.2.2.29424.12804"
-  },
-  {
-    "Title":"Sensorial Apparatus: Interactive Projects",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-16-4055-1_5"
   },
   {
     "Title":"The 2012-2013 Playoffs and the Super Bowl",
@@ -457,12 +409,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.37493\/2307-910x.2024.1.1"
   },
   {
-    "Title":"Influence of a board-game narrative framework on student\u2019s narrative writing in the context of evolution teaching",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4402147159"
-  },
-  {
     "Title":"Beyond EPICA: The Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -477,7 +423,7 @@ const papers = {
   {
     "Title":"Educational Multiplayer Game for the Planetarium",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unreal Engine",
     "Link":"https:\/\/openalex.org\/W7132280604"
   },
   {

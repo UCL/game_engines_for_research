@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Virtual Reality and Claustrophobia: Multiple Components Therapy Involving Game Editor Virtual Environments Exposure",
     "Citations":72,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1089\/cpb.2007.0246"
   },
   {
@@ -33,7 +33,7 @@ const papers = {
   {
     "Title":"A Game Editor Interface for VR",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/aixvr59861.2024.00054"
   },
   {
@@ -41,12 +41,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W628489354"
-  },
-  {
-    "Title":"Jonathan Arakaki Game, Editor",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/0196859998022002002"
   },
   {
     "Title":"Revamp and redesign of game editor (Maze works)",
@@ -57,13 +51,13 @@ const papers = {
   {
     "Title":"3D Game Editor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Nebula Device",
     "Link":"https:\/\/openalex.org\/W7135512287"
   },
   {
     "Title":"2D Game Editor",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7135727172"
   },
   {
@@ -75,7 +69,7 @@ const papers = {
   {
     "Title":"Effectiveness of virtual reality exposure in the treatment of arachnophobia using 3D games",
     "Citations":204,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Half-Life",
     "Link":"https:\/\/doi.org\/10.3233\/thc-2006-14103"
   },
   {
@@ -207,7 +201,7 @@ const papers = {
   {
     "Title":"LevelMerge: Collaborative Game Level Editing by Merging Labeled Graphs",
     "Citations":6,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/mcg.2018.042731660"
   },
   {
@@ -339,7 +333,7 @@ const papers = {
   {
     "Title":"Training the working memory in older adults with the \u201cReta tu Memoria\u201d video game",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 3",
     "Link":"https:\/\/doi.org\/10.4995\/inn2019.2019.10219"
   },
   {
@@ -357,7 +351,7 @@ const papers = {
   {
     "Title":"Penerapan Algoritma Jaringan Saraf Tiruan Self Organizing Map untuk Pengenalan Pola pada Tulisan Tangan",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2173126080"
   },
   {
@@ -369,13 +363,13 @@ const papers = {
   {
     "Title":"PENGGUNAAN CONSTRUCT 2 BERBASIS HTML 5 DALAM PERANCANGAN DAN PEMBUATAN APLIKASI SERIOUS GAME MATEMATIKA \u201cCEMPALA: BILANGAN PRIMA\u201d",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W2262034640"
   },
   {
     "Title":"Sleepwalker : um jogo feito em casa para dispositivos m\u00f3veis",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Game Editor",
     "Link":"https:\/\/doi.org\/10.34626\/xa40-q234"
   },
   {
@@ -417,13 +411,13 @@ const papers = {
   {
     "Title":"Building 'Tilesy' : a lean tile map editor in unity",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2619566286"
   },
   {
     "Title":"Usability in video game editors",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2739196495"
   },
   {
@@ -447,7 +441,7 @@ const papers = {
   {
     "Title":"Learning through game creation and game- career experience: A study of learners\u2019 perceptions",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Game Editor, MarkersLab",
     "Link":"https:\/\/doi.org\/10.22819\/kscg.2020.33.2.001"
   },
   {

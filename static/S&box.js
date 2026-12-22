@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -19,22 +19,10 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2615663251"
   },
   {
-    "Title":"Perancangan Teknik Kriptografi Block Cipher Berbasis Pola Permainan Tradisional Rangku Alu",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.28932\/jutisi.v5i2.1714"
-  },
-  {
     "Title":"Analisis Permutasi Pola Transposisi dengan Game Sudoku dalam Rancangan Kriptografi Block Cipher",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3010542207"
-  },
-  {
-    "Title":"Cryptanalysis of FlexAEAD",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-51938-4_8"
   },
   {
     "Title":"Perancangan Kriptografi Block Cipher Berbasis Pola Bercocok Tanam pada Game Harvest Moon",

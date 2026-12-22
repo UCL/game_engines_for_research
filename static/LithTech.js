@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Using Intelligent Agents to Facilitate Game Based Cultural Familiarization Training",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/11821830_55"
   }
 ]}

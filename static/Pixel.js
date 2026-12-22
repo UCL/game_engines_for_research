@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.33365\/jtk.v18i1.3888"
   },
   {
-    "Title":"Development of a 2D Pixel Art Side-Scroller Game \"Sekiro but Sideways\" using PyGame",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7224708237"
-  },
-  {
     "Title":"Pixel Prodigy: Exploring the Role of AI Tools in the Art of Game Design and Development",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -39,7 +33,7 @@ const papers = {
   {
     "Title":"Pixel-Wise Crowd Understanding via Synthetic Data",
     "Citations":146,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s11263-020-01365-4"
   },
   {
@@ -151,12 +145,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2208983229"
   },
   {
-    "Title":"Exploring the Medicine and Shaman Paradigm Shift for Game \u201cDukun Start-Up\u201d Through Pixel Art Style",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24114\/gr.v14i2.68605"
-  },
-  {
     "Title":"Preference-conditioned Pixel-based AI Agent For Game Testing",
     "Citations":5,
     "Game Engine - Actual":"Not stated",
@@ -173,12 +161,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/laclo54177.2021.00041"
-  },
-  {
-    "Title":"Pixel Graphics in Indie Games",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3132544625"
   },
   {
     "Title":"Best Practices for Pixel Art",
@@ -235,12 +217,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.33395\/jmp.v13i2.14353"
   },
   {
-    "Title":"Pixel to policy: DQN Encoders for within & cross-game reinforcement learning",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2308.00318"
-  },
-  {
     "Title":"Generating Pixel Art from Game Characters with Convolutional-Neural Network",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -263,12 +239,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2790559290"
-  },
-  {
-    "Title":"Where is your player : Deep pixel-wise visual localization on baseball game data via text-phrase",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3026369121"
   },
   {
     "Title":"Pixel Journeys: dnd for PLATO",
@@ -295,12 +265,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1201\/9781003147893-23"
   },
   {
-    "Title":"Pixel art for game developers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5860\/choice.195997"
-  },
-  {
     "Title":"Perancangan Game Kasual Pongo Tap Pixel Art 2D",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -311,12 +275,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9781003345916-32"
-  },
-  {
-    "Title":"appgezockt Pixel Press Floors",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21240\/merz\/2014.3.16"
   },
   {
     "Title":"Mystery of the Pixel: Educational Game on Basic of Computer Vision",
@@ -445,18 +403,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.58578\/aldyas.v5i3.11586"
   },
   {
-    "Title":"Rise of the faux pixels. Erasures and extensions of the pixel concept in video game history",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.26503\/dl.v2026i3.2826"
-  },
-  {
-    "Title":"CHESS SET \u201cPIXEL\u201d",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.54874\/9785605503477.2025.1.4"
-  },
-  {
     "Title":"Pixel Life",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -505,12 +451,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7219522812"
   },
   {
-    "Title":"ANALISIS DESAIN KARAKTER DAN VISUAL LEVEL PETA BERGAYA PIXEL ART DALAM GAME PLAYLAND HIDDEN GEMS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219556333"
-  },
-  {
     "Title":"POVODE\u0147 (Flood): a pixel-art serious game for inter-municipal flood cooperation",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -525,7 +465,7 @@ const papers = {
   {
     "Title":"Pixel-Quest: A BLE-Based Indoor Location-Aware Mobile Game for University Environment",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cisit70267.2026.11779498"
   },
   {

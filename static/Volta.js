@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1017\/s0007485300037639"
   },
   {
-    "Title":"Highly-scalable, Physics-Informed GANs for Learning Solutions of Stochastic PDEs",
-    "Citations":61,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/dls49591.2019.00006"
-  },
-  {
     "Title":"Les Moustiques Anthropophiles de la R\u00e9gion de Bobo-Dioulasso (R\u00e9publique de Haute-Volta) Cycles d'Agressivit\u00e9 et Variations Saisonni\u00e8res",
     "Citations":41,
     "Game Engine - Actual":"Unknown",
@@ -139,12 +133,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.35508\/jbk.v3i1.11901"
   },
   {
-    "Title":"Scope and Sustainability of Cooperation in Transboundary Water Sharing of the Volta River",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2139\/ssrn.1270533"
-  },
-  {
     "Title":"Cantori di nostoi : strutture giuridiche e politiche delle comunit\u00e0 omeriche",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -205,12 +193,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14277\/2280-6792\/94p"
   },
   {
-    "Title":"Un esponente dell'\u00e9lite liberale: Pompeo Molmenti politico e storico di Venezia",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1562382241"
-  },
-  {
     "Title":"Osservazioni sulla decorazione della volta nella grotta degli Animali a Castello",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -247,12 +229,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2802982429"
   },
   {
-    "Title":"Videogiochi : effetti (sociali) speciali",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3049242976"
-  },
-  {
     "Title":"Desenvolvimento e avalia\u00e7\u00e3o do serious game anjos azuis voltado para a educa\u00e7\u00e3o patrimonial",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -283,15 +259,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1540284556"
   },
   {
-    "Title":"MATTHIAS ROHRIG ASSUNCAO. Capoeira: The History of an Afro-Brazilian Martial Art. (Sport in the Global Society.) New York: Routledge. 2005. Pp. xiii, 267. $24.99",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1086\/ahr.111.4.1235"
-  },
-  {
     "Title":"A framework for real time MMO game content generation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2504480998"
   },
   {
@@ -349,12 +319,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3111534968"
   },
   {
-    "Title":"WONDER DESIGN",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17771\/pucrio.acad.46601"
-  },
-  {
     "Title":"Book reviews",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -385,18 +349,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7910\/dvn\/e7qn4e"
   },
   {
-    "Title":"Crystal Lake Fisheries\u2014I",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-97-5850-0_5"
-  },
-  {
-    "Title":"AI e rilievo economico dei dati sportivi",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.30682\/disp0601a"
-  },
-  {
     "Title":"REHAB SAGA: DE VOLTA \u00c0 VIDA \u2014 O DESENVOLVIMENTO DE UM JOGO S\u00c9RIO SOBRE OS PERIGOS DA IMPRUD\u00caNCIA NO TR\u00c2NSITO E A IMPORT\u00c2NCIA DA FISIOTERAPIA NA REABILITA\u00c7\u00c3O",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -413,12 +365,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7119391641"
-  },
-  {
-    "Title":"Uso de recursos naturais por seis comunidades ribeirinhas da Volta Grande do Xingu",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7120424045"
   },
   {
     "Title":"Educare all\u2019accessibilit\u00e0 e all\u2019inclusione attraverso Fortnite: il caso Kimap City",
@@ -447,7 +393,7 @@ const papers = {
   {
     "Title":"Piano Learn VR",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.71910\/supsi.13344"
   },
   {
@@ -465,7 +411,7 @@ const papers = {
   {
     "Title":"WOUND GAME: TECNOLOGIA L\u00daDICO-EDUCATIVA PARA A APRENDIZAGEM DE ENFERMAGEM NA PREVEN\u00c7\u00c3O, AVALIA\u00c7\u00c3O E TRATAMENTO DE FERIDAS",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W7215170501"
   },
   {
@@ -487,18 +433,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7217981800"
   },
   {
-    "Title":"Brexit: vincitori(?) e vinti",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7219233289"
-  },
-  {
-    "Title":"\u00abPor isso escrevo rescrevo cravo no vazio os grifos desse texto... e volto e revolto pois na volta recomec\u0327o\u00bb. Considerac\u0327o\u0303es sobre as formas do Barroco em Haroldo de Campos",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7224732825"
-  },
-  {
     "Title":"The RPG game in astronomy in elementary school 2",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -509,12 +443,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7245585832"
-  },
-  {
-    "Title":"Moral decision-making nel management: evidenze comportamentali, neurofisiologiche e autonomiche",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7245873908"
   },
   {
     "Title":"Matera Citta\u0300 Narrata",

@@ -79,18 +79,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/1745691611406922"
   },
   {
-    "Title":"Zero-Sum Game-Based Optimal Secure Control Under Actuator Attacks",
-    "Citations":141,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tac.2020.3029342"
-  },
-  {
-    "Title":"Model-Free Adaptive Control for Unknown Nonlinear Zero-Sum Differential Game",
-    "Citations":132,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tcyb.2017.2712617"
-  },
-  {
     "Title":"Work and life: the end of the zero-sum game.",
     "Citations":196,
     "Game Engine - Actual":"Unknown",
@@ -129,7 +117,7 @@ const papers = {
   {
     "Title":"Spreading cybersecurity awareness via gamification: zero-day game",
     "Citations":31,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/s41870-024-01810-4"
   },
   {
@@ -137,12 +125,6 @@ const papers = {
     "Citations":83,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/bf01770978"
-  },
-  {
-    "Title":"Memory research is not a zero-sum game.",
-    "Citations":83,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1037\/0003-066x.46.1.41"
   },
   {
     "Title":"Practical Density Functionals beyond the Overdelocalization\u2013Underbinding Zero-Sum Game",
@@ -169,12 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1016\/j.insmatheco.2016.02.007"
   },
   {
-    "Title":"Learning the Optimal Strategy in a Zero-Sum Game",
-    "Citations":49,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.2307\/1913795"
-  },
-  {
     "Title":"Evolution as a zero-sum game for energy",
     "Citations":50,
     "Game Engine - Actual":"Unknown",
@@ -185,12 +161,6 @@ const papers = {
     "Citations":45,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.1808080"
-  },
-  {
-    "Title":"\"Skin in the Game\": Zero Downpayment Mortgage Default",
-    "Citations":40,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/10835547.2008.12091991"
   },
   {
     "Title":"A zero-sum game: the zero-day market in 2018",
@@ -241,12 +211,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2992944559"
   },
   {
-    "Title":"Stochastic Recursive Zero\u2010Sum Differential Game and Mixed Zero\u2010Sum Differential Game Problem",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1155\/2012\/718714"
-  },
-  {
     "Title":"The Zero Sum Game",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -289,12 +253,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5951\/mt.68.4.0333"
   },
   {
-    "Title":"\u201cZero\u201d: An Addition Game With Integers",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5951\/mt.70.1.0052"
-  },
-  {
     "Title":"Zero-sum two-person game",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -305,12 +263,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W609015047"
-  },
-  {
-    "Title":"InsurTech \u2013 Not a Zero Sum Game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781119444565.ch15"
   },
   {
     "Title":"Jargon alert: Zero-sum game",
@@ -335,12 +287,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.9774\/gleaf.978-1-909493-60-5_5"
-  },
-  {
-    "Title":"On zero-sum game formulation of non zero-sum game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2892182340"
   },
   {
     "Title":"A Zero-Sum Game",
@@ -409,22 +355,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2307\/j.ctv1g6q8z4.17"
   },
   {
-    "Title":"Is Infectivity a Zero-Sum Game?",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1126\/science.299.5613.1621j"
-  },
-  {
     "Title":"Symmetric zero-sum two-person game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/1-4020-0611-x_1028"
-  },
-  {
-    "Title":"A Dynamic Zero-Sum Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/0-387-28154-1_12"
   },
   {
     "Title":"Money: A Zero-Sum Game",

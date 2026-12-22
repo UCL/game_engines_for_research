@@ -7,12 +7,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/23259671241274137"
   },
   {
-    "Title":"Smartphone usage during walking decreases the positive persistency in gait cycle variability.",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s41598-024-66727-1"
-  },
-  {
     "Title":"Risk of using smartphones while walking for digital natives in realistic environments: Effects of cognitive-motor interference.",
     "Citations":13,
     "Game Engine - Actual":"Unknown",
@@ -61,12 +55,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1055\/a-1062-6475"
   },
   {
-    "Title":"Effects of Vitamin D and Calcium Fortified Yogurts on Gait, Cognitive Performances, and Serum 25-Hydroxyvitamin D Concentrations in Older Community-Dwelling Females: Results from the GAit, MEmory, Dietary and Vitamin D (GAME-D2) Randomized Controlled Trial.",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3390\/nu11122880"
-  },
-  {
     "Title":"Walking is more like catching than tapping: gait in the elderly as a complex cognitive task",
     "Citations":613,
     "Game Engine - Actual":"Unknown",
@@ -95,12 +83,6 @@ const papers = {
     "Citations":64,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1519\/jsc.0b013e3181d82cfd"
-  },
-  {
-    "Title":"A Security Enforcement Framework for SDN Controller Using Game Theoretic Approach",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tdsc.2022.3158690"
   },
   {
     "Title":"A Game of Drones : Cyber Security in UAVs",
@@ -161,18 +143,6 @@ const papers = {
     "Citations":5,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/3450623.3469664"
-  },
-  {
-    "Title":"How AI has Proved to be a Game-Changer for Organizations to Conquer Covid-19",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3205828308"
-  },
-  {
-    "Title":"A Kinematic Analysis of Skating Speed in Canadian Female University Hockey Players",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1249\/01.mss.0000386033.19928.a8"
   },
   {
     "Title":"Pain Management in Knee Arthroplasty: An Overview",
@@ -247,12 +217,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1542673862"
   },
   {
-    "Title":"In the Game: Taking It All in Stride",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1603233986"
-  },
-  {
     "Title":"KINEMATIC CHANGES AT BALL RELEASE IN BASEBALL PITCHING OVER A SIMULATED GAME OF BASEBALL",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -275,12 +239,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2356369577"
-  },
-  {
-    "Title":"Thinking of Teaching Reform of Sports Game Curriculum in Sports Universities and Colleges",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2387306726"
   },
   {
     "Title":"The self-examination of documentary popular Nan Tong City Children Game",
@@ -337,12 +295,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5040\/9781718219199.ch-001"
   },
   {
-    "Title":"Poster 210: Stride Cross-over and Pelvic Rotation Contribute to Ulnar Collateral Ligament Injury Risk and Pitching Performance in Collegiate Level Baseball Players",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/2325967123s00195"
-  },
-  {
     "Title":"Echoes of Change: Game Driven Urban Regeneration",
     "Citations":0,
     "Game Engine - Actual":"Not stated",
@@ -367,28 +319,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icras65818.2025.11108747"
   },
   {
-    "Title":"Stride Insights: AI-Powered Field Position Forecasting System",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-981-96-4880-1_40"
-  },
-  {
-    "Title":"Effect Of Pitch Repetition On Lower Limb Joint Power During A Single Simulated Pitching Outing",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1249\/01.mss.0001156264.34768.93"
-  },
-  {
     "Title":"The changes in pitching mechanics and pitch velocity during a seven-inning simulated game in high school baseball pitchers: A prospective descriptive study.",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.33915\/etd.11001"
-  },
-  {
-    "Title":"Cloud Gaming Cybersecurity and Privacy Challenges: A Systematic Literature Review with STRIDE-Based Threat Analysis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7164711377"
   },
   {
     "Title":"A World Built of Actors: The Ironic Design Language of Game Engines",
@@ -421,12 +355,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7252958257"
   },
   {
-    "Title":"THE EFFECTS OF RESISTED SPRINT TRAINING ON ACCELERATION PERFORMANCE AND KINEMATICS IN SOCCER,RUGBY UNION, AND AUSTRALIAN FOOTBALL PLAYERS",
-    "Citations":296,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1519\/00124278-200702000-00015"
-  },
-  {
     "Title":"Adaptations of Prefrontal Brain Activity, Executive Functions, and Gait in Healthy Elderly Following Exergame and Balance Training: A Randomized-Controlled Study",
     "Citations":210,
     "Game Engine - Actual":"Unknown",
@@ -457,22 +385,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3390\/su10061929"
   },
   {
-    "Title":"Soccer Speed",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5040\/9781718225541"
-  },
-  {
     "Title":"Exploring Cognitive Paradoxes in Video Games: A Quantum Mechanical Perspective",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.2307.08758"
-  },
-  {
-    "Title":"Unintended Outcomes of Social Movements: The 1989 Chinese Student Movement",
-    "Citations":3,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1536856245"
   },
   {
     "Title":"Efficacy of Vibration Exercise as a Warm-up Modality for Overground Sprinting",
@@ -493,12 +409,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5120\/15665-3692"
   },
   {
-    "Title":"Unintended Outcomes of Social Movements: The 1989 Chinese student movement",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4324\/9780203868898"
-  },
-  {
     "Title":"The Kinematic Comparison and Analysis between National Long Jumpers and Foreign long Jumpers with record of over 8 meter",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -509,12 +419,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.14945\/00001758"
-  },
-  {
-    "Title":"Approach kinematics of the jump shot in handball among national level handball players",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22271\/kheljournal.2025.v12.i5j.4043"
   },
   {
     "Title":"Development and testing of a gait estimation system",

@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"PERANCANGAN GAME EDUKASI BERBASIS AUGMENTED REALITY TENTANG SISTEM TATA SURYA UNTUK PESERTA DIDIK KELAS VI SDN 1 TEMPURAN TAHUN AJAR 2025\/2026 MENGGUNAKAN GDEVELOP DAN ASSEMBLR EDU",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop, Assemblr Edu",
     "Link":"https:\/\/openalex.org\/W7216072192"
   },
   {
@@ -81,7 +81,7 @@ const papers = {
   {
     "Title":"Kreasi game Android tata surya: Menarik, valid, dan disukai siswa sekolah menengah pertama",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.20961\/jdc.v8i1.85960"
   },
   {
@@ -141,7 +141,7 @@ const papers = {
   {
     "Title":"Enhancing Teacher Candidates\u2019 Skills in Developing Game-Based Learning Applications",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/doi.org\/10.14812\/cuefd.1611305"
   },
   {
@@ -195,7 +195,7 @@ const papers = {
   {
     "Title":"Math Strike: Game Edukatif dengan pendekatan FSM untuk Peningkatan Minat Belajar Operasi Bilangan Dasar (STUDI KASUS: SD NEGERI JETIS IV)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7220140657"
   },
   {

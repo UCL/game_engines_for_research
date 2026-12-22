@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"A simple game-theoretic approach to checkonly QVT Relations",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10270-011-0198-8"
-  },
-  {
     "Title":"Q-Learning for a Simple Board Game",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -15,7 +9,7 @@ const papers = {
   {
     "Title":"Extending SAGE: a simple adaptable game engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SAGE",
     "Link":"https:\/\/openalex.org\/W384363862"
   },
   {
@@ -47,12 +41,6 @@ const papers = {
     "Citations":34,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1007\/978-94-015-7774-8_4"
-  },
-  {
-    "Title":"A simple differential game",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/bf00937367"
   },
   {
     "Title":"Simple Constrained Bargaining Game",
@@ -100,12 +88,6 @@ const papers = {
     "Title":"A Simple Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2970440646"
-  },
-  {
-    "Title":"A Simple Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W3187100978"
   },
   {
@@ -121,12 +103,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7135701988"
   },
   {
-    "Title":"The continuous Sir Philip Sidney game: A simple model of biological signalling",
-    "Citations":134,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/s0022-5193(05)80674-5"
-  },
-  {
     "Title":"The Effect of a Simple Simulation Game on Long-Term Vocabulary Retention",
     "Citations":102,
     "Game Engine - Actual":"Unknown",
@@ -137,18 +113,6 @@ const papers = {
     "Citations":152,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1023\/a:1009951108693"
-  },
-  {
-    "Title":"A Subexponential Randomized Algorithm for the Simple Stochastic Game Problem",
-    "Citations":124,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1006\/inco.1995.1035"
-  },
-  {
-    "Title":"The control of game form recognition in experiments: understanding dominant strategy failures in a simple two person \u201cguessing\u201d game",
-    "Citations":111,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s10683-008-9206-4"
   },
   {
     "Title":"A Simple Card Game To Teach Synthesis in Organic Chemistry Courses",
@@ -241,12 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/acprof:oso\/9780195388435.003.0002"
   },
   {
-    "Title":"A Simple War and Armament Game",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/002234336800500302"
-  },
-  {
     "Title":"Simple Mediation in a Cheap-Talk Game",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -289,12 +247,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.14530\/se.2015.3.007-015"
   },
   {
-    "Title":"A Simple Card Guessing Game Revisited",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.37236\/1612"
-  },
-  {
     "Title":"Oligopoly and Merger: A Simple Classroom Game",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -305,12 +257,6 @@ const papers = {
     "Citations":7,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1145\/3328778.3372593"
-  },
-  {
-    "Title":"A Simple Cover-Up Game",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/00029890.1988.11972099"
   },
   {
     "Title":"A simple indeterminate infinite game",

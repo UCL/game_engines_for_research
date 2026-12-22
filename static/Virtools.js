@@ -3,19 +3,19 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
     "Title":"Computer Game Technology as a Tool for Participatory Design",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.52842\/conf.ecaade.2004.012"
   },
   {
     "Title":"Game programming courses for non programmers",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools, Quest3D",
     "Link":"https:\/\/openalex.org\/W1499557898"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Design of 3D game based on forestry science popularization",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.1109\/iccsit.2010.5564618"
   },
   {
@@ -63,7 +63,7 @@ const papers = {
   {
     "Title":"An Implementation Approach for Interoperation Between Virtools and HLA\/RTI in Distributed Virtual Reality System",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.2991\/978-94-6239-148-2_29"
   },
   {
@@ -111,7 +111,7 @@ const papers = {
   {
     "Title":"A discrete Hidden Markov models recognition module for temporal series: Application to real-time 3D hand gestures",
     "Citations":11,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.1109\/ipta.2012.6469509"
   },
   {
@@ -139,15 +139,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W1546077347"
   },
   {
-    "Title":"PEMBUATAN GAME 3D FIGHTING DENGAN MENGGUNAKAN FINITE STATE MACHINE SEBAGAI STRATEGI KARAKTER",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2177484544"
-  },
-  {
     "Title":"Application of gaming technology in forest knowledge education",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.1109\/icetc.2010.5529350"
   },
   {
@@ -207,13 +201,13 @@ const papers = {
   {
     "Title":"Magic in Augmented Reality",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/doi.org\/10.2312\/localchapterevents\/siacg\/siacg06\/209-216"
   },
   {
     "Title":"Design of platform for antiaircraft game simulation and effectiveness-cost analysis",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Virtools",
     "Link":"https:\/\/openalex.org\/W2356831429"
   },
   {

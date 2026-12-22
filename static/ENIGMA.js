@@ -13,12 +13,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1098\/rsif.2025.1319"
   },
   {
-    "Title":"Helicobacter pylori associated Asian enigma: Does diet deserve distinction?",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4251\/wjgo.v8.i4.341"
-  },
-  {
     "Title":"Supplementary material from \"Cooperation in public goods games over uniform random hypergraphs with game transitions\"",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -39,7 +33,7 @@ const papers = {
   {
     "Title":"Dialogue Design for a Robot-Based Face-Mirroring Game to Engage Autistic Children with Emotional Expressions",
     "Citations":29,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-70022-9_54"
   },
   {
@@ -73,18 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-030-34644-7_2"
   },
   {
-    "Title":"The enigma is not entirely dispelled: A review of Mercier and Sperber's The Enigma of Reason",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/mila.12181"
-  },
-  {
-    "Title":"Eight-year-olds, but not six-year-olds, perform just as well as adults when playing Concentration: Resolving the enigma?",
-    "Citations":10,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.concog.2019.01.015"
-  },
-  {
     "Title":"A Lesson From AI: Ethics Is Not an Imitation Game",
     "Citations":9,
     "Game Engine - Actual":"Unknown",
@@ -113,12 +95,6 @@ const papers = {
     "Citations":8,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5380\/ce.v27i0.81354"
-  },
-  {
-    "Title":"Football dynamo : modern Russia and the people's game",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W580906562"
   },
   {
     "Title":"The enduring enigma of Alan Turing",
@@ -235,12 +211,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.2478\/bgs-2024-0004"
   },
   {
-    "Title":"Hustler Fund: A Benediction or an Enigma Implementation and Economic Empowerment of Recipients in Uasin Gishu County",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24940\/theijbm\/2023\/v11\/i3\/bm2303-006"
-  },
-  {
     "Title":"Service-led Growth in India: An Enigma to Inclusiveness",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -261,7 +231,7 @@ const papers = {
   {
     "Title":"In Pursuit of the Enigma: a Project in Computer Assisted Teaching in Aid of Harmonious Social Relations",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1080\/0952398950320211"
   },
   {
@@ -275,12 +245,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2345370019"
-  },
-  {
-    "Title":"Enlarging the Enigma",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1057\/9780230625020_15"
   },
   {
     "Title":"The Imitation Game ( Descifrando Enigma): C\u00f3digos visuales",
@@ -305,12 +269,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W2945039095"
-  },
-  {
-    "Title":"Banging the head and weird noise of trumpets \u2013 The enigma of Game of Thrones: No reports of post-traumatic headaches",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/2515816319856857"
   },
   {
     "Title":"O enigma de Akechi Kogor\u014d: modo de leitura e desafio tradut\u00f3rio na fic\u00e7\u00e3o policial de Edogawa Rampo",
@@ -367,12 +325,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7202\/1107537ar"
   },
   {
-    "Title":"Sir Harold Ridley: The Curveball which Swivelled the Cataract Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4103\/tjosr.tjosr_35_24"
-  },
-  {
     "Title":"Playing the game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -427,15 +379,9 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7220573709"
   },
   {
-    "Title":"Escape-Game : pour que la r\u00e9trocession devienne un jeu d\u2019enfant !",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.phacli.2026.08.001"
-  },
-  {
     "Title":"Enigma da Sintaxe: um relato de experi\u00eancia do processo de desenvolvimento de um jogo educacional sobre morfossintaxe",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5753\/sbgames.2026.26452"
   },
   {
@@ -461,12 +407,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W89446216"
-  },
-  {
-    "Title":"The Transformation of Lowland Game Shooting in England and Wales since the Second World War: The Supply Side Revolution",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1017\/s0956793311000033"
   },
   {
     "Title":"A Tendentious Game With An Uncanny Riddle: A Strange Manuscript Found in a Copper Cylinder",

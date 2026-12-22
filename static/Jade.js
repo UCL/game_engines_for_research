@@ -1,18 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"JAAD Game Changers: \"Phase 3 efficacy and safety of abrocitinib in adults with moderate-to-severe atopic dermatitis after switching from dupilumab (JADE EXTEND)\".",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jaad.2026.05.113"
-  },
-  {
-    "Title":"Assassin\u2019s Creed, An Analysis",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-08234-9_334-1"
-  },
-  {
     "Title":"Assassin\u2019s Creed, an Analysis",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -85,12 +73,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-4049-3_52"
   },
   {
-    "Title":"Concurrent and cooperative negotiation of resources in cloud computing: A game theory based approach",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3233\/mgs-180287"
-  },
-  {
     "Title":"Are Many Heads Better Than One\u2014On Combining Information from Multiple Internet Sources",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -129,7 +111,7 @@ const papers = {
   {
     "Title":"Usability inspections based on heuristics: towards a state of practices and requirements for support",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1145\/3660515.3661330"
   },
   {
@@ -137,12 +119,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1515\/jcfs-2024-0007"
-  },
-  {
-    "Title":"Multi-Agent AUTO Negotiation Model",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/iita.2009.238"
   },
   {
     "Title":"Jade Seal of Good Omen\u2014\u2014An Analysis of the State Seal Event in Zhezong Reign of Song Dynasty",
@@ -201,7 +177,7 @@ const papers = {
   {
     "Title":"GAME BASED LEARNING WITHIN VIRTUAL EDUCATION SPACE",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7132554792"
   },
   {
@@ -215,12 +191,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.23397784"
-  },
-  {
-    "Title":"Nested optimization and coalition game for reliable data center supply in multi-microgrid systems",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ijepes.2026.112245"
   },
   {
     "Title":"The Fragmented Identity of the Yucatecan People in Joaqu\u00edn Bestard V\u00e1zquez\u2019s Un tigre con ojos de jade (The Jaguar with Eyes of Jade)\/La identidad fragmentada de la gente yucateca: Un tigre con ojos de jade por Joaqu\u00edn Bestard V\u00e1zquez",
@@ -289,12 +259,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-3-319-40259-8_8"
   },
   {
-    "Title":"China : through the looking glass",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2114798623"
-  },
-  {
     "Title":"Web-based multi-agent system architecture in a dynamic environment",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -319,22 +283,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5250\/resilience.4.1.0150"
   },
   {
-    "Title":"\u041f\u0406\u0414\u0425\u041e\u0414\u0418 \u0414\u041e \u0421\u0422\u0412\u041e\u0420\u0415\u041d\u041d\u042f \u041f\u0420\u041e\u0413\u0420\u0410\u041c\u041d\u041e\u0413\u041e \u0410\u0413\u0415\u041d\u0422\u0410 \u041d\u0410 \u041e\u0421\u041d\u041e\u0412\u0406 \u041c\u0415\u0422\u0410\u0415\u0412\u0420\u0418\u0421\u0422\u0418\u041a \u0406 \u0428\u0422\u0423\u0427\u041d\u0418\u0425 \u041d\u0415\u0419\u0420\u041e\u041d\u041d\u0418\u0425 \u041c\u0415\u0420\u0415\u0416",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.32620\/reks.2019.1.06"
-  },
-  {
     "Title":"A Framework for Developing Multi-Agent Systems in Ambient Intelligence Scenarios",
     "Citations":3,
     "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2271116565"
-  },
-  {
-    "Title":"Asset negotiation and trade-off support within a multi-agent environment",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1145\/1609170.1609171"
   },
   {
     "Title":"Multi-agent based simulation architecture for distribution system regarding PEVs",
@@ -347,12 +299,6 @@ const papers = {
     "Citations":2,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.25904\/1912\/1385"
-  },
-  {
-    "Title":"Surgical knives: the scalpel",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/bjs\/znac344"
   },
   {
     "Title":"Playwrights and Literary Games in Seventeenth-Century China: Plays by Tang Xianzu, Mei Dingzuo, Wu Bing, Li Yu, and Kong Shanren. By Jing Shen. Lanham, MD: Lexington Books, 2010. xiii, 320 pp. $80.00 (cloth); $80.00 (electronic).",
@@ -391,12 +337,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7215015300"
   },
   {
-    "Title":"A Multi-Agent Architecture for Online Dispute Resolution Services",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1576865534"
-  },
-  {
     "Title":"Liu Sung-nien (1174\u20131224), Sung Dynasty. Lohan (1207)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -423,26 +363,14 @@ const papers = {
   {
     "Title":"A Framework for Developing Multi-Agent Systems in Ambient Intelligence Scenarios (Demonstration)",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W2188148862"
-  },
-  {
-    "Title":"Top Fifty Gaming Core Collection Titles",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2282902292"
   },
   {
     "Title":"Sane Intrepid Forgeries",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1093\/litimag\/imr094"
-  },
-  {
-    "Title":"Local dispensers offer advice on making the most of Reno",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1097\/01.hj.0000293378.99644.10"
   },
   {
     "Title":"Modeling the Impact of Jamming Attacks on Time-Critical Traffic with Applications to Smart Grid",
@@ -499,12 +427,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/te.2009.2022216"
   },
   {
-    "Title":"Conference Abstracts",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.12794\/journals.ujds.v1i1.108"
-  },
-  {
     "Title":"Does Genshin *impact* common prosperity? : Empirical Results Based on Panel Data of \"China\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -519,7 +441,7 @@ const papers = {
   {
     "Title":"Avoiding God Agents: An Empirical Solution to Architecting Standalone Multi-Agent Systems with Multi-Aspect Agents",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GUSU",
     "Link":"https:\/\/doi.org\/10.3390\/software5040048"
   },
   {

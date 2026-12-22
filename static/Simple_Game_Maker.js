@@ -1,11 +1,6 @@
 const papers = { 
  "data": [
-  {
-    "Title":"Comment cr\u00e9er son jeu vid\u00e9o",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2309848648"
-  }
+
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59

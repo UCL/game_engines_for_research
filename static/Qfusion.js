@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Scaling multiplayer online games using proxy-server replication: a case study of Quake 2",
     "Citations":4,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"QFusion",
     "Link":"https:\/\/doi.org\/10.1145\/1272366.1272399"
   }
 ]}

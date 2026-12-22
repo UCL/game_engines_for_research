@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"The effects of digital storytelling games on high school students' critical thinking skills",
     "Citations":143,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.1111\/jcal.12487"
   },
   {
@@ -147,7 +147,7 @@ const papers = {
   {
     "Title":"Model Game Visual Novel Bertema Edukasi Anti Bullying Berbasis Android",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.35889\/progresif.v16i2.505"
   },
   {
@@ -205,12 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.47065\/josyc.v4i1.2582"
   },
   {
-    "Title":"Perancangan Game Visual Novel Menggunakan Ren\u2019py",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2995578244"
-  },
-  {
     "Title":"Rancang Bangun Visual Novel Peduli Lingkungan dengan Metode Procedural Content Generation",
     "Citations":4,
     "Game Engine - Actual":"Ren'Py",
@@ -225,7 +219,7 @@ const papers = {
   {
     "Title":"Perancangan Game Visual Novel Menggunakan Ren'Py Berbasis Android",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.35889\/jutisi.v13i1.2071"
   },
   {
@@ -243,7 +237,7 @@ const papers = {
   {
     "Title":"Interactive Folklore - Re-Modernizing The Culture Through Digital Storytelling",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.31436\/ijpcc.v9i2.400"
   },
   {
@@ -279,7 +273,7 @@ const papers = {
   {
     "Title":"RANCANG BANGUN STORYTELLING GAME VISUAL NOVEL ALKITAB INJIL MATIUS",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/doi.org\/10.24843\/spektrum.2023.v10.i01.p6"
   },
   {
@@ -513,7 +507,7 @@ const papers = {
   {
     "Title":"PENGEMBANGAN VISUAL NOVEL SEBAGAI MEDIA GAME-BASED LEARNING TERHADAP LITERASI MEDIA DAN ETIKA DIGITAL DALAM KOMUNITAS VTUBER INDONESIA",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W7244927514"
   },
   {

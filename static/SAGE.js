@@ -21,14 +21,8 @@ const papers = {
   {
     "Title":"Extending SAGE: a simple adaptable game engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"SAGE",
     "Link":"https:\/\/openalex.org\/W384363862"
-  },
-  {
-    "Title":"SAGE: Structured Strategic Reasoning for Efficient LLM Game Playing",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2609.34342"
   },
   {
     "Title":"Managing multiple vital rates to maximize greater sage\u2010grouse population growth",
@@ -65,18 +59,6 @@ const papers = {
     "Citations":109,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1525\/california\/9780520267114.001.0001"
-  },
-  {
-    "Title":"Masculine Pleasures as Normalized Practices: Character Design in the Video Game Industry",
-    "Citations":75,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1177\/15554120211034760"
-  },
-  {
-    "Title":"Factors contributing to online game addiction in adolescents: a systematic review",
-    "Citations":47,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.11591\/ijphs.v12i4.23260"
   },
   {
     "Title":"A Study of the Sage Grouse (Centrocercus urophasianus), With Special Reference to Life History, Habitat Requirements, and Numbers and Distribution",
@@ -199,22 +181,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1080\/17454832.2020.1713833"
   },
   {
-    "Title":"Impact on the video game industry during the COVID-19 pandemic",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47460\/athenea.v1i1.1"
-  },
-  {
     "Title":"Greater sage\u2010grouse nest survival in Northwestern Wyoming",
     "Citations":17,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1002\/jwmg.21296"
-  },
-  {
-    "Title":"Probability of lek collapse is lower inside sage-grouse Core Areas: Effectiveness of conservation policy for a landscape species",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0185885"
   },
   {
     "Title":"A Review of Research Questions, Theories and Methodologies for Game-Based Learning",
@@ -295,22 +265,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21199\/wb45.3.8"
   },
   {
-    "Title":"Behavioral Game Theory, Colin F. Camerer, 2003, Russell Sage Foundation, New York, New York\/Princeton University Press, Princeton, New Jersey, hardcover, 544 pages, ISBN:0691090394, $65.00",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.joep.2004.06.001"
-  },
-  {
     "Title":"Finding Meaning in Abstract Games: A Deep Reading of Sage Solitaire",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.26503\/dl.v2016i1.794"
-  },
-  {
-    "Title":"Energy Disturbance and Productivity of Mule Deer Habitat in Sage-Grouse Core Areas",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.rama.2017.04.005"
   },
   {
     "Title":"Social Effects of Online Game Addiction in Adolescents: A Systematic Review",
@@ -467,12 +425,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7198459135"
-  },
-  {
-    "Title":"Range-wide population trend analysis for greater sage-grouse (Centrocercus urophasianus)\u2014Updated 1960\u20132025",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3133\/dr1234"
   },
   {
     "Title":"Data from: Greater sage-grouse (Centrocercus urophasianus) microsatellite genotypes and sample metadata, Northeastern Wyoming (2017\u20132023)",

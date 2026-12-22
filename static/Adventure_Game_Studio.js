@@ -21,7 +21,7 @@ const papers = {
   {
     "Title":"PEMBANGUNAN PERANGKAT LUNAK PENGENALANOBYEK WISATA TAMANSARI BERBASIS POINT ANDCLICK ADVENTURE GAME",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Adventure Game Studio",
     "Link":"https:\/\/openalex.org\/W1549377040"
   },
   {

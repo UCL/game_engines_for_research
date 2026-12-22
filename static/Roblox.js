@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"POLA KOMUNIKASI IBU PEMAIN AKTIF GAME ROBLOX TERHADAP ANAK UNTUK MENCEGAH DAMPAK NEGATIF GAME ROBLOX",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7216218547"
   },
   {
@@ -105,7 +105,7 @@ const papers = {
   {
     "Title":"Hubungan Intensitas Penggunaan Game Roblox Dengan Perilaku Social Withdrawal Mahasiswa Universitas Negeri Jakarta",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.69693\/ijim.v4i3.1130"
   },
   {
@@ -147,13 +147,13 @@ const papers = {
   {
     "Title":"Roblox and Meta Verch",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.5204\/mcj.2958"
   },
   {
     "Title":"Game-Based Learning of Linear Equations Using Roblox: Enhancing Pre-Semester Math Readiness",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.1109\/istem-ed65612.2025.11129279"
   },
   {
@@ -195,7 +195,7 @@ const papers = {
   {
     "Title":"Analisis Klasifikasi Popularitas Game Roblox Menggunakan Algoritma K-Nearest Neighbor (KNN)",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7221067637"
   },
   {
@@ -249,7 +249,7 @@ const papers = {
   {
     "Title":"Game Play Meets Governance: Roblox in Urban Planning",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.55041\/isjem.imcd035"
   },
   {
@@ -285,14 +285,8 @@ const papers = {
   {
     "Title":"Pengaruh Self-Control terhadap Perilaku Impulsive Microtransaction pada Pemain Game Roblox",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.17605\/osf.io\/8kqj4"
-  },
-  {
-    "Title":"Video game development on Roblox platform using Lua programming language",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.66660\/ghyn.v1i10.11"
   },
   {
     "Title":"Peran Interaksi Kolaboratif dalam Game Roblox Terhadap Keterampilan Empati pada Gen Z",
@@ -327,7 +321,7 @@ const papers = {
   {
     "Title":"PENGARUH LEVEL GAME ENGAGEMENT BERMAIN ROBLOX TERHADAP PRODUKTIVITAS PENYELESAIAN SKRIPSI",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/openalex.org\/W7167386224"
   },
   {
@@ -561,7 +555,7 @@ const papers = {
   {
     "Title":"PENGARUH ROMANTIC LONELINESS TERHADAP KECENDERUNGAN MENJALIN CYBER ROMANTIC RELATIONSHIP DI GAME ROBLOX",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.51878\/academia.v7i1.14553"
   },
   {

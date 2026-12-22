@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2310-9_9"
   },
   {
-    "Title":"The Defend \u2013 A Collision Based Detection iOS Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2724531783"
-  },
-  {
     "Title":"Game Physics",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

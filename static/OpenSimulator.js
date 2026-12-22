@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -15,13 +15,13 @@ const papers = {
   {
     "Title":"Designing a Virtual-Reality-Based, Gamelike Math Learning Environment",
     "Citations":71,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.1080\/08923647.2016.1119621"
   },
   {
     "Title":"Enhance learning on software project management through a role-play game in a virtual world",
     "Citations":52,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/doi.org\/10.1080\/10494820.2014.937345"
   },
   {
@@ -57,7 +57,7 @@ const papers = {
   {
     "Title":"Desenvolvimento de games no Second Life com a aplica\u00e7\u00e3o no espa\u00e7o educacional",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/openalex.org\/W3186138126"
   },
   {
@@ -93,7 +93,7 @@ const papers = {
   {
     "Title":"Peyzaj Mimarl\u0131\u011f\u0131 E\u011fitiminde Bilgisayar Oyunlar\u0131n\u0131n \u00d6\u011fretim Arac\u0131 Ve Destek Sistemi Olarak Kullan\u0131lmas\u0131: Landcons 1.0",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OpenSimulator",
     "Link":"https:\/\/openalex.org\/W3093860892"
   },
   {

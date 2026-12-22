@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"Peuples autochtones et patrimonialisation de la nature prot\u00e9g\u00e9e : les San ind\u00e9sirables dans le \u00ab Central Kalahari \u00bb (Botswana) ?",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4000\/vertigo.13669"
-  },
-  {
     "Title":"Une nature prot\u00e9g\u00e9e sans les peuples autochtones ? L\u2019exemple des San dans la r\u00e9serve du \u00ab Central Kalahari \u00bb (Bostwana)",
     "Citations":7,
     "Game Engine - Actual":"Unknown",

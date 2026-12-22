@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"High Times 1(4) November 1971",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2551512620"
-  },
-  {
     "Title":"HUBUNGAN ANTARA LAMA DUDUK DENGAN SINDROMA PIRIFORMIS PADA PEMAIN GAME ONLINE DI GAME CENTER GO-KOOL DENPASAR",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -31,46 +25,16 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2186852301"
   },
   {
-    "Title":"Black Picket Fence",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.59236\/emro.v5i3a1775"
-  },
-  {
-    "Title":"Author response: Sex differences in learning from exploration",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7554\/elife.69748.sa2"
-  },
-  {
     "Title":"Editor's evaluation: Sex differences in learning from exploration",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7554\/elife.69748.sa0"
   },
   {
-    "Title":"Title not found",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5403\/oregonhistq.115.3.0454"
-  },
-  {
     "Title":"Author response: Effects of dopamine D2\/3 and opioid receptor antagonism on the trade-off between model-based and model-free behaviour in healthy volunteers",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.7554\/elife.79661.sa2"
-  },
-  {
-    "Title":"Editor's evaluation: Effects of dopamine D2\/3 and opioid receptor antagonism on the trade-off between model-based and model-free behaviour in healthy volunteers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7554\/elife.79661.sa0"
-  },
-  {
-    "Title":"Decision letter: Effects of dopamine D2\/3 and opioid receptor antagonism on the trade-off between model-based and model-free behaviour in healthy volunteers",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7554\/elife.79661.sa1"
   },
   {
     "Title":"Viper on the Hearth 's Unfinished Business: Anti-Mormonism and Mormon Studies",
@@ -83,12 +47,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.17605\/osf.io\/2htv5"
-  },
-  {
-    "Title":"Leaving and moving on from the corporatized workplace: An emotional and feminist economic geography of tension and conflict at work",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7235820818"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

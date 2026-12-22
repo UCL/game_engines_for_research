@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"Game engine impact on hardware resources",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Unreal Engine, Godot, Redot Engine",
     "Link":"https:\/\/doi.org\/10.55056\/cssesw2025\/paper08"
   }
 ]}

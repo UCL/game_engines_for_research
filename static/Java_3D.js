@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
     "Citations":9,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Marmalade",
     "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
@@ -27,7 +27,7 @@ const papers = {
   {
     "Title":"Web3D in ocean science learning environments: virtual big beef creek",
     "Citations":40,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Java 3D",
     "Link":"https:\/\/doi.org\/10.1145\/504502.504517"
   },
   {
@@ -71,12 +71,6 @@ const papers = {
     "Citations":1,
     "Game Engine - Actual":"enJine",
     "Link":"https:\/\/openalex.org\/W2915942230"
-  },
-  {
-    "Title":"Virtual Reality Programming",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1002\/9781119512608.ch7"
   },
   {
     "Title":"Collision Handling and Shadow Casting in Virtual-Prismaker.",
