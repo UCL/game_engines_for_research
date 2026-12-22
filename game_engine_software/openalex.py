@@ -2,6 +2,8 @@ import re
 import time
 from urllib.parse import urlencode
 
+import requests
+
 from game_engine_software.common import get_url
 
 API_URL = "https://api.openalex.org/works"
@@ -31,8 +33,8 @@ def _engine_search_term(engine_name: str) -> str:
 
 
 def _get_works(params: dict, oa_key: str | None, max_attempts: int = 4) -> dict:
-    """Queries openalex works, pausing and retrying if requests are too fast or
-    the server has a temporary problem.
+    """Queries openalex works, pausing and retrying if requests are too fast,
+    the connection drops or the server has a temporary problem.
 
     :raises IOError: if the query fails, including when the daily budget
         has been used.
@@ -41,7 +43,19 @@ def _get_works(params: dict, oa_key: str | None, max_attempts: int = 4) -> dict:
     headers = {"Authorization": f"Bearer {oa_key}"} if oa_key else {}
 
     for attempt in range(1, max_attempts + 1):
-        response = get_url(API_URL, params=params, headers=headers)
+        try:
+            response = get_url(API_URL, params=params, headers=headers)
+        except (
+            requests.ConnectionError,
+            requests.Timeout,
+            requests.exceptions.ChunkedEncodingError,  # dropped part way through
+        ) as error:
+            if attempt == max_attempts:
+                raise
+            print(f"Lost connection to OpenAlex, trying again: {error}")
+            time.sleep(attempt)
+            continue
+
         if response.ok:
             return response.json()
 
