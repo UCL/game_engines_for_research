@@ -2,3552 +2,4004 @@ const game_engines = {
  "data": [
   {
     "Name":"4A Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":4,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"4A-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"4A-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%224A+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%224A+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"A-Frame (VR)",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":53743,
+    "OpenAlex game citations":419,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"A-Frame-(VR)\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"A-Frame-(VR)\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22A-Frame%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22A-Frame%22+AND+%22game%22",
+    "Page":"A-Frame_(VR)"
   },
   {
     "Name":"Adventure Game Interpreter",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Adventure-Game-Interpreter\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Adventure-Game-Interpreter\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Adventure+Game+Interpreter%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Adventure+Game+Interpreter%22+AND+%22game%22",
+    "Page":"Adventure_Game_Interpreter"
   },
   {
     "Name":"Adventure Game Studio",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":6,
+    "OpenAlex game citations":6,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Adventure-Game-Studio\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Adventure-Game-Studio\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Adventure+Game+Studio%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Adventure+Game+Studio%22+AND+%22game%22",
+    "Page":"Adventure_Game_Studio"
   },
   {
     "Name":"Aleph One",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":21,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Aleph-One\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Aleph-One\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Aleph+One%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Aleph+One%22+AND+%22game%22",
+    "Page":"Aleph_One"
   },
   {
     "Name":"Amazon Lumberyard",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":11,
+    "OpenAlex game citations":10,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Amazon-Lumberyard\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Amazon-Lumberyard\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Amazon+Lumberyard%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Amazon+Lumberyard%22+AND+%22game%22",
+    "Page":"Amazon_Lumberyard"
   },
   {
     "Name":"Anvil",
-    "PubMed citations":2442,
-    "PubMed game citations":"2442",
-    "Relevancy and read papers.":"0.0% of 2",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Anvil\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Anvil\"+and+\"game\""
+    "OpenAlex citations":20523,
+    "OpenAlex game citations":26,
+    "Relevancy and read papers.":"0% of 2",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Anvil%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Anvil%22+AND+%22game%22",
+    "Page":"Anvil"
   },
   {
     "Name":"AppGameKit",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"AppGameKit\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"AppGameKit\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22AppGameKit%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22AppGameKit%22+AND+%22game%22",
+    "Page":"AppGameKit"
   },
   {
     "Name":"Ardor3D",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Ardor3D\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Ardor3D\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ardor3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ardor3D%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Aurora toolset",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":6,
+    "OpenAlex game citations":6,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Aurora-toolset\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Aurora-toolset\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Aurora+toolset%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Aurora+toolset%22+AND+%22game%22",
+    "Page":"Aurora_toolset"
   },
   {
     "Name":"Babylon.js",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":51,
+    "OpenAlex game citations":8,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Babylon.js\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Babylon.js\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Babylon.js%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Babylon.js%22+AND+%22game%22",
+    "Page":"Babylon.js"
   },
   {
     "Name":"Blend4Web",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":13,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Blend4Web\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Blend4Web\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blend4Web%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blend4Web%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Blender Game Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":80,
+    "OpenAlex game citations":80,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Blender-Game-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Blender-Game-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blender+Game+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blender+Game+Engine%22+AND+%22game%22",
+    "Page":"Blender_Game_Engine"
   },
   {
     "Name":"Build engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":30,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Build-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Build-engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Build+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Build+engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Buildbox",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":14,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Buildbox\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Buildbox\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Buildbox%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Buildbox%22+AND+%22game%22",
+    "Page":"Buildbox"
   },
   {
     "Name":"C4 Engine",
-    "PubMed citations":2,
-    "PubMed game citations":"2",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"C4-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"C4-Engine\"+and+\"game\""
+    "OpenAlex citations":5,
+    "OpenAlex game citations":0,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22C4+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22C4+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Chrome Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Chrome-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Chrome-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Chrome+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Chrome+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"ClanLib",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ClanLib\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ClanLib\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ClanLib%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ClanLib%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Clausewitz",
-    "PubMed citations":12,
-    "PubMed game citations":"12",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Clausewitz\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Clausewitz\"+and+\"game\""
+    "OpenAlex citations":3958,
+    "OpenAlex game citations":40,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clausewitz%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clausewitz%22+AND+%22game%22",
+    "Page":"Clausewitz"
   },
   {
     "Name":"Clickteam Fusion",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":13,
+    "OpenAlex game citations":6,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Clickteam-Fusion\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Clickteam-Fusion\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clickteam+Fusion%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clickteam+Fusion%22+AND+%22game%22",
+    "Page":"Clickteam_Fusion"
   },
   {
     "Name":"Cocos2d, Cocos2d-x, Cocos2d-html5",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":121,
+    "OpenAlex game citations":80,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Cocos2d,-Cocos2d-x,-Cocos2d-html5\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Cocos2d,-Cocos2d-x,-Cocos2d-html5\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%28%22Cocos2d%22+OR+%22Cocos2d-x%22+OR+%22Cocos2d-html5%22%29",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%28%22Cocos2d%22+OR+%22Cocos2d-x%22+OR+%22Cocos2d-html5%22%29+AND+%22game%22",
+    "Page":"Cocos2d,_Cocos2d-x,_Cocos2d-html5"
   },
   {
     "Name":"Codea",
-    "PubMed citations":36,
-    "PubMed game citations":"36",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Codea\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Codea\"+and+\"game\""
+    "OpenAlex citations":176,
+    "OpenAlex game citations":2,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Codea%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Codea%22+AND+%22game%22",
+    "Page":"Codea"
   },
   {
     "Name":"CraftStudio",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"CraftStudio\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"CraftStudio\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CraftStudio%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CraftStudio%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Construct",
-    "PubMed citations":241517,
-    "PubMed game citations":"241517",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Construct\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Construct\"+and+\"game\""
+    "OpenAlex citations":1516472,
+    "OpenAlex game citations":14011,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Construct%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Construct%22+AND+%22game%22",
+    "Page":"Construct"
   },
   {
     "Name":"Coretech",
-    "PubMed citations":27,
-    "PubMed game citations":"27",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Coretech\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Coretech\"+and+\"game\""
+    "OpenAlex citations":20,
+    "OpenAlex game citations":0,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Coretech%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Coretech%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Creation Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":88,
+    "OpenAlex game citations":17,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Creation-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Creation-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Creation+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Creation+Engine%22+AND+%22game%22",
+    "Page":"Creation_Engine"
   },
   {
     "Name":"CryEngine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":57,
+    "OpenAlex game citations":32,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"CryEngine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"CryEngine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CryEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CryEngine%22+AND+%22game%22",
+    "Page":"CryEngine"
   },
   {
     "Name":"Crystal Tools",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":7,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Crystal-Tools\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Crystal-Tools\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Crystal+Tools%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Crystal+Tools%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Crystal Space",
-    "PubMed citations":78,
-    "PubMed game citations":"78",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Crystal-Space\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Crystal-Space\"+and+\"game\""
+    "OpenAlex citations":459,
+    "OpenAlex game citations":6,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Crystal+Space%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Crystal+Space%22+AND+%22game%22",
+    "Page":"Crystal_Space"
   },
   {
     "Name":"Cube Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":12,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Cube-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Cube-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cube+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cube+Engine%22+AND+%22game%22",
+    "Page":"Cube_Engine"
   },
   {
     "Name":"Cube 2 Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Cube-2-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Cube-2-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cube+2+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cube+2+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Dagor Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Dagor-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Dagor-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dagor+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dagor+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Dark Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Dark-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Dark-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dark+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dark+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Decima",
-    "PubMed citations":96,
-    "PubMed game citations":"96",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Decima\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Decima\"+and+\"game\""
+    "OpenAlex citations":5505,
+    "OpenAlex game citations":8,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Decima%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Decima%22+AND+%22game%22",
+    "Page":"Decima"
   },
   {
     "Name":"Defold",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":11,
+    "OpenAlex game citations":5,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Defold\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Defold\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Defold%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Defold%22+AND+%22game%22",
+    "Page":"Defold"
   },
   {
     "Name":"Delta3D",
-    "PubMed citations":7,
-    "PubMed game citations":"7",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Delta3D\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Delta3D\"+and+\"game\""
+    "OpenAlex citations":51,
+    "OpenAlex game citations":18,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Delta3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Delta3D%22+AND+%22game%22",
+    "Page":"Delta3D"
   },
   {
     "Name":"Dim3",
-    "PubMed citations":49,
-    "PubMed game citations":"49",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Dim3\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Dim3\"+and+\"game\""
+    "OpenAlex citations":191,
+    "OpenAlex game citations":0,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dim3%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dim3%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"DimensioneX Multiplayer Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"DimensioneX-Multiplayer-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"DimensioneX-Multiplayer-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DimensioneX+Multiplayer+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DimensioneX+Multiplayer+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"DX Studio",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"DX-Studio\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"DX-Studio\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DX+Studio%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DX+Studio%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Dunia Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Dunia-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Dunia-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dunia+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dunia+Engine%22+AND+%22game%22",
+    "Page":"Dunia_Engine"
   },
   {
     "Name":"EGO",
-    "PubMed citations":20889,
-    "PubMed game citations":"20889",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"EGO\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"EGO\"+and+\"game\""
+    "OpenAlex citations":96105,
+    "OpenAlex game citations":1001,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22EGO%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22EGO%22+AND+%22game%22",
+    "Page":"EGO"
   },
   {
     "Name":"Electron toolset",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Electron-toolset\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Electron-toolset\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Electron+toolset%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Electron+toolset%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Enforce",
-    "PubMed citations":7178,
-    "PubMed game citations":"7178",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Enforce\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Enforce\"+and+\"game\""
+    "OpenAlex citations":115776,
+    "OpenAlex game citations":1766,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Enforce%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Enforce%22+AND+%22game%22",
+    "Page":"Enforce"
   },
   {
     "Name":"Enigma Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Enigma-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Enigma-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Enigma+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Enigma+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Essence Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Essence-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Essence-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Essence+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Essence+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Exult",
-    "PubMed citations":5,
-    "PubMed game citations":"5",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Exult\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Exult\"+and+\"game\""
+    "OpenAlex citations":162,
+    "OpenAlex game citations":0,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Exult%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Exult%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Flare3D",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Flare3D\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Flare3D\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flare3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flare3D%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Flixel",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":6,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Flixel\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Flixel\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flixel%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flixel%22+AND+%22game%22",
+    "Page":"Flixel"
   },
   {
     "Name":"ForgeLight",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ForgeLight\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ForgeLight\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ForgeLight%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ForgeLight%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Fox Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Fox-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Fox-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Fox+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Fox+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Freescape",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Freescape\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Freescape\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Freescape%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Freescape%22+AND+%22game%22",
+    "Page":"Freescape"
   },
   {
     "Name":"FreeSpace 2 Source Code Project",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"FreeSpace-2-Source-Code-Project\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"FreeSpace-2-Source-Code-Project\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FreeSpace+2+Source+Code+Project%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FreeSpace+2+Source+Code+Project%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Frostbite",
-    "PubMed citations":2528,
-    "PubMed game citations":"2528",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Frostbite\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Frostbite\"+and+\"game\""
+    "OpenAlex citations":3714,
+    "OpenAlex game citations":25,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Frostbite%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Frostbite%22+AND+%22game%22",
+    "Page":"Frostbite"
   },
   {
     "Name":"Future Pinball",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Future-Pinball\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Future-Pinball\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Future+Pinball%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Future+Pinball%22+AND+%22game%22",
+    "Page":"Future_Pinball"
   },
   {
     "Name":"Gamebryo",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":5,
+    "OpenAlex game citations":5,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Gamebryo\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Gamebryo\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gamebryo%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gamebryo%22+AND+%22game%22",
+    "Page":"Gamebryo"
   },
   {
     "Name":"Game Editor",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":86,
+    "OpenAlex game citations":86,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Game-Editor\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Game-Editor\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Editor%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Editor%22+AND+%22game%22",
+    "Page":"Game_Editor"
   },
   {
     "Name":"GameSalad",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":28,
+    "OpenAlex game citations":22,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GameSalad\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GameSalad\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GameSalad%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GameSalad%22+AND+%22game%22",
+    "Page":"GameSalad"
   },
   {
     "Name":"Gamestudio",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":8,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Gamestudio\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Gamestudio\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gamestudio%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gamestudio%22+AND+%22game%22",
+    "Page":"Gamestudio"
   },
   {
     "Name":"GDevelop",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":79,
+    "OpenAlex game citations":38,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GDevelop\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GDevelop\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GDevelop%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GDevelop%22+AND+%22game%22",
+    "Page":"GDevelop"
   },
   {
     "Name":"Genie Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Genie-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Genie-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Genie+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Genie+Engine%22+AND+%22game%22",
+    "Page":"Genie_Engine"
   },
   {
     "Name":"Godot",
-    "PubMed citations":206,
-    "PubMed game citations":"206",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Godot\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Godot\"+and+\"game\""
+    "OpenAlex citations":4299,
+    "OpenAlex game citations":512,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Godot%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Godot%22+AND+%22game%22",
+    "Page":"Godot"
   },
   {
     "Name":"Gold Box",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":41,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Gold-Box\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Gold-Box\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gold+Box%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gold+Box%22+AND+%22game%22",
+    "Page":"Gold_Box"
   },
   {
     "Name":"GoldSrc",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GoldSrc\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GoldSrc\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GoldSrc%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GoldSrc%22+AND+%22game%22",
+    "Page":"GoldSrc"
   },
   {
     "Name":"HeroEngine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"HeroEngine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"HeroEngine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22HeroEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22HeroEngine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Horde3D",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Horde3D\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Horde3D\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Horde3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Horde3D%22+AND+%22game%22",
+    "Page":"Horde3D"
   },
   {
     "Name":"HPL Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"HPL-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"HPL-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22HPL+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22HPL+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"id Tech 3Quake III Arena engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-3Quake-III-Arena-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-3Quake-III-Arena-engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+3Quake+III+Arena+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+3Quake+III+Arena+engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"id Tech 3.5",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-3.5\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-3.5\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+3.5%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+3.5%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"id Tech 4Doom 3 engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-4Doom-3-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-4Doom-3-engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+4Doom+3+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+4Doom+3+engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"id Tech 4.5",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-4.5\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-4.5\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+4.5%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+4.5%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"id Tech 5",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-5\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-5\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+5%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+5%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"id Tech 6",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-6\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-6\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+6%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+6%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"iMUSE",
-    "PubMed citations":22,
-    "PubMed game citations":"22",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"iMUSE\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"iMUSE\"+and+\"game\""
+    "OpenAlex citations":17,
+    "OpenAlex game citations":1,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22iMUSE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22iMUSE%22+AND+%22game%22",
+    "Page":"iMUSE"
   },
   {
     "Name":"Infinity Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":12,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Infinity-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Infinity-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Infinity+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Infinity+Engine%22+AND+%22game%22",
+    "Page":"Infinity_Engine"
   },
   {
     "Name":"Irrlicht",
-    "PubMed citations":1,
-    "PubMed game citations":"1",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Irrlicht\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Irrlicht\"+and+\"game\""
+    "OpenAlex citations":102,
+    "OpenAlex game citations":10,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Irrlicht%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Irrlicht%22+AND+%22game%22",
+    "Page":"Irrlicht"
   },
   {
     "Name":"ioquake3",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":4,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ioquake3\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ioquake3\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ioquake3%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ioquake3%22+AND+%22game%22",
+    "Page":"ioquake3"
   },
   {
     "Name":"Iron Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":83,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Iron-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Iron-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Iron+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Iron+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"IW engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"IW-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"IW-engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22IW+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22IW+engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Jade",
-    "PubMed citations":2893,
-    "PubMed game citations":"2893",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Jade\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Jade\"+and+\"game\""
+    "OpenAlex citations":16692,
+    "OpenAlex game citations":110,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jade%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jade%22+AND+%22game%22",
+    "Page":"Jade"
   },
   {
     "Name":"Jake2",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":12,
+    "OpenAlex game citations":6,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Jake2\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Jake2\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jake2%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jake2%22+AND+%22game%22",
+    "Page":"Jake2"
   },
   {
     "Name":"Java 3D",
-    "PubMed citations":11,
-    "PubMed game citations":"11",
-    "Relevancy and read papers.":"0.0% of 1",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Java-3D\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Java-3D\"+and+\"game\""
+    "OpenAlex citations":459,
+    "OpenAlex game citations":16,
+    "Relevancy and read papers.":"100% of 1",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Java+3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Java+3D%22+AND+%22game%22",
+    "Page":"Java_3D"
   },
   {
     "Name":"Jedi",
-    "PubMed citations":223,
-    "PubMed game citations":"223",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Jedi\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Jedi\"+and+\"game\""
+    "OpenAlex citations":2109,
+    "OpenAlex game citations":51,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jedi%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Jedi%22+AND+%22game%22",
+    "Page":"Jedi"
   },
   {
     "Name":"jMonkeyEngine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":22,
+    "OpenAlex game citations":10,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"jMonkeyEngine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"jMonkeyEngine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22jMonkeyEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22jMonkeyEngine%22+AND+%22game%22",
+    "Page":"jMonkeyEngine"
   },
   {
     "Name":"Kinetica",
-    "PubMed citations":84,
-    "PubMed game citations":"84",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Kinetica\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Kinetica\"+and+\"game\""
+    "OpenAlex citations":321,
+    "OpenAlex game citations":0,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kinetica%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kinetica%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Kivy (framework)",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":566,
+    "OpenAlex game citations":9,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Kivy-(framework)\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Kivy-(framework)\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kivy%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kivy%22+AND+%22game%22",
+    "Page":"Kivy_(framework)"
   },
   {
     "Name":"LayaAir",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"LayaAir\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"LayaAir\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LayaAir%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LayaAir%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Leadwerks",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Leadwerks\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Leadwerks\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Leadwerks%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Leadwerks%22+AND+%22game%22",
+    "Page":"Leadwerks"
   },
   {
     "Name":"LibGDX",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":95,
+    "OpenAlex game citations":44,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"LibGDX\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"LibGDX\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LibGDX%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LibGDX%22+AND+%22game%22",
+    "Page":"LibGDX"
   },
   {
     "Name":"LithTech",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"LithTech\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"LithTech\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LithTech%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LithTech%22+AND+%22game%22",
+    "Page":"LithTech"
   },
   {
     "Name":"Luminous Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Luminous-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Luminous-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luminous+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luminous+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"LyN",
-    "PubMed citations":3965,
-    "PubMed game citations":"3965",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"LyN\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"LyN\"+and+\"game\""
+    "OpenAlex citations":8396,
+    "OpenAlex game citations":31,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LyN%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LyN%22+AND+%22game%22",
+    "Page":"LyN"
   },
   {
     "Name":"L\u00d6VE",
-    "PubMed citations":25257,
-    "PubMed game citations":"25257",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"L\u00d6VE\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"L\u00d6VE\"+and+\"game\""
+    "OpenAlex citations":449164,
+    "OpenAlex game citations":6411,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22L%C3%96VE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22L%C3%96VE%22+AND+%22game%22",
+    "Page":"L\u00d6VE"
   },
   {
     "Name":"M.U.G.E.N",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":5,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"M.U.G.E.N\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"M.U.G.E.N\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22M.U.G.E.N%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22M.U.G.E.N%22+AND+%22game%22",
+    "Page":"M.U.G.E.N"
   },
   {
     "Name":"Marmalade",
-    "PubMed citations":113,
-    "PubMed game citations":"113",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Marmalade\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Marmalade\"+and+\"game\""
+    "OpenAlex citations":1285,
+    "OpenAlex game citations":9,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Marmalade%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Marmalade%22+AND+%22game%22",
+    "Page":"Marmalade"
   },
   {
     "Name":"Moai SDK",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Moai-SDK\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Moai-SDK\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Moai+SDK%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Moai+SDK%22+AND+%22game%22",
+    "Page":"Moai_SDK"
   },
   {
     "Name":"MT Framework",
-    "PubMed citations":19,
-    "PubMed game citations":"19",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"MT-Framework\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"MT-Framework\"+and+\"game\""
+    "OpenAlex citations":157,
+    "OpenAlex game citations":1,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MT+Framework%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MT+Framework%22+AND+%22game%22",
+    "Page":"MT_Framework"
   },
   {
     "Name":"Monkey X",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":15,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Monkey-X\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Monkey-X\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Monkey+X%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Monkey+X%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"MonoGame \/ XNA",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1399,
+    "OpenAlex game citations":259,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"MonoGame-\/-XNA\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"MonoGame-\/-XNA\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%28%22MonoGame%22+OR+%22XNA%22%29",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%28%22MonoGame%22+OR+%22XNA%22%29+AND+%22game%22",
+    "Page":"MonoGame___XNA"
   },
   {
     "Name":"Northlight",
-    "PubMed citations":3,
-    "PubMed game citations":"3",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Northlight\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Northlight\"+and+\"game\""
+    "OpenAlex citations":52,
+    "OpenAlex game citations":0,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Northlight%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Northlight%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"NScripter",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"NScripter\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"NScripter\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NScripter%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NScripter%22+AND+%22game%22",
+    "Page":"NScripter"
   },
   {
     "Name":"O3DE",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":120,
+    "OpenAlex game citations":6,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"O3DE\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"O3DE\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22O3DE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22O3DE%22+AND+%22game%22",
+    "Page":"O3DE"
   },
   {
     "Name":"Odyssey Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Odyssey-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Odyssey-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Odyssey+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Odyssey+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"OGRE",
-    "PubMed citations":104,
-    "PubMed game citations":"104",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OGRE\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OGRE\"+and+\"game\""
+    "OpenAlex citations":1416,
+    "OpenAlex game citations":47,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OGRE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OGRE%22+AND+%22game%22",
+    "Page":"OGRE"
   },
   {
     "Name":"OHRRPGCE",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OHRRPGCE\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OHRRPGCE\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OHRRPGCE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OHRRPGCE%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"ONScripter",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ONScripter\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ONScripter\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ONScripter%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ONScripter%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"OpenClonk",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OpenClonk\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OpenClonk\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OpenClonk%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OpenClonk%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"OpenMW",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OpenMW\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OpenMW\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OpenMW%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OpenMW%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"OpenSimulator",
-    "PubMed citations":5,
-    "PubMed game citations":"5",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OpenSimulator\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"OpenSimulator\"+and+\"game\""
+    "OpenAlex citations":229,
+    "OpenAlex game citations":21,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OpenSimulator%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22OpenSimulator%22+AND+%22game%22",
+    "Page":"OpenSimulator"
   },
   {
     "Name":"ORX",
-    "PubMed citations":713,
-    "PubMed game citations":"713",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ORX\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"ORX\"+and+\"game\""
+    "OpenAlex citations":1629,
+    "OpenAlex game citations":3,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ORX%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ORX%22+AND+%22game%22",
+    "Page":"ORX"
   },
   {
     "Name":"Panda3D",
-    "PubMed citations":3,
-    "PubMed game citations":"3",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Panda3D\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Panda3D\"+and+\"game\""
+    "OpenAlex citations":34,
+    "OpenAlex game citations":14,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Panda3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Panda3D%22+AND+%22game%22",
+    "Page":"Panda3D"
   },
   {
     "Name":"Panta Rhei",
-    "PubMed citations":34,
-    "PubMed game citations":"34",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Panta-Rhei\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Panta-Rhei\"+and+\"game\""
+    "OpenAlex citations":516,
+    "OpenAlex game citations":1,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Panta+Rhei%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Panta+Rhei%22+AND+%22game%22",
+    "Page":"Panta_Rhei"
   },
   {
     "Name":"Phaser",
-    "PubMed citations":123,
-    "PubMed game citations":"123",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Phaser\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Phaser\"+and+\"game\""
+    "OpenAlex citations":999,
+    "OpenAlex game citations":51,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Phaser%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Phaser%22+AND+%22game%22",
+    "Page":"Phaser"
   },
   {
     "Name":"PhyreEngine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"PhyreEngine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"PhyreEngine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PhyreEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PhyreEngine%22+AND+%22game%22",
+    "Page":"PhyreEngine"
   },
   {
     "Name":"Pico-8",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":10,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pico-8\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pico-8\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pico-8%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pico-8%22+AND+%22game%22",
+    "Page":"Pico-8"
   },
   {
     "Name":"Pie in the Sky",
-    "PubMed citations":32,
-    "PubMed game citations":"32",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pie-in-the-Sky\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pie-in-the-Sky\"+and+\"game\""
+    "OpenAlex citations":496,
+    "OpenAlex game citations":16,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pie+in+the+Sky%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pie+in+the+Sky%22+AND+%22game%22",
+    "Page":"Pie_in_the_Sky"
   },
   {
     "Name":"Pixel Game Maker MV",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":3,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pixel-Game-Maker-MV\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pixel-Game-Maker-MV\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixel+Game+Maker+MV%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixel+Game+Maker+MV%22+AND+%22game%22",
+    "Page":"Pixel_Game_Maker_MV"
   },
   {
     "Name":"PlayCanvas",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":15,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"PlayCanvas\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"PlayCanvas\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PlayCanvas%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PlayCanvas%22+AND+%22game%22",
+    "Page":"PlayCanvas"
   },
   {
     "Name":"PlayN",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":24,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"PlayN\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"PlayN\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PlayN%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PlayN%22+AND+%22game%22",
+    "Page":"PlayN"
   },
   {
     "Name":"Pygame",
-    "PubMed citations":2,
-    "PubMed game citations":"2",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pygame\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pygame\"+and+\"game\""
+    "OpenAlex citations":592,
+    "OpenAlex game citations":181,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pygame%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pygame%22+AND+%22game%22",
+    "Page":"Pygame"
   },
   {
     "Name":"Pyrogenesis",
-    "PubMed citations":21,
-    "PubMed game citations":"21",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pyrogenesis\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Pyrogenesis\"+and+\"game\""
+    "OpenAlex citations":107,
+    "OpenAlex game citations":0,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pyrogenesis%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pyrogenesis%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Q",
-    "PubMed citations":232953,
-    "PubMed game citations":"232953",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Q\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Q\"+and+\"game\""
+    "OpenAlex citations":1445532,
+    "OpenAlex game citations":5291,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Q%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Q%22+AND+%22game%22",
+    "Page":"Q"
   },
   {
     "Name":"Qfusion",
-    "PubMed citations":1,
-    "PubMed game citations":"1",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Qfusion\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Qfusion\"+and+\"game\""
+    "OpenAlex citations":13,
+    "OpenAlex game citations":2,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Qfusion%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Qfusion%22+AND+%22game%22",
+    "Page":"Qfusion"
   },
   {
     "Name":"REDengine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"REDengine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"REDengine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22REDengine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22REDengine%22+AND+%22game%22",
+    "Page":"REDengine"
   },
   {
     "Name":"Ren'Py",
-    "PubMed citations":25,
-    "PubMed game citations":"25",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Ren'Py\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Ren'Py\"+and+\"game\""
+    "OpenAlex citations":151,
+    "OpenAlex game citations":89,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ren%27Py%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ren%27Py%22+AND+%22game%22",
+    "Page":"Ren'Py"
   },
   {
     "Name":"RenderWare",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":5,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"RenderWare\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"RenderWare\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RenderWare%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RenderWare%22+AND+%22game%22",
+    "Page":"RenderWare"
   },
   {
     "Name":"Roblox",
-    "PubMed citations":19,
-    "PubMed game citations":"19",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Roblox\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Roblox\"+and+\"game\""
+    "OpenAlex citations":1550,
+    "OpenAlex game citations":624,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Roblox%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Roblox%22+AND+%22game%22",
+    "Page":"Roblox"
   },
   {
     "Name":"Rockstar Advanced Game Engine (RAGE)",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Rockstar-Advanced-Game-Engine-(RAGE)\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Rockstar-Advanced-Game-Engine-(RAGE)\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rockstar+Advanced+Game+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rockstar+Advanced+Game+Engine%22+AND+%22game%22",
+    "Page":"Rockstar_Advanced_Game_Engine_(RAGE)"
   },
   {
     "Name":"RPG Maker",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":436,
+    "OpenAlex game citations":340,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"RPG-Maker\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"RPG-Maker\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Maker%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Maker%22+AND+%22game%22",
+    "Page":"RPG_Maker"
   },
   {
     "Name":"SAGE",
-    "PubMed citations":22186,
-    "PubMed game citations":"22186",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"SAGE\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"SAGE\"+and+\"game\""
+    "OpenAlex citations":71130,
+    "OpenAlex game citations":519,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SAGE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SAGE%22+AND+%22game%22",
+    "Page":"SAGE"
   },
   {
     "Name":"SCUMM",
-    "PubMed citations":1,
-    "PubMed game citations":"1",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"SCUMM\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"SCUMM\"+and+\"game\""
+    "OpenAlex citations":6,
+    "OpenAlex game citations":2,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SCUMM%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SCUMM%22+AND+%22game%22",
+    "Page":"SCUMM"
   },
   {
     "Name":"Scratch",
-    "PubMed citations":19982,
-    "PubMed game citations":"19982",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Scratch\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Scratch\"+and+\"game\""
+    "OpenAlex citations":107065,
+    "OpenAlex game citations":2081,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Scratch%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Scratch%22+AND+%22game%22",
+    "Page":"Scratch"
   },
   {
     "Name":"Serious Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":53,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Serious-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Serious-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Serious+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Serious+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Shark 3D",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":4,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Shark-3D\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Shark-3D\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Shark+3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Shark+3D%22+AND+%22game%22",
+    "Page":"Shark_3D"
   },
   {
     "Name":"Silent Storm engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Silent-Storm-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Silent-Storm-engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Silent+Storm+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Silent+Storm+engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Snowdrop",
-    "PubMed citations":247,
-    "PubMed game citations":"247",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Snowdrop\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Snowdrop\"+and+\"game\""
+    "OpenAlex citations":607,
+    "OpenAlex game citations":3,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Snowdrop%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Snowdrop%22+AND+%22game%22",
+    "Page":"Snowdrop"
   },
   {
     "Name":"Solar2D",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":5,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Solar2D\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Solar2D\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Solar2D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Solar2D%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Source",
-    "PubMed citations":738145,
-    "PubMed game citations":"738145",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Source\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Source\"+and+\"game\""
+    "OpenAlex citations":5213102,
+    "OpenAlex game citations":21872,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Source%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Source%22+AND+%22game%22",
+    "Page":"Source"
   },
   {
     "Name":"Source 2",
-    "PubMed citations":362,
-    "PubMed game citations":"362",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Source-2\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Source-2\"+and+\"game\""
+    "OpenAlex citations":2746,
+    "OpenAlex game citations":13,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Source+2%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Source+2%22+AND+%22game%22",
+    "Page":"Source_2"
   },
   {
     "Name":"Starling Framework",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":5,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Starling-Framework\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Starling-Framework\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Starling+Framework%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Starling+Framework%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Stencyl",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":17,
+    "OpenAlex game citations":9,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Stencyl\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Stencyl\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Stencyl%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Stencyl%22+AND+%22game%22",
+    "Page":"Stencyl"
   },
   {
     "Name":"Autodesk Stingray (Bitsquid)",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Autodesk-Stingray-(Bitsquid)\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Autodesk-Stingray-(Bitsquid)\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Autodesk+Stingray%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Autodesk+Stingray%22+AND+%22game%22",
+    "Page":"Autodesk_Stingray_(Bitsquid)"
   },
   {
     "Name":"StepMania",
-    "PubMed citations":2,
-    "PubMed game citations":"2",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"StepMania\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"StepMania\"+and+\"game\""
+    "OpenAlex citations":8,
+    "OpenAlex game citations":5,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22StepMania%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22StepMania%22+AND+%22game%22",
+    "Page":"StepMania"
   },
   {
     "Name":"Stratagus",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Stratagus\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Stratagus\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Stratagus%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Stratagus%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Stride",
-    "PubMed citations":11036,
-    "PubMed game citations":"11036",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Stride\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Stride\"+and+\"game\""
+    "OpenAlex citations":33524,
+    "OpenAlex game citations":261,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Stride%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Stride%22+AND+%22game%22",
+    "Page":"Stride"
   },
   {
     "Name":"Three.js",
-    "PubMed citations":1,
-    "PubMed game citations":"1",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Three.js\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Three.js\"+and+\"game\""
+    "OpenAlex citations":1137,
+    "OpenAlex game citations":62,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Three.js%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Three.js%22+AND+%22game%22",
+    "Page":"Three.js"
   },
   {
     "Name":"TIC-80",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":11,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"TIC-80\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"TIC-80\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TIC-80%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TIC-80%22+AND+%22game%22",
+    "Page":"TIC-80"
   },
   {
     "Name":"TOSHI",
-    "PubMed citations":717,
-    "PubMed game citations":"717",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"TOSHI\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"TOSHI\"+and+\"game\""
+    "OpenAlex citations":796,
+    "OpenAlex game citations":4,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TOSHI%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TOSHI%22+AND+%22game%22",
+    "Page":"TOSHI"
   },
   {
     "Name":"Torque3D",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Torque3D\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Torque3D\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Torque3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Torque3D%22+AND+%22game%22",
+    "Page":"Torque3D"
   },
   {
     "Name":"Turbulenz",
-    "PubMed citations":4,
-    "PubMed game citations":"4",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Turbulenz\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Turbulenz\"+and+\"game\""
+    "OpenAlex citations":1320,
+    "OpenAlex game citations":2,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Turbulenz%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Turbulenz%22+AND+%22game%22",
+    "Page":"Turbulenz"
   },
   {
     "Name":"Twine",
-    "PubMed citations":655,
-    "PubMed game citations":"655",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Twine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Twine\"+and+\"game\""
+    "OpenAlex citations":2712,
+    "OpenAlex game citations":169,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Twine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Twine%22+AND+%22game%22",
+    "Page":"Twine"
   },
   {
     "Name":"UbiArt Framework",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"UbiArt-Framework\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"UbiArt-Framework\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22UbiArt+Framework%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22UbiArt+Framework%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Unigine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":25,
+    "OpenAlex game citations":8,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unigine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unigine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unigine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unigine%22+AND+%22game%22",
+    "Page":"Unigine"
   },
   {
     "Name":"Unity",
-    "PubMed citations":24781,
-    "PubMed game citations":"24781",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unity\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unity\"+and+\"game\""
+    "OpenAlex citations":358359,
+    "OpenAlex game citations":9308,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unity%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unity%22+AND+%22game%22",
+    "Page":"Unity"
   },
   {
     "Name":"Unreal Engine",
-    "PubMed citations":61,
-    "PubMed game citations":"61",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unreal-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Unreal-Engine\"+and+\"game\""
+    "OpenAlex citations":4624,
+    "OpenAlex game citations":1363,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unreal+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unreal+Engine%22+AND+%22game%22",
+    "Page":"Unreal_Engine"
   },
   {
     "Name":"V-Play Game Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"V-Play-Game-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"V-Play-Game-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22V-Play+Game+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22V-Play+Game+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Vengeance Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Vengeance-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Vengeance-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vengeance+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vengeance+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Vicarious Visions Alchemy",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Vicarious-Visions-Alchemy\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Vicarious-Visions-Alchemy\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vicarious+Visions+Alchemy%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vicarious+Visions+Alchemy%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Virtools",
-    "PubMed citations":8,
-    "PubMed game citations":"8",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Virtools\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Virtools\"+and+\"game\""
+    "OpenAlex citations":469,
+    "OpenAlex game citations":42,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Virtools%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Virtools%22+AND+%22game%22",
+    "Page":"Virtools"
   },
   {
     "Name":"Vision",
-    "PubMed citations":299134,
-    "PubMed game citations":"299134",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Vision\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Vision\"+and+\"game\""
+    "OpenAlex citations":1619632,
+    "OpenAlex game citations":10304,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vision%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vision%22+AND+%22game%22",
+    "Page":"Vision"
   },
   {
     "Name":"Visual3D Game Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Visual3D-Game-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Visual3D-Game-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Visual3D+Game+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Visual3D+Game+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Visual Pinball",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Visual-Pinball\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Visual-Pinball\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Visual+Pinball%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Visual+Pinball%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"VRAGE",
-    "PubMed citations":4,
-    "PubMed game citations":"4",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"VRAGE\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"VRAGE\"+and+\"game\""
+    "OpenAlex citations":178,
+    "OpenAlex game citations":0,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22VRAGE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22VRAGE%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Wintermute Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Wintermute-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Wintermute-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wintermute+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wintermute+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"World Builder",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":82,
+    "OpenAlex game citations":10,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"World-Builder\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"World-Builder\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22World+Builder%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22World+Builder%22+AND+%22game%22",
+    "Page":"World_Builder"
   },
   {
     "Name":"WorldForge",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":5,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"WorldForge\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"WorldForge\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22WorldForge%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22WorldForge%22+AND+%22game%22",
+    "Page":"WorldForge"
   },
   {
     "Name":"XnGine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"XnGine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"XnGine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22XnGine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22XnGine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Zillions of Games",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Zillions-of-Games\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Zillions-of-Games\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Zillions+of+Games%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Zillions+of+Games%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"S&box",
-    "PubMed citations":14838943,
-    "PubMed game citations":"14838943",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"S&box\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"S&box\"+and+\"game\""
+    "OpenAlex citations":5049,
+    "OpenAlex game citations":11,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22S%26box%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22S%26box%22+AND+%22game%22",
+    "Page":"S&box"
   },
   {
     "Name":"Slipspace",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Slipspace\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Slipspace\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Slipspace%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Slipspace%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Cobra Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Cobra-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Cobra-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cobra+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cobra+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Divinity Engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Divinity-Engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Divinity-Engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Divinity+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Divinity+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Flame",
-    "PubMed citations":30475,
-    "PubMed game citations":"30475",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Flame\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Flame\"+and+\"game\""
+    "OpenAlex citations":265030,
+    "OpenAlex game citations":260,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flame%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flame%22+AND+%22game%22",
+    "Page":"Flame"
   },
   {
     "Name":"GameMaker",
-    "PubMed citations":1,
-    "PubMed game citations":"1",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GameMaker\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"GameMaker\"+and+\"game\""
+    "OpenAlex citations":186,
+    "OpenAlex game citations":109,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GameMaker%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GameMaker%22+AND+%22game%22",
+    "Page":"GameMaker"
   },
   {
     "Name":"id Tech 8",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-8\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-8\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+8%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+8%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Messiah",
-    "PubMed citations":531,
-    "PubMed game citations":"531",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Messiah\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Messiah\"+and+\"game\""
+    "OpenAlex citations":8656,
+    "OpenAlex game citations":52,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Messiah%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Messiah%22+AND+%22game%22",
+    "Page":"Messiah"
   },
   {
     "Name":"Treyarch NGL",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Treyarch-NGL\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Treyarch-NGL\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Treyarch+NGL%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Treyarch+NGL%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Zero[19]",
-    "PubMed citations":1,
-    "PubMed game citations":"1",
-    "Relevancy and read papers.":"nan% of 0",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Zero[19]\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Zero[19]\"+and+\"game\""
+    "OpenAlex citations":1530900,
+    "OpenAlex game citations":18589,
+    "Relevancy and read papers.":"-",
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Zero%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Zero%22+AND+%22game%22",
+    "Page":"Zero[19]"
   },
   {
     "Name":"Wolfenstein 3D engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Wolfenstein-3D-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Wolfenstein-3D-engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wolfenstein+3D+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wolfenstein+3D+engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Doom engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":9,
+    "OpenAlex game citations":7,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Doom-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Doom-engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Doom+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Doom+engine%22+AND+%22game%22",
+    "Page":"Doom_engine"
   },
   {
     "Name":"Quake engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":9,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Quake-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Quake-engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Quake+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Quake+engine%22+AND+%22game%22",
+    "Page":"Quake_engine"
   },
   {
     "Name":"id Tech 2Quake II engine",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-2Quake-II-engine\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-2Quake-II-engine\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+2Quake+II+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+2Quake+II+engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"id Tech 7",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-7\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"id-Tech-7\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+7%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22id+Tech+7%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Telltale Engine and\nToolset",
-    "PubMed citations":0,
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Telltale-Engine-and\nToolset\"",
-    "PubMed Game Link":"https:\/\/pubmed.ncbi.nlm.nih.gov\/?term=\"Telltale-Engine-and\nToolset\"+and+\"game\""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Telltale+Engine+and+Toolset%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Telltale+Engine+and+Toolset%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"001 Game Creator",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22001+Game+Creator%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22001+Game+Creator%22+AND+%22game%22",
+    "Page":"001_Game_Creator"
   },
   {
     "Name":"8th Wall",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":10,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%228th+Wall%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%228th+Wall%22+AND+%22game%22",
+    "Page":"8th_Wall"
   },
   {
     "Name":"Abare Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Abare+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Abare+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"AllBinary Platform",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22AllBinary+Platform%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22AllBinary+Platform%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Allegro",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":5476,
+    "OpenAlex game citations":23,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Allegro%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Allegro%22+AND+%22game%22",
+    "Page":"Allegro"
   },
   {
     "Name":"Ambient",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":644764,
+    "OpenAlex game citations":1073,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ambient%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ambient%22+AND+%22game%22",
+    "Page":"Ambient"
   },
   {
     "Name":"Amethyst",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1580,
+    "OpenAlex game citations":8,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Amethyst%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Amethyst%22+AND+%22game%22",
+    "Page":"Amethyst"
   },
   {
     "Name":"anitya",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":65,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22anitya%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22anitya%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Anki 3D Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Anki+3D+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Anki+3D+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Arc80",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":18,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Arc80%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Arc80%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Arcade",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":10016,
+    "OpenAlex game citations":1705,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Arcade%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Arcade%22+AND+%22game%22",
+    "Page":"Arcade"
   },
   {
     "Name":"Armory3D",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Armory3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Armory3D%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Atlas Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":10,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Atlas+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Atlas+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Axarion Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Axarion+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Axarion+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Axmol Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Axmol+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Axmol+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"BennuGD",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22BennuGD%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22BennuGD%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Bevy",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1019,
+    "OpenAlex game citations":41,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bevy%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bevy%22+AND+%22game%22",
+    "Page":"Bevy"
   },
   {
     "Name":"Bgfx",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bgfx%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bgfx%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Bitsy",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":175,
+    "OpenAlex game citations":26,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bitsy%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bitsy%22+AND+%22game%22",
+    "Page":"Bitsy"
   },
   {
     "Name":"Bitty Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bitty+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Bitty+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Blazium Game Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blazium+Game+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blazium+Game+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Blitz3D",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blitz3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Blitz3D%22+AND+%22game%22",
+    "Page":"Blitz3D"
   },
   {
     "Name":"Butano",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":570,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Butano%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Butano%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Byond",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":404,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Byond%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Byond%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Calico",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2592,
+    "OpenAlex game citations":15,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Calico%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Calico%22+AND+%22game%22",
+    "Page":"Calico"
   },
   {
     "Name":"Capsule VN Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Capsule+VN+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Capsule+VN+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Carimbo",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":535,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Carimbo%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Carimbo%22+AND+%22game%22",
+    "Page":"Carimbo"
   },
   {
     "Name":"Castle",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":51133,
+    "OpenAlex game citations":589,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Castle%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Castle%22+AND+%22game%22",
+    "Page":"Castle"
   },
   {
     "Name":"Cave",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":92524,
+    "OpenAlex game citations":770,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cave%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cave%22+AND+%22game%22",
+    "Page":"Cave"
   },
   {
     "Name":"Ceramic",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":401344,
+    "OpenAlex game citations":230,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ceramic%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ceramic%22+AND+%22game%22",
+    "Page":"Ceramic"
   },
   {
     "Name":"Chickadee",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1319,
+    "OpenAlex game citations":14,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Chickadee%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Chickadee%22+AND+%22game%22",
+    "Page":"Chickadee"
   },
   {
     "Name":"Clickteam Fusion 2.5",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":10,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clickteam+Fusion+2.5%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Clickteam+Fusion+2.5%22+AND+%22game%22",
+    "Page":"Clickteam_Fusion_2.5"
   },
   {
     "Name":"Cocos Creator",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":6,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cocos+Creator%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cocos+Creator%22+AND+%22game%22",
+    "Page":"Cocos_Creator"
   },
   {
     "Name":"Comfy",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":513,
+    "OpenAlex game citations":17,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Comfy%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Comfy%22+AND+%22game%22",
+    "Page":"Comfy"
   },
   {
     "Name":"Construct 3",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":974,
+    "OpenAlex game citations":140,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Construct+3%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Construct+3%22+AND+%22game%22",
+    "Page":"Construct_3"
   },
   {
     "Name":"CopperCube",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CopperCube%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CopperCube%22+AND+%22game%22",
+    "Page":"CopperCube"
   },
   {
     "Name":"CORE",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":3307159,
+    "OpenAlex game citations":21461,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CORE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CORE%22+AND+%22game%22",
+    "Page":"CORE"
   },
   {
     "Name":"Core Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1709,
+    "OpenAlex game citations":37,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Core+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Core+Engine%22+AND+%22game%22",
+    "Page":"Core_Engine"
   },
   {
     "Name":"Crown",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":211549,
+    "OpenAlex game citations":850,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Crown%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Crown%22+AND+%22game%22",
+    "Page":"Crown"
   },
   {
     "Name":"CT.js",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CT.js%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22CT.js%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Cute Framework",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cute+Framework%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Cute+Framework%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Dagon",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":349,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dagon%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dagon%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Dark Basic",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":18,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dark+Basic%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dark+Basic%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Decker",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":8672,
+    "OpenAlex game citations":59,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Decker%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Decker%22+AND+%22game%22",
+    "Page":"Decker"
   },
   {
     "Name":"DevKitSMS",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DevKitSMS%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DevKitSMS%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"DOME",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":78468,
+    "OpenAlex game citations":195,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DOME%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DOME%22+AND+%22game%22",
+    "Page":"DOME"
   },
   {
     "Name":"Doriax",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Doriax%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Doriax%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Drag[en]gine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Drag+en+gine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Drag+en+gine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"DragonRuby 2D Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DragonRuby+2D+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DragonRuby+2D+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Dummy Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":13,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dummy+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dummy+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"DungeonScript",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DungeonScript%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22DungeonScript%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Dust",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":361785,
+    "OpenAlex game citations":552,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dust%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Dust%22+AND+%22game%22",
+    "Page":"Dust"
   },
   {
     "Name":"Easel",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2057,
+    "OpenAlex game citations":12,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Easel%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Easel%22+AND+%22game%22",
+    "Page":"Easel"
   },
   {
     "Name":"Easy FPS Editor CE",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Easy+FPS+Editor+CE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Easy+FPS+Editor+CE%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Easy RPG",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Easy+RPG%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Easy+RPG%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Ebitengine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ebitengine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ebitengine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Echo Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Echo+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Echo+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Eldiron",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Eldiron%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Eldiron%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Emerald",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":17743,
+    "OpenAlex game citations":121,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Emerald%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Emerald%22+AND+%22game%22",
+    "Page":"Emerald"
   },
   {
     "Name":"EngineLol",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22EngineLol%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22EngineLol%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"ENIGMA",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":37649,
+    "OpenAlex game citations":307,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ENIGMA%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ENIGMA%22+AND+%22game%22",
+    "Page":"ENIGMA"
   },
   {
     "Name":"Esenthel",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Esenthel%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Esenthel%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Evergine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Evergine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Evergine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Excalibur.js",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Excalibur.js%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Excalibur.js%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"EZ Engine\/Editor",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22EZ+Engine%2FEditor%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22EZ+Engine%2FEditor%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Falco Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Falco+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Falco+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"FlatRedBall",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FlatRedBall%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FlatRedBall%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Flax",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":26770,
+    "OpenAlex game citations":37,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flax%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flax%22+AND+%22game%22",
+    "Page":"Flax"
   },
   {
     "Name":"Flecs",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":106,
+    "OpenAlex game citations":3,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flecs%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flecs%22+AND+%22game%22",
+    "Page":"Flecs"
   },
   {
     "Name":"Flickgame",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flickgame%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flickgame%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Flowlab",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":34,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flowlab%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Flowlab%22+AND+%22game%22",
+    "Page":"Flowlab"
   },
   {
     "Name":"FNA",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":29014,
+    "OpenAlex game citations":11,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FNA%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FNA%22+AND+%22game%22",
+    "Page":"FNA"
   },
   {
     "Name":"FTEQW",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FTEQW%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FTEQW%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"FWK",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":103,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FWK%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22FWK%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Fyrox",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Fyrox%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Fyrox%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Game Creation Framework",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":4,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Creation+Framework%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Creation+Framework%22+AND+%22game%22",
+    "Page":"Game_Creation_Framework"
   },
   {
     "Name":"Game Guru MAX",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Guru+MAX%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Game+Guru+MAX%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"GBDK 2020",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GBDK+2020%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GBDK+2020%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"GB Studio",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":12,
+    "OpenAlex game citations":11,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GB+Studio%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GB+Studio%22+AND+%22game%22",
+    "Page":"GB_Studio"
   },
   {
     "Name":"GGEZ",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GGEZ%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22GGEZ%22+AND+%22game%22",
+    "Page":"GGEZ"
   },
   {
     "Name":"Gideros",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":16,
+    "OpenAlex game citations":3,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gideros%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gideros%22+AND+%22game%22",
+    "Page":"Gideros"
   },
   {
     "Name":"Gondwana Game Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gondwana+Game+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gondwana+Game+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Gosu",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":69,
+    "OpenAlex game citations":3,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gosu%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Gosu%22+AND+%22game%22",
+    "Page":"Gosu"
   },
   {
     "Name":"Harfang",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":47,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Harfang%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Harfang%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"HaxeFlixel",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22HaxeFlixel%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22HaxeFlixel%22+AND+%22game%22",
+    "Page":"HaxeFlixel"
   },
   {
     "Name":"Hazel Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Hazel+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Hazel+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Heaps.io",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Heaps.io%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Heaps.io%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Hology Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Hology+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Hology+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Hotham",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":573,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Hotham%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Hotham%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Hot Soup Processor",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Hot+Soup+Processor%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Hot+Soup+Processor%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Ikemen GO",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ikemen+GO%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ikemen+GO%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Imperial Game Engine 2",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Imperial+Game+Engine+2%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Imperial+Game+Engine+2%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Indigo Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Indigo+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Indigo+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Inform",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":850123,
+    "OpenAlex game citations":6441,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Inform%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Inform%22+AND+%22game%22",
+    "Page":"Inform"
   },
   {
     "Name":"Inky",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":635,
+    "OpenAlex game citations":8,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Inky%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Inky%22+AND+%22game%22",
+    "Page":"Inky"
   },
   {
     "Name":"Intersect",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":71125,
+    "OpenAlex game citations":583,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Intersect%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Intersect%22+AND+%22game%22",
+    "Page":"Intersect"
   },
   {
     "Name":"Isogenic",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":32910,
+    "OpenAlex game citations":12,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Isogenic%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Isogenic%22+AND+%22game%22",
+    "Page":"Isogenic"
   },
   {
     "Name":"JoEngine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22JoEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22JoEngine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"KaboomJS",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22KaboomJS%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22KaboomJS%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Kaiju Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kaiju+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kaiju+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"KAPLAY",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":5,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22KAPLAY%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22KAPLAY%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Kirikiri Z",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kirikiri+Z%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kirikiri+Z%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"KNI",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":785,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22KNI%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22KNI%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Kohi",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":211,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kohi%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kohi%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Kool",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2557,
+    "OpenAlex game citations":18,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kool%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Kool%22+AND+%22game%22",
+    "Page":"Kool"
   },
   {
     "Name":"KorGE Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22KorGE+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22KorGE+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Libdragon",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Libdragon%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Libdragon%22+AND+%22game%22",
+    "Page":"Libdragon"
   },
   {
     "Name":"Liko12",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Liko12%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Liko12%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"limon Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22limon+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22limon+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Lisien",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":28,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Lisien%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Lisien%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"LittleJS",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LittleJS%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LittleJS%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"L\u00d6VR",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":38,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22L%C3%96VR%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22L%C3%96VR%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Luanti",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":24,
+    "OpenAlex game citations":5,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luanti%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luanti%22+AND+%22game%22",
+    "Page":"Luanti"
   },
   {
     "Name":"Luminoveau",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luminoveau%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luminoveau%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Luna Visual Novel Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luna+Visual+Novel+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luna+Visual+Novel+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Luna Visual Novel Engine 2",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luna+Visual+Novel+Engine+2%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Luna+Visual+Novel+Engine+2%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"luxe",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":6718,
+    "OpenAlex game citations":12,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22luxe%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22luxe%22+AND+%22game%22",
+    "Page":"luxe"
   },
   {
     "Name":"LWJGL",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":17,
+    "OpenAlex game citations":12,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LWJGL%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22LWJGL%22+AND+%22game%22",
+    "Page":"LWJGL"
   },
   {
     "Name":"Mach",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":135018,
+    "OpenAlex game citations":108,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mach%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mach%22+AND+%22game%22",
+    "Page":"Mach"
   },
   {
     "Name":"Macroquad",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Macroquad%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Macroquad%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"MANU",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":7663,
+    "OpenAlex game citations":51,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MANU%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MANU%22+AND+%22game%22",
+    "Page":"MANU"
   },
   {
     "Name":"Maratis",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Maratis%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Maratis%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Matali Physics",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Matali+Physics%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Matali+Physics%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"MD Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":134,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MD+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MD+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"MEG-4",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":69,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MEG-4%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MEG-4%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"MelonJS",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":8,
+    "OpenAlex game citations":7,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MelonJS%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MelonJS%22+AND+%22game%22",
+    "Page":"MelonJS"
   },
   {
     "Name":"Microsoft MakeCode",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":39,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Microsoft+MakeCode%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Microsoft+MakeCode%22+AND+%22game%22",
+    "Page":"Microsoft_MakeCode"
   },
   {
     "Name":"microStudio",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":7,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22microStudio%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22microStudio%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Mikoto",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":158,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mikoto%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mikoto%22+AND+%22game%22",
+    "Page":"Mikoto"
   },
   {
     "Name":"MiniGDX",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MiniGDX%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MiniGDX%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"MiniGL",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":5,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MiniGL%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MiniGL%22+AND+%22game%22",
+    "Page":"MiniGL"
   },
   {
     "Name":"Mini Micro",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":864,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mini+Micro%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Mini+Micro%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"modd.io",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22modd.io%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22modd.io%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Modoki Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Modoki+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Modoki+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"mote",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":26289,
+    "OpenAlex game citations":62,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22mote%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22mote%22+AND+%22game%22",
+    "Page":"mote"
   },
   {
     "Name":"MSXgl",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MSXgl%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22MSXgl%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Murder Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Murder+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Murder+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Narrat Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Narrat+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Narrat+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Nazara Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Nazara+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Nazara+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"NcEngine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NcEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NcEngine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"nCine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22nCine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22nCine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"nebula",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":31536,
+    "OpenAlex game citations":33,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22nebula%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22nebula%22+AND+%22game%22",
+    "Page":"nebula"
   },
   {
     "Name":"NeoAxis",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":7,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NeoAxis%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NeoAxis%22+AND+%22game%22",
+    "Page":"NeoAxis"
   },
   {
     "Name":"NESkit",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NESkit%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NESkit%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"NES Maker",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NES+Maker%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22NES+Maker%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Next2D",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":43,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Next2D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Next2D%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Nu",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":180805,
+    "OpenAlex game citations":406,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Nu%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Nu%22+AND+%22game%22",
+    "Page":"Nu"
   },
   {
     "Name":"\u00d6bEngine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22%C3%96bEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22%C3%96bEngine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Octo",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2420,
+    "OpenAlex game citations":5,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Octo%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Octo%22+AND+%22game%22",
+    "Page":"Octo"
   },
   {
     "Name":"openFrameworks",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":59,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22openFrameworks%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22openFrameworks%22+AND+%22game%22",
+    "Page":"openFrameworks"
   },
   {
     "Name":"openspace3D",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":19,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22openspace3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22openspace3D%22+AND+%22game%22",
+    "Page":"openspace3D"
   },
   {
     "Name":"Orbem Studio",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Orbem+Studio%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Orbem+Studio%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Overload",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":192893,
+    "OpenAlex game citations":1000,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Overload%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Overload%22+AND+%22game%22",
+    "Page":"Overload"
   },
   {
     "Name":"Oxygengine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Oxygengine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Oxygengine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"p5play",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22p5play%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22p5play%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"PCA 3D Adventure Studio",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PCA+3D+Adventure+Studio%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PCA+3D+Adventure+Studio%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Pine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":175844,
+    "OpenAlex game citations":640,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pine%22+AND+%22game%22",
+    "Page":"Pine"
   },
   {
     "Name":"Pixel",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":341550,
+    "OpenAlex game citations":1268,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixel%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixel%22+AND+%22game%22",
+    "Page":"Pixel"
   },
   {
     "Name":"Pixelbox.js",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixelbox.js%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixelbox.js%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"PixelPerfectEngine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PixelPerfectEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PixelPerfectEngine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"PixiJS",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":15,
+    "OpenAlex game citations":5,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PixiJS%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PixiJS%22+AND+%22game%22",
+    "Page":"PixiJS"
   },
   {
     "Name":"Pixi\u2019VN",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixi%E2%80%99VN%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pixi%E2%80%99VN%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Planimeter",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1065,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Planimeter%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Planimeter%22+AND+%22game%22",
+    "Page":"Planimeter"
   },
   {
     "Name":"Playscii",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Playscii%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Playscii%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Polycode",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":901,
+    "OpenAlex game citations":40,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Polycode%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Polycode%22+AND+%22game%22",
+    "Page":"Polycode"
   },
   {
     "Name":"Polygonjs",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Polygonjs%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Polygonjs%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Pragma Game Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pragma+Game+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pragma+Game+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Project Mammut",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Project+Mammut%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Project+Mammut%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Prowl Game Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Prowl+Game+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Prowl+Game+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"psxsplash",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22psxsplash%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22psxsplash%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Puzzlescript",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":8,
+    "OpenAlex game citations":7,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Puzzlescript%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Puzzlescript%22+AND+%22game%22",
+    "Page":"Puzzlescript"
   },
   {
     "Name":"PVSnesLib",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PVSnesLib%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PVSnesLib%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"PX8",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":58,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PX8%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22PX8%22+AND+%22game%22",
+    "Page":"PX8"
   },
   {
     "Name":"Pygame CE",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pygame+CE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pygame+CE%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"pyglet",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":15,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22pyglet%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22pyglet%22+AND+%22game%22",
+    "Page":"pyglet"
   },
   {
     "Name":"Pyrite64",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pyrite64%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pyrite64%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Pyxel",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":24,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pyxel%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Pyxel%22+AND+%22game%22",
+    "Page":"Pyxel"
   },
   {
     "Name":"Quadplay",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Quadplay%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Quadplay%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"QX82",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22QX82%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22QX82%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Range Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":67,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Range+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Range+Engine%22+AND+%22game%22",
+    "Page":"Range_Engine"
   },
   {
     "Name":"RavEngine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RavEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RavEngine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"RayLib",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":14,
+    "OpenAlex game citations":3,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RayLib%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RayLib%22+AND+%22game%22",
+    "Page":"RayLib"
   },
   {
     "Name":"R-Cade",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":9,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22R-Cade%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22R-Cade%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"RealityKit",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":22,
+    "OpenAlex game citations":5,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RealityKit%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RealityKit%22+AND+%22game%22",
+    "Page":"RealityKit"
   },
   {
     "Name":"Rebel Fork (rbfx)",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rebel+Fork%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rebel+Fork%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"RecoilEngine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RecoilEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RecoilEngine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Redot Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Redot+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Redot+Engine%22+AND+%22game%22",
+    "Page":"Redot_Engine"
   },
   {
     "Name":"Rendercore",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rendercore%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rendercore%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Retro Puzzle Maker",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Retro+Puzzle+Maker%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Retro+Puzzle+Maker%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"RICO-16",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":18,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RICO-16%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RICO-16%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Robust Toolbox",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":62,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Robust+Toolbox%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Robust+Toolbox%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Rogue Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rogue+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rogue+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Rootex",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":37,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rootex%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rootex%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"rot.js",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22rot.js%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22rot.js%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"RouteVN",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RouteVN%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RouteVN%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"RPG Architect",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Architect%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Architect%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"RPG Developer Bakin",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Developer+Bakin%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Developer+Bakin%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Rpg in a Box",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rpg+in+a+Box%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Rpg+in+a+Box%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"RPG Maker MZ",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":33,
+    "OpenAlex game citations":28,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Maker+MZ%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Maker+MZ%22+AND+%22game%22",
+    "Page":"RPG_Maker_MZ"
   },
   {
     "Name":"RPG Paper Maker",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Paper+Maker%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22RPG+Paper+Maker%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Ruby2D",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ruby2D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ruby2D%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Scorpion engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Scorpion+engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Scorpion+engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"SDL Simple DirectMedia Layer",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":6,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SDL+Simple+DirectMedia+Layer%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SDL+Simple+DirectMedia+Layer%22+AND+%22game%22",
+    "Page":"SDL_Simple_DirectMedia_Layer"
   },
   {
     "Name":"seccia.dev",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22seccia.dev%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22seccia.dev%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"SGDK",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SGDK%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SGDK%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Shape Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":23,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Shape+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Shape+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"SHMUP Studio",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SHMUP+Studio%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SHMUP+Studio%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Silk",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":97062,
+    "OpenAlex game citations":368,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Silk%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Silk%22+AND+%22game%22",
+    "Page":"Silk"
   },
   {
     "Name":"Simple",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":4700718,
+    "OpenAlex game citations":33814,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Simple%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Simple%22+AND+%22game%22",
+    "Page":"Simple"
   },
   {
     "Name":"Simple Game Maker",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Simple+Game+Maker%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Simple+Game+Maker%22+AND+%22game%22",
+    "Page":"Simple_Game_Maker"
   },
   {
     "Name":"SimulationFramework",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":15,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SimulationFramework%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SimulationFramework%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"skylicht Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22skylicht+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22skylicht+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Snap!",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":56859,
+    "OpenAlex game citations":361,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Snap%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Snap%22+AND+%22game%22",
+    "Page":"Snap!"
   },
   {
     "Name":"SnaX",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":33,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SnaX%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SnaX%22+AND+%22game%22",
+    "Page":"SnaX"
   },
   {
     "Name":"SNES Maker",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SNES+Maker%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SNES+Maker%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Solarus",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":47,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Solarus%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Solarus%22+AND+%22game%22",
+    "Page":"Solarus"
   },
   {
     "Name":"Spartan Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Spartan+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Spartan+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"SpriteKit",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":22,
+    "OpenAlex game citations":15,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SpriteKit%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SpriteKit%22+AND+%22game%22",
+    "Page":"SpriteKit"
   },
   {
     "Name":"Sritewidget",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Sritewidget%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Sritewidget%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Storm Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":4,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Storm+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Storm+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"SUGAR",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":519153,
+    "OpenAlex game citations":770,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SUGAR%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22SUGAR%22+AND+%22game%22",
+    "Page":"SUGAR"
   },
   {
     "Name":"Sundown",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1019,
+    "OpenAlex game citations":11,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Sundown%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Sundown%22+AND+%22game%22",
+    "Page":"Sundown"
   },
   {
     "Name":"Superpowers",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":8388,
+    "OpenAlex game citations":269,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Superpowers%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Superpowers%22+AND+%22game%22",
+    "Page":"Superpowers"
   },
   {
     "Name":"Surge Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Surge+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Surge+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Taylor",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":236389,
+    "OpenAlex game citations":1266,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Taylor%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Taylor%22+AND+%22game%22",
+    "Page":"Taylor"
   },
   {
     "Name":"T-Engine4",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22T-Engine4%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22T-Engine4%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Tetra",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":81791,
+    "OpenAlex game citations":30,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tetra%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tetra%22+AND+%22game%22",
+    "Page":"Tetra"
   },
   {
     "Name":"The Mirror",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":55208,
+    "OpenAlex game citations":468,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22The+Mirror%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22The+Mirror%22+AND+%22game%22",
+    "Page":"The_Mirror"
   },
   {
     "Name":"The Sandbox",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2368,
+    "OpenAlex game citations":111,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22The+Sandbox%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22The+Sandbox%22+AND+%22game%22",
+    "Page":"The_Sandbox"
   },
   {
     "Name":"Thunder",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":12532,
+    "OpenAlex game citations":142,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Thunder%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Thunder%22+AND+%22game%22",
+    "Page":"Thunder"
   },
   {
     "Name":"TilBuci",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TilBuci%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22TilBuci%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Tinychoice",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tinychoice%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tinychoice%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Tofu Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tofu+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tofu+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Tomb Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tomb+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tomb+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"traktor",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2319,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22traktor%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22traktor%22+AND+%22game%22",
+    "Page":"traktor"
   },
   {
     "Name":"Tramway SDK",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tramway+SDK%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Tramway+SDK%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Trial",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2275396,
+    "OpenAlex game citations":10209,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Trial%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Trial%22+AND+%22game%22",
+    "Page":"Trial"
   },
   {
     "Name":"Turbo Rascal Syntax Error",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Turbo+Rascal+Syntax+Error%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Turbo+Rascal+Syntax+Error%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Turso3D",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Turso3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Turso3D%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Ultra Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ultra+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ultra+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Unbound",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":42014,
+    "OpenAlex game citations":95,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unbound%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Unbound%22+AND+%22game%22",
+    "Page":"Unbound"
   },
   {
     "Name":"UPBGE",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":8,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22UPBGE%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22UPBGE%22+AND+%22game%22",
+    "Page":"UPBGE"
   },
   {
     "Name":"Urho3D",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":6,
+    "OpenAlex game citations":4,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Urho3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Urho3D%22+AND+%22game%22",
+    "Page":"Urho3D"
   },
   {
     "Name":"Ursina Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":7,
+    "OpenAlex game citations":3,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ursina+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Ursina+Engine%22+AND+%22game%22",
+    "Page":"Ursina_Engine"
   },
   {
     "Name":"USAGI",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":254,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22USAGI%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22USAGI%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"VCS Game Maker",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22VCS+Game+Maker%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22VCS+Game+Maker%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Vectarine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vectarine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vectarine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Verge3D",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":11,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Verge3D%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Verge3D%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Vide",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":30376,
+    "OpenAlex game citations":65,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vide%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Vide%22+AND+%22game%22",
+    "Page":"Vide"
   },
   {
     "Name":"Volta",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":65355,
+    "OpenAlex game citations":104,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Volta%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Volta%22+AND+%22game%22",
+    "Page":"Volta"
   },
   {
     "Name":"Voodoo",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2319,
+    "OpenAlex game citations":38,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Voodoo%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Voodoo%22+AND+%22game%22",
+    "Page":"Voodoo"
   },
   {
     "Name":"WASM-4",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":2,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22WASM-4%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22WASM-4%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Welder Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Welder+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Welder+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Wicked Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wicked+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wicked+Engine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Wick Editor",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":5,
+    "OpenAlex game citations":2,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wick+Editor%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wick+Editor%22+AND+%22game%22",
+    "Page":"Wick_Editor"
   },
   {
     "Name":"Wonderland Engine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":4,
+    "OpenAlex game citations":1,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wonderland+Engine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Wonderland+Engine%22+AND+%22game%22",
+    "Page":"Wonderland_Engine"
   },
   {
     "Name":"Yahaha",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":3,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Yahaha%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Yahaha%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"Yami RPG Editor",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Yami+RPG+Editor%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22Yami+RPG+Editor%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"ZeroEngine",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":0,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ZeroEngine%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ZeroEngine%22+AND+%22game%22",
+    "Page":null
   },
   {
     "Name":"ZGB",
-    "PubMed citations":"-",
-    "PubMed game citations":"-",
+    "OpenAlex citations":1112,
+    "OpenAlex game citations":0,
     "Relevancy and read papers.":"-",
-    "PubMed Link":"",
-    "PubMed Game Link":""
+    "OpenAlex Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ZGB%22",
+    "OpenAlex Game Link":"https:\/\/openalex.org\/works?filter=title_and_abstract.search.exact%3A%22ZGB%22+AND+%22game%22",
+    "Page":null
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -3555,7 +4007,7 @@ function generateTable(data) {
   // Create the table element
   const table = document.createElement('table');
 
-  const keys = Object.keys(data[0]);
+  const keys = Object.keys(data[0]).filter(k => k !== 'Page');
 
   // Sort state
   let sortKey = null;
@@ -3597,13 +4049,11 @@ function generateTable(data) {
       else{
          td.textContent = item[key] || ""; // Fill empty fields with blank
       };
-      if (key === 'PubMed Link' || key === 'PubMed Game Link'){
-        td.innerHTML = "<a href=" + item[key] + " target='_blank'>PubMed</a>";
+      if ((key === 'OpenAlex Link' || key === 'OpenAlex Game Link') && item[key]){
+        setLink(td, item[key], 'OpenAlex', true);
       };
-      if (key === 'Name'){
-	if (item['PubMed game citations'] != '-' && item['PubMed game citations'] > 0){
-          td.innerHTML = "<a href=" + item[key].split(" ").join("_") + ".html>" + item[key] + "</a>";
-	};
+      if (key === 'Name' && item['Page']){
+        setLink(td, encodeURIComponent(item['Page']) + '.html', item[key], false);
       };
       row.appendChild(td);
     });

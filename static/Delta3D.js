@@ -1,51 +1,126 @@
 const papers = { 
  "data": [
   {
-    "DOI":"10.1109\/mcg.2005.67",
     "Title":"The Delta3D open source game engine.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Citations":69,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/mcg.2005.67"
   },
   {
-    "DOI":"10.1016\/j.xpro.2021.100774",
-    "Title":"Subcellular Euclidean distance measurements with multicolor fluorescence localization imaging in cultured cells.",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Delta3D: A Complete Open Source Game and Simulation Engine for Building Military Training Systems",
+    "Citations":72,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/154851290600300302"
   },
   {
-    "DOI":"10.1016\/j.amjcard.2021.04.018",
-    "Title":"Determinants of Exercise-Induced Mitral Regurgitation Using Three-Dimensional Transesophageal Echocardiography Combined With Isometric Handgrip Exercise.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"A Game-Engine-Based Platform for Modeling and Computing Artificial Transportation Systems",
+    "Citations":49,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/tits.2010.2103400"
   },
   {
-    "DOI":"10.1111\/jce.13132",
-    "Title":"Biventricular Paced QRS Area Predicts Acute Hemodynamic CRT Response Better Than QRS Duration or QRS Amplitudes.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Designing and Developing Effective Training Games for the US Navy",
+    "Citations":37,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W177797259"
   },
   {
-    "DOI":"10.1038\/srep33832",
-    "Title":"Three-dimensional Contrast-enhanced Ultrasound in Response Assessment for Breast Cancer: A Comparison with Dynamic Contrast-enhanced Magnetic Resonance Imaging and Pathology.",
-    "Citations":38,
-    "Game Engine - Actual":"Unknown"
+    "Title":"An adaptable virtual engineering platform for distributed design based on open source game technology",
+    "Citations":13,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/j.advengsoft.2011.08.002"
   },
   {
-    "DOI":"10.1371\/journal.pone.0115510",
-    "Title":"Comparison of texture features derived from static and respiratory-gated PET images in non-small cell lung cancer.",
-    "Citations":51,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Game AI in Delta3D",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/cig.2007.368114"
   },
   {
-    "DOI":"10.1371\/journal.pone.0060316",
-    "Title":"Construction and applications of rabbit hemorrhagic disease virus replicon.",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Realistic vehicle driving simulator with dynamic terrain deformation",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/icma.2009.5246436"
+  },
+  {
+    "Title":"Enabling immersive simulation.",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2172\/978913"
+  },
+  {
+    "Title":"FIRE FIGHTING SIMULATION USING GAME MACHINE OPEN SOURCE",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W253177"
+  },
+  {
+    "Title":"Survey of Available Artificial Intelligence Technologies for Addition Into Delta3D",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1562140212"
+  },
+  {
+    "Title":"Constructing virtual parallel system for offshore oil subsea production",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/soli.2012.6273568"
+  },
+  {
+    "Title":"Virtual Environments for Hand Rehabilitation with Force Feedback",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-43518-3_44"
+  },
+  {
+    "Title":"Design of an Object Oriented and Modular Architecture for a Naval Tactical Simulator using Delta3D's Game Manager",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W291022939"
+  },
+  {
+    "Title":"Application of the Finite State Machine to Simulation Training System",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2376282483"
+  },
+  {
+    "Title":"Distributed Simulation of Underwater Warfare based on Standard Synthetic Environment",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2741943654"
+  },
+  {
+    "Title":"Design and task analysis for a game-based shiphandling simulator using an open source game engine (DELTA3D)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W334850620"
+  },
+  {
+    "Title":"Design and Implementation of a Small Plant Scene Interactive Animation System Based on Delta3D Game Engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/aeeca59734.2023.00137"
+  },
+  {
+    "Title":"Design of a Ship Handling Game-based Simulator Using Delta3D Game Engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W768403132"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -54,7 +129,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -88,9 +163,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

@@ -1,129 +1,24 @@
 const papers = { 
  "data": [
   {
-    "DOI":"10.2967\/jnumed.125.270179",
-    "Title":"Embracing Flow: Exploring Panta Rhei in the Context of Nuclear Medicine.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/healthcare13060586",
-    "Title":"Indigenous Epistemological Frameworks and Evidence-Informed Approaches to Consciousness and Body Representations in Osteopathic Care: A Call for Academic Engagement.",
-    "Citations":56,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1024\/0301-1526\/a001181",
-    "Title":"Ta panta rhei in vascular medicine.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1055\/a-2374-1418",
-    "Title":"[Panta rhei - Everything Flows].",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/ijms25010295",
-    "Title":"Dynamic Structures of Bioactive Proteins as Determined by Nuclear Magnetic Resonance.",
-    "Citations":41,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.14309\/ajg.0000000000002550",
-    "Title":"Panta Rhei: An Unusual Biliary Stent in the Common Bile Duct.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1183\/13993003.02490-2022",
-    "Title":"Panta rhei (\u03a0\u03ac\u03bd\u03c4\u03b1 \u1fe5\u03b5\u1fd6), or everything flows with long COVID.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1055\/a-1644-3851",
-    "Title":"\u201ePanta rhei - alles flie\u00dft\u201c.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1111\/febs.16133",
-    "Title":"Calcium signaling in cancer progression and therapy.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/s21041083",
-    "Title":"Protocol Development for Point Clouds, Triangulated Meshes and Parametric Model Acquisition and Integration in an HBIM Workflow for Change Control and Management in a UNESCO's World Heritage Site.",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s10029-020-02331-2",
-    "Title":"Hernia research from bench to bed side or \"panta rhei in troubled times\".",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s00345-020-03519-y",
-    "Title":"TURPxit or not: the guidelines perspective-Panta Rhei.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.pharmthera.2020.107713",
-    "Title":"Two-pore and TRPML cation channels: Regulators of phagocytosis, autophagy and lysosomal exocytosis.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1002\/ccd.28918",
-    "Title":"Panta rhei, also drug eluting stent technology.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s00415-020-09764-w",
-    "Title":"Neurocognition after prenatal levetiracetam, lamotrigine, carbamazepine or valproate exposure.",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.5114\/reum.2019.86421",
-    "Title":"Panta rhei in diagnosing rheumatic diseases.",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1111\/epi.15968",
-    "Title":"Behavioral problems in children of mothers with epilepsy prenatally exposed to valproate, carbamazepine, lamotrigine, or levetiracetam monotherapy.",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1159\/000492410",
-    "Title":"Panta Rhei: Neovascularization, Angiogenesis and Nutritive Perfusion in Wound Healing.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1111\/papt.12175",
-    "Title":"Mindfulness-based weekend retreats for people bereaved by suicide (Panta Rhei): A pilot feasibility study.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s10048-017-0517-5",
-    "Title":"Male patients affected by mosaic PCDH19 mutations: five new cases.",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Wet",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5250\/resilience.7.2-3.0240"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -132,7 +27,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -166,9 +61,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

@@ -1,129 +1,324 @@
 const papers = { 
  "data": [
   {
-    "DOI":"10.1038\/s41386-026-02439-6",
-    "Title":"Allele-specific expression in the brain links genetic risk and cortical thinning in psychiatric disorders.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"USPOREDBA PROGRAMSKIH ALATA ZA IZRADU DIDAKTI\u010cKIH IGARA",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2593178478"
   },
   {
-    "DOI":"10.1021\/acs.jpclett.6c00770",
-    "Title":"DEEP Phaser: A Deep Learning Tandem Vision Transformer for Fully Automated NMR Phase Correction.",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown"
+    "Title":"za2Play.svg data links 1 million point cloud player character 3D engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24387954"
   },
   {
-    "DOI":"10.1038\/s41524-026-01956-8",
-    "Title":"phaser: a unified and extensible framework for fast electron ptychography.",
-    "Citations":82,
-    "Game Engine - Actual":"Unknown"
+    "Title":"RSIGame: Autonomous Agentic Game Development with Recursive Self-improvement",
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2609.39045"
   },
   {
-    "DOI":"10.2196\/75744",
-    "Title":"SMARTCLOTH Prototype for Dietary Management in Patients With Diabetes Mellitus: Tutorial on Human-Centered Design Methodology for Health Care Hardware Development.",
-    "Citations":99,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Game-Creation-Agents: Autonomous Game Production",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2610.16776"
   },
   {
-    "DOI":"10.3389\/fresc.2025.1653302",
-    "Title":"Beyond the joystick: deep learning games for hand movement recovery.",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown"
+    "Title":"PENGEMBANGAN GAME KUIS ARITMATIKA \u201cMATH DUNGEON\u201d BERBASISKAN METODE MULTIMEDIA DEVELOPMENT LIFE CYCLE",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.51351\/jtm.15.1.2026929"
   },
   {
-    "DOI":"10.1107\/S2059798325009647",
-    "Title":"Xtricorder: a likelihood-enhanced self-rotation function and application to a machine learning-enhanced Matthews prediction of asymmetric unit copy number.",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Performance Comparison of WebAssembly and Phaser in Procedural Maze Generation",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.55549\/epstem.1753850"
   },
   {
-    "DOI":"10.1093\/gigascience\/giaf138",
-    "Title":"TinkerHap-a novel read-based phasing algorithm with integrated multimethod support for enhanced accuracy.",
-    "Citations":15,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Performance Analysis of Flappy Bird Playing Agent Using Neural Network and Genetic Algorithm",
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-981-15-1384-8_21"
   },
   {
-    "DOI":"10.1016\/j.dmd.2025.100153",
-    "Title":"Application of a mouse model humanized for cytochrome P450-mediated drug metabolism to predict drug-drug interactions between a peptide and small molecule drugs.",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Emotion engines for games in practice: Two case studies using Gamygdala",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/acii.2015.7344662"
   },
   {
-    "DOI":"10.1101\/2025.09.10.675457",
-    "Title":"Interneuron theta phase locking controls seizure susceptibility.",
-    "Citations":92,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Motivating Programming Learners through Game Development",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2969623227"
   },
   {
-    "DOI":"10.12788\/fp.0554",
-    "Title":"Improved Pharmacogenomic Testing Process for Veterans in Outpatient Settings by Clinical Pharmacist Practitioners.",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Roguelike Development with JavaScript: Build and Publish Roguelike Genre Games with JavaScript and Phaser",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6059-3"
   },
   {
-    "DOI":"10.1016\/j.jpet.2024.100053",
-    "Title":"Use of an extensively humanized mouse model to predict the risk of drug-drug interactions in patients receiving dexamethasone.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Designing and Implementing a Mobile Web-based Math Game with Good and Stable Performance",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2728464026"
   },
   {
-    "DOI":"10.1107\/S2059798325001251",
-    "Title":"Slice'N'Dice: maximizing the value of predicted models for structural biologists.",
-    "Citations":58,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Mob Programming and Simultaneous Style Pair Programming in the Development of a Battle Royale Game: An Action Research",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-36701-5_4"
   },
   {
-    "DOI":"10.17691\/stm2024.16.1.01",
-    "Title":"Biomineralization of Human Genomic DNA into ZIF-8, a Zeolite-Like Metal-Organic Framework.",
-    "Citations":57,
-    "Game Engine - Actual":"Unknown"
+    "Title":"\u201cJukung Banjar\u201d Game Arcade 2D Berbasis Web",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.33654\/jpl.v14i2.882"
   },
   {
-    "DOI":"10.1002\/pro.5136",
-    "Title":"ARCIMBOLDO at low resolution: Verification for coiled coils and globular proteins.",
-    "Citations":72,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Realizaci\u00f3n de un entorno de desarrollo para programas 2D basado en Phaser",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3026900330"
   },
   {
-    "DOI":"10.1021\/acs.analchem.4c00992",
-    "Title":"Phaser-Trim: A Phase Separation Based Genetically Encoded Reporter for H3K9 Trimethylation in Living Cells.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Implementation and Analysis of Reusability Framework Design for Event User Interface Component in Phaser 3",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/icoict52021.2021.9527441"
   },
   {
-    "DOI":"10.1007\/s00520-024-08716-8",
-    "Title":"The safety and effectiveness of naldemedine for opioid-induced constipation in patients with advanced cancer in real-world palliative care settings: a multicenter prospective observational study.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Octocube, Prototyp eines Web-Basierten Simulations-Spiel",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2161523601"
   },
   {
-    "DOI":"10.1093\/ajhp\/zxae122",
-    "Title":"Integration of a clinical pharmacist practitioner-led pharmacogenomics service in a Veterans Affairs hematology\/oncology clinic.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Letters Learning Game for Young Low Skilled People",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.14257\/ijel.2015.4.2.06"
   },
   {
-    "DOI":"10.1016\/j.heliyon.2023.e23847",
-    "Title":"Mineral composition, crystallinity and dielectric evaluation of Bamboo Salt, Himalaya Salt, and Ba'kelalan salt content.",
-    "Citations":52,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Porting interactive web content from Flash to HTML5",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2518869207"
   },
   {
-    "DOI":"10.1007\/s00520-024-08352-2",
-    "Title":"Effectiveness of antipsychotics for managing agitated delirium in patients with advanced cancer: a secondary analysis of a multicenter prospective observational study in Japan (Phase-R).",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Desenvolvimento de jogos multiplataforma em HTML5 com PHASER",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2593819999"
   },
   {
-    "DOI":"10.1073\/pnas.2315069121",
-    "Title":"Acceleration of infectious disease drug discovery and development using a humanized model of drug metabolism.",
-    "Citations":56,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Optimization of graphical performance in a motion-based web game : Improving design and implementation of a game measured by frame rate",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2728508368"
+  },
+  {
+    "Title":"Orchestrating Our Domain Model",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4249-0_3"
+  },
+  {
+    "Title":"Correction to: Let\u2019s Build a Multiplayer Phaser Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4249-0_11"
+  },
+  {
+    "Title":"Dru\u0161tvena web usluga za u\u010denje matematike zasnovana na konceptu igre: studijski slu\u010daj u\u010denja ra\u010dunanja s brojevima",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2966986567"
+  },
+  {
+    "Title":"Implementing new mechanics on a motion game to achieve good player experience",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3004418624"
+  },
+  {
+    "Title":"Cooperative game with Clojure and ClojureScript",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3036190613"
+  },
+  {
+    "Title":"Introduction to Phaser",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6059-3_2"
+  },
+  {
+    "Title":"Enemies and Permadeath",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-6059-3_4"
+  },
+  {
+    "Title":"Benchmarking de motores de jogos 2D",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3204877230"
+  },
+  {
+    "Title":"Introduction",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4249-0_1"
+  },
+  {
+    "Title":"Let\u2019s Build a Multiplayer Phaser Game: With TypeScript, Socket.IO, and Phaser",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-4249-0"
+  },
+  {
+    "Title":"Desenvolvimento de um jogo multijogador com tecnologias web",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.55905\/oelv22n12-115"
+  },
+  {
+    "Title":"Design and Development of Learning Tools Through Web-Based Puzzle Games",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.32664\/icobits.v1.126"
+  },
+  {
+    "Title":"Programming HTML5 games using the MelonJS framework",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7128336863"
+  },
+  {
+    "Title":"Development of 2D games using HTML5",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7135878714"
+  },
+  {
+    "Title":"Game Programming in Phaser An in depth look at how frameworks are used",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7142558437"
+  },
+  {
+    "Title":"Desenvolvimento e An\u00e1lise de Mec\u00e2nicas de Jogos 2D em Ambiente Web",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.20348404"
+  },
+  {
+    "Title":"Finite State Machine and Behavior Tree Comparison for NPC AI in a 2D Browser Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/icitcom70739.2026.11714412"
+  },
+  {
+    "Title":"ThuyHuong Digital 2026 \u2014 Games: C\u1ed5ng Tr\u00f2 Ch\u01a1i S\u1eed Vi\u1ec7t (Vietnamese History Game Portal)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.21850564"
+  },
+  {
+    "Title":"N\u00e1vrh a implement\u00e1cia biofeedbackov\u00fdch hier zalo\u017een\u00fdch na meran\u00ed vodivosti ko\u017ee",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7208017738"
+  },
+  {
+    "Title":"LAPORAN KERJA PRAKTIK PERANCANGAN GAME EDUKASI \u201cMENGHITUNG JUMLAH BIJI\u201d HTML5 DENGAN PHASER",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7219279257"
+  },
+  {
+    "Title":"PENGEMBANGAN GAME TOWER DEFENSE BERBASIS PHASER ENGINE DENGAN IMPLEMENTASI Q-LEARNING UNTUK MUSUH ADAPTIF",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7220873993"
+  },
+  {
+    "Title":"FBR 2:1 Lock Vortex Engine v1.3-Commercial",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23224405"
+  },
+  {
+    "Title":"Pengembangan Game Tower Defense Berbasis Phaser Engine dengan Implementasi Q-Learning untuk Musuh Adaptif",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.62712\/juktisi.v5i2.1494"
+  },
+  {
+    "Title":"FBR Vortex Core Engine v1.1.0-Commercial",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23311078"
+  },
+  {
+    "Title":"River Manatee Dash",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.23422045"
+  },
+  {
+    "Title":"Prototyping a Waste-Sorting Game using Phaser 3 Framework",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7245019674"
+  },
+  {
+    "Title":"Educational web games in natural and exact science.",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7248296762"
+  },
+  {
+    "Title":"Real-time multiplayer game development with phaser framework.",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7248334662"
+  },
+  {
+    "Title":"Real-time multiplayer game development with phaser framework.",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7248543213"
+  },
+  {
+    "Title":"Emotion engines for games in practice: Two case studies using Gamygdala",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7250194465"
+  },
+  {
+    "Title":"Magocracy - web multiplayer strategy game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7252356751"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -132,7 +327,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -166,9 +361,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

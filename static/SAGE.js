@@ -1,249 +1,618 @@
 const papers = { 
  "data": [
   {
-    "DOI":"10.1177\/30502225251357044",
-    "Title":"A Serious Game \"DiaPed\": Impact on Therapeutic Education for Children with Type 1 Diabetes in Tunisia.",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.2196\/54075",
     "Title":"Identifying Key Principles and Commonalities in Digital Serious Game Design Frameworks: Scoping Review.",
+    "Citations":68,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2196\/54075"
+  },
+  {
+    "Title":"SAGE: Semantic-aware gray-box game regression testing with large language models",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/s10515-026-00635-8"
+  },
+  {
+    "Title":"ANALISIS VISUAL PADA KARAKTER AGENT SAGE DALAM GAME VALORANT",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7216592147"
+  },
+  {
+    "Title":"Case study \u2014 critical analysis of the educational game 56 Sage Street",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/bf03395950"
+  },
+  {
+    "Title":"Extending SAGE: a simple adaptable game engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W384363862"
+  },
+  {
+    "Title":"SAGE: Structured Strategic Reasoning for Efficient LLM Game Playing",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2609.34342"
+  },
+  {
+    "Title":"Managing multiple vital rates to maximize greater sage\u2010grouse population growth",
+    "Citations":279,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1002\/jwmg.267"
+  },
+  {
+    "Title":"Movement and Nesting of Sage Grouse Hens in Central Montana",
+    "Citations":198,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3800029"
+  },
+  {
+    "Title":"A Method for Obtaining Sage Grouse Age and Sex Ratios from Wings",
+    "Citations":116,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3796862"
+  },
+  {
+    "Title":"The Impact of Online Game Addiction on Adolescent Mental Health: A Systematic Review and Meta-analysis",
+    "Citations":116,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3889\/oamjms.2021.6234"
+  },
+  {
+    "Title":"Seasonal Movements of Sage Grouse in Southeastern Idaho",
+    "Citations":144,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3801070"
+  },
+  {
+    "Title":"Characteristics and Dynamics of Greater Sage-Grouse Populations",
+    "Citations":118,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1525\/california\/9780520267114.003.0004"
+  },
+  {
+    "Title":"Greater Sage-GrouseEcology and Conservation of a Landscape Species and Its Habitats",
+    "Citations":109,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1525\/california\/9780520267114.001.0001"
+  },
+  {
+    "Title":"Masculine Pleasures as Normalized Practices: Character Design in the Video Game Industry",
+    "Citations":75,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/15554120211034760"
+  },
+  {
+    "Title":"Factors contributing to online game addiction in adolescents: a systematic review",
+    "Citations":47,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.11591\/ijphs.v12i4.23260"
+  },
+  {
+    "Title":"A Study of the Sage Grouse (Centrocercus urophasianus), With Special Reference to Life History, Habitat Requirements, and Numbers and Distribution",
+    "Citations":45,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.26076\/b490-9d5a"
+  },
+  {
+    "Title":"Sage Grouse Use of Nest Sites in Southeastern Idaho",
+    "Citations":120,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3808984"
+  },
+  {
+    "Title":"Breeding Season Movements and Habitat Selection of Male Sage Grouse",
+    "Citations":70,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3800030"
+  },
+  {
+    "Title":"Active Learning Facilitated by Using a Game-Show Format or Who Doesn\u2019t Want to be a Millionaire?",
     "Citations":113,
-    "Game Engine - Actual":"Unknown"
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/1052562903260808"
   },
   {
-    "DOI":"10.1111\/pcn.13804",
-    "Title":"Predicting social anxiety disorder based on communication logs and social network data from a massively multiplayer online game: Using a graph neural network.",
-    "Citations":62,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Effects of Organophosphorus Insecticides on Sage Grouse in Southeastern Idaho",
+    "Citations":75,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3809623"
   },
   {
-    "DOI":"10.1007\/s00484-024-02827-x",
-    "Title":"Novel environmental variables help explain winter weather effects on activity and habitat selection of greater sage-grouse along the border of Colorado and Wyoming, USA.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The SAGE Handbook of the Philosophy of Social Sciences",
+    "Citations":73,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4135\/9781473913868"
   },
   {
-    "DOI":"10.1038\/d41586-024-04205-4",
-    "Title":"Skin in the game - locally made antibodies fight resident bacteria.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1002\/ece3.70213",
-    "Title":"Predator-specific mortality of sage-grouse nests based on predator DNA on eggshells.",
-    "Citations":110,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s10802-024-01259-w",
-    "Title":"A Pilot Controlled Trial of Relaxation Training Combined with a Video Game Reinforcing Emotional Regulation to Improve Anger Management in Children and Adolescents.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1177\/23779608241290683",
-    "Title":"The Treasures of Renal Isle: Evaluating a Gamified Module While Enhancing Student Learning.",
-    "Citations":9,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1111\/acv.12899",
-    "Title":"Beyond overlap: Considering habitat preference and fitness outcomes in the umbrella species concept.",
-    "Citations":123,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1177\/23779608241256998",
-    "Title":"Using Gaming to Promote Vaccination Among Youth: A Systematic Review.",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1177\/2050313X241229859",
-    "Title":"Repeated foreign body ingestion as a dynamic game: A case report.",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.2196\/44029",
-    "Title":"Testing a Behavioral Activation Gaming App for Depression During Pregnancy: Multimethod Pilot Study.",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.7589\/JWD-D-22-00164",
-    "Title":"Using Opportunistic Samples to Monitor West Nile Virus Infection Status in Greater Sage-grouse (Centrocercus urophasianus) in Wyoming, USA (2020-22).",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.mcpro.2023.100569",
-    "Title":"An Inflection Point in Cancer Protein Biomarkers: What was and What's Next.",
-    "Citations":139,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1111\/mec.16960",
-    "Title":"Ancient bears provide insights into Pleistocene ice age refugia in Southeast Alaska.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1002\/ece3.9933",
-    "Title":"Effects of large-scale disturbance on animal space use: Functional responses by greater sage-grouse after megafire.",
-    "Citations":99,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1177\/23779608231158158",
-    "Title":"Prevalence and Risk Factors of Internet Gaming Disorder Under the COVID-19 Pandemic Among University Students in Macao.",
+    "Title":"Disturbance factors influencing greater sage\u2010grouse lek abandonment in north\u2010central Wyoming",
     "Citations":71,
-    "Game Engine - Actual":"Unknown"
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1002\/jwmg.417"
   },
   {
-    "DOI":"10.1177\/20503121221147842",
-    "Title":"The relationship between playing video games on mobile devices and well-being in a sample of Japanese adolescents and adults.",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown"
+    "Title":"How Predation Risk Affects the Temporal Dynamics of Avian Leks: Greater Sage Grouse versus Golden Eagles",
+    "Citations":87,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1086\/380419"
   },
   {
-    "DOI":"10.1111\/mec.16658",
-    "Title":"Genetic drift drives rapid speciation of an Arctic insular endemic shrew (Sorex pribilofensis).",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The SAGE handbook of leadership",
+    "Citations":58,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5860\/choice.49-0972"
   },
   {
-    "DOI":"10.1073\/pnas.2200016119",
-    "Title":"Insights into bear evolution from a Pleistocene polar bear genome.",
-    "Citations":66,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1186\/s12902-026-02342-7",
-    "Title":"Established risk factors for type 2 diabetes in adults with depression: implications for endocrine practice.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.euroneuro.2026.112900",
-    "Title":"Childhood maltreatment is linked to transdiagnostic age- and sex-specific cortical thinning and reduced amygdalar volume in young adults.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.7759\/cureus.108471",
-    "Title":"Orthopaedic Trauma Management in Developing Countries: A Narrative Review of Clinical Practices, Socioeconomic Challenges, and Healthcare Outcomes.",
+    "Title":"Spatial Heterogeneity in Response of Male Greater Sage-Grouse Lek Attendance to Energy Development",
     "Citations":50,
-    "Game Engine - Actual":"Unknown"
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0097132"
   },
   {
-    "DOI":"10.1177\/23779608261459904",
-    "Title":"Lived Experiences of Moral Disengagement Among Nursing Faculty in the West Bank: A Hermeneutic Phenomenological Study.",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Greater Sage-Grouse: Ecology and Conservation of a Landscape Species and Its Habitats",
+    "Citations":49,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1525\/9780520948686"
   },
   {
-    "DOI":"10.1177\/2050313X261454854",
-    "Title":"Healthy birth after chemotherapy for diffuse large B-cell lymphoma with superior vena cava syndrome in late pregnancy: A case report.",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Mating Performance of the Sage Grouse",
+    "Citations":18,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/4078689"
   },
   {
-    "DOI":"10.1097\/TP.0000000000005753",
-    "Title":"Impact of High-emergency Lung Transplantation Procedure on 1-y Survival in France.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Brood Habitats of Sympatric Sage Grouse and Columbian Sharp-Tailed Grouse in Wyoming",
+    "Citations":63,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3808905"
   },
   {
-    "DOI":"10.1038\/s41592-026-03124-8",
-    "Title":"A scalable approach to investigating sequence-to-function predictions from personal genomes.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Winning the Market-Share Game",
+    "Citations":56,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/001088048602700315"
   },
   {
-    "DOI":"10.1007\/s00586-026-10054-8",
-    "Title":"Controlled versus gravity-based irrigation in endoscopic spine surgery: pressure stability, thresholds, and safety implications.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1136\/bmj-2026-823665",
-    "Title":"Is Britain's health establishment prepared for a populist government?",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.jad.2026.122082",
-    "Title":"Direct and indirect associations linking COVID-19 severity to internalizing disorders and symptoms among participants in New Haven, CT.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.lana.2026.101500",
-    "Title":"5-Year effectiveness of an oral cholera vaccine in a cholera outbreak in rural Haiti: a case-control study.",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.15167\/2421-4248\/jpmh2025.66.4.3461",
-    "Title":"The Role of SGLT2 Inhibitors in Preventing the Progression of Chronic Kidney Disease in Patients with Type 2 DM: A Systematic Review.",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1177\/30502225261453521",
-    "Title":"Earlier Onset of Subacute Sclerosing Panencephalitis in Bangladeshi Children: Insights from a Case Series.",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1177\/2050313X261454858",
-    "Title":"Molecular hydrogen is associated with immunophenotypic modulation and changes in T-cell exhaustion markers in refractory primary Sj\u00f6gren's syndrome-associated interstitial lung disease: A case report.",
-    "Citations":40,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1002\/dad2.70376",
-    "Title":"Real-world use of lecanemab: patient pathway findings from a US multicenter study.",
-    "Citations":25,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1177\/23779608261458995",
-    "Title":"Factors Influencing Attitudes and Adherence to Recommendations for Pressure Injury Prevention: Insights From a Cross-Sectional Study of Registered Nurses in Saudi Arabia.",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1177\/23779608261458015",
-    "Title":"Knowledge, Attitude and Practice of Nursing Students on Antibiotic Use and Resistance in Bangladesh.",
+    "Title":"Using Statistical Population Reconstruction to Estimate Demographic Trends in Small Game Populations",
     "Citations":53,
-    "Game Engine - Actual":"Unknown"
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2193\/2008-469"
   },
   {
-    "DOI":"10.3389\/fpsyg.2026.1775885",
-    "Title":"The current status and implications of aging research from a health perspective.",
-    "Citations":133,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Movements and Radionuclide Concentrations of Sage Grouse in Southeastern Idaho",
+    "Citations":46,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3808063"
   },
   {
-    "DOI":"10.1002\/alz.71564",
-    "Title":"Mapping cross-domain drivers of Alzheimer's disease risk through integrated network analysis.",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Poncho Markers for Game Birds",
+    "Citations":31,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3799036"
   },
   {
-    "DOI":"10.1111\/bdi.70120",
-    "Title":"Advancing Brain and Body Vascular Imaging in Bipolar Disorder: A Report From the International Society for Bipolar Disorders Vascular Task Force.",
-    "Citations":185,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Longest sage\u2010grouse migratory behavior sustained by intact pathways",
+    "Citations":29,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1002\/jwmg.21274"
+  },
+  {
+    "Title":"Estimating sex\u2010ratio, survival, and harvest susceptibility in greater sage\u2010grouse: making the most of hunter harvests",
+    "Citations":25,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2981\/wlb.00362"
+  },
+  {
+    "Title":"Students\u2019 Perspectives on Game-Based Learning and Computational Thinking",
+    "Citations":15,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.18178\/ijiet.2023.13.3.1843"
+  },
+  {
+    "Title":"Nesting Ecology of Greater Sage\u2010Grouse Centrocercus urophasianus at the Eastern Edge of their Historic Distribution",
+    "Citations":28,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2981\/09-005"
+  },
+  {
+    "Title":"Introducing the Berkeley Method of Entrepreneurship \u2013 a Game-Based Teaching Approach",
+    "Citations":20,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.18260\/p.24367"
+  },
+  {
+    "Title":"Cliques and Constructors in \u201cHats\u201d Game. I",
+    "Citations":19,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/s10958-021-05348-9"
+  },
+  {
+    "Title":"Using the clay slip game in art therapy: a sensory intervention",
+    "Citations":19,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1080\/17454832.2020.1713833"
+  },
+  {
+    "Title":"Impact on the video game industry during the COVID-19 pandemic",
+    "Citations":18,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.47460\/athenea.v1i1.1"
+  },
+  {
+    "Title":"Greater sage\u2010grouse nest survival in Northwestern Wyoming",
+    "Citations":17,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1002\/jwmg.21296"
+  },
+  {
+    "Title":"Probability of lek collapse is lower inside sage-grouse Core Areas: Effectiveness of conservation policy for a landscape species",
+    "Citations":16,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0185885"
+  },
+  {
+    "Title":"A Review of Research Questions, Theories and Methodologies for Game-Based Learning",
+    "Citations":15,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2894513333"
+  },
+  {
+    "Title":"Harvest Management for Greater Sage-Grouse: A Changing Paradigm for Game Bird Management",
+    "Citations":13,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1525\/california\/9780520267114.003.0008"
+  },
+  {
+    "Title":"Influence of environmental change, harvest exposure, and human disturbance on population trends of greater sage-grouse",
+    "Citations":12,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0257198"
+  },
+  {
+    "Title":"Camerer, Colin. Behavioral game theory, experiments in strategic interaction. Russel Sage Foundation. Mew York & Princeton University Press. Princeton, New Jersey",
+    "Citations":14,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1558923613"
+  },
+  {
+    "Title":"Accuracy and reliability of Sage Analytics tracking system based on UWB technology for indoor team sports",
+    "Citations":10,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1080\/24748668.2020.1788349"
+  },
+  {
+    "Title":"The Hats game. On maximum degree and diameter",
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/j.disc.2022.112868"
+  },
+  {
+    "Title":"Our current understanding of West Nile virus in upland game birds",
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1002\/wsb.1269"
+  },
+  {
+    "Title":"The Hats Game. the Power of Constructors",
+    "Citations":10,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/s10958-021-05355-w"
+  },
+  {
+    "Title":"Cliques and Constructors in \u201cHats\u201d Game. II",
+    "Citations":10,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/s10958-021-05349-8"
+  },
+  {
+    "Title":"Winter Habitat Use by Juvenile Greater Sage-Grouse on Parker Mountain, Utah: Implications for Sagebrush Management",
+    "Citations":8,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.26077\/6c2v-0z21"
+  },
+  {
+    "Title":"Game Science: A Retrospect and a Prospect",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-981-96-4325-7_4"
+  },
+  {
+    "Title":"Exploitation and greater sage-grouse Centrocercus urophasianus: a response to Sedinger and Rotella",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2981\/0909-6396(2005)11[377:eagscu]2.0.co;2"
+  },
+  {
+    "Title":"SAGE Intrusion Detection System: Sensitivity Analysis Guided Explainability for Machine Learning.",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2172\/1820253"
+  },
+  {
+    "Title":"Non-cooperative game theory",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/3-540-28518-0_31"
+  },
+  {
+    "Title":"INTERSPECIFIC NEST PARASITISM BY CHUKAR ON GREATER SAGE-GROUSE",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.21199\/wb45.3.8"
+  },
+  {
+    "Title":"Behavioral Game Theory, Colin F. Camerer, 2003, Russell Sage Foundation, New York, New York\/Princeton University Press, Princeton, New Jersey, hardcover, 544 pages, ISBN:0691090394, $65.00",
+    "Citations":5,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/j.joep.2004.06.001"
+  },
+  {
+    "Title":"Finding Meaning in Abstract Games: A Deep Reading of Sage Solitaire",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.26503\/dl.v2016i1.794"
+  },
+  {
+    "Title":"Energy Disturbance and Productivity of Mule Deer Habitat in Sage-Grouse Core Areas",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/j.rama.2017.04.005"
+  },
+  {
+    "Title":"Social Effects of Online Game Addiction in Adolescents: A Systematic Review",
+    "Citations":5,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3174402116"
+  },
+  {
+    "Title":"The effects of management practices on grassland birds\u2014Greater Sage-Grouse (Centrocercus urophasianus)",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3133\/pp1842b"
+  },
+  {
+    "Title":"STATISTICAL STUDY OF VIDEO GAME EFFECTS ON CHILDREN'S",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1553946817"
+  },
+  {
+    "Title":"History of Sage-Grouse (Centrocercus spp.) In New Mexico",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1894\/mcg-14.1"
+  },
+  {
+    "Title":"Game theory and planning: some perspectives",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1080\/00320718108711630"
+  },
+  {
+    "Title":"Game Genre Evolution for Educational Games",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1525425186"
+  },
+  {
+    "Title":"SAGE: A dataset for Smart Adaptive Gamified Education",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5753\/sbie.2023.233478"
+  },
+  {
+    "Title":"Ecology of Greater Sage-Grouse in the Bi-State Planning Area Final Report, September 2007",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3133\/ofr20091113"
+  },
+  {
+    "Title":"Comparing Methods of Defining Priority Areas for Greater Sage-Grouse",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3389\/fevo.2022.896023"
+  },
+  {
+    "Title":"Salvia (Sage) Species, a Game-Changer Bioactive Plant: Focus on Antioxidant Properties",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.69860\/nobel.9786053359333.4"
+  },
+  {
+    "Title":"Autecology of Coastal Sage Scrub Birds and Small Mammals",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W228677727"
+  },
+  {
+    "Title":"Autecology of Coastal Sage Scrub Birds and Small Mammals - eScholarship",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2766825221"
+  },
+  {
+    "Title":"Developing criteria for reclamation of sage grouse habitat on a surface coal mine in northeastern Wyoming",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W147248016"
+  },
+  {
+    "Title":"A Comparison of Motivational Factors between Game Players",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1506288037"
+  },
+  {
+    "Title":"Some combinatorial applications of Sage, an open source program",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1611096727"
+  },
+  {
+    "Title":"Bacon on Business: Advice From an Elizabethan Sage to 21st Century Medical Leaders",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/s0025-6196(11)62270-2"
+  },
+  {
+    "Title":"Book reviews : PASSIONATE SOCIOLOGY Ann Game and Andrew Metcalfe London, Sage, 1996, viii, 182 pp., \u00a335.00 (hardback)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/144078339703300322"
+  },
+  {
+    "Title":"Book reviews and notices : ANN GAME and ANDREW METCALFE, Passionate sociology. London: Sage, 1996. viii + 182 pp. Refs., Index. \u00a335.00 (hardback)\/\u00a311.95 (paperback)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/006996679803200136"
+  },
+  {
+    "Title":"Book Reviews : The Time Game: Two Views of a Prison, Anthony J. Manocchio, Jim- my Dunn. Pp. 272. Beverly Hills, California: Sage Publications, Incor porated, 1970. $8.95",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/002242787100800111"
+  },
+  {
+    "Title":"Les sorties anticip\u00e9es de la maternit\u00e9 : le point de vue de la sage-femme lib\u00e9rale",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/s12611-015-0320-1"
+  },
+  {
+    "Title":"Kittens, S(5,6,12), and Mathematical blackjack in SAGE",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2123910939"
+  },
+  {
+    "Title":"Wyoming Greater Sage Grouse Lek Locations 2015",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.31836"
+  },
+  {
+    "Title":"She got Game: Das Spiel der Frau in der F\u00fchrungsrolle",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-658-07498-2_18"
+  },
+  {
+    "Title":"Book Reviews No Shame in My Game: The Working Poor in the Inner City. By Katherine Newman. New York: Alfred A. Knopf and Russell Sage Foundation, 1999. Pp. 388. $27.95 (cloth).",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1086\/516417"
+  },
+  {
+    "Title":"The Pig Who Went Back to the Cold: With Appreciation to the Sage of the Ozarks",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/036215379602600210"
+  },
+  {
+    "Title":"Colin F. Camerer: Behavioral Game Theory. Experiments in Strategie Interaction",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.14712\/24647055.2018.28"
+  },
+  {
+    "Title":"Mathematical Modeling of Zombie Infection for Mathematics Courses: Using ODE`s, Sage, and Video Games",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2801997885"
+  },
+  {
+    "Title":"THE POWER RELATION IN ONLINE GAME DOTA 2",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.33822\/jicossh.v1i1.3"
+  },
+  {
+    "Title":"Parathyroid Identification and Preservation: Is Autofluorescence a Game Changer?",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1089\/ve.2020.0190"
+  },
+  {
+    "Title":"Sonic sage in Little Africa: A report from Tulsa",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1386\/ghhs_00015_5"
+  },
+  {
+    "Title":"CHAPTER SEVEN. Harvest Management for Greater Sage-Grouse: A CHANGING PARADIGM FOR GAME BIRD MANAGEMENT",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1525\/9780520948686-011"
+  },
+  {
+    "Title":"6. The Game Bag",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/000276425900200306"
+  },
+  {
+    "Title":"Museum Sage: An Interview with Laurie Phillips",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1080\/19342039.2023.2258758"
+  },
+  {
+    "Title":"A game of golf",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W562311154"
+  },
+  {
+    "Title":"Sudoku Sage: Evaluating Correctness of LLM-Generated Moves as a Constraint Satisfaction Task",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.32473\/flairs.39.1.141841"
+  },
+  {
+    "Title":"A Sage-Entropy Critique of Human-Centered AI Toward a Dao Follows Nature Theory of AI Governance",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7198459135"
+  },
+  {
+    "Title":"Range-wide population trend analysis for greater sage-grouse (Centrocercus urophasianus)\u2014Updated 1960\u20132025",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3133\/dr1234"
+  },
+  {
+    "Title":"SAGE: Switch-Aware Graph Planning Integrated with Gated Exploration on Unseen States for RTS Micromanagement",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1609\/aiide.v22i1.43561"
+  },
+  {
+    "Title":"Data from: Greater sage-grouse (Centrocercus urophasianus) microsatellite genotypes and sample metadata, Northeastern Wyoming (2017\u20132023)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5061\/dryad.15dv41pd3"
+  },
+  {
+    "Title":"SAGE Advice 2025: Kickstart Your Career: Education Pathways into Games",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7252655410"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -252,7 +621,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -286,9 +655,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

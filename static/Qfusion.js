@@ -1,15 +1,30 @@
 const papers = { 
  "data": [
   {
-    "DOI":"10.1007\/s12308-023-00571-6",
-    "Title":"The use of leukaemia Q-fusion gene screening assay (Q30) in the diagnostic evaluation of acute myeloid leukaemia (AML).",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"On correctness of scalable multi-server state replication in online games",
+    "Citations":14,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/1230040.1230088"
+  },
+  {
+    "Title":"Scaling multiplayer online games using proxy-server replication: a case study of Quake 2",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/1272366.1272399"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -18,7 +33,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -52,9 +67,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });
