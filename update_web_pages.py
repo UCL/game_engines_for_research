@@ -1,85 +1,132 @@
+import html
+import re
+
 import pandas as pd
 
+MAIN_HEADING = "A list of game engines and OpenAlex citation counts"
 
-def update_main_page(games_df):
-    # we don't want to show the paper IDs on our table
-    games_main_df = games_df.drop(
-        columns=["Paper IDs", "OpenAlex Paper IDs"], errors="ignore"
-    )
 
+def get_page_name(engine_name: str) -> str:
+    """Returns the name of an engine's page, without characters that can't be
+    used in file names or urls."""
+    return re.sub(r'[\s/\\:*?"<>|#%]', "_", engine_name)
+
+
+def has_papers(engine: pd.Series) -> bool:
+    """Checks if any papers were found for an engine.
+
+    Engines that haven't been searched for yet have no count.
+    """
+    count = engine["OpenAlex game citations"]
+    return bool(pd.notna(count) and int(count) > 0)
+
+
+def clean_title(title: str) -> str:
+    """Removes the html tags and entities that some openalex titles contain."""
+    title = html.unescape(html.unescape(title))
+    return re.sub(r"</?[a-zA-Z][^>]*>", "", title)
+
+
+def get_paper_link(paper: pd.Series) -> str:
+    """Returns a link to the paper's DOI, or to openalex if it has none."""
+    if paper["DOI"] and paper["DOI"] != "doi not found":
+        return "https://doi.org/" + paper["DOI"]
+    if pd.notna(paper["OpenAlex ID"]):
+        return "https://openalex.org/" + paper["OpenAlex ID"]
+    return "https://pubmed.ncbi.nlm.nih.gov/" + str(paper["PMID"])
+
+
+def write_page(name: str, script_name: str, heading: str):
+    """Writes static/name.html, which shows the table in script_name."""
     with open("src/index.html", "r") as filein:
-        html = filein.read()
+        page = filein.read()
 
-    with open("static/index.html", "w") as fileout:
-        fileout.write(html)
+    page = page.replace("game_engine_table.js", html.escape(script_name))
+    page = page.replace(MAIN_HEADING, html.escape(heading))
+    with open("static/" + name + ".html", "w") as fileout:
+        fileout.write(page)
 
-    with open("src/script_engines.js", "r") as filein:
+
+def write_script(name: str, variable: str, data: pd.DataFrame, source: str):
+    """Writes static/name.js, containing data and the script to show it."""
+    with open(source, "r") as filein:
         script = filein.read()
 
-    engines = games_main_df.to_json(None, indent=2, orient="records")
-    with open("static/game_engine_table.js", "w") as fileout:
-        fileout.write('const game_engines = { \n "data": ' + engines)
+    with open("static/" + name + ".js", "w") as fileout:
+        fileout.write(f'const {variable} = {{ \n "data": ')
+        fileout.write(data.to_json(None, indent=2, orient="records"))
         fileout.write("}\n")
         fileout.write(script)
 
 
+def update_main_page(games_df: pd.DataFrame):
+    games_main_df = games_df[
+        [
+            "Name",
+            "OpenAlex citations",
+            "OpenAlex game citations",
+            "Relevancy and read papers.",
+            "OpenAlex Link",
+            "OpenAlex Game Link",
+        ]
+    ].copy()
+    # not shown, tells the script which engines have their own page
+    games_main_df["Page"] = [
+        get_page_name(engine["Name"]) if has_papers(engine) else None
+        for _, engine in games_df.iterrows()
+    ]
+
+    write_page("index", "game_engine_table.js", MAIN_HEADING)
+    write_script(
+        "game_engine_table", "game_engines", games_main_df, "src/script_engines.js"
+    )
+
+
 def update_game_engine_page(engine: pd.Series, publications: pd.DataFrame) -> int:
-    if engine["PubMed game citations"] == "-":
+    if not has_papers(engine):
         return 0
 
-    if int(engine["PubMed game citations"]) > 0:
-        link_name = engine["Name"].replace(" ", "_")
-        this_paper = set([engine["Name"]])
-        contains_this_paper = this_paper.issubset
-        papers_df = publications[
-            publications["Game Engines - Search"].map(contains_this_paper)
-        ]
-
-        with open("src/index.html", "r") as filein:
-            html = filein.read()
-            html = html.replace("game_engine_table.js", link_name + ".js")
-            html = html.replace(
-                "A list of game engines (from wikipedia) and PubMed citation counts",
-                "A list of papers indexed on PubMed mentioning "
-                + engine["Name"]
-                + " and game.",
-            )
-        with open("static/" + link_name + ".html", "w") as fileout:
-            fileout.write(html)
-
-        # prepare data for writing out
-        papers_df = papers_df[papers_df["Relevant"]]
-        papers_df = papers_df.drop(
-            [
-                "OpenAlex ID",
-                "PMID",
-                "Relevant",
-                "Comment",
-                "Game Engines - Search",
-                "Cited Relevant Papers",
-            ],
-            axis=1,
-            errors="ignore",
+    engine_name = engine["Name"]
+    page_name = get_page_name(engine_name)
+    # unreviewed papers without an openalex id are left over from pubmed searches
+    papers_df = publications[
+        publications["Game Engines - Search"].map(lambda names: engine_name in names)
+        & publications["Relevant"]
+        & (
+            publications["OpenAlex ID"].notna()
+            | (publications["Comment"] != "Not reviewed yet")
         )
-        papers = papers_df.to_json(None, indent=2, orient="records")
-        with open("src/script_papers.js", "r") as filein:
-            script = filein.read()
+    ]
 
-        with open("static/" + link_name + ".js", "w") as fileout:
-            fileout.write('const papers = { \n "data": ' + papers)
-            fileout.write("}\n")
-            fileout.write(script)
+    write_page(
+        page_name,
+        page_name + ".js",
+        f"A list of papers indexed on OpenAlex mentioning {engine_name} and game.",
+    )
 
-        return len(papers_df)
+    papers = pd.DataFrame(
+        {
+            "Title": papers_df["Title"].map(clean_title),
+            "Citations": papers_df["Citations"],
+            "Game Engine - Actual": papers_df["Game Engine - Actual"],
+            "Link": [get_paper_link(paper) for _, paper in papers_df.iterrows()],
+        }
+    )
+    write_script(page_name, "papers", papers, "src/script_papers.js")
 
-    return 0
+    return len(papers)
 
 
 if __name__ == "__main__":
     games_df = pd.read_json("data/game_engine.db")
-    update_main_page(games_df)
-
     publications_df = pd.read_json("data/game_engine_papers.db")
+    if "OpenAlex citations" not in games_df or "OpenAlex ID" not in publications_df:
+        raise SystemExit(
+            "No OpenAlex data, run update_openalex_citations.py and "
+            "update_publication_lists.py first."
+        )
+
+    update_main_page(games_df)
 
     count = 0
     for index, engine in games_df.iterrows():
