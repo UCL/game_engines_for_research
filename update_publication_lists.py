@@ -3,9 +3,11 @@ import os
 
 import pandas as pd
 
-from game_engine_software.openalex import get_openalex_works
+from game_engine_software.openalex import get_openalex_works, undo_index
 
 PAPERS_FILE = "data/game_engine_papers.db"
+# not in git, as the copyright of abstracts often belongs to the publisher
+ABSTRACTS_FILE = "data/abstracts.json"
 NO_DOI = "doi not found"
 
 
@@ -89,6 +91,25 @@ def update_papers(
     return added
 
 
+def load_json(filename: str, default):
+    """Returns the contents of a json file, or default if there isn't one."""
+    try:
+        with open(filename) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def get_abstracts(works: list[dict]) -> dict[str, str]:
+    """Returns the abstracts of the works that have one, keyed by openalex
+    id."""
+    return {
+        work["id"].rsplit("/", 1)[-1]: undo_index(work["abstract_inverted_index"])
+        for work in works
+        if work.get("abstract_inverted_index")
+    }
+
+
 if __name__ == "__main__":
     oa_key = os.environ.get("OA_API_KEY", None)
     if oa_key is None:
@@ -99,15 +120,18 @@ if __name__ == "__main__":
     if not engines_by_paper:
         raise SystemExit("No OpenAlex papers, run update_openalex_citations.py first.")
 
-    try:
-        with open(PAPERS_FILE) as f:
-            papers = json.load(f)
-    except FileNotFoundError:
-        papers = []
+    papers = load_json(PAPERS_FILE, [])
+    abstracts = load_json(ABSTRACTS_FILE, {})
 
     works = get_openalex_works(list(engines_by_paper), oa_key)
     if len(works) < len(engines_by_paper):
         print(f"{len(engines_by_paper) - len(works)} papers not found on OpenAlex")
+
+    new_abstracts = get_abstracts(works)
+    abstracts.update(new_abstracts)
+    with open(ABSTRACTS_FILE, "w") as f:
+        json.dump(abstracts, f, indent=2, ensure_ascii=False)
+    print(f"{len(new_abstracts)} of {len(works)} papers have an abstract")
 
     added = update_papers(papers, works, engines_by_paper)
     pd.DataFrame(papers).to_json(PAPERS_FILE, indent=2, orient="records")

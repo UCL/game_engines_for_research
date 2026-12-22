@@ -17,3 +17,6 @@ openalexapi.key
 
 # caches
 data/ged_cache.json
+
+# abstracts from openalex, often under the publisher's copyright
+data/abstracts.json

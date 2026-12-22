@@ -1,18 +1,7 @@
-# from https://stackoverflow.com/questions/72093757/running-python-loop-to-iterate-and-undo-inverted-index
-
-import sys
 import json
+import sys
 
-
-def undo_index(rev_index):
-    word_index = []
-    for word, v in rev_index.items():
-        for word_position in v:
-            word_index.append([word, word_position])
-    word_index = sorted(word_index, key=lambda x: x[1])
-    abstract = [word[0] for word in word_index]
-    abstract = " ".join(abstract)
-    return abstract
+from game_engine_software.openalex import undo_index
 
 
 if __name__ == "__main__":

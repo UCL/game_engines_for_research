@@ -97,6 +97,20 @@ def get_openalex_citations_and_url(
     return human_url, body["meta"]["count"], paper_ids[:max_citations]
 
 
+def undo_index(inverted_index: dict[str, list[int]]) -> str:
+    """Converts an openalex inverted index, which lists the positions of each
+    word, back to text.
+
+    From https://stackoverflow.com/questions/72093757
+    """
+    words = [
+        (position, word)
+        for word, positions in inverted_index.items()
+        for position in positions
+    ]
+    return " ".join(word for _, word in sorted(words))
+
+
 def get_openalex_works(paper_ids: list[str], oa_key: str | None = None) -> list[dict]:
     """Gets the details of works from their openalex ids.
 
@@ -110,7 +124,7 @@ def get_openalex_works(paper_ids: list[str], oa_key: str | None = None) -> list[
         batch = paper_ids[start : start + MAX_PER_PAGE]
         params = {
             "filter": "ids.openalex:" + "|".join(batch),
-            "select": "id,doi,ids,display_name,cited_by_count",
+            "select": "id,doi,ids,display_name,cited_by_count,abstract_inverted_index",
             "per_page": MAX_PER_PAGE,
         }
         works.extend(_get_works(params, oa_key)["results"])
