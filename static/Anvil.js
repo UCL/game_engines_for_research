@@ -1,129 +1,162 @@
 const papers = { 
  "data": [
   {
-    "DOI":"10.1016\/j.atssr.2025.10.002",
-    "Title":"Transoral Circular Stapler for Cervical Anastomosis During Esophagectomy.",
+    "Title":"Video Games and Higher Education: What Can \u201cCall of Duty\u201d Teach Our Students?",
+    "Citations":36,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3389\/fpsyg.2012.00210"
+  },
+  {
+    "Title":"High-Pressure Synthesis of Pnictogen Nitrides",
     "Citations":4,
-    "Game Engine - Actual":"Unknown"
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1021\/acs.accounts.5c00309"
   },
   {
-    "DOI":"10.1021\/acs.cgd.6c00376",
-    "Title":"Compression of Ribavirin to 35 GPa.",
-    "Citations":60,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The efficacy of translocation as a tool to augment populations of Gambel's quail",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1002\/jwmg.22359"
   },
   {
-    "DOI":"10.1107\/S1600577526004832",
-    "Title":"High\/low temperature setups for submillimetric samples under various extreme conditions at the AILES beamline.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Sins of the Father: Schenker, Schenkerism and Ewell's On Music Theory",
+    "Citations":5,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1111\/musa.12226"
   },
   {
-    "DOI":"10.1002\/advs.75887",
-    "Title":"Pressure-Driven Phase Transition Unlocking Unique Eu(2+) Luminescence in Li(2)SrSiO(4) for Optical Sensing and White-LEDs.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"New Ultra-Strong and Catalyst-Free PDC Cutting Element Technology",
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2523\/iptc-19764-ms"
   },
   {
-    "DOI":"10.1038\/s41598-026-54731-6",
-    "Title":"Cold SiO(2)-rich slabs reaching the CMB revealed by the seifertite phase boundary.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Striking Iron: The Art of African Blacksmiths",
+    "Citations":8,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1162\/afar_a_00393"
   },
   {
-    "DOI":"10.1021\/acs.jcim.5c02461",
-    "Title":"A(C)VPpred: Transfer Learning-Enhanced Prediction of Antiviral and Anticoronavirus Peptides from Sequence Data.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Representative testing of personal protection equipment",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W898722672"
   },
   {
-    "DOI":"10.1007\/s10329-026-01264-1",
-    "Title":"New evidence of baobab (Adansonia digitata) pounding by western chimpanzees (Pan troglodytes verus).",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Dominant Warrior: An Objective Force at War in 2015",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2994268950"
   },
   {
-    "DOI":"10.3390\/molecules31101631",
-    "Title":"Hydrogen-Disordering Transformation and High-Temperature and High-Pressure Phase Diagram of Brucite: Insights from Raman Spectroscopy and Electrical Conductivity.",
-    "Citations":45,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Assassin\u2019s Creed, An Analysis",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-08234-9_334-1"
   },
   {
-    "DOI":"10.1002\/pro.70645",
-    "Title":"Dual targeting of inhibitory EGFR epitopes with synthetic antibodies in therapeutic-resistant cancers.",
-    "Citations":77,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The 5th anniversary of the \u201cCrimean spring\u201d and the problems of integration of Crimea into the political system of Russia",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.31119\/pe.2019.6.2.1"
   },
   {
-    "DOI":"10.1021\/acsomega.6c02580",
-    "Title":"Twinning-Dominated Plasticity and Structural Stability of NiCoCrX(0.1) (X= Mo, Ti) MEA under 52 GPa Pressure.",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown"
+    "Title":"What birds have done with me",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5962\/bhl.title.58389"
   },
   {
-    "DOI":"10.1038\/s41467-026-72896-6",
-    "Title":"Opposing transient and equilibrium effective radiative forcing from aerosol-cloud interactions.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"PADDED HEADGEAR IN CONTACT FOOTBALL \u2013 INERTIA OR MOMENTUM?",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1136\/bjsports-2016-097372.195"
   },
   {
-    "DOI":"10.1107\/S205252062600291X",
-    "Title":"Form (III) of artemisinin: discovery and crystallographic characterization of a new high-pressure polymorph.",
-    "Citations":63,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Dungeon Master and the Rise of Real-Time 3D",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1201\/9781351273404-11"
   },
   {
-    "DOI":"10.1063\/5.0317317",
-    "Title":"Hyperspectral radiance mapping and chromatic correction for temperature measurement in laser-heated diamond anvil cells.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"IN THE NEWS",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1097\/00006324-200109000-00002"
   },
   {
-    "DOI":"10.1007\/s12687-026-00891-x",
-    "Title":"How parents and community care professionals use a genetic diagnosis to inform care: expanding the concept of utility.",
-    "Citations":19,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Reliance",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1353\/fge.2011.0046"
   },
   {
-    "DOI":"10.1038\/s42004-026-02041-3",
-    "Title":"Tetrahedral frameworks and chains in oP32 CaC(2)O(5) and mP80 CaCO(3) calcium carbonates above 100\u2009GPa.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"HJ Report",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1097\/01.hj.0000453398.35604.d8"
   },
   {
-    "DOI":"10.1126\/sciadv.aea8372",
-    "Title":"Formation of calcium silicate perovskite above the core-mantle boundary during solidification of Earth's magma ocean.",
-    "Citations":70,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Assassin\u2019s Creed, an Analysis",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-23161-2_334"
   },
   {
-    "DOI":"10.1063\/5.0319399",
-    "Title":"Thermal management and design optimization for ultrahigh-temperature-pressure experiments in multi-anvil presses.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Blacksmith Anvil",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10383341"
   },
   {
-    "DOI":"10.1063\/5.0331185",
-    "Title":"High-pressure laser-heating induced formation and equation of state of benzene-derived carbon nanothreads.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Letter Written to Allstedt, Written from M\u00fchlhausen, April 26 or 27, 1525",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1215\/21599785-11719522"
   },
   {
-    "DOI":"10.1063\/5.0323039",
-    "Title":"High-pressure generation above 45\u00a0GPa over a 10\u00a0mm3 volume with a multi-anvil press.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Forging Information Literacy Skills With ANVIL: An Innovative Game-based Approach to Teaching Information Literacy",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W625600897"
   },
   {
-    "DOI":"10.1016\/j.saa.2026.127886",
-    "Title":"Time-resolved Raman spectroscopy study of rapid compressed \u03b2-HMX (octahydro-1,3,5,7-tetranitro-1,3,5,7-tetrazocine) using a dynamic diamond anvil cell.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Development of Electrode Fabricated DAC and Physical Properties of Layered Nickel Oxide Superconductors",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4131\/jshpreview.35.180"
+  },
+  {
+    "Title":"FAIR-Compute: A Roadmap for Fair and Efficient Allocation of Federated Digital Research Infrastructure",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2607.28290"
+  },
+  {
+    "Title":"NarrativeWorlds: A Framework for Authorial Control and Game-State Consistency in LLM-Driven Interactive Digital Narratives",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.14711\/thesis-hdl174710"
+  },
+  {
+    "Title":"AME\u0420\u0418\u041a\u0410 \u0414\u0418\u041f\u041b\u041e\u041c\u0410\u0422\u0418 \u0412\u0410 M\u041e\u041b\u0418\u042f\u0412\u0418\u0419 M\u0410\u0421\u041b\u0410\u04b2\u0410\u0422\u0427\u0418\u0421\u0418 \u0423\u0418\u041b\u042c\u042f\u041c \u041c\u041e\u0420\u0413\u0410\u041d \u0428\u0423\u0421\u0422\u0415\u0420\u041d\u0418\u041d\u0413 XX \u0410\u0421\u0420 \u0411O\u0428\u041b\u0410\u0420\u0418\u0414\u0410 \u042d\u0420\u041e\u041d\u0414\u0410\u0413\u0418 \u0424\u0410\u041e\u041b\u0418\u042f\u0422\u0418",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7217667992"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -132,7 +165,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -166,9 +199,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

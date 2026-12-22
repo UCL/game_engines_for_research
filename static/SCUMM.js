@@ -1,15 +1,36 @@
 const papers = { 
  "data": [
   {
-    "DOI":"doi not found",
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2345396441"
+  },
+  {
+    "Title":"Narrative and Spatial Form in Digital Media: A Platform Study of the SCUMM Engine and Ron Gilbert\u2019s The Secret of Monkey Island",
+    "Citations":33,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/1555412012440317"
+  },
+  {
+    "Title":"PyCAPGE: A Python-Based Adventure Game Engine for Preserving SCUMM Mechanics and Teaching Object-Oriented Programming",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.18183593"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -18,7 +39,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -52,9 +73,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

@@ -1,13 +1,19 @@
-static/*.html: src/index.html update_web_pages.py data/game_engine.db data/game_engine_papers.db
+# "make" updates the web pages from the existing data.
+# "make all" updates everything, which uses most of a day's OpenAlex searches.
+.PHONY: pages all engines citations papers
+.NOTPARALLEL:
+
+pages:
 	uv run update_web_pages.py
 
-data/game_engine.db:
-	source user_agent.key
-	uv run update_game_engine_list.py
+all: engines citations papers pages
 
-        source pubmedapi.key
-	uv run update_pubmed_citations.py
+engines:
+	. ./user_agent.key && uv run update_game_engine_list.py
 
-data/game_engine_papers.db:
-	uv run update_publication_lists.py
+citations:
+	. ./openalexapi.key && uv run update_openalex_citations.py
+
+papers:
+	. ./openalexapi.key && uv run update_publication_lists.py
 	uv run add_relevancy_to_game_engine_list.py

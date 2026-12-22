@@ -1,249 +1,618 @@
 const papers = { 
  "data": [
   {
-    "DOI":"10.1098\/rsos.250704",
-    "Title":"Non-compliance with and non-enforcement of UK loot box industry self-regulation on the Apple App Store: a longitudinal study on poor implementation.",
-    "Citations":82,
-    "Game Engine - Actual":"Unknown"
+    "Title":"A History of the Unity Game Engine",
+    "Citations":427,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2909608117"
   },
   {
-    "DOI":"10.1371\/journal.pone.0318372",
-    "Title":"Autonomous agents: Augmenting visual information with raw audio data.",
-    "Citations":43,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Unity Game Development Essentials",
+    "Citations":180,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W626811621"
   },
   {
-    "DOI":"10.1002\/ase.70086",
-    "Title":"'SOMS BrainSpace': A digital serious game for undergraduate neuroscience.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Unity Game Development Engine: A Technical Survey",
+    "Citations":105,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3136543668"
   },
   {
-    "DOI":"10.1556\/2006.2025.00057",
-    "Title":"Widespread illegal video game advertising in the UK and South Korea: Many adverts not disclosing loot box presence found using Meta's ad repository.",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s11548-025-03462-6",
-    "Title":"Augmented reality in pelvic surgery: using an AR-headset as intraoperative radiation-free navigation tool.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/e27060586",
-    "Title":"Entropy Maximization, Time Emergence, and Phase Transition.",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/bioengineering12060581",
-    "Title":"AdaptRehab VR: Development of an Immersive Virtual Reality System for Upper Limb Stroke Rehabilitation Designed for Low- and Middle-Income Countries Using a Participatory Co-Creation Approach.",
-    "Citations":106,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.2196\/73009",
-    "Title":"Development of a Serious Game to Simulate Neonatal Intensive Care Unit Experiences: Collaborative Quasi-Experimental Study.",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1073\/pnas.2422779122",
-    "Title":"Route of fire: Pregame rituals and emotional synchrony among Brazilian football fans.",
-    "Citations":42,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/jimaging11050168",
-    "Title":"The Creation of Artificial Data for Training a Neural Network Using the Example of a Conveyor Production Line for Flooring.",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3233\/SHTI250193",
-    "Title":"Virtual Reality with Moodle for Training in Telemedicine.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1371\/journal.pone.0319385",
-    "Title":"Extraordinary siblings: Mole rats, marmosets, and Radcliffe-Brown.",
+    "Title":"Game Development using Unity Game Engine",
     "Citations":63,
-    "Game Engine - Actual":"Unknown"
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/ican56228.2022.10007155"
   },
   {
-    "DOI":"10.1089\/g4h.2023.0194",
-    "Title":"Proposal of a Serious Game for Dynamic Balance Training Using a Force Platform: A Pilot Study.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Rancang Bangun Game Adventure of Unsrat Menggunakan Game Engine Unity",
+    "Citations":51,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.35793\/jti.13.1.2018.20191"
   },
   {
-    "DOI":"10.1177\/20552076251323989",
-    "Title":"VR-NRP: A development study of a virtual reality simulation for training in the neonatal resuscitation program.",
-    "Citations":55,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Beginning 3D Game Development with Unity",
+    "Citations":46,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-3423-4"
   },
   {
-    "DOI":"10.1007\/s11571-025-10229-x",
-    "Title":"Rehabilitative game-based system for enhancing physical and cognitive abilities of neurological disorders.",
+    "Title":"Game development with unity",
+    "Citations":37,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W589244474"
+  },
+  {
+    "Title":"Unity 2D Game Development",
     "Citations":21,
-    "Game Engine - Actual":"Unknown"
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2413253443"
   },
   {
-    "DOI":"10.1109\/EMBC53108.2024.10782637",
-    "Title":"Haptic-Enhanced Mixed Reality for Upper Limb Rehabilitation in Parkinson's Disease.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Unity Tutorial Game Engine",
+    "Citations":12,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2564000198"
   },
   {
-    "DOI":"10.3389\/fdgth.2024.1479544",
-    "Title":"Augmented Reality for extremity hemorrhage training: a usability study.",
-    "Citations":61,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Game Development on Unity.",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3206360674"
   },
   {
-    "DOI":"10.1016\/j.eclinm.2024.102798",
-    "Title":"Effect of digital health applications with or without gamification on physical activity and cardiometabolic risk factors: a systematic review and meta-analysis of randomized controlled trials.",
-    "Citations":122,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Unity Game Optimization",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3007104308"
   },
   {
-    "DOI":"10.1364\/OE.520168",
-    "Title":"High-fidelity color characterization in virtual reality across head mounted displays, game engines, and materials.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Game in Unity",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7135733628"
   },
   {
-    "DOI":"10.1016\/j.pedn.2024.09.008",
-    "Title":"Golden Breath: Feasibility and acceptability of a biofeedback-based virtual reality game on reducing children's needle-related pain and fear.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Using Unity 3D to facilitate mobile augmented reality game development",
+    "Citations":193,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/wf-iot.2014.6803110"
   },
   {
-    "DOI":"10.3389\/fimmu.2026.1846799",
-    "Title":"Extracellular vesicles in atopic dermatitis: unraveling pathogenic mediators and engineering therapeutic vectors.",
-    "Citations":247,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Unity Game Engine and the Circuits of Cultural Software",
+    "Citations":151,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-25012-6"
   },
   {
-    "DOI":"10.1093\/nsr\/nwag154",
-    "Title":"Halogenation engineered metal cluster assemblies.",
-    "Citations":49,
-    "Game Engine - Actual":"Unknown"
+    "Title":"United We Stand: Platforms, Tools and Innovation With the Unity Game Engine",
+    "Citations":139,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/2056305119880177"
   },
   {
-    "DOI":"10.1002\/tox.70135",
-    "Title":"Trace Element Contamination in Water and Associated Health Risks: Rara and Ghodaghodi Ramsar Lakes, Nepal.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Improving Mobile Game Performance with Basic Optimization Techniques in Unity",
+    "Citations":63,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3390\/modelling3020014"
   },
   {
-    "DOI":"10.1186\/s13049-026-01635-z",
-    "Title":"Alternative models of consent in out-of-hospital transfusion trials: a CAN-PATT position statement supporting exception from prospective consent with opt-out notification.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"DESIGNING VIRTUAL WORKPLACE USING UNITY 3D GAME ENGINE",
+    "Citations":57,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.22306\/atec.v7i1.101"
   },
   {
-    "DOI":"10.1007\/s10903-026-01940-w",
-    "Title":"Traditional Elements for Recovery and Therapeutic Hybridizations in Displaced Embera Dobid\u00e1 Youth: A Longitudinal Mixed Study in Colombia.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"GAME EDUKASI DENGAN MENGGUNAKAN UNITY 3D UNTUK MENUNJANG PROSES PEMBELAJARAN",
+    "Citations":64,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.35968\/jsi.v8i2.741"
   },
   {
-    "DOI":"10.1016\/j.envpol.2026.128548",
-    "Title":"Almond trees as bioindicators of trace metal pollution in a Mediterranean agricultural island.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Detecting Video Game-Specific Bad Smells in Unity Projects",
+    "Citations":45,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/3379597.3387454"
   },
   {
-    "DOI":"10.1016\/j.psychres.2026.117264",
-    "Title":"Symptom trajectories and treatment outcomes following a five-day accelerated intermittent-theta burst stimulation protocol for treatment-resistant depression: A naturalistic study in a real-world setting.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Using Unity to Teach Game Development: When You've Never Written a Game",
+    "Citations":48,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/2729094.2742591"
   },
   {
-    "DOI":"10.1016\/j.socscimed.2026.119465",
-    "Title":"Can pharmacare reduce suicide-related behaviors? A quasi-experimental study in Ontario youth.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Beginning 3D Game Development with Unity 4:",
+    "Citations":46,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4900-9"
   },
   {
-    "DOI":"10.1093\/rpd\/ncag057",
-    "Title":"Characterization of natural and artificial radionuclide concentrations in soil and ecological dose screening using RESRAD-BIOTA: a baseline study of El Kala National Park, Algeria.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Adaptive artificial intelligence in RPG-game on the Unity game engine",
+    "Citations":46,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.55056\/ceur-ws.org\/vol-2292\/paper16.pdf"
   },
   {
-    "DOI":"10.1371\/journal.pone.0343186",
-    "Title":"Association between ICU-level variation in arterial blood gas utilization and in-hospital mortality: A retrospective cohort study using the Japanese Intensive care PAtient Database registry.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Prototipe Game Musik Bambu Menggunakan Engine Unity 3D",
+    "Citations":43,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.35793\/jti.4.2.2014.6990"
   },
   {
-    "DOI":"10.1109\/MCG.2026.3701906",
-    "Title":"LlymX: Multimodal LLM-Augmented XR for Context-Aware Information Access.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Unity 3D Game Development by Example Beginner's Guide",
+    "Citations":48,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2339843477"
   },
   {
-    "DOI":"10.1007\/s12149-026-02245-6",
-    "Title":"Straightforward PET phantom preparation using (68)Gallium diluted with acid.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Unity in action: multiplatform game development in C# with Unity 5",
+    "Citations":38,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2809592098"
   },
   {
-    "DOI":"10.1097\/MLR.0000000000002341",
-    "Title":"Associations Between Hospital Mergers and Hospital-Level Nursing Factors, Nurse Well-Being, and Nurse-Sensitive Patient Safety and Quality-of-Care Outcomes: A Scoping Review.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"PEMBUATAN GAME BALAP KELINCI DENGAN UNITY BERBASIS ANDROID",
+    "Citations":31,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.24014\/rmsi.v7i1.10531"
   },
   {
-    "DOI":"10.1177\/09691413261458098",
-    "Title":"Cost-benefit analysis of an organized community-based multi-cancer screening program in Bangladesh.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Mudah Membuat Game 3 Dimensi Menggunakan Unity 3D",
+    "Citations":31,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2610345586"
   },
   {
-    "DOI":"10.1111\/nyas.70316",
-    "Title":"Rhythmicity and Trait Absorption Are Linked to Nonordinary States of Consciousness.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"C# Game Programming Cookbook for Unity 3D",
+    "Citations":29,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1201\/b17100"
   },
   {
-    "DOI":"10.1161\/JAHA.126.049360",
-    "Title":"Frailty Status and Preoperative Cardiac Risk Stratification in Older Adults Undergoing Noncardiac Surgery: A Multicenter Prospective Cohort Study.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Developing MOBA games using the Unity game engine",
+    "Citations":28,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.23919\/mipro.2017.7973661"
   },
   {
-    "DOI":"10.1186\/s12883-026-05003-3",
-    "Title":"Revision rate and postoperative volume development of chronic subdural hematomas after burr hole craniotomy in combination with tranexamic acid vs. surgery alone - a single-center propensity score-matched analysis.",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Game Character Creation with Blender and Unity",
+    "Citations":28,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3212377751"
   },
   {
-    "DOI":"10.1038\/s41467-026-73475-5",
-    "Title":"5' leader defects drive persistent HIV-1 viremia on long-term ART.",
-    "Citations":78,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Adaptive artificial intelligence in RPG-game on the Unity game engine",
+    "Citations":22,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2910352551"
   },
   {
-    "DOI":"10.3758\/s13428-026-03067-0",
-    "Title":"Virtual reality skinner box: A step-by-step guide with Unity and Spatial.io.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Unity 4.x Game AI Programming",
+    "Citations":19,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2249563731"
   },
   {
-    "DOI":"10.1016\/j.lana.2026.101508",
-    "Title":"Superficial parasternal intercostal plane block with ropivacaine versus placebo for opioid exposure after cardiac surgery (EPOCH CardioLink-10): a multicentre, double-blind, randomised trial.",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Pro Unity Game Development with C#",
+    "Citations":15,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6745-4"
+  },
+  {
+    "Title":"Using Unity to Teach Game Development",
+    "Citations":16,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5220\/0010933400003364"
+  },
+  {
+    "Title":"Thematic Unity Across a Video Game Series",
+    "Citations":15,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2276950961"
+  },
+  {
+    "Title":"Mobile Game Development Using Unity Engine",
+    "Citations":10,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-42134-1_13"
+  },
+  {
+    "Title":"Game Audio with FMOD and Unity",
+    "Citations":13,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4324\/9780429455971"
+  },
+  {
+    "Title":"Zetcil: Game Mechanic Framework for Unity Game Engine",
+    "Citations":11,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.25124\/ijait.v3i02.2779"
+  },
+  {
+    "Title":"Mastering Unity 2D Game Development",
+    "Citations":10,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2758702730"
+  },
+  {
+    "Title":"Learn Unity for 2D Game Development",
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-6230-5"
+  },
+  {
+    "Title":"3D Adventure Game Using Unity",
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.9756\/bijsesc.9015"
+  },
+  {
+    "Title":"Unity Tutorial Game Engine- Edisi Revisi",
+    "Citations":8,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2344543331"
+  },
+  {
+    "Title":"Learn Unity for Android Game Development",
+    "Citations":8,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2704-6"
+  },
+  {
+    "Title":"Holistic Mobile Game Development with Unity",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4324\/9780203773727"
+  },
+  {
+    "Title":"Holistic Game Development with Unity",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4324\/9780240819341"
+  },
+  {
+    "Title":"Learning Unity Android game development",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2262042905"
+  },
+  {
+    "Title":"Game Edukasi Tembung Aran Menggunakan Tools Engine Game Unity",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.51211\/biict.v7i2.1406"
+  },
+  {
+    "Title":"Unity 3.x Game Development Essentials",
+    "Citations":5,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W651244046"
+  },
+  {
+    "Title":"Game Development with Unity",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-2923-0_7"
+  },
+  {
+    "Title":"3D Game Design with UNITY 3D Game Simulator",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2995598941"
+  },
+  {
+    "Title":"Game development with unity",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2940279781"
+  },
+  {
+    "Title":"Interactive Beating Drum Unity Game",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5954\/icarob.2023.os4-1"
+  },
+  {
+    "Title":"Game Development with Unity",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2316-1_7"
+  },
+  {
+    "Title":"Game Engine (Unity, Unreal Engine)",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3169\/itej.71.353"
+  },
+  {
+    "Title":"Game development with Game Maker, Flash and Unity",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/2016039.2016049"
+  },
+  {
+    "Title":"Harvest Survive : Game Mechanics of Unity 2D Game",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3163538812"
+  },
+  {
+    "Title":"2D Game Development with Unity",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1201\/9780429328664"
+  },
+  {
+    "Title":"Experimental design with Unity Game Engine",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1167\/jov.20.11.810"
+  },
+  {
+    "Title":"3D Game Development with Unity",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1201\/9780429328725"
+  },
+  {
+    "Title":"Constructing A 3d Game With Unity 3d Game Engine",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.4514950"
+  },
+  {
+    "Title":"EDUCATIONAL GAME FOR FORESTRY : Creating Unity 3D Game",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2788544192"
+  },
+  {
+    "Title":"Mobile Game Prototype for Savonia : Game Development with Unity",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2254615658"
+  },
+  {
+    "Title":"Game Ramayana Menggunakan Unity 3d Game Engine",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2286165500"
+  },
+  {
+    "Title":"Membuat Game Android dengan Unity 3D",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2469812377"
+  },
+  {
+    "Title":"Unity, Difference and the 'National Game'",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W101510702"
+  },
+  {
+    "Title":"2D PLATFORM GAME : Developed using Unity game engine",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2792814047"
+  },
+  {
+    "Title":"2D MULTIPLAYER GAME DEVELOPMENT USING UNITY",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3013862812"
+  },
+  {
+    "Title":"Game architectures in Unity projects",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3159541449"
+  },
+  {
+    "Title":"Introduction to Game Audio and the Unity game engine",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4324\/9781003055167-1"
+  },
+  {
+    "Title":"Pembuatan Game 2D \u201cFarm Heroes\u201d Menggunakan Unity Game Engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2175156871"
+  },
+  {
+    "Title":"3D Fighting Game dengan Menggunakan Unity Game Engine 4.0",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2234432363"
+  },
+  {
+    "Title":"Unity 4 Game Development HOTSHOT",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2562945611"
+  },
+  {
+    "Title":"Creation of Game : Unity game for PC platform",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2624479079"
+  },
+  {
+    "Title":"Pengembangan Asymmetrical Cooperative Multiplayer Game Dengan Unity Game Engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2802303900"
+  },
+  {
+    "Title":"Kahem\u00f5\u00f5tmeline mobiilim\u00e4ng Unity m\u00e4ngumootori abil. 2D Mobile Game with the Help of Unity Game Engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2885905649"
+  },
+  {
+    "Title":"Racing game using Unity",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2891144221"
+  },
+  {
+    "Title":"Unity 2017 Mobile Game Development",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2891849058"
+  },
+  {
+    "Title":"\"Vaporware\": A Unity Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2922646410"
+  },
+  {
+    "Title":"Mobile Game Development using Unity game engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3015578886"
+  },
+  {
+    "Title":"Unity Essentials - Unity asset package for new mobile game developers",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3112667997"
+  },
+  {
+    "Title":"Independent game development with Unity game engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3167310185"
+  },
+  {
+    "Title":"GAME EDUKASI GEOGRAFI MENGGUNAKAN UNITY",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3171971644"
+  },
+  {
+    "Title":"EGG HUNT GAME USING UNITY",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.33564\/ijeast.2024.v09i01.025"
+  },
+  {
+    "Title":"2D Unity Game (\u201cKailius\u201d)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.55248\/gengpi.6.0625.2280"
+  },
+  {
+    "Title":"Board game realization using unity engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7115280084"
+  },
+  {
+    "Title":"Constructing a 3D Game with UNITY 3D Game Engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7132560568"
+  },
+  {
+    "Title":"Game Demo in Unity",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7135550916"
+  },
+  {
+    "Title":"Game Demo in Unity",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7135579257"
+  },
+  {
+    "Title":"Game Demo in Unity",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7135662677"
+  },
+  {
+    "Title":"Smoking Rubber - Unity Racing Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7135818219"
+  },
+  {
+    "Title":"2D Game in Unity",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7135847473"
+  },
+  {
+    "Title":"Unity game for traffic education",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7162352928"
+  },
+  {
+    "Title":"Video game development in Unity",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7162359005"
+  },
+  {
+    "Title":"Game development using unity engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7162380513"
+  },
+  {
+    "Title":"Arcade-style Game Using the Unity Game Engine",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7198668329"
+  },
+  {
+    "Title":"Game development in Unity",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7198733045"
+  },
+  {
+    "Title":"Unity strategy game : senior thesis",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7218106673"
+  },
+  {
+    "Title":"1990 Unity Classic Basketball Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7221382132"
+  },
+  {
+    "Title":"Unity Game Projects \u2013 20+ Mini Projects in Unity and C#",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5040\/9781350866096"
+  },
+  {
+    "Title":"Learn Unity Game Development - Build Six Games with Unity 2023",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5040\/9781350865914"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -252,7 +621,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -286,9 +655,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

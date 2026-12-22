@@ -1,99 +1,120 @@
 const papers = { 
  "data": [
   {
-    "DOI":"doi not found",
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
-    "DOI":"10.1016\/j.jacasi.2024.08.004",
-    "Title":"Expectations for MIRACLE-AF: Ensuring Guideline-Recommended AF Treatment Strategy Is\u00a0More Than Pie in the Sky.",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Crazy for History",
+    "Citations":112,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3660360"
   },
   {
-    "DOI":"10.1097\/WNO.0000000000001601",
-    "Title":"Visual Field Defect Patterns Associated With Lesions of the Retrochiasmal Visual Pathway.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"\u201cWe\u2019re not there yet\u201d but it\u2019s not \u201cpie-in-the-sky\u201d: Legal Consciousness, Decertification and the Equality Sector in England and Wales",
+    "Citations":22,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/s10691-022-09509-2"
   },
   {
-    "DOI":"10.1016\/j.jtcvs.2022.04.025",
-    "Title":"Commentary: Multidisciplinary management of pediatric endocarditis: No PIE in the sky.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The promise of perennials: Working through the challenges of perennial grain crop development",
+    "Citations":27,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2134\/csa2016-61-11-1"
   },
   {
-    "DOI":"10.1111\/hsc.13435",
-    "Title":"'Grounding a PIE in the sky': Laying empirical foundations for a psychologically informed environment (PIE) to enhance well-being and practice in a homeless organisation.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Disco Knights: Hidden Heroes of the New York Dance Music Underground",
+    "Citations":28,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/466679"
   },
   {
-    "DOI":"10.1007\/s00261-021-02976-2",
-    "Title":"The \"pie-in-the-sky\" bladder.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Developing Leaders in Anesthesiology: A Practical Framework",
+    "Citations":12,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1097\/aln.0b013e3182632358"
   },
   {
-    "DOI":"10.1093\/ckj\/sfaa103",
-    "Title":"Opportunities in the cloud or pie in the sky? Current status and future perspectives of telemedicine in nephrology.",
-    "Citations":145,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Water for life",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1890\/1540-9295-7.2.63"
   },
   {
-    "DOI":"10.1007\/s00246-020-02303-4",
-    "Title":"Personalized Interventions: A Reality in the Next 20 Years or Pie in the Sky.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Book of the Month: The 21st Century Brain",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/014107680509800817"
   },
   {
-    "DOI":"10.1016\/j.dld.2017.07.011",
-    "Title":"A consumer's guide for probiotics: 10 golden rules for a correct use.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Falling Off a Tightrope: Compromise and Accomodation in The War Between Creationism and Evolution",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1641\/0006-3568(2000)050[0926:foatca]2.0.co;2"
   },
   {
-    "DOI":"10.1016\/j.yjmcc.2015.10.023",
-    "Title":"Induced pluripotent stem cell-derived cardiac myocytes to understand and test calcium handling: Pie in the sky?",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Some Government Skin in the Game: How to Encourage New Technology",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1057\/eej.2014.10"
   },
   {
-    "DOI":"10.1097\/BRS.0000000000001215",
-    "Title":"\"Lovely Pie in the Sky Plans\": A Qualitative Study of Clinicians' Perspectives on Guidelines for Managing Low Back Pain in Primary Care in England.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Real Dimensions of Languages.",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W222242553"
   },
   {
-    "DOI":"10.1055\/s-0032-1321751",
-    "Title":"Evidence-based information on mammography screening in Austria--reality or more pie in the sky?",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Pie in the Sky",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2339903520"
   },
   {
-    "DOI":"10.1177\/1062860609333866",
-    "Title":"Pie in the sky--or a grassroots call to action?",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"A Simple Method to Show the Economic and Educational Value of Wildlife and Wildlands",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1002\/bes2.1363"
   },
   {
-    "DOI":"10.2217\/17410541.6.1.67",
-    "Title":"Pharmacogenomic biomarkers of susceptibility to adverse drug reactions: just around the corner or pie in the sky?",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Game of Patience: Is Complete Denuclearisation of North Korea Possible?",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1142\/s1793930519000230"
   },
   {
-    "DOI":"10.1007\/978-0-387-73960-1_7",
-    "Title":"Pertussis immunisation in adolescents and adults.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The game for Ukraine (May 1920)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4324\/9781003367444-9"
+  },
+  {
+    "Title":"The Value of a Patient's Story",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1097\/01.eem.0000996360.26050.a3"
+  },
+  {
+    "Title":"Achieving Parity",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1201\/9781032709659-2"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -102,7 +123,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -136,9 +157,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

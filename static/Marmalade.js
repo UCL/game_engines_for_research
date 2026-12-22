@@ -1,135 +1,72 @@
 const papers = { 
  "data": [
   {
-    "DOI":"doi not found",
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
-    "DOI":"10.1016\/j.scitotenv.2026.181822",
-    "Title":"Effects of a formulation of the veterinary drug moxidectin on the performance of a plant-insect food chain.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"A New Method for Calculating Sugars Content and Determining Appropriate Sugars Levels in Foods",
+    "Citations":23,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2139\/ssrn.4133577"
   },
   {
-    "DOI":"10.1016\/j.tjnut.2026.101518",
-    "Title":"Free Sugar Intake and Dementia Risk: A Swedish Cohort Study on Dietary Sources and Dementia Subtypes.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The 5% Solution: How do we make decisions in science?",
+    "Citations":13,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1002\/evan.20304"
   },
   {
-    "DOI":"10.1038\/s41597-026-07148-9",
-    "Title":"Comprehensive stage- and tissue-specific transcriptome of the global ecosystem service insect, marmalade hoverfly Episyrphus balteatus.",
-    "Citations":26,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Ebullition in foliated surfaces versus gravitational clumping",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1111.5752"
   },
   {
-    "DOI":"10.1371\/journal.pgen.1011864",
-    "Title":"Expanding the fly eye gene regulatory network: From Drosophila to the hoverfly Episyrphus balteatus.",
-    "Citations":108,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Vocabulary in Sir Gawain and the Green Knight",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3138\/flor.11.003"
   },
   {
-    "DOI":"10.1155\/jotm\/4178099",
-    "Title":"Unveiling the Antimalarial Potential of Leaf Extracts of Mussaenda erythrophylla Schum. & Thonn. and Mussaenda philippica Dona Luz x M. flava in Mice.",
-    "Citations":53,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Pylorospasm in the Adult, Complicated by Uraemia",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1136\/bmj.2.4617.18-a"
   },
   {
-    "DOI":"10.1016\/j.ajcnut.2026.101199",
-    "Title":"Genetic influences on diet in young Swedish adults: a twin study.",
-    "Citations":34,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Cross-platform mobile application testing",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2286888078"
   },
   {
-    "DOI":"10.1007\/s11130-025-01446-0",
-    "Title":"Applying Wild Mistol Fruits (Sarcomphalus Mistol) from the Paraguayan Chaco as Value-Added Food Ingredients.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"AN EXAMINATION OF VARIOUS METHODS USED FOR THE PROCESSING OF CRANBERRIES (VACCINIUM MACROCARPON AIT.)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.17660\/actahortic.1977.61.33"
   },
   {
-    "DOI":"10.1039\/d5ra05086c",
-    "Title":"Waste robusta coffee husk pectin: ultrasound-assisted extraction and applications in roselle flower marmalade and fruit coating.",
-    "Citations":60,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1111\/1365-2656.70126",
-    "Title":"Long-range pollen transport across the North Sea: Insights from migratory hoverflies landing on a remote oil rig.",
-    "Citations":83,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1111\/1750-3841.70553",
-    "Title":"Effect of Ohmic Heating on the Quality and Nutrient Preservation of Plum Marmalade: A Comparison With Conventional Heating.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/S1474-4422(24)00526-X",
-    "Title":"Autoinflammatory encephalopathy due to PTPN1 haploinsufficiency: a case series.",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1098\/rsob.240235",
-    "Title":"Multiple factors contribute to female dominance in migratory bioflows.",
-    "Citations":126,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1080\/14786419.2025.2455461",
-    "Title":"Pectin as a functional food ingredient in jelly marmalade.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.isci.2024.111345",
-    "Title":"Enhanced flight performance in hoverfly migrants.",
-    "Citations":77,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3389\/fmicb.2024.1433909",
-    "Title":"Effects of developmental stages, sex difference, and diet types of the host marmalade hoverfly (Episyrphus balteatus) on symbiotic bacteria.",
-    "Citations":65,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1038\/s41597-024-03666-6",
-    "Title":"Chromosome-level genome assembly of marmalade hoverfly Episyrphus balteatus (Diptera: Syrphidae).",
-    "Citations":79,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1002\/jsfa.13593",
-    "Title":"Development of sensory tools for green rooibos (Aspalathus linearis (Burm.f.) R.Dahlgren) and changes in quality attributes during shelf-life storage.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3389\/fmicb.2023.1308393",
-    "Title":"Episyrphus balteatus symbiont variation across developmental stages, living states, two sexes, and potential horizontal transmission from prey or environment.",
-    "Citations":74,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s12010-023-04826-x",
-    "Title":"Phytochemical Content of Malus floribunda: In Vitro and Molecular Docking Studies.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1021\/acsomega.3c00698",
-    "Title":"Utilization of Quince (Cydonia oblonga) Peel and Exploration of Its Metabolite Profiling and Cardioprotective Potential Against Doxorubicin-Induced Cardiotoxicity in Wistar Rats.",
-    "Citations":59,
-    "Game Engine - Actual":"Unknown"
+    "Title":"British Food Journal Volume 47 Issue 8 1945",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1108\/eb011402"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -138,7 +75,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -172,9 +109,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

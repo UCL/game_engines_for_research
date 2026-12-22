@@ -1,249 +1,624 @@
 const papers = { 
  "data": [
   {
-    "DOI":"doi not found",
     "Title":"Evaluation of Game Engines for Cross-Platform Development of Mobile Serious Games for Health.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2345396441"
   },
   {
-    "DOI":"10.3390\/jimaging11050168",
-    "Title":"The Creation of Artificial Data for Training a Neural Network Using the Example of a Conveyor Production Line for Flooring.",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/s25113572",
-    "Title":"AI-Powered Analysis of Eye Tracker Data in Basketball Game.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/jfmk10030239",
-    "Title":"Light-Based Reaction Speed Does Not Predict Field-Based Reactive Agility in Soccer Players.",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1109\/TNSRE.2025.3591104",
-    "Title":"Low-cost Vision-Based 3D Elbow Tracking for Post-Stroke Rehabilitation: Development and Pilot Evaluation of a Serious Game.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s13346-025-01925-6",
-    "Title":"Emerging innovations in ophthalmic drug delivery for diabetic retinopathy: a translational perspective.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1038\/s41598-025-05462-7",
-    "Title":"Real-time analysis of soccer ball-player interactions using graph convolutional networks for enhanced game insights.",
-    "Citations":101,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/jintelligence13060060",
-    "Title":"Generative AI in Game Design: Enhancing Creativity or Constraining Innovation?",
-    "Citations":62,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.5662\/wjm.v15.i2.100937",
-    "Title":"Magnification: The game changer in dentistry.",
-    "Citations":62,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1186\/s13063-025-08933-4",
-    "Title":"Comparison of a novel gamified binocular therapy and standard monocular patching therapy in treating unilateral amblyopia in young children: a prospective, multicenter, randomized controlled trial.",
-    "Citations":38,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1371\/journal.pone.0324862",
-    "Title":"Performance of teenaged action video game players on the Developmental Eye Movement and King-Devick tests.",
-    "Citations":56,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1111\/opo.13534",
-    "Title":"Efficacy of patching combined with action video games in amblyopic children aged 4-10\u2009years: A randomised clinical trial.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1167\/iovs.66.5.45",
-    "Title":"Recent Advances in Stem Cells of Corneal Epithelia.",
-    "Citations":125,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1056\/AIcs2400510",
-    "Title":"Validation of a Mobile App for Remote Autism Screening in Toddlers.",
-    "Citations":34,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.2196\/73135",
-    "Title":"Haptic-Driven Serious Card Games for Older Adults: User Preferences Study.",
-    "Citations":55,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1038\/s41598-025-96671-7",
-    "Title":"Relationship between adolescent gaming addiction and myopia, ocular surface condition, and health status: a questionnaire based cohort study.",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.survophthal.2025.05.001",
-    "Title":"Augmented and virtual reality in retinal care: A systematic review of their role in training, surgery, and treatment.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1186\/s12859-025-06136-x",
-    "Title":"PCVR: a pre-trained contextualized visual representation for DNA sequence classification.",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1038\/s41598-025-00279-w",
-    "Title":"Confidence signalling aids deception in strategic interactions.",
-    "Citations":55,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s40123-025-01117-y",
-    "Title":"New Mixed Reality Headset: First Exploratory Use in Intraocular Surgery and Telementoring.",
-    "Citations":29,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s00417-025-06816-7",
-    "Title":"Neuroprotection beyond intraocular pressure: game changer or quiet addiction.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3389\/fpubh.2026.1845337",
-    "Title":"Development, validation, and cost-effectiveness analysis of an AI-assisted three-tiered glaucoma screening model in a community-based setting: protocol for a cluster randomized controlled trial.",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1017\/neu.2026.10087",
-    "Title":"The Danish Region Midt Schizophrenia Cohort - Representative, long-term follow-up of first-episode schizophrenia spectrum disorder.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3389\/fpubh.2026.1831752",
-    "Title":"Parental awareness of screen use and myopia risk in children: a study among Turkish parents.",
-    "Citations":31,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1155\/crdi\/3791851",
-    "Title":"Occupationally Acquired Polymicrobial Keratitis Caused by Acanthamoeba and Rare Enteric Bacteria Following Gastrointestinal Splash Exposure: A Case Report.",
-    "Citations":24,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.20517\/cdr.2026.27",
-    "Title":"Deep spatial proteomics reveals a suppressive immune niche linked to immune evasion in renal cell carcinoma.",
-    "Citations":48,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.atssr.2025.12.003",
-    "Title":"Revisiting the SURPLUS Procedure-A Hybrid Solution to the Complex Aortic Root.",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.atssr.2025.12.006",
-    "Title":"Endogenous Bacterial Endophthalmitis Secondary to Prosthetic Vascular Graft Infection.",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.atssr.2025.11.028",
-    "Title":"Evolving Redo Frame-Preserving Leaflet Resection: From Transcatheter to Surgical Aortic Valves.",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.displa.2026.103390",
-    "Title":"Assisting the blind to reach daily objects using smart glasses.",
-    "Citations":28,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1155\/crop\/6610355",
-    "Title":"Rhino-Orbital-Cerebral Mucormycosis With Bilateral Endogenous Aspergillus Endophthalmitis Following Steroid Therapy for COVID-19 Infection.",
-    "Citations":13,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1093\/nsr\/nwag280",
-    "Title":"Towards a global vision of Earth's shield: the SMILE mission and a\u00a0new paradigm of international collaboration.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.4103\/ijcm.ijcm_805_24",
-    "Title":"Assessing Quality of life of Patients with Cataract and Glaucoma using Generic and Vision-Specific Instruments in India.",
-    "Citations":49,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.4103\/ijcm.ijcm_696_24",
-    "Title":"Validity and Reliability of WHOeyes Application in Community-based Visual Acuity Screening Program.",
-    "Citations":22,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.7759\/cureus.108558",
-    "Title":"Endogenous Methicillin-Resistant Staphylococcus aureus (MRSA) Endophthalmitis Presenting as an Anterior Chamber Abscess With Necrotizing Scleritis.",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1093\/pch\/pxag030",
-    "Title":"Retinopathy of prematurity: Anti vascular endothelial growth factor (Anti-VEGF) or laser photocoagulation?",
-    "Citations":34,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3389\/fphys.2026.1734299",
-    "Title":"Grad-CAM based deep learning analytics for image-level colon disease classification based on graph neural networks and vision transformers.",
-    "Citations":77,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3389\/fphys.2026.1828207",
-    "Title":"Correlation between sports visual ability and catching performance in elite collegiate baseball infielders: a position-specific analysis.",
-    "Citations":50,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3389\/frph.2026.1790980",
-    "Title":"Endo-MedSAM: a promptable vision foundation model adaptation for uterus segmentation on pelvic MRI in endometriosis.",
+    "Title":"Vision-Based Game Interface Using Human Gesture",
     "Citations":26,
-    "Game Engine - Actual":"Unknown"
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/11949534_66"
   },
   {
-    "DOI":"10.1007\/s11571-026-10479-3",
-    "Title":"Memristor-based neuromorphic circuit for visual emotional non-associative learning.",
-    "Citations":52,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Vision Based Game Development Using Human Computer Interaction",
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1002.2191"
+  },
+  {
+    "Title":"Snake Game with Motion Control Using Computer Vision",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-981-99-3608-3_36"
+  },
+  {
+    "Title":"Action-Video-Game Experience Alters the Spatial Resolution of Vision",
+    "Citations":1107,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1111\/j.1467-9280.2007.01853.x"
+  },
+  {
+    "Title":"Touch-less interactive augmented reality game on vision-based wearable device",
+    "Citations":327,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/s00779-015-0844-1"
+  },
+  {
+    "Title":"VLN-Game: Vision-Language Equilibrium Search for Zero-Shot Semantic Navigation",
+    "Citations":28,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/tro.2026.3677047"
+  },
+  {
+    "Title":"Can Vision-Language Models Solve the Shell Game?",
+    "Citations":16,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.18653\/2026.emnlp-main.1987"
+  },
+  {
+    "Title":"Are Large Vision Language Models Good Game Players?",
+    "Citations":37,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2503.02358"
+  },
+  {
+    "Title":"VideoGameQA-Bench: Evaluating Vision-Language Models for Video Game Quality Assurance",
+    "Citations":28,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.52202\/085713-4990"
+  },
+  {
+    "Title":"Training of Hand Rehabilitation Using Low Cost Exoskeleton and Vision-Based Game Interface",
+    "Citations":88,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/s10846-018-0966-6"
+  },
+  {
+    "Title":"A tourist's \u201cvision quest\u201d in an African game reserve",
+    "Citations":86,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/0160-7383(85)90038-6"
+  },
+  {
+    "Title":"Video Game Vision Syndrome: A New Clinical Picture in Children?",
+    "Citations":85,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3928\/01913913-20170510-01"
+  },
+  {
+    "Title":"The new growth path: Game changing vision or cop-out?",
+    "Citations":67,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4102\/sajs.v107i3\/4.638"
+  },
+  {
+    "Title":"Human-AI Collaborative Game Testing with Vision Language Models",
+    "Citations":11,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2501.11782"
+  },
+  {
+    "Title":"Recurrent Vision Language Models Solve the Shell Game",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.25210"
+  },
+  {
+    "Title":"Global vision to understand the game situations in modern basketball",
+    "Citations":46,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.7752\/jpes.2014.04075"
+  },
+  {
+    "Title":"Generating Racing Game Commentary from Vision, Language, and Structured Data",
+    "Citations":38,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.18653\/v1\/2021.inlg-1.11"
+  },
+  {
+    "Title":"Automated game testing using computer vision methods",
+    "Citations":33,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/asew52652.2021.00024"
+  },
+  {
+    "Title":"Enhanced temporal resolution of vision in action video game players",
+    "Citations":20,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/j.neuroimage.2023.119906"
+  },
+  {
+    "Title":"Humanoid robot learning and game playing using PC-based vision",
+    "Citations":46,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/irds.2002.1041635"
+  },
+  {
+    "Title":"Dalton's Jungle: a video game for assessing color anomalies in children's vision",
+    "Citations":36,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1167\/4.8.310"
+  },
+  {
+    "Title":"Perceptual learning of prosthetic vision using video game training",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1167\/jov.25.12.12"
+  },
+  {
+    "Title":"Development of Augmented Reality Game Using Computer Vision Technology",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/sist61555.2024.10629276"
+  },
+  {
+    "Title":"Computer Vision for Chess Game Automation",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-031-95197-8_3"
+  },
+  {
+    "Title":"A Robust Vision Module for Humanoid Robotic Ping-Pong Game",
+    "Citations":10,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5772\/60406"
+  },
+  {
+    "Title":"A Vision for Continuous Automated Game Design",
+    "Citations":10,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1609\/aiide.v13i2.12967"
+  },
+  {
+    "Title":"TreeHeaven: a table game using vision-based gesture recognition",
+    "Citations":8,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/2030031.2030037"
+  },
+  {
+    "Title":"Computer vision system for the chess game reconstruction",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5167\/uzh-206576"
+  },
+  {
+    "Title":"A Vision Based Game Control Method",
+    "Citations":8,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/11573425_7"
+  },
+  {
+    "Title":"Vision-Based Finger Guessing Game in Human Machine Interaction",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/robio.2006.340271"
+  },
+  {
+    "Title":"Vision-based real-time game interface",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/icegic.2009.5293605"
+  },
+  {
+    "Title":"A Vision For Continuous Automated Game Design",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.1707.09661"
+  },
+  {
+    "Title":"Recognizing football game events: Handball based on Computer Vision",
+    "Citations":5,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/ro-man57019.2023.10309564"
+  },
+  {
+    "Title":"Space Vision: Developing a Game for Vision Screening and Home-Based Monitoring",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/3474699"
+  },
+  {
+    "Title":"Game Maps: Parkour Vision and Urban Relations",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1057\/9781137385673_11"
+  },
+  {
+    "Title":"Integration of vision modules: a game-theoretic framework",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/cvpr.1991.139743"
+  },
+  {
+    "Title":"Stereo vision based 3D game interface",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1117\/12.832628"
+  },
+  {
+    "Title":"Game Vision in Soccer: Theory and Practice to Improve Game Sense",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W658389050"
+  },
+  {
+    "Title":"Vision Based Pose Recognition in Video Game",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-540-69736-7_42"
+  },
+  {
+    "Title":"A virtual dance floor game using computer vision",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1049\/cp:20061974"
+  },
+  {
+    "Title":"Computer vision system for the chess game reconstruction",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3143998279"
+  },
+  {
+    "Title":"A Vision of Translation as Play and Game",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5755\/j01.sal.0.23.5610"
+  },
+  {
+    "Title":"Basketball game analyzing based on computer vision",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W923664078"
+  },
+  {
+    "Title":"Multi-dimensional Game Interface with Stereo Vision",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/11558651_36"
+  },
+  {
+    "Title":"The vision and the game : making the Canadian Constitution",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W589337659"
+  },
+  {
+    "Title":"Game Automation System Based on Computer Vision",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/icscds56580.2023.10105000"
+  },
+  {
+    "Title":"Game Robot's Vision Based on Faster RCNN",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/cac.2018.8623107"
+  },
+  {
+    "Title":"Vision-based Korean Manual Alphabet recognition game for beginners",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/1501750.1501867"
+  },
+  {
+    "Title":"Robotic Vision in Game Theme",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/j.proeng.2012.07.265"
+  },
+  {
+    "Title":"Support Tool for Game Storming with Vision Sensor",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2582390960"
+  },
+  {
+    "Title":"Volleyball Game Analysis Using Computer Vision Algorithms",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.18690\/um.feri.6.2024.9"
+  },
+  {
+    "Title":"Hand Cricket Game Application Using Computer Vision",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.58399\/pspd6084"
+  },
+  {
+    "Title":"Visi\u00f3n Computacional aplicada a Game Balancing",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1125430931"
+  },
+  {
+    "Title":"Interactive Boxing Game Based on Computer Vision",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1664279283"
+  },
+  {
+    "Title":"VISION SYSTEM AND GAME \u2013 STRATEGIES FOR ROBOTSOCCER",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3182\/20050703-6-cz-1902.01371"
+  },
+  {
+    "Title":"Evaluation of vision training using 3D play game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1117\/12.2082781"
+  },
+  {
+    "Title":"Vision based game controller interface",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/icara.2000.4803973"
+  },
+  {
+    "Title":"Sports vision services afford patients 'good game'",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2134522172"
+  },
+  {
+    "Title":"Vision: immersive locomotion interface for an AAA game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2183076443"
+  },
+  {
+    "Title":"Loose Support Tool for Game Storming -- Ubiquitous Game Board using Vision Sensor",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2246057084"
+  },
+  {
+    "Title":"Vision and knowledge representation methodologies for game analysis",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.34626\/c8r7-6388"
+  },
+  {
+    "Title":"Game Theory,a New Vision for Enterprise Management",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2348842152"
+  },
+  {
+    "Title":"Seoul Olympic game. 6. Hi-vision. 2. Hi-vision live broadcasting and demonstration.",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3169\/itej1978.43.144"
+  },
+  {
+    "Title":"A Vision Beyond the Blame Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2515325015"
+  },
+  {
+    "Title":"Sensor and vision aided labyrinth game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2521721433"
+  },
+  {
+    "Title":"The Beautiful Game: Performing the Freyrean Vision",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1017\/9781316800058.007"
+  },
+  {
+    "Title":"Chapter 3 - The End Game: Values and Vision",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3169795741"
+  },
+  {
+    "Title":"Ping pong game using computer vision",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1063\/5.0299041"
+  },
+  {
+    "Title":"Homo Ludens, Game, Competition, Random, Poetic Vision.",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7133458982"
+  },
+  {
+    "Title":"3D Escape Game on Chicken Vision - Playthrough",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.31890214"
+  },
+  {
+    "Title":"Accessible game for individuals with vision impairments",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7212349295"
+  },
+  {
+    "Title":"The Long Game: Business Strategy Vision",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.22752297"
+  },
+  {
+    "Title":"Gesture Flow: Vision-Based Game Control",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.22214\/ijraset.2026.85917"
+  },
+  {
+    "Title":"Use of game sports to improve students 'vision",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.30890\/2567-5273.2021-17-04-033"
+  },
+  {
+    "Title":"Game vision",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7245409692"
+  },
+  {
+    "Title":"Table football game analysis using computer vision technologies.",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7248363826"
+  },
+  {
+    "Title":"Game engine-driven synthetic data generation for computer vision-based safety monitoring of construction workers",
+    "Citations":71,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/j.autcon.2023.105060"
+  },
+  {
+    "Title":"From Game Generation to Game Playing: Fully Automated Ability Training for Vision-Language-Action Models",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.11136"
+  },
+  {
+    "Title":"AG3: Automated Game GUI Text Glitch Detection Based on Computer Vision",
+    "Citations":17,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/3611643.3613867"
+  },
+  {
+    "Title":"Altering gameplay behavior using stereoscopic 3D vision-based video game design",
+    "Citations":21,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/2556288.2557283"
+  },
+  {
+    "Title":"DoDo game, a color vision deficiency screening test for young children",
+    "Citations":17,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/2556288.2557334"
+  },
+  {
+    "Title":"Computer vision and pursuit\u2013evasion game theoretical controls for ground robots",
+    "Citations":13,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/1687814019872911"
+  },
+  {
+    "Title":"LOST: A Serious Game to Develop a Comprehensive Vision of Logistics",
+    "Citations":13,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.34190\/gbl.19.036"
+  },
+  {
+    "Title":"Volleyball game tactical data prediction system using computer vision technology",
+    "Citations":7,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/icmiii62623.2024.00116"
+  },
+  {
+    "Title":"Design of a machine vision applied to educational board game",
+    "Citations":9,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.18178\/wcse.2016.06.146"
+  },
+  {
+    "Title":"Testing the Usability of Serious Game for Low Vision Children",
+    "Citations":6,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.14569\/ijacsa.2023.0140834"
+  },
+  {
+    "Title":"Intelligent Blowgun Game Scoring Recognition System Based on Computer Vision",
+    "Citations":4,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/access.2021.3081457"
+  },
+  {
+    "Title":"Bee prepared: Simulating bee vision in an educational game",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/cgames.2011.6000350"
+  },
+  {
+    "Title":"VISION BASED INTERACTION GAME FOR REVISING THE PERIODIC TABLE",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.21125\/edulearn.2019.2326"
+  },
+  {
+    "Title":"Intelligent Human-machine Game System Based on Machine Vision",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1109\/icot56925.2022.10008165"
+  },
+  {
+    "Title":"Game Theory and Its Applications in Imaging and Vision",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-030-98661-2_102"
+  },
+  {
+    "Title":"From vision to sense: When TV becomes a game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1530849168"
+  },
+  {
+    "Title":"Communicate your vision to stay ahead of the game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.12968\/eyed.2004.6.6.16008"
+  },
+  {
+    "Title":"Seoul Olympic game. 6. Hi-vision. 1. Program production.",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3169\/itej1978.43.141"
+  },
+  {
+    "Title":"Game development - From the vision to the final product",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2467185397"
+  },
+  {
+    "Title":"Crystal Vision: An Interactive Video Game for Engineering Materials",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.18260\/1-2--59187"
+  },
+  {
+    "Title":"Sustainable Explainable Vision-Language Fusion for Adaptive Game Narratives",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1051\/epjconf\/202639101026"
+  },
+  {
+    "Title":"EYE SURGERY: THE VISION LAB - A Mathematical Horror Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.6084\/m9.figshare.34524921"
+  },
+  {
+    "Title":"Can Vision-Language Models Synthesize Executable Game-Playing Programs?",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.48550\/arxiv.2611.27741"
+  },
+  {
+    "Title":"COMMERCE AND VISION A GAME CHANGER IN DIGITAL WORLD",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.70945\/jsld.v06i01.0042"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -252,7 +627,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -286,9 +661,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

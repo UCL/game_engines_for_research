@@ -2,13 +2,22 @@
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
 
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
+
 // Function to generate the table
 function generateTable(data) {
   if (!data || data.length === 0) return "No data available.";
   // Create the table element
   const table = document.createElement('table');
 
-  const keys = Object.keys(data[0]);
+  const keys = Object.keys(data[0]).filter(k => k !== 'Page');
 
   // Sort state
   let sortKey = null;
@@ -50,13 +59,11 @@ function generateTable(data) {
       else{
          td.textContent = item[key] || ""; // Fill empty fields with blank
       };
-      if (key === 'PubMed Link' || key === 'PubMed Game Link'){
-        td.innerHTML = "<a href=" + item[key] + " target='_blank'>PubMed</a>";
+      if ((key === 'OpenAlex Link' || key === 'OpenAlex Game Link') && item[key]){
+        setLink(td, item[key], 'OpenAlex', true);
       };
-      if (key === 'Name'){
-	if (item['PubMed game citations'] != '-' && item['PubMed game citations'] > 0){
-          td.innerHTML = "<a href=" + item[key].split(" ").join("_") + ".html>" + item[key] + "</a>";
-	};
+      if (key === 'Name' && item['Page']){
+        setLink(td, encodeURIComponent(item['Page']) + '.html', item[key], false);
       };
       row.appendChild(td);
     });

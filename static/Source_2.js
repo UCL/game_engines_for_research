@@ -1,129 +1,96 @@
 const papers = { 
  "data": [
   {
-    "DOI":"10.1021\/acsomega.5c13163",
-    "Title":"Removal of Glyphosate from Water by Adsorption Using the Zeolitic Imidazolate Framework ZIF-8: Characterization of Equilibrium Isotherms and Adsorption Kinetics.",
-    "Citations":81,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Pandemic Preparedness: Learning from COVID-19",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4038\/sljid.v15i1.8817"
   },
   {
-    "DOI":"10.1016\/j.marpolbul.2026.119616",
-    "Title":"Machine learning approach for heavy metal source identification and spatial distribution in coastal sediments of Tiruchendur, Southern India.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"DESIGN OF A GAME BASED LEARNING EXPERIENCE: ESCAPE ROOM IN ENVIRONMENTAL AND OCCUPATIONAL OPTOMETRY",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.21125\/iceri.2020.1318"
   },
   {
-    "DOI":"10.1016\/j.jconrel.2026.114802",
-    "Title":"Fibroblast growth factor 21 with molybdenum nanodots in a self-contracting thermosensitive hydrogel promotes diabetic wound repair by reprogramming lipid metabolism.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Implementation of Game Pair Coupon Exchange (PCE) Towards the Results of Learning Reading and Writing Mandarin Course",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2991\/978-2-38476-038-1_42"
   },
   {
-    "DOI":"10.2196\/81254",
-    "Title":"Harmonizing Logical Observation Identifiers Names and Codes (LOINC) Codes and Units in Real-World Oncology Data: Method Development and Evaluation.",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown"
+    "Title":"40 Concussions in the National Football League: Using Data to Improve Game Safety National Football League (NFL), concussions in Concussions in National Football League",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1055\/b-0045-209412"
   },
   {
-    "DOI":"10.1007\/s10653-026-03112-z",
-    "Title":"Analysis of the sources of rare earth elements in deep groundwater of the Huainan Coalfield based on the ACPS-MLR model.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"AN ARTICLE ON DATAMINING IN GAMES AND THE SCHEMA SYSTEM",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.31435\/ijitss.4(48).2025.4474"
   },
   {
-    "DOI":"10.1109\/TVCG.2026.3668980",
-    "Title":"Spectral Image Rendering of Fluorescent Objects Using a Conventional Renderer.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Descriptive analysis of managerial structures and information processing",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W772372286"
   },
   {
-    "DOI":"10.1038\/s41598-026-39389-4",
-    "Title":"Exogenous myrosinase from mustard seed increases bioavailability of sulforaphane from a glucoraphanin-rich broccoli seed extract in a randomized clinical study.",
-    "Citations":95,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The global storage needs of a subcomputation",
+    "Citations":17,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/800017.800526"
   },
   {
-    "DOI":"10.1016\/j.chemosphere.2026.144856",
-    "Title":"Defined microbial consortium with bioremediation potential: atrazine removal, phytotoxicity, and detection of genes involved in herbicide catabolism.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Historical Catch Data From California's Commercial Passenger Fishing Vessel Fleet: Status and Comparison of Two Sources",
+    "Citations":10,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2234057464"
   },
   {
-    "DOI":"10.1016\/j.marpolbul.2026.119357",
-    "Title":"Simulating the copper distribution in coastal waters and sediments in Quintero Bay and adjacent shores.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Desenvolvimento e valida\u00e7\u00e3o do protocolo de autocuidado em doen\u00e7a falciforme (PAUT@-DF) para apoio educacional aos jovens pelo Aplicativo M\u00f3vel Globin",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2971754254"
   },
   {
-    "DOI":"10.1371\/journal.pone.0331258",
-    "Title":"Water treatment and E. coli in drinking water: Household responses to (invisible) water quality risks.",
-    "Citations":20,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Copyright Protection for Surveillance System Multimedia Stream with Cellular Automata Watermarking",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1950050722"
   },
   {
-    "DOI":"10.1186\/s12866-025-04503-5",
-    "Title":"Functionalization of textile using streptomyces erythrogriseus GH80 brown bioactive pigment with in silico studies.",
-    "Citations":61,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Breach of Perimeter Detection using a Wireless Sensor Network",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3017718416"
   },
   {
-    "DOI":"10.1021\/acs.inorgchem.5c05400",
-    "Title":"A Lewis Superacidic Borirane Derivative Featuring a Tris(Carboranyl)Borane Environment.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Politiche attive per favorire l'offerta di lavoro",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7224067904"
   },
   {
-    "DOI":"10.1039\/d5ob01606a",
-    "Title":"Copper-catalyzed synthesis of functionalized dithioalkenes from solid calcium carbide.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1016\/j.cub.2025.10.045",
-    "Title":"Water-like timbral quality in birdsong arises from complex motor control of two sound sources.",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1371\/journal.pgph.0005458",
-    "Title":"Characteristics associated with women undergoing their first mammography screening at a younger age.",
-    "Citations":34,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s10739-025-09833-8",
-    "Title":"The Embryo Project: A Rich Resource for the HPS Community.",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/md23090360",
-    "Title":"Co-Culture of Auxenochlorella protothecoides and Serratia liquefaciens Promotes Lutein Accumulation.",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.19540\/j.cnki.cjcmm.20250625.601",
-    "Title":"[Root causes of quality changes in cultivated Chinese materia medica and countermeasures for high-quality production].",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/toxics13080689",
-    "Title":"Distribution of Legacy and Emerging PFASs in a Terrestrial Ecosystem Located near a Fluorochemical Manufacturing Facility.",
-    "Citations":68,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1136\/bmjopen-2024-093210",
-    "Title":"Procalcitonin to guide antibiotic use during the first wave of COVID-19 in English and Welsh hospitals: integration and triangulation of findings from quantitative and qualitative sources.",
-    "Citations":30,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The mixed-branch threshold for scalar discounted feedback Nash equilibria",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5281\/zenodo.25027133"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -132,7 +99,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -166,9 +133,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });

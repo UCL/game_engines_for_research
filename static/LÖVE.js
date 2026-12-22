@@ -1,249 +1,618 @@
 const papers = { 
  "data": [
   {
-    "DOI":"10.1186\/s40359-025-03154-5",
-    "Title":"The impact of game character identification on otome game players' mate selection criteria.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Does self-love lead to love for others? A story of narcissistic game playing.",
+    "Citations":541,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1037\/0022-3514.83.2.340"
   },
   {
-    "DOI":"10.1186\/s40359-025-02865-z",
-    "Title":"The impact of a love language game intervention on relationship satisfaction among Chinese couples in China and Malaysia: examining the role of individualism-collectivism.",
-    "Citations":33,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Eat prey and love: Game\u2010meat consumption and attitudes toward hunting",
+    "Citations":145,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1002\/wsb.208"
   },
   {
-    "DOI":"10.1080\/02640414.2025.2526290",
-    "Title":"Barriers and facilitators to participation in women's and girls' rugby: A mixed-methods study.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Finding love in online games: Social interaction, parasocial phenomenon, and in-game purchase intention of female game players",
+    "Citations":102,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1016\/j.chb.2023.107681"
   },
   {
-    "DOI":"10.3390\/sports13060172",
-    "Title":"A Multi-Stakeholder Evaluation of a Walking Football Group for People with Dementia Developed in Partnership with a Premier League Club.",
-    "Citations":69,
-    "Game Engine - Actual":"Unknown"
+    "Title":"A Game of Love for Women: Social Support in Otome Game Mr. Love: Queen\u2019s Choice in China",
+    "Citations":45,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1145\/3613904.3642306"
   },
   {
-    "DOI":"10.1556\/2006.2025.00044",
-    "Title":"Love at first glance: Imbalanced processing to\u00a0gaming and natural rewards in internet gaming\u00a0disorder.",
-    "Citations":68,
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.1007\/s10508-025-03082-w",
-    "Title":"Feeling Love and Lust: An Examination of Individualistic and Mutualistic Erotic Talk.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
-  },
-  {
-    "DOI":"10.3390\/bs14100959",
-    "Title":"Do Chinese Preschool Children Love Their Motherland? Evidence from the Game-Based Assessment.",
+    "Title":"The Mating Game: A Primer on Love, Sex, and Marriage",
     "Citations":46,
-    "Game Engine - Actual":"Unknown"
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4135\/9781452274812"
   },
   {
-    "DOI":"10.3389\/fsoc.2024.1412154",
-    "Title":"Beyond the Iron Throne: exploring the representation of homosexuality in the series Game of Thrones.",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown"
+    "Title":"For the Love of the Game: Game- Versus Lecture-Based Learning With Generation Z Patients",
+    "Citations":38,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.3928\/02793695-20171027-03"
   },
   {
-    "DOI":"10.1097\/SLA.0000000000006414",
-    "Title":"For the Love of the Game: Calculating the Premium Associated With Academic Surgical Practice.",
-    "Citations":37,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Game Love: Essays on Play and Affection",
+    "Citations":38,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W856194729"
   },
   {
-    "DOI":"10.1371\/journal.pone.0288330",
-    "Title":"Are you thinking what I'm thinking? Perspective-taking in a language game.",
-    "Citations":54,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The game of love and death",
+    "Citations":3,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W620258219"
   },
   {
-    "DOI":"10.1136\/bmjopen-2023-077022",
-    "Title":"Specialist healthcare services for concussion\/mild traumatic brain injury in England: a consensus statement using modified Delphi methodology.",
-    "Citations":77,
-    "Game Engine - Actual":"Unknown"
+    "Title":"From Courtly Love to 'The Crying Game'",
+    "Citations":23,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.64590\/lxs"
   },
   {
-    "DOI":"10.3897\/zookeys.1183.111330",
-    "Title":"\ufeffName game conundrum: identical specific epithets in Microgastrinae (Hymenoptera, Braconidae).",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game of Love: Troubadour Wordplay",
+    "Citations":20,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/1771179"
   },
   {
-    "DOI":"10.1016\/j.actpsy.2023.104049",
-    "Title":"Problematic online anime (animation) use: It's relationship with viewers' satisfaction with life, emotions, and emotion regulation.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The game of love",
+    "Citations":8,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2798387028"
   },
   {
-    "DOI":"10.3390\/bs13090775",
-    "Title":"The Relationship between Technology Addiction and Attitude toward Reading: An Investigation on Pre-Service Teachers.",
-    "Citations":71,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Love-Game Comedy",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1215\/00267929-10-1-109"
   },
   {
-    "DOI":"10.1111\/tops.12683",
-    "Title":"Human Performance in Competitive and Collaborative Human-Machine Teams.",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game of Love and Chance",
+    "Citations":5,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/25007841"
   },
   {
-    "DOI":"10.3390\/bs13060494",
-    "Title":"A Face to Love or Trust.",
-    "Citations":27,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Love Is Not a Game",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2599220071"
   },
   {
-    "DOI":"10.1177\/19322968231179730",
-    "Title":"Uses and Considerations for Cinematic Virtual Reality in Health Care.",
-    "Citations":16,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Alternatives to the Love Game",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1177\/002216787201200211"
   },
   {
-    "DOI":"10.3390\/brainsci13050833",
-    "Title":"Increased Interpersonal Brain Synchronization in Romantic Couples Is Associated with Higher Honesty: An fNIRS Hyperscanning Study.",
-    "Citations":93,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Metaphor: Love Is a Game",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1007\/978-3-319-47181-5_4"
   },
   {
-    "DOI":"10.1177\/19322968231171136",
-    "Title":"Feasibility of a Cinematic-Virtual Reality Training Program for Health Professional Students: A Single-Arm Pre-Post Study.",
-    "Citations":39,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game of Love and Death",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2696165740"
   },
   {
-    "DOI":"10.1177\/19322968231171586",
-    "Title":"Cinematic Virtual Reality for Educating Health Care Providers About Type 2 Diabetes, Disability, and Elder Abuse and Neglect: A Pilot Study.",
-    "Citations":32,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Love is a Cueing Game: Cue Kitchen - Game Design Report",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3165062051"
   },
   {
-    "DOI":"10.1186\/s13023-026-04384-5",
-    "Title":"\"If I go down, if I crumble, then everybody does\" - identity crisis and emotional strain in parents of children with rare and undiagnosed conditions: a qualitative study.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"8. Playing the Game of Love",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.9783\/9780812200171.185"
   },
   {
-    "DOI":"10.1016\/j.nbd.2026.107475",
-    "Title":"Human TDP-43 expression worsens FTD-related phenotypes in progranulin-insufficient mice.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game of Courtly Love",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1163\/9789004624276_020"
   },
   {
-    "DOI":"10.1094\/PDIS-04-26-0670-RE",
-    "Title":"Investigating the population dynamics of Fusarium oxysporum f. sp. eustomae causing stem rot in lisianthus with the PCR-based markers and virulence.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"I LOVE THIS GAME\uff0cI LOVE SHOES\uff0c I LOVE KICKS\uff01",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W1002009157"
   },
   {
-    "DOI":"10.1093\/icb\/icag078",
-    "Title":"Love Bites: Morphological Characterization of Genital Spines in Snakes.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Love-Game Comedy",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3717991"
   },
   {
-    "DOI":"10.1186\/s13010-026-00217-2",
-    "Title":"Disintegrating ipseity: a gerontological exegesis of Alzheimer's disease and relational identity in Alice Munro's fiction.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"I love this game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2152533879"
   },
   {
-    "DOI":"10.1186\/s12904-026-02185-y",
-    "Title":"\"Reconciling\"- conceptualising the grieving process of family members involved in assisted dying: a grounded formal theory.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Love letters \u2013 the notification game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1136\/sextrans-2015-052126.50"
   },
   {
-    "DOI":"10.1007\/s10943-026-02695-2",
-    "Title":"From Darkness to Light: Spiritual Turning Points in Recovery among Former Substance Users in Norway.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"I still love this game!",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2430474653"
   },
   {
-    "DOI":"10.1038\/s41598-026-56872-0",
-    "Title":"Artificial intelligence enabled performance evaluation of an enhanced SPR biosensor for malaria diagnosis.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game Of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2480096601"
   },
   {
-    "DOI":"10.1159\/000552767",
-    "Title":"Examining the decision to take a dementia risk test: Considerations for privacy in screening at-home.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"I love\u201cthat\u201dgame",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2523387443"
   },
   {
-    "DOI":"10.1521\/bumc.2026.90.2.168",
-    "Title":"Toward a double bind theory of borderline personality disorder.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"I love this game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2567267439"
   },
   {
-    "DOI":"10.1001\/jamaneurol.2026.1634",
-    "Title":"Pathology and Genetics in a Global Cohort of Parkinsonian Disorders.",
-    "Citations":44,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game of Love and Death",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2587768622"
   },
   {
-    "DOI":"10.3389\/fbioe.2026.1844904",
-    "Title":"Immunoengineering in the field of tendon and bone regeneration: immunomodulatory biomaterials, delivery platforms, and preclinical models for chronic diseases.",
-    "Citations":133,
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Love Game A Spoken Word",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2617832787"
   },
   {
-    "DOI":"10.3389\/fpsyg.2026.1831380",
-    "Title":"Extended factorial validity of the Capacity to Love Inventory.",
-    "Citations":35,
-    "Game Engine - Actual":"Unknown"
+    "Title":"Love in game theory",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2626168887"
   },
   {
-    "DOI":"10.1111\/bpa.70109",
-    "Title":"Dysregulated TIE-2 expression is associated with blood-brain barrier leakiness and Alzheimer's disease-related neuropathology.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"A Game to Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2798496721"
   },
   {
-    "DOI":"10.1186\/s12891-026-09866-y",
-    "Title":"Efficacy and safety of rivaroxaban versus low-molecular-weight heparin for the prevention of symptomatic in-hospital venous thrombosis following primary total hip and knee arthroplasty: a large-sample, multicenter, retrospective study.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2798677728"
   },
   {
-    "DOI":"10.1007\/s00520-026-10865-x",
-    "Title":"Longitudinal effects of inpatient music therapy dosage on pain intensity and opioid utilization among patients with hematologic or oncologic conditions: a retrospective cohort study.",
-    "Citations":42,
-    "Game Engine - Actual":"Unknown"
+    "Title":"I Love This Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2798762574"
   },
   {
-    "DOI":"10.1038\/s42003-026-09927-x",
-    "Title":"Early immune events during SARS-CoV-2 infection impact memory T and B cell responses.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2799140031"
   },
   {
-    "DOI":"10.1038\/s41746-026-02855-4",
-    "Title":"Fully automated system predicts osteoporotic vertebral fracture across institutions using lumbar MRI paraspinal muscle signatures.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"Show Me the Game Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2804763839"
   },
   {
-    "DOI":"10.1093\/cid\/ciag335",
-    "Title":"Metformin on the Presence of COVID-19 Symptoms 6 Months after Infection: The ACTIV-6 Randomized Clinical Trial.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game Can't Love You Back",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2911790489"
   },
   {
-    "DOI":"10.1038\/s41588-026-02583-1",
-    "Title":"Consensus meta-analysis of genome-wide association studies for Alzheimer's disease and related dementias.",
-    "Citations":"",
-    "Game Engine - Actual":"Unknown"
+    "Title":"The Game Can't Love You Back",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2918103074"
+  },
+  {
+    "Title":"The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2966289936"
+  },
+  {
+    "Title":"Love is not a Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2966474781"
+  },
+  {
+    "Title":"Love Is Not a Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2970187323"
+  },
+  {
+    "Title":"The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2971115135"
+  },
+  {
+    "Title":"The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2971158584"
+  },
+  {
+    "Title":"The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2976534071"
+  },
+  {
+    "Title":"The Fateful Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3004817852"
+  },
+  {
+    "Title":"Love \u2013 Jane\u2019s GAME",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3043062912"
+  },
+  {
+    "Title":"The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3109358852"
+  },
+  {
+    "Title":"For the Love of the Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3109663443"
+  },
+  {
+    "Title":"The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3127042710"
+  },
+  {
+    "Title":"Game Love: a categorization model",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W3158159493"
+  },
+  {
+    "Title":"Love Is a Losing Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/j.ctvcb5bnj.23"
+  },
+  {
+    "Title":"For the love of the game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1037\/e517642009-031"
+  },
+  {
+    "Title":"4. The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1515\/9783111343822-006"
+  },
+  {
+    "Title":"The Game of Love: Troubadour Wordplay",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/3732244"
+  },
+  {
+    "Title":"Love Game: Tennis",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.14220\/9783737009393.87"
+  },
+  {
+    "Title":"Con Game as Prelude to Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4324\/9781003364542-6"
+  },
+  {
+    "Title":"The Game of Brotherly Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4324\/9781003364542-7"
+  },
+  {
+    "Title":"Love and Singing-Circle Game Songs",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1515\/9780887558955-008"
+  },
+  {
+    "Title":"Night: Playing the Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1515\/9780791478622-007"
+  },
+  {
+    "Title":"Night: Playing the Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/jj.18253317.9"
+  },
+  {
+    "Title":"The Game of Love and Chance",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5040\/9781784603465"
+  },
+  {
+    "Title":"For Love of the Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5040\/9798216407485.ch-5"
+  },
+  {
+    "Title":"A game to love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W564746993"
+  },
+  {
+    "Title":"Love is not a game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W580938977"
+  },
+  {
+    "Title":"The game of love and death",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W596224552"
+  },
+  {
+    "Title":"For Love of the Game (1999)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5040\/9798765146781.ch-009"
+  },
+  {
+    "Title":"Learning to Love the Long Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.21428\/9bfb14d3.47b9fbd8"
+  },
+  {
+    "Title":"Representasi Makna Bahasa Cinta Pada Game Otome Love and Deepspace",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.36080\/kvs.v5i2.320"
+  },
+  {
+    "Title":"Game of Love : Duet!",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7206805874"
+  },
+  {
+    "Title":"For Love of the Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7206858923"
+  },
+  {
+    "Title":"For the Love of the Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7207308646"
+  },
+  {
+    "Title":"How to Love Game Spaces",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1201\/9781003607212-12"
+  },
+  {
+    "Title":"A Love of the Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5040\/9798216513032.ch02"
+  },
+  {
+    "Title":"Good game \/ i love you",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W7236905819"
+  },
+  {
+    "Title":"Love in Game Theory",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1400\/150964"
+  },
+  {
+    "Title":"I love this game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W909518949"
+  },
+  {
+    "Title":"The Game of Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W98184748"
+  },
+  {
+    "Title":"War a Game for Love and Honor",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1525\/curh.1915.2.4.780"
+  },
+  {
+    "Title":"The Game of Love: Troubadour Wordplay (review)",
+    "Citations":2,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1353\/ten.1994.0017"
+  },
+  {
+    "Title":"A game at love, and other plays",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W607431198"
+  },
+  {
+    "Title":"The Game of Love: Troubadour Wordplay.Laura Kendrick",
+    "Citations":1,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.2307\/2863607"
+  },
+  {
+    "Title":"The game of love: Troubadour Wordplay (review)",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1353\/pgn.1990.0091"
+  },
+  {
+    "Title":"Game\u2010Theoretic Analyses of Love and Hate",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1111\/j.1468-0130.1988.tb00512.x"
+  },
+  {
+    "Title":"\ud1a0\ub9c8\uc2a4 \uc640\uc774\uc5b4\ud2b8\uc774 \uc2dc: Love as Power Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2141587082"
+  },
+  {
+    "Title":"Essays on Identification, Game Theory and Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2255571342"
+  },
+  {
+    "Title":"The game of love: troubadour word play",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5860\/choice.26-0819"
+  },
+  {
+    "Title":"Playing with Affection. Essays on Game Love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2727014381"
+  },
+  {
+    "Title":"The Language Game: Assassins, Love, Nudes, Grammar...",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.58680\/ej197614808"
+  },
+  {
+    "Title":"A Shared Love for the Beautiful Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2809387946"
+  },
+  {
+    "Title":"They Died in the Game of Love.",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W2907827198"
+  },
+  {
+    "Title":"Mr Samson, or the game of love",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.4324\/9780429473302-1"
+  },
+  {
+    "Title":"LOVE CONNECTION: The Game Show\u2019s Erogenous Zones",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.14325\/mississippi\/9781496825384.003.0003"
+  },
+  {
+    "Title":"When love is a game of improvisation ...",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W4298283968"
+  },
+  {
+    "Title":"5. Love Game and Masquerade: Dal\u00ed\/Lorca",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.1515\/9781782045427-008"
+  },
+  {
+    "Title":"Chapter 5 FOR LOVE OF THE GAME",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5771\/9781538156971-105"
+  },
+  {
+    "Title":"Chapter Two: A Love of the Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5771\/9781442238978-19"
+  },
+  {
+    "Title":"For love of the game : a novel",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W646923355"
+  },
+  {
+    "Title":"9 \u201cThe Everlasting Love of the Game\u201d",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.5876\/9781607320111.c011"
+  },
+  {
+    "Title":"LOVE OF THE GAME + SPORTS IN ENGLAND",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/doi.org\/10.82444\/warw.33570934"
+  },
+  {
+    "Title":"\u738b\u680e\u946b I Love This Game",
+    "Citations":0,
+    "Game Engine - Actual":"Unknown",
+    "Link":"https:\/\/openalex.org\/W855086287"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:
 // https://medium.com/@rihab.beji099/transform-json-data-into-dynamic-html-tables-with-ease-c3ad579f6e59
 // The functions to sort the table by clicking the header was added by Claude Sonnet 4.6
+
+// Replaces the contents of a table cell with a link
+function setLink(td, url, text, newTab) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.textContent = text;
+  if (newTab) a.target = '_blank';
+  td.replaceChildren(a);
+}
 
 // Function to generate the table
 function generateTable(data) {
@@ -252,7 +621,7 @@ function generateTable(data) {
   const table = document.createElement('table');
 
   const keys = Object.keys(data[0]);
-  const visibleKeys = keys.filter(k => k !== 'DOI');
+  const visibleKeys = keys.filter(k => k !== 'Link');
 
   // Sort state
   let sortKey = null;
@@ -286,9 +655,9 @@ function generateTable(data) {
     const row = document.createElement('tr');
     visibleKeys.forEach(key => {
       const td = document.createElement('td');
-      td.textContent = item[key] || ""; // Fill empty fields with blank
+      td.textContent = item[key] ?? ""; // Fill empty fields with blank
       if (key === 'Title'){
-        td.innerHTML = "<a href=https://doi.org/" + item['DOI'] + " target='_blank'>" + item[key] + "</a>";
+        setLink(td, item['Link'], item[key], true);
       };
       row.appendChild(td);
     });
