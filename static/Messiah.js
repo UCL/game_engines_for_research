@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5860\/choice.49-6768"
   },
   {
-    "Title":"Khamene'i's Balancing Act",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W105604621"
-  },
-  {
     "Title":"After the Messianic Idea",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -245,12 +239,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.54097\/0997gy87"
-  },
-  {
-    "Title":"JosephASprute\/ERES-Metadata-Archive: ERES Metadata Archive v1.0.0 \u2014 March 2026 Corpus Release",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19139993"
   },
   {
     "Title":"The Messiah of Arrakis: the myth of the messianic figure in Frank Herbert's Dune (1965) and Dune: Messiah (1969)",

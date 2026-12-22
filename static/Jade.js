@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tmc.2013.146"
   },
   {
-    "Title":"IKUN: A mean-field game theoretic KD-tree density guided mechanism for evolutionary algorithms",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.ins.2026.123347"
-  },
-  {
     "Title":"The Jade Gateway to Exergaming: How Socio-Cultural Factors Shape Exergaming Among East Asian Older Adults",
     "Citations":24,
     "Game Engine - Actual":"Unknown",
@@ -99,7 +93,7 @@ const papers = {
   {
     "Title":"BIM Game: A Testing Ground for Specifying, Modelling, Evaluating and Visualising Information in IFC Formats",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1007\/978-981-99-4049-3_52"
   },
   {
@@ -559,12 +553,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.21275\/v4i11.nov151046"
   },
   {
-    "Title":"Concevoir un jeu pour enseigner ou former: Livret de pr\u00e9sentation des jeux p\u00e9dagogiques pr\u00e9sent\u00e9s et discut\u00e9s lors de la journ\u00e9e d'\u00e9tude \"Concevoir un jeu pour enseigner ou former\" du 23 novembre 2020. Universit\u00e9 Sorbonne Paris Nord.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W4287590793"
-  },
-  {
     "Title":"Does Genshin *impact* common prosperity? : Empirical Results Based on Panel Data of \"China\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -593,12 +581,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.31004\/riggs.v5i2.13639"
-  },
-  {
-    "Title":"RiichiSkill: Provably Unbiased Luck Correction and Account-Level Skill Inference for Riichi Mahjong (Paper, Source Code and Aggregate Results)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.24968708"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

@@ -95,12 +95,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1097\/01.eem.0000996360.26050.a3"
-  },
-  {
-    "Title":"Achieving Parity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1201\/9781032709659-2"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

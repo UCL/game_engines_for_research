@@ -367,12 +367,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3174402116"
   },
   {
-    "Title":"The effects of management practices on grassland birds\u2014Greater Sage-Grouse (Centrocercus urophasianus)",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3133\/pp1842b"
-  },
-  {
     "Title":"STATISTICAL STUDY OF VIDEO GAME EFFECTS ON CHILDREN'S",
     "Citations":3,
     "Game Engine - Actual":"Unknown",

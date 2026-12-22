@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1038\/nphys3980"
   },
   {
-    "Title":"Zero\u2010sum game",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/resp.14603"
-  },
-  {
     "Title":"Zero-sum game",
     "Citations":1,
     "Game Engine - Actual":"Unknown",

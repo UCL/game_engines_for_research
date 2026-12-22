@@ -18814,13 +18814,13 @@
     "DOI":"10.1109\/tvt.2022.3176722",
     "Title":"Multi-Agent Reinforcement Learning for a Random Access Game",
     "Citations":17,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Game theory for wireless network access.",
     "Game Engines - Search":[
       "A-Frame (VR)"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4285248774"
@@ -21515,13 +21515,13 @@
     "DOI":"10.1215\/21599785-11719522",
     "Title":"Letter Written to Allstedt, Written from M\u00fchlhausen, April 26 or 27, 1525",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: A letter from 1525.",
     "Game Engines - Search":[
       "Anvil"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4409986465"
@@ -24385,13 +24385,13 @@
     "DOI":"10.1007\/978-1-4842-2553-0",
     "Title":"Rapid Game Development Using Cocos2d-JS",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Book teaching 2D game development with Cocos2d-JS.",
     "Game Engines - Search":[
       "Cocos2d, Cocos2d-x, Cocos2d-html5"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Cocos2d",
+    "Use":"tutorial or book",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2567414590"
@@ -24980,14 +24980,14 @@
     "DOI":"10.1109\/icccnt51525.2021.9579618",
     "Title":"Game Engine Architecture and Comparative Study of Different Game Engines",
     "Citations":67,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Compares the features of four game engines.",
     "Game Engines - Search":[
       "CryEngine",
       "GameMaker"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Unity, GameMaker, Unreal Engine, CryEngine",
+    "Use":"study of game engines",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3212220337"
@@ -26238,14 +26238,14 @@
     "DOI":"doi not found",
     "Title":"GAME TEBAK KATA BAHASA LAMPUNG MENGGUNAKAN CONSTRUCT 2 BERBASIS MOBILE ANDROIDQuiz Lampung Word Game Making with Construct 2 Base On Android Mobile",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Develops and tests a word game teaching the Lampung language, made with Construct 2.",
     "Game Engines - Search":[
       "Construct"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Construct 2",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3129090806"
   },
@@ -28668,13 +28668,13 @@
     "DOI":"10.1080\/14660970.2025.2560080",
     "Title":"\u2018Full authority to enforce the laws of the game\u2019: blowing the whistle on women\u2019s soccer refereeing in Wales, UK",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Interview study of women football referees in Wales.",
     "Game Engines - Search":[
       "Enforce"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4414253155"
@@ -31527,14 +31527,14 @@
     "DOI":"10.1504\/ijtel.2010.035736",
     "Title":"Learning objects in educational games",
     "Citations":11,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Proposes models and an editor for making educational games, but no engine is stated.",
     "Game Engines - Search":[
       "Game Editor"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2047326092"
   },
@@ -32652,14 +32652,14 @@
     "DOI":"10.24191\/jcrinn.v3i2.92",
     "Title":"Interactive English Vocabulary Mobile Games for Uitm Pre-Diploma Students",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Develops a mobile game teaching English idioms, made with GameSalad.",
     "Game Engines - Search":[
       "GameSalad"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"GameSalad",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3119239510"
   },
@@ -34145,14 +34145,14 @@
     "DOI":"doi not found",
     "Title":"Pengembangan Media Pembelajaran Game Dengan Pendekatan Design Thinking Menggunakan GDEVELOP 5",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: No abstract; the title describes a learning game made with GDevelop 5.",
     "Game Engines - Search":[
       "GDevelop"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"GDevelop",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7215188483"
   },
@@ -34513,13 +34513,13 @@
     "DOI":"10.1016\/j.ins.2026.123347",
     "Title":"IKUN: A mean-field game theoretic KD-tree density guided mechanism for evolutionary algorithms",
     "Citations":8,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: No abstract; the title is about game theory in evolutionary algorithms.",
     "Game Engines - Search":[
       "Jade"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7133973954"
@@ -34849,13 +34849,13 @@
     "DOI":"10.1007\/978-981-99-4049-3_52",
     "Title":"BIM Game: A Testing Ground for Specifying, Modelling, Evaluating and Visualising Information in IFC Formats",
     "Citations":5,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: No abstract; the title describes a game for testing building information models.",
     "Game Engines - Search":[
       "Jade"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"other",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4387341305"
@@ -36711,13 +36711,13 @@
     "DOI":"10.5117\/9789462986213-10",
     "Title":"8. The Digitizing Force of Decipher\u2019s Star Wars Customizable Card Game",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: About a Star Wars card game.",
     "Game Engines - Search":[
       "Jedi"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2896530085"
@@ -37351,14 +37351,14 @@
     "DOI":"doi not found",
     "Title":"Concevoir un jeu pour enseigner ou former: Livret de pr\u00e9sentation des jeux p\u00e9dagogiques pr\u00e9sent\u00e9s et discut\u00e9s lors de la journ\u00e9e d'\u00e9tude \"Concevoir un jeu pour enseigner ou former\" du 23 novembre 2020. Universit\u00e9 Sorbonne Paris Nord.",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Booklet presenting teaching games, mostly board and card games; no engine is involved.",
     "Game Engines - Search":[
       "Jade"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4287590793"
   },
@@ -37607,13 +37607,13 @@
     "DOI":"10.5281\/zenodo.24968708",
     "Title":"RiichiSkill: Provably Unbiased Luck Correction and Account-Level Skill Inference for Riichi Mahjong (Paper, Source Code and Aggregate Results)",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Statistical measure of skill at mahjong.",
     "Game Engines - Search":[
       "Jade"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7248864265"
@@ -39304,13 +39304,13 @@
     "DOI":"10.4135\/9781452274812",
     "Title":"The Mating Game: A Primer on Love, Sex, and Marriage",
     "Citations":46,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Textbook on relationships.",
     "Game Engines - Search":[
       "L\u00d6VE"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W94336009"
@@ -39576,13 +39576,13 @@
     "DOI":"10.47348\/tsar\/2022\/i3a11",
     "Title":"Regspraak: The escape rule and the ownership of enclosed wild animals in English and South African law",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Law on ownership of wild animals.",
     "Game Engines - Search":[
       "LyN"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4285306101"
@@ -40168,13 +40168,13 @@
     "DOI":"doi not found",
     "Title":"The Game of Love",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: No abstract; the title is about love.",
     "Game Engines - Search":[
       "L\u00d6VE"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3127042710"
@@ -41176,13 +41176,13 @@
     "DOI":"doi not found",
     "Title":"Microsoft XNA Game Studio Creator's Guide, Second Edition",
     "Citations":4,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: No abstract; the title is a guide to programming with XNA Game Studio.",
     "Game Engines - Search":[
       "MonoGame \/ XNA"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"XNA",
+    "Use":"tutorial or book",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W140014844"
@@ -41656,13 +41656,13 @@
     "DOI":"doi not found",
     "Title":"A Games Class Using XNA Game Studio Express.",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: No abstract; the title describes a class on making games with XNA.",
     "Game Engines - Search":[
       "MonoGame \/ XNA"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"XNA",
+    "Use":"other",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W206387214"
@@ -41944,13 +41944,13 @@
     "DOI":"doi not found",
     "Title":"A Shared Love for the Beautiful Game",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: No abstract; the title refers to football.",
     "Game Engines - Search":[
       "L\u00d6VE"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2809387946"
@@ -43002,13 +43002,13 @@
     "DOI":"doi not found",
     "Title":"The Design and Realization of Online Game Interface Module Based on Object-oriented Graphics Rendering Engine (OGRE)",
     "Citations":1,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Designs an interface module for online games using OGRE.",
     "Game Engines - Search":[
       "OGRE"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"OGRE",
+    "Use":"other",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2379119310"
@@ -43546,13 +43546,13 @@
     "DOI":"doi not found",
     "Title":"Koncepce a pou\u017eit\u00ed frameworku Monogame a knihovny Farseer Physics Engine",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Analyses MonoGame and Farseer Physics, and proposes a method combining 2D physics with 3D graphics.",
     "Game Engines - Search":[
       "MonoGame \/ XNA"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"MonoGame",
+    "Use":"study of game engines",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2783383274"
@@ -45023,13 +45023,13 @@
     "DOI":"10.5250\/resilience.7.2-3.0240",
     "Title":"Wet",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Essay on water in Dutch culture.",
     "Game Engines - Search":[
       "Panta Rhei"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4248026518"
@@ -45103,13 +45103,13 @@
     "DOI":"10.1201\/9781032709659-2",
     "Title":"Achieving Parity",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Hints for mathematical puzzles.",
     "Game Engines - Search":[
       "Pie in the Sky"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4391786587"
@@ -45943,14 +45943,14 @@
     "DOI":"10.1109\/ecei57668.2023.10105395",
     "Title":"Ario Game: Learning English Game Development with Python on Raspberry Pi",
     "Citations":3,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Develops a game teaching English on a Raspberry Pi, made with Pygame.",
     "Game Engines - Search":[
       "Pygame"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Pygame",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4366957121"
   },
@@ -48463,13 +48463,13 @@
     "DOI":"doi not found",
     "Title":"VI Q-Ary Ulam-Renyi Game with Constrained Lies",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Mathematics of a guessing game with lies.",
     "Game Engines - Search":[
       "Q"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2982755386"
@@ -49457,14 +49457,14 @@
     "DOI":"doi not found",
     "Title":"Perancangan Game Edukasi Menggunakan Model DGBL-ID Sebagai Media Alternatif Dalam Pembelajaran Vocabulary Bahasa Inggris",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Develops and tests a visual novel teaching English vocabulary, made with Ren'Py.",
     "Game Engines - Search":[
       "Ren'Py"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Ren'Py",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2233039032"
   },
@@ -50770,13 +50770,13 @@
     "DOI":"10.47709\/jbsi.v5i02.7213",
     "Title":"Analisis Bahasa Slang dalam Interaksi Virtual pada Platform Game Roblox: Kajian Sosioliungistik",
     "Citations":3,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Studies slang used by players of a Roblox game; Roblox is the setting, not a tool for the research.",
     "Game Engines - Search":[
       "Roblox"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Roblox",
+    "Use":"other",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7125471607"
@@ -52902,14 +52902,14 @@
     "DOI":"doi not found",
     "Title":"Role Playing Game (RPG) \u201cLegenda Ular Kepala Tujuh\u201d Dengan Editor RPG Maker VX",
     "Citations":1,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Makes a role playing game in RPG Maker VX to promote a little-known folk tale from Bengkulu.",
     "Game Engines - Search":[
       "RPG Maker"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"RPG Maker",
+    "Use":"serious game",
+    "Purpose":"public awareness",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W1584253963"
   },
@@ -54554,13 +54554,13 @@
     "DOI":"10.3133\/pp1842b",
     "Title":"The effects of management practices on grassland birds\u2014Greater Sage-Grouse (Centrocercus urophasianus)",
     "Citations":4,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Habitat management for sage-grouse.",
     "Game Engines - Search":[
       "SAGE"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2977968837"
@@ -56395,13 +56395,13 @@
     "DOI":"doi not found",
     "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off no. 1511 \"Winter green\"",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Rules of a lottery scratch card.",
     "Game Engines - Search":[
       "Scratch"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7198585389"
@@ -57707,13 +57707,13 @@
     "DOI":"10.4018\/978-1-60960-565-0.ch006",
     "Title":"Leveraging Open Source Technology in 3D Game Engine Development",
     "Citations":1,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: About building a 3D game engine from open source libraries, but the engine is not named.",
     "Game Engines - Search":[
       "Source"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"study of game engines",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W1592020438"
@@ -58957,13 +58957,13 @@
     "DOI":"10.1109\/icccnt45670.2019.8944843",
     "Title":"A Signalling Game-Based Security Enforcement Mechanism for SDN Controllers",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Network security using game theory; STRIDE is an attack model.",
     "Game Engines - Search":[
       "Stride"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2997057737"
@@ -62472,13 +62472,13 @@
     "DOI":"doi not found",
     "Title":"Gayme On! A Queer Game Thesis",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Creative thesis of four story games with queer themes, one made in Twine; no research use is described.",
     "Game Engines - Search":[
       "Twine"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Twine",
+    "Use":"entertainment game",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2955350678"
@@ -62904,13 +62904,13 @@
     "DOI":"10.7202\/1128119ar",
     "Title":"Playing Speculative Cat's Cradle: Reckoning with the Feminist Potentialities of Twine",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Examines Twine as a tool for feminist storytelling workshops.",
     "Game Engines - Search":[
       "Twine"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Twine",
+    "Use":"other",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7208770446"
@@ -63512,13 +63512,13 @@
     "DOI":"doi not found",
     "Title":"Unity Tutorial Game Engine- Edisi Revisi",
     "Citations":8,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: No abstract; the title is a Unity tutorial.",
     "Game Engines - Search":[
       "Unity"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Unity",
+    "Use":"tutorial or book",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2344543331"
@@ -64025,14 +64025,14 @@
     "DOI":"doi not found",
     "Title":"Pembuatan Game 2D \u201cFarm Heroes\u201d Menggunakan Unity Game Engine",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Develops a Unity game to improve knowledge of fruit and pests.",
     "Game Engines - Search":[
       "Unity"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Unity",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2175156871"
   },
@@ -64393,13 +64393,13 @@
     "DOI":"doi not found",
     "Title":"Game Demo in Unity",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Thesis on building an entertainment game with procedural content in Unity.",
     "Game Engines - Search":[
       "Unity"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Unity",
+    "Use":"entertainment game",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7135662677"
@@ -66139,13 +66139,13 @@
     "DOI":"doi not found",
     "Title":"Creation of a game using unreal engine 5.",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Thesis whose main aim is to develop a strategy game in Unreal Engine 5; it also compares Unity and Unreal Engine.",
     "Game Engines - Search":[
       "Unreal Engine"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Unreal Engine",
+    "Use":"entertainment game",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7248215638"
@@ -67067,13 +67067,13 @@
     "DOI":"10.1109\/cac.2018.8623107",
     "Title":"Game Robot's Vision Based on Faster RCNN",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Object detection for a robot that plays chess; no game engine is involved.",
     "Game Engines - Search":[
       "Vision"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"AI or robotics",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2914393078"
@@ -67725,13 +67725,13 @@
     "DOI":"doi not found",
     "Title":"Table football game analysis using computer vision technologies.",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Computer vision for table football; the abstract only repeats the title.",
     "Game Engines - Search":[
       "Vision"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7248363826"
@@ -69375,13 +69375,13 @@
     "DOI":"10.1080\/09546553.2016.1207633",
     "Title":"Video games, terrorism, and ISIS\u2019s Jihad 3.0",
     "Citations":148,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: How the public received a video game released by ISIS; no engine is involved.",
     "Game Engines - Search":[
       "Flame"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2489188104"
@@ -70080,13 +70080,13 @@
     "DOI":"10.1007\/979-8-8688-0879-1",
     "Title":"Game Development with GameMaker: A Primer on Game Development and Design",
     "Citations":1,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Book teaching 2D game development with GameMaker.",
     "Game Engines - Search":[
       "GameMaker"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"GameMaker",
+    "Use":"tutorial or book",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4403432436"
@@ -70417,13 +70417,13 @@
     "DOI":"doi not found",
     "Title":"Izrada ra\u010dunalne igre koriste\u0107i Gamemaker:Studio",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Thesis analysing GameMaker: Studio as a development platform, with an example game.",
     "Game Engines - Search":[
       "GameMaker"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"GameMaker",
+    "Use":"study of game engines",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2803678476"
@@ -71233,13 +71233,13 @@
     "DOI":"doi not found",
     "Title":"Khamene'i's Balancing Act",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: About Iranian politics.",
     "Game Engines - Search":[
       "Messiah"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W105604621"
@@ -71393,13 +71393,13 @@
     "DOI":"10.1111\/resp.14603",
     "Title":"Zero\u2010sum game",
     "Citations":1,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Editorial on reviewing grants.",
     "Game Engines - Search":[
       "Zero[19]"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4386591725"
@@ -72274,14 +72274,14 @@
     "DOI":"10.5281\/zenodo.19139993",
     "Title":"JosephASprute\/ERES-Metadata-Archive: ERES Metadata Archive v1.0.0 \u2014 March 2026 Corpus Release",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Archive of an institute's documents.",
     "Game Engines - Search":[
       "Messiah",
       "Tetra"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7139962898"
@@ -75447,13 +75447,13 @@
     "DOI":"10.1162\/comj_r_00574",
     "Title":"Jeff Morris: Hearing Voices",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Review of a music album.",
     "Game Engines - Search":[
       "Allegro"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3187351478"
@@ -75575,13 +75575,13 @@
     "DOI":"10.36253\/979-12-215-0289-3.13",
     "Title":"Visualization of Weather-Aware Ambient Heat Risks With Global Illumination in Game Engine",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Visualises heat risk in cities with a game engine, but does not say which one.",
     "Game Engines - Search":[
       "Ambient"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"visualisation",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4392192304"
@@ -77369,14 +77369,14 @@
     "DOI":"10.1145\/3748522.3779910",
     "Title":"The Essence of Entity Component System",
     "Citations":7,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Formalises and measures the entity component system design used in these engines.",
     "Game Engines - Search":[
       "Bevy",
       "Flecs"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Unity, Bevy, Flecs",
+    "Use":"study of game engines",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7164045097"
@@ -78251,13 +78251,13 @@
     "DOI":"doi not found",
     "Title":"The Shape of Things to Come",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: About 3D printing; 'bevy' and 'game changer' are ordinary words.",
     "Game Engines - Search":[
       "Bevy"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3163963457"
@@ -78395,13 +78395,13 @@
     "DOI":"10.5281\/zenodo.10363652",
     "Title":"Castle [Game Asset]",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: A 3D castle model from a tutorial, not a paper.",
     "Game Engines - Search":[
       "Castle"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4393703509"
@@ -78861,13 +78861,13 @@
     "DOI":"doi not found",
     "Title":"Development of the mobile arcade game for Android OS",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Thesis on developing an Android arcade game; no engine is stated.",
     "Game Engines - Search":[
       "Arcade"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"entertainment game",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7218149662"
@@ -79069,14 +79069,14 @@
     "DOI":"10.1109\/percomw.2012.6197547",
     "Title":"Candy Castle \u2014 A prototype for pervasive health games",
     "Citations":35,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Mobile game to support diabetes treatment, but no engine is stated.",
     "Game Engines - Search":[
       "Castle"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"health",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W1982969044"
   },
@@ -82031,14 +82031,14 @@
     "DOI":"10.56198\/sv6kez33",
     "Title":"From Plato\u2019s Cave to AI-Assisted Critical Literacy: Designing a VR Serious Escape Room Game for Misinformation Awareness",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Virtual reality escape room teaching information literacy, but no engine is stated.",
     "Game Engines - Search":[
       "Cave"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7166119726"
   },
@@ -85105,14 +85105,14 @@
     "DOI":"doi not found",
     "Title":"Rancang Bangun Game Edukasi Pengenalan Huruf Hijaiyah dan Harakat Fathah, Kasrah, dan Dhammah Menggunakan Construct 3",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Develops and tests a game teaching Arabic letters, made with Construct 3.",
     "Game Engines - Search":[
       "Construct 3"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Construct 3",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7203957502"
   },
@@ -85137,14 +85137,14 @@
     "DOI":"doi not found",
     "Title":"Escaping Mr Dalton\u2019s University: A Knowledge Enhancing Game in Chemistry 8",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Develops a chemistry game with Cocos Creator and tests it with 112 students.",
     "Game Engines - Search":[
       "Cocos Creator"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Cocos Creator",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7215177300"
   },
@@ -87892,13 +87892,13 @@
     "DOI":"10.7748\/ns.27.12.20.s31",
     "Title":"Waiting game",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Comment on health care before the NHS; 'crown' is a coin.",
     "Game Engines - Search":[
       "Crown"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2510045603"
@@ -88516,13 +88516,13 @@
     "DOI":"10.47297\/taposatwsp2633-456907.20260707",
     "Title":"AI-Driven Cyber Offense and Defense: Technological Evolution, Game Analysis, and Future Challenges",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Discusses AI in cyber security; 'core engine' is a figure of speech.",
     "Game Engines - Search":[
       "Core Engine"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7221699633"
@@ -89780,13 +89780,13 @@
     "DOI":"10.1111\/j.1540-4781.1990.tb01074.x",
     "Title":"MLJ Reviews",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Reviews of language teaching books.",
     "Game Engines - Search":[
       "Decker"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4241052364"
@@ -91300,14 +91300,14 @@
     "DOI":"doi not found",
     "Title":"Honors Interdisciplinary Seminar Syllabus (Letters & Natural Sciences\/Math)",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Syllabus for a course using classroom role playing; no engine is involved.",
     "Game Engines - Search":[
       "DOME"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2992704212"
   },
@@ -91492,13 +91492,13 @@
     "DOI":"10.1016\/j.jaad.2023.09.003",
     "Title":"JAAD Game Changer: Clinical and dermoscopic features of cutaneous BAP1-inactivated melanocytic tumors: Results of a multicenter case-control study by the International Dermoscopy Society",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: No abstract; the title is about skin tumours.",
     "Game Engines - Search":[
       "DOME"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4386574284"
@@ -92900,13 +92900,13 @@
     "DOI":"10.17330\/joep.6.3.200709.90",
     "Title":"A Non-cooperative Game theoretic Approach to Dust and Sand Storm in North East Asia",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Game theory applied to sharing the cost of dust storms.",
     "Game Engines - Search":[
       "Dust"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2327622468"
@@ -96085,13 +96085,13 @@
     "DOI":"10.5445\/diva\/2018-240",
     "Title":"The Imitation Game - Ein streng geheimes Leben",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Description of a film about Alan Turing.",
     "Game Engines - Search":[
       "ENIGMA"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3007080115"
@@ -97734,13 +97734,13 @@
     "DOI":"10.1038\/097061a0",
     "Title":"Notes",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: No abstract, and the title 'Notes' does not say what it is about.",
     "Game Engines - Search":[
       "Flax"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4251101887"
@@ -98583,14 +98583,14 @@
     "DOI":"10.1109\/fie68827.2026.11807483",
     "Title":"WIP: Confidence Calibration in Early Clinical Decision-Making: A Mixed-Methods Study to Inform Serious Game Design",
     "Citations":1,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Study to inform a digital training game for junior doctors, but no engine is stated.",
     "Game Engines - Search":[
       "Inform"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"training",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7247600103"
   },
@@ -99865,13 +99865,13 @@
     "DOI":"10.1038\/s41467-026-74074-0",
     "Title":"The embryo game uncovers hidden cell behaviours",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Game theory applied to embryo cells.",
     "Game Engines - Search":[
       "Intersect"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7164679174"
@@ -100521,13 +100521,13 @@
     "DOI":"10.21870\/0131-3878-2016-25-4-80-89",
     "Title":"The dependence of radiation-induced genetic instability on yeast cell ploidy",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Radiation biology of yeast.",
     "Game Engines - Search":[
       "Isogenic"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2561010100"
@@ -100841,13 +100841,13 @@
     "DOI":"doi not found",
     "Title":"The Inevitability of Conformity: Ideology in Tom Wolfe's The Electric Kool-Aid Acid Test",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Literary essay on a Tom Wolfe book.",
     "Game Engines - Search":[
       "Kool"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2614256643"
@@ -102377,13 +102377,13 @@
     "DOI":"10.1093\/acprof:oso\/9780198509141.003.0003",
     "Title":"Of spins and springs",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Quantum physics chapter; 'Mach' is part of an instrument's name.",
     "Game Engines - Search":[
       "Mach"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2493163093"
@@ -102473,13 +102473,13 @@
     "DOI":"doi not found",
     "Title":"Girls of Pakotai School demonstrating ti rakau (Maori stick games)",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Photograph of Maori stick games.",
     "Game Engines - Search":[
       "luxe"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3189336545"
@@ -103675,14 +103675,14 @@
     "DOI":"10.52771\/bangkitindonesia.v7i1.36",
     "Title":"Perbandingan Game Framework Pada Html5",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Compares the performance and documentation of HTML5 game frameworks.",
     "Game Engines - Search":[
       "MelonJS",
       "PixiJS"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"PixiJS, Phaser, MelonJS, Kiwi.js",
+    "Use":"study of game engines",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3097435184"
@@ -103804,13 +103804,13 @@
     "DOI":"10.3778\/j.issn.1673-9418.2102071",
     "Title":"Research on Blockchain in Cloud Manufacturing Resource Allocation",
     "Citations":1,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Blockchain and game theory for cloud manufacturing.",
     "Game Engines - Search":[
       "MANU"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4389642454"
@@ -104204,13 +104204,13 @@
     "DOI":"doi not found",
     "Title":"Mote: A Musical Adventure Game",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: No abstract; the title describes a musical adventure game.",
     "Game Engines - Search":[
       "mote"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"entertainment game",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3211261889"
@@ -105164,13 +105164,13 @@
     "DOI":"doi not found",
     "Title":"Ender's Game",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: About the novel Ender's Game; 'Nebula' is a book award.",
     "Game Engines - Search":[
       "nebula"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7139814564"
@@ -106060,14 +106060,14 @@
     "DOI":"doi not found",
     "Title":"Supply and Demand - A Multiplayer Classroom Learning Game",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Develops and tests an economics classroom game, but no engine is stated.",
     "Game Engines - Search":[
       "mote"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7236884658"
   },
@@ -108188,13 +108188,13 @@
     "DOI":"10.1007\/978-3-642-18009-5_14",
     "Title":"Game-Theoretic Models of Information Overload in Social Networks",
     "Citations":18,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: No abstract; the title is about game theory in social networks.",
     "Game Engines - Search":[
       "Overload"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2107178623"
@@ -109276,14 +109276,14 @@
     "DOI":"10.18420\/muc2026-mci-src-298",
     "Title":"Designing Inclusive Visual Feedback in Video Games: Supporting Neurodivergent Players by Reducing Sensory Overload",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Yes",
+    "Comment":"AI review: Uses a Unity prototype to study comfortable visual effects for neurodivergent players.",
     "Game Engines - Search":[
       "Overload"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Unity",
+    "Use":"serious game",
+    "Purpose":"research tool",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7203953191"
   },
@@ -111340,13 +111340,13 @@
     "DOI":"10.1109\/cog57401.2023.10333200",
     "Title":"Preference-conditioned Pixel-based AI Agent For Game Testing",
     "Citations":5,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: AI agent that tests an open world game environment, but no engine is stated.",
     "Game Engines - Search":[
       "Pixel"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"AI or robotics",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4389315210"
@@ -112444,14 +112444,14 @@
     "DOI":"10.5281\/zenodo.23762219",
     "Title":"POVODE\u0147 (Flood): a pixel-art serious game for inter-municipal flood cooperation",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Browser game on flood cooperation for mayors and crisis staff, but no engine is stated.",
     "Game Engines - Search":[
       "Pixel"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"training",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7224360859"
   },
@@ -112892,13 +112892,13 @@
     "DOI":"10.24147\/2413-6182.2023.10(3).456-473",
     "Title":"Internet meme in semiosis of the comic in the aspect of active processes in the Internet communication",
     "Citations":7,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Linguistic study of internet memes.",
     "Game Engines - Search":[
       "Polycode"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4403199435"
@@ -114812,13 +114812,13 @@
     "DOI":"10.1007\/s41826-020-00037-z",
     "Title":"Research on the merels game in medieval China",
     "Citations":6,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: No abstract; the title is about a board game in medieval China.",
     "Game Engines - Search":[
       "Silk"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3088791259"
@@ -115436,13 +115436,13 @@
     "DOI":"10.1007\/978-1-4302-4423-3_1",
     "Title":"A Simple First Game",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Book chapter on starting iOS game development.",
     "Game Engines - Search":[
       "Simple"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"tutorial or book",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4244095304"
@@ -118077,14 +118077,14 @@
     "DOI":"doi not found",
     "Title":"Using snap to improve students\u2019 understanding on tag questions (a classroom action research at the 9th grade of SMP Negeri 31 Semarang in the academic year 2010\/2011)",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Uses the card game snap to teach grammar; no engine is involved.",
     "Game Engines - Search":[
       "Snap!"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W1560834902"
   },
@@ -118685,14 +118685,14 @@
     "DOI":"10.22098\/jrp.2025.16251.1272",
     "Title":"The effectiveness of an educational board game on the symptoms of attention deficit and hyperactivity disorder in children with ADHD",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Trial of a board game for children with ADHD; no engine is involved.",
     "Game Engines - Search":[
       "Snap!"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"health",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7108073607"
   },
@@ -119549,14 +119549,14 @@
     "DOI":"10.1109\/icalt.2019.00017",
     "Title":"Virtual Learning Object to Support the Teaching of Sugar Production Technology",
     "Citations":3,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Evaluates an educational game made with the FazGame tool; it is unclear if this counts as a game engine.",
     "Game Engines - Search":[
       "SUGAR"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"FazGame",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2971754073"
   },
@@ -119917,13 +119917,13 @@
     "DOI":"doi not found",
     "Title":"Owlook: On Sugar And Tea-Sips",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Old newspaper column about football; 'Sugar Bowl' is a match.",
     "Game Engines - Search":[
       "SUGAR"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2600252111"
@@ -120269,13 +120269,13 @@
     "DOI":"10.51952\/9781529221428.ch017",
     "Title":"Dear Manosphere",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: About online anti-feminist communities.",
     "Game Engines - Search":[
       "Sundown"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4306724285"
@@ -120461,13 +120461,13 @@
     "DOI":"10.1093\/isle\/isaf063",
     "Title":"Picturebook Visions of Energy Transition: Futures of Coal in Mike Mulligan and His Steam Shovel and Town Is by the Sea",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: About picture books and energy.",
     "Game Engines - Search":[
       "Sundown"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7117359101"
@@ -122749,13 +122749,13 @@
     "DOI":"doi not found",
     "Title":"MENCIPTAKAN HARMONI DALAM ORGANISASI PERUSAHAAN: Rekonstruksi Pemikiran Frederick W. Taylor",
     "Citations":6,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: About Frederick Taylor's management theory.",
     "Game Engines - Search":[
       "Taylor"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W1959811028"
@@ -123693,13 +123693,13 @@
     "DOI":"doi not found",
     "Title":"Recent Papers on Bird and Game Protection",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Notes on bird protection.",
     "Game Engines - Search":[
       "Taylor"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7153689284"
@@ -123773,13 +123773,13 @@
     "DOI":"doi not found",
     "Title":"Revising FIFA's Laws of the Game",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Legal article on the rules of football.",
     "Game Engines - Search":[
       "Taylor"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7250311572"
@@ -125581,13 +125581,13 @@
     "DOI":"10.5204\/mcj.2827",
     "Title":"Confronting Ecological Monstrosity: Contemporary Video Game Monsters and the Climate Crisis",
     "Citations":23,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Essay on monsters in video games and climate change.",
     "Game Engines - Search":[
       "The Mirror"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3201863586"
@@ -126141,13 +126141,13 @@
     "DOI":"10.18778\/2391-8551.1.07",
     "Title":"Fl\u00e2neur in the sandbox \u2013 experiencing the navigable space in computer games",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Essay on walking through open world games; no engine is involved.",
     "Game Engines - Search":[
       "The Sandbox"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4411244278"
@@ -128397,13 +128397,13 @@
     "DOI":"10.5281\/zenodo.20493280",
     "Title":"Djanescheen \u2014 Official Game Rules and Copyright Document",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Rules of a card game.",
     "Game Engines - Search":[
       "Thunder"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W7162994628"
@@ -128925,14 +128925,14 @@
     "DOI":"10.1111\/josh.12675",
     "Title":"Effects of a Collaborative Board Game on Bullying Intervention: A Group\u2010Randomized Controlled Trial",
     "Citations":60,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Trial of a board game against bullying; no engine is involved.",
     "Game Engines - Search":[
       "Trial"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"education",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W2891711264"
   },
@@ -129213,14 +129213,14 @@
     "DOI":"10.14221\/ajte.2020v45n4.2",
     "Title":"Transformational Game Trial in Nutrition Education",
     "Citations":13,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"Unsure",
+    "Comment":"AI review: Develops and tests a computer game on healthy eating, but no engine is stated.",
     "Game Engines - Search":[
       "Trial"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
-    "Purpose":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"serious game",
+    "Purpose":"health",
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W3036813939"
   },
@@ -130589,13 +130589,13 @@
     "DOI":"10.18502\/kss.v10i3.17910",
     "Title":"Player Immersion Through Aesthetic Elements of Video Games: a Case Study in \u201cA Space for the Unbound\u201d",
     "Citations":5,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: Study of player immersion in a commercial game; no engine is stated.",
     "Game Engines - Search":[
       "Unbound"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W4406232730"
@@ -130941,13 +130941,13 @@
     "DOI":"10.4148\/2334-4415.1784",
     "Title":"The Incertitude of Language and Life in the Poetry of Olvido Garc\u00eda Vald\u00e9s",
     "Citations":2,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: About the poetry of Olvido Garc\u00eda Vald\u00e9s.",
     "Game Engines - Search":[
       "Unbound"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W1984517392"
@@ -131245,13 +131245,13 @@
     "DOI":"doi not found",
     "Title":"The Prayers of Saint John of the Cross",
     "Citations":0,
-    "Relevant":"Not reviewed",
-    "Comment":"Not reviewed yet",
+    "Relevant":"No",
+    "Comment":"AI review: A poem.",
     "Game Engines - Search":[
       "Unbound"
     ],
-    "Game Engine - Actual":"Unknown",
-    "Use":null,
+    "Game Engine - Actual":"Not stated",
+    "Use":"none",
     "Purpose":null,
     "Cited Relevant Papers":null,
     "OpenAlex ID":"W391473824"

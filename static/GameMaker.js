@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Game Engine Architecture and Comparative Study of Different Game Engines",
     "Citations":67,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, GameMaker, Unreal Engine, CryEngine",
     "Link":"https:\/\/doi.org\/10.1109\/icccnt51525.2021.9579618"
   },
   {
@@ -199,12 +199,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2373-4"
   },
   {
-    "Title":"Game Development with GameMaker: A Primer on Game Development and Design",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/979-8-8688-0879-1"
-  },
-  {
     "Title":"Developing Game-based Learning on Unity in Diversity using GameMaker Studio",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -291,7 +285,7 @@ const papers = {
   {
     "Title":"Izrada ra\u010dunalne igre koriste\u0107i Gamemaker:Studio",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GameMaker",
     "Link":"https:\/\/openalex.org\/W2803678476"
   },
   {

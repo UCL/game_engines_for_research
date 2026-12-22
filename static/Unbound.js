@@ -43,12 +43,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3719027.3744832"
   },
   {
-    "Title":"Player Immersion Through Aesthetic Elements of Video Games: a Case Study in \u201cA Space for the Unbound\u201d",
-    "Citations":5,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18502\/kss.v10i3.17910"
-  },
-  {
     "Title":"Cracking the code of speech act and translation quality in \u201cA Space for the Unbound\u201d",
     "Citations":3,
     "Game Engine - Actual":"Unknown",
@@ -163,12 +157,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W16785007"
   },
   {
-    "Title":"The Incertitude of Language and Life in the Poetry of Olvido Garc\u00eda Vald\u00e9s",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4148\/2334-4415.1784"
-  },
-  {
     "Title":"Proliferation, Blockages, and Paths of Escape in Resident Evil and Call of Duty",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
@@ -239,12 +227,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.4324\/9781003010319-2"
-  },
-  {
-    "Title":"The Prayers of Saint John of the Cross",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W391473824"
   },
   {
     "Title":"Yahia LababidiWhere Epics Fail: Meditations to Live",

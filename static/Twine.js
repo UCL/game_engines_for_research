@@ -439,12 +439,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2943174960"
   },
   {
-    "Title":"Gayme On! A Queer Game Thesis",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2955350678"
-  },
-  {
     "Title":"Training perceptions through play",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -573,7 +567,7 @@ const papers = {
   {
     "Title":"Playing Speculative Cat's Cradle: Reckoning with the Feminist Potentialities of Twine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Twine",
     "Link":"https:\/\/doi.org\/10.7202\/1128119ar"
   },
   {

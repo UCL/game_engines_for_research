@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2793262280"
   },
   {
-    "Title":"Microsoft XNA Game Studio Creator's Guide, Second Edition",
-    "Citations":4,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W140014844"
-  },
-  {
     "Title":"Microsoft XNA game studio creator's guide: an introduction to XNA game programming",
     "Citations":4,
     "Game Engine - Actual":"Unknown",
@@ -231,7 +225,7 @@ const papers = {
   {
     "Title":"A Games Class Using XNA Game Studio Express.",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"XNA",
     "Link":"https:\/\/openalex.org\/W206387214"
   },
   {
@@ -525,7 +519,7 @@ const papers = {
   {
     "Title":"Koncepce a pou\u017eit\u00ed frameworku Monogame a knihovny Farseer Physics Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"MonoGame",
     "Link":"https:\/\/openalex.org\/W2783383274"
   },
   {

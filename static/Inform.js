@@ -291,7 +291,7 @@ const papers = {
   {
     "Title":"WIP: Confidence Calibration in Early Clinical Decision-Making: A Mixed-Methods Study to Inform Serious Game Design",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/fie68827.2026.11807483"
   },
   {

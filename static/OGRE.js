@@ -111,7 +111,7 @@ const papers = {
   {
     "Title":"The Design and Realization of Online Game Interface Module Based on Object-oriented Graphics Rendering Engine (OGRE)",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"OGRE",
     "Link":"https:\/\/openalex.org\/W2379119310"
   },
   {

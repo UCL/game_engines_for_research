@@ -247,12 +247,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.9756\/bijsesc.9015"
   },
   {
-    "Title":"Unity Tutorial Game Engine- Edisi Revisi",
-    "Citations":8,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2344543331"
-  },
-  {
     "Title":"Learn Unity for Android Game Development",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -417,7 +411,7 @@ const papers = {
   {
     "Title":"Pembuatan Game 2D \u201cFarm Heroes\u201d Menggunakan Unity Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/openalex.org\/W2175156871"
   },
   {
@@ -527,12 +521,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7135579257"
-  },
-  {
-    "Title":"Game Demo in Unity",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7135662677"
   },
   {
     "Title":"Smoking Rubber - Unity Racing Game",

@@ -537,7 +537,7 @@ const papers = {
   {
     "Title":"GAME TEBAK KATA BAHASA LAMPUNG MENGGUNAKAN CONSTRUCT 2 BERBASIS MOBILE ANDROIDQuiz Lampung Word Game Making with Construct 2 Base On Android Mobile",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Construct 2",
     "Link":"https:\/\/openalex.org\/W3129090806"
   },
   {

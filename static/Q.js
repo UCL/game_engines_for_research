@@ -457,12 +457,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7746\/jkros.2019.14.3.157"
   },
   {
-    "Title":"VI Q-Ary Ulam-Renyi Game with Constrained Lies",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2982755386"
-  },
-  {
     "Title":"Selective game version of q-points",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

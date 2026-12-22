@@ -301,12 +301,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4236\/ojbm.2025.133120"
   },
   {
-    "Title":"Research on the merels game in medieval China",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/s41826-020-00037-z"
-  },
-  {
     "Title":"The Central Asia\u2013Afghanistan Relationship: From Soviet Intervention to the Silk Road Initiatives",
     "Citations":5,
     "Game Engine - Actual":"Unknown",

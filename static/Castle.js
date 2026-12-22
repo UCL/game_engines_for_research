@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2558869924"
   },
   {
-    "Title":"Castle [Game Asset]",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.10363652"
-  },
-  {
     "Title":"Our Princess Is in Another Castle: A Review of Trends in Serious Gaming for Education",
     "Citations":1113,
     "Game Engine - Actual":"Unknown",
@@ -81,7 +75,7 @@ const papers = {
   {
     "Title":"Candy Castle \u2014 A prototype for pervasive health games",
     "Citations":35,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/percomw.2012.6197547"
   },
   {

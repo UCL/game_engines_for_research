@@ -49,22 +49,10 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1525\/california\/9780520267718.003.0003"
   },
   {
-    "Title":"Dear Manosphere",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.51952\/9781529221428.ch017"
-  },
-  {
     "Title":"On Account of Darkness: Shining Light on Race and Sport",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.5406\/21558450.50.3.14"
-  },
-  {
-    "Title":"Picturebook Visions of Energy Transition: Futures of Coal in Mike Mulligan and His Steam Shovel and Town Is by the Sea",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/isle\/isaf063"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

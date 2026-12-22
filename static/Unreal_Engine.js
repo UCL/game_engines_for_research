@@ -583,12 +583,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7245622823"
   },
   {
-    "Title":"Creation of a game using unreal engine 5.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7248215638"
-  },
-  {
     "Title":"Features of developing a Role-Playing Game using the Unreal Engine",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

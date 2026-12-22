@@ -165,7 +165,7 @@ const papers = {
   {
     "Title":"Notes",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1038\/097061a0"
   },
   {

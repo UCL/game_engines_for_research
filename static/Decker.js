@@ -253,12 +253,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1002\/joe.21558"
   },
   {
-    "Title":"MLJ Reviews",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/j.1540-4781.1990.tb01074.x"
-  },
-  {
     "Title":"Selected References",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

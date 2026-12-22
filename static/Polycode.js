@@ -19,12 +19,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.26170\/1999-2629_2022_05_04"
   },
   {
-    "Title":"Internet meme in semiosis of the comic in the aspect of active processes in the Internet communication",
-    "Citations":7,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.24147\/2413-6182.2023.10(3).456-473"
-  },
-  {
     "Title":"Hashtag as a Linguocognitive Unit of Spanish Political Discourse",
     "Citations":10,
     "Game Engine - Actual":"Unknown",

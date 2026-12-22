@@ -159,7 +159,7 @@ const papers = {
   {
     "Title":"Analisis Bahasa Slang dalam Interaksi Virtual pada Platform Game Roblox: Kajian Sosioliungistik",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Roblox",
     "Link":"https:\/\/doi.org\/10.47709\/jbsi.v5i02.7213"
   },
   {

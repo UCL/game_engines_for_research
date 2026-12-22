@@ -277,12 +277,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.22819\/kscg.2015.28.1.014"
   },
   {
-    "Title":"Of spins and springs",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1093\/acprof:oso\/9780198509141.003.0003"
-  },
-  {
     "Title":"Spotlight on \u201cUltralow crosstalk Nanosecond-scale Nested 2x2 Mach-Zehnder Silicon Photonic Switch\u201d",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

@@ -15,7 +15,7 @@ const papers = {
   {
     "Title":"Game Engine Architecture and Comparative Study of Different Game Engines",
     "Citations":67,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, GameMaker, Unreal Engine, CryEngine",
     "Link":"https:\/\/doi.org\/10.1109\/icccnt51525.2021.9579618"
   },
   {

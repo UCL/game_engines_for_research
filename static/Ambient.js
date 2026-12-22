@@ -441,7 +441,7 @@ const papers = {
   {
     "Title":"Visualization of Weather-Aware Ambient Heat Risks With Global Illumination in Game Engine",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.36253\/979-12-215-0289-3.13"
   },
   {

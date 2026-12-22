@@ -3,7 +3,7 @@ const papers = {
   {
     "Title":"The Essence of Entity Component System",
     "Citations":7,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity, Bevy, Flecs",
     "Link":"https:\/\/doi.org\/10.1145\/3748522.3779910"
   },
   {
@@ -125,12 +125,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.2139\/ssrn.3476646"
-  },
-  {
-    "Title":"The Shape of Things to Come",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3163963457"
   },
   {
     "Title":"BUYING SKINS: Cultural intermediaries, value, and the localisation of Australian digital games in China",

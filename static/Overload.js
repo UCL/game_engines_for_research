@@ -151,12 +151,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1108\/s1876-0562(2012)0000005009"
   },
   {
-    "Title":"Game-Theoretic Models of Information Overload in Social Networks",
-    "Citations":18,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-3-642-18009-5_14"
-  },
-  {
     "Title":"Mastering the Game: How Level Structure and Game Elements Shape Competency Acquisition",
     "Citations":8,
     "Game Engine - Actual":"Unknown",
@@ -531,7 +525,7 @@ const papers = {
   {
     "Title":"Designing Inclusive Visual Feedback in Video Games: Supporting Neurodivergent Players by Reducing Sensory Overload",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Unity",
     "Link":"https:\/\/doi.org\/10.18420\/muc2026-mci-src-298"
   },
   {

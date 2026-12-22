@@ -211,12 +211,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3389\/fsufs.2026.1945558"
   },
   {
-    "Title":"AI-Driven Cyber Offense and Defense: Technological Evolution, Game Analysis, and Future Challenges",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47297\/taposatwsp2633-456907.20260707"
-  },
-  {
     "Title":"Commodity flight simulation: a SWOT analysis",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

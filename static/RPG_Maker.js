@@ -351,7 +351,7 @@ const papers = {
   {
     "Title":"Role Playing Game (RPG) \u201cLegenda Ular Kepala Tujuh\u201d Dengan Editor RPG Maker VX",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"RPG Maker",
     "Link":"https:\/\/openalex.org\/W1584253963"
   },
   {

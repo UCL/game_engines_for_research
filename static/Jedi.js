@@ -49,12 +49,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003298298-20"
   },
   {
-    "Title":"8. The Digitizing Force of Decipher\u2019s Star Wars Customizable Card Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5117\/9789462986213-10"
-  },
-  {
     "Title":"Padawan to Jedi: Using Reinforcement Learning to Train an Agent to Play Mancala",
     "Citations":2,
     "Game Engine - Actual":"Unknown",

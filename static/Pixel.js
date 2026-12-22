@@ -165,7 +165,7 @@ const papers = {
   {
     "Title":"Preference-conditioned Pixel-based AI Agent For Game Testing",
     "Citations":5,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.1109\/cog57401.2023.10333200"
   },
   {
@@ -549,7 +549,7 @@ const papers = {
   {
     "Title":"POVODE\u0147 (Flood): a pixel-art serious game for inter-municipal flood cooperation",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.23762219"
   },
   {

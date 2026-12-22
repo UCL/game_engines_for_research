@@ -427,12 +427,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2256369464"
   },
   {
-    "Title":"A Non-cooperative Game theoretic Approach to Dust and Sand Storm in North East Asia",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.17330\/joep.6.3.200709.90"
-  },
-  {
     "Title":"Improved extenics model of evaluating tunnel construction environment based on the game theory",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

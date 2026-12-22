@@ -481,12 +481,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/tnsre.2018.2878249"
   },
   {
-    "Title":"Confronting Ecological Monstrosity: Contemporary Video Game Monsters and the Climate Crisis",
-    "Citations":23,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5204\/mcj.2827"
-  },
-  {
     "Title":"The embodiment of attachment: Directional and shaping movements in adults\u2019 mirror game",
     "Citations":23,
     "Game Engine - Actual":"Unknown",

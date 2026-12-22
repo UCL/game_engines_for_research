@@ -91,12 +91,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5860\/choice.49-0172"
   },
   {
-    "Title":"Jeff Morris: Hearing Voices",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1162\/comj_r_00574"
-  },
-  {
     "Title":"Taking the Reins: Emergence of the Director-Choreographer",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

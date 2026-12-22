@@ -381,7 +381,7 @@ const papers = {
   {
     "Title":"Leveraging Open Source Technology in 3D Game Engine Development",
     "Citations":1,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.4018\/978-1-60960-565-0.ch006"
   },
   {

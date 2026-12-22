@@ -85,12 +85,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/biosci\/biac096"
   },
   {
-    "Title":"Regspraak: The escape rule and the ownership of enclosed wild animals in English and South African law",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.47348\/tsar\/2022\/i3a11"
-  },
-  {
     "Title":"A Tale of Two Theories",
     "Citations":1,
     "Game Engine - Actual":"Unknown",

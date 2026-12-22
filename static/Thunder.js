@@ -421,12 +421,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7162159859"
   },
   {
-    "Title":"Djanescheen \u2014 Official Game Rules and Copyright Document",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.20493280"
-  },
-  {
     "Title":"GAMERS' MOTIVATION FOR MAKING MICROTRANSACTIONS IN THE GAMES THEY PLAY: A CASE STUDY OF THE SMALL DISCORD WAR THUNDER COMMUNITY IN INDONESIA",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

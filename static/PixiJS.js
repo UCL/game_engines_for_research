@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Perbandingan Game Framework Pada Html5",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"PixiJS, Phaser, MelonJS, Kiwi.js",
     "Link":"https:\/\/doi.org\/10.52771\/bangkitindonesia.v7i1.36"
   },
   {

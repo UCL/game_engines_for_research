@@ -97,12 +97,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.3389\/fnhum.2013.00337"
   },
   {
-    "Title":"Multi-Agent Reinforcement Learning for a Random Access Game",
-    "Citations":17,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/tvt.2022.3176722"
-  },
-  {
     "Title":"Vision-Based Game Interface Using Human Gesture",
     "Citations":26,
     "Game Engine - Actual":"Unknown",

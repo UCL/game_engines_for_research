@@ -205,12 +205,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1057\/9780230380080_3"
   },
   {
-    "Title":"Waiting game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.7748\/ns.27.12.20.s31"
-  },
-  {
     "Title":"Beginners play a practice game together",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

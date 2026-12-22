@@ -211,12 +211,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1097\/prs.0b013e31817749cc"
   },
   {
-    "Title":"Fl\u00e2neur in the sandbox \u2013 experiencing the navigable space in computer games",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.18778\/2391-8551.1.07"
-  },
-  {
     "Title":"Exploring how technological and social drivers affect the experience of co-creation in the video game industry",
     "Citations":2,
     "Game Engine - Actual":"Unknown",

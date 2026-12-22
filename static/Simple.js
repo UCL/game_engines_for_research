@@ -127,12 +127,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3187100978"
   },
   {
-    "Title":"A Simple First Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4302-4423-3_1"
-  },
-  {
     "Title":"A Simple Marketing Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

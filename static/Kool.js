@@ -31,12 +31,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W2186852301"
   },
   {
-    "Title":"The Inevitability of Conformity: Ideology in Tom Wolfe's The Electric Kool-Aid Acid Test",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2614256643"
-  },
-  {
     "Title":"Psychedelic Citizenship and Re-Enchantment: Affective Aesthetics as Political Instantiation",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

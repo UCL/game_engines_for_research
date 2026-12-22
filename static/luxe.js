@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W166771845"
   },
   {
-    "Title":"Girls of Pakotai School demonstrating ti rakau (Maori stick games)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3189336545"
-  },
-  {
     "Title":"Infringement is the New Black: Why Fast Fashion Has Taken Over and What Designers Can Do about It",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

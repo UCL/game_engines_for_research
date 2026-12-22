@@ -217,12 +217,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.4324\/9781003299646-18"
   },
   {
-    "Title":"MENCIPTAKAN HARMONI DALAM ORGANISASI PERUSAHAAN: Rekonstruksi Pemikiran Frederick W. Taylor",
-    "Citations":6,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1959811028"
-  },
-  {
     "Title":"From boardroom to bunker: How Fred Taylor changed the game of golf forever",
     "Citations":6,
     "Game Engine - Actual":"Unknown",
@@ -559,12 +553,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7135512861"
   },
   {
-    "Title":"Recent Papers on Bird and Game Protection",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7153689284"
-  },
-  {
     "Title":"Lawrence Taylor, Giants vs Los Angeles Rams",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -587,12 +575,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1109\/tcns.2026.3744570"
-  },
-  {
-    "Title":"Revising FIFA's Laws of the Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7250311572"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

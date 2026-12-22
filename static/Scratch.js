@@ -451,12 +451,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W7198509800"
   },
   {
-    "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off no. 1511 \"Winter green\"",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7198585389"
-  },
-  {
     "Title":"South Carolina Education Lottery scratch-off game rules and guidelines scratch-off game no. 1505 \"Stacks of green\"",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

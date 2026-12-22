@@ -37,12 +37,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1371\/journal.pone.0103569"
   },
   {
-    "Title":"The dependence of radiation-induced genetic instability on yeast cell ploidy",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.21870\/0131-3878-2016-25-4-80-89"
-  },
-  {
     "Title":"Histological features of knee joint meniscus injuries of the professional athletes practicing various types of sports activities.",
     "Citations":1,
     "Game Engine - Actual":"Unknown",

@@ -421,12 +421,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.51979\/kssls.2013.12.54.411"
   },
   {
-    "Title":"Honors Interdisciplinary Seminar Syllabus (Letters & Natural Sciences\/Math)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2992704212"
-  },
-  {
     "Title":"The 2010-2011 Playoffs and the Super Bowl",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -491,12 +485,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1201\/9780429450556-9"
-  },
-  {
-    "Title":"JAAD Game Changer: Clinical and dermoscopic features of cutaneous BAP1-inactivated melanocytic tumors: Results of a multicenter case-control study by the International Dermoscopy Society",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1016\/j.jaad.2023.09.003"
   },
   {
     "Title":"Battle Dome map",

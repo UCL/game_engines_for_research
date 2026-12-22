@@ -593,12 +593,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.55041\/isjem07847"
-  },
-  {
-    "Title":"Development of the mobile arcade game for Android OS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7218149662"
   }
 ]}
 // The following is mostly copy and pasted (with thanks) from:

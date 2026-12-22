@@ -1,12 +1,6 @@
 const papers = { 
  "data": [
   {
-    "Title":"JosephASprute\/ERES-Metadata-Archive: ERES Metadata Archive v1.0.0 \u2014 March 2026 Corpus Release",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5281\/zenodo.19139993"
-  },
-  {
     "Title":"1-Tetra and 1-Octa: Foundational Units of the Hedroboros Building System",
     "Citations":2,
     "Game Engine - Actual":"Unknown",

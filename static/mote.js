@@ -9,7 +9,7 @@ const papers = {
   {
     "Title":"Mote: A Musical Adventure Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W3211261889"
   },
   {
@@ -327,7 +327,7 @@ const papers = {
   {
     "Title":"Supply and Demand - A Multiplayer Classroom Learning Game",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/openalex.org\/W7236884658"
   },
   {

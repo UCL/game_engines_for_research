@@ -555,7 +555,7 @@ const papers = {
   {
     "Title":"From Plato\u2019s Cave to AI-Assisted Critical Literacy: Designing a VR Serious Escape Room Game for Misinformation Awareness",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.56198\/sv6kez33"
   },
   {

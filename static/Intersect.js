@@ -139,12 +139,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1093\/acrefore\/9780190264093.013.1438"
   },
   {
-    "Title":"The embryo game uncovers hidden cell behaviours",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1038\/s41467-026-74074-0"
-  },
-  {
     "Title":"A marked-mirror bijection for exact overlap patterns and spacings in Litt's game",
     "Citations":1,
     "Game Engine - Actual":"Unknown",

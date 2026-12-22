@@ -331,12 +331,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.22819\/kscg.2023.36.2.006"
   },
   {
-    "Title":"Video games, terrorism, and ISIS\u2019s Jihad 3.0",
-    "Citations":148,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/09546553.2016.1207633"
-  },
-  {
     "Title":"Incentive-based demand response optimization method based on federated learning with a focus on user privacy protection",
     "Citations":85,
     "Game Engine - Actual":"Unknown",

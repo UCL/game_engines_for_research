@@ -367,12 +367,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48350\/151085"
   },
   {
-    "Title":"Using snap to improve students\u2019 understanding on tag questions (a classroom action research at the 9th grade of SMP Negeri 31 Semarang in the academic year 2010\/2011)",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W1560834902"
-  },
-  {
     "Title":"Functional game programming in Java-based CS1",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -503,12 +497,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W59052002"
-  },
-  {
-    "Title":"The effectiveness of an educational board game on the symptoms of attention deficit and hyperactivity disorder in children with ADHD",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.22098\/jrp.2025.16251.1272"
   },
   {
     "Title":"Efficacy of a Digital Game-Based Intervention for Children With Clinical and Subclinical Attention-Deficit\/Hyperactivity Disorder: An 8-Week Randomized Controlled Trial (Preprint)",

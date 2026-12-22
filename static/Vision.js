@@ -283,12 +283,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1109\/icscds56580.2023.10105000"
   },
   {
-    "Title":"Game Robot's Vision Based on Faster RCNN",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/cac.2018.8623107"
-  },
-  {
     "Title":"Vision-based Korean Manual Alphabet recognition game for beginners",
     "Citations":1,
     "Game Engine - Actual":"Unknown",
@@ -455,12 +449,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/openalex.org\/W7245409692"
-  },
-  {
-    "Title":"Table football game analysis using computer vision technologies.",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7248363826"
   },
   {
     "Title":"Game engine-driven synthetic data generation for computer vision-based safety monitoring of construction workers",

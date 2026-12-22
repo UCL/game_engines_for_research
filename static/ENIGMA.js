@@ -397,12 +397,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1177\/2515816319856857"
   },
   {
-    "Title":"The Imitation Game - Ein streng geheimes Leben",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.5445\/diva\/2018-240"
-  },
-  {
     "Title":"O enigma de Akechi Kogor\u014d: modo de leitura e desafio tradut\u00f3rio na fic\u00e7\u00e3o policial de Edogawa Rampo",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

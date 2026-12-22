@@ -301,12 +301,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0_5"
   },
   {
-    "Title":"Rapid Game Development Using Cocos2d-JS",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1007\/978-1-4842-2553-0"
-  },
-  {
     "Title":"Adding Physics to Your Game",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

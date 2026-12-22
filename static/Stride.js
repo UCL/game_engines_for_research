@@ -229,12 +229,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.7219\/jjses.15.91"
   },
   {
-    "Title":"A Signalling Game-Based Security Enforcement Mechanism for SDN Controllers",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1109\/icccnt45670.2019.8944843"
-  },
-  {
     "Title":"EFFECTS OF A SIMULATED GAME ON PITCHING KINEMATICS IN YOUTH FEMALE SOFTBALL PITCHERS",
     "Citations":2,
     "Game Engine - Actual":"Unknown",

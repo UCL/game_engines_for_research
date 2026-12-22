@@ -109,12 +109,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.5281\/zenodo.10383341"
   },
   {
-    "Title":"Letter Written to Allstedt, Written from M\u00fchlhausen, April 26 or 27, 1525",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1215\/21599785-11719522"
-  },
-  {
     "Title":"Forging Information Literacy Skills With ANVIL: An Innovative Game-based Approach to Teaching Information Literacy",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

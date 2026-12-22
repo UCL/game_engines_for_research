@@ -139,12 +139,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1007\/s10666-005-9033-3"
   },
   {
-    "Title":"\u2018Full authority to enforce the laws of the game\u2019: blowing the whistle on women\u2019s soccer refereeing in Wales, UK",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1080\/14660970.2025.2560080"
-  },
-  {
     "Title":"The European Road Pricing Game: How to Enforce Optimal Pricing in High-transit Countries under Asymmetric Information",
     "Citations":8,
     "Game Engine - Actual":"Unknown",

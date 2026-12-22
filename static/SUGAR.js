@@ -291,7 +291,7 @@ const papers = {
   {
     "Title":"Virtual Learning Object to Support the Teaching of Sugar Production Technology",
     "Citations":3,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"FazGame",
     "Link":"https:\/\/doi.org\/10.1109\/icalt.2019.00017"
   },
   {
@@ -425,12 +425,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.1057\/9780230251007_8"
-  },
-  {
-    "Title":"Owlook: On Sugar And Tea-Sips",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2600252111"
   },
   {
     "Title":"Winning the Sports Nutrition Game",

@@ -231,7 +231,7 @@ const papers = {
   {
     "Title":"Perancangan Game Edukasi Menggunakan Model DGBL-ID Sebagai Media Alternatif Dalam Pembelajaran Vocabulary Bahasa Inggris",
     "Citations":2,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Ren'Py",
     "Link":"https:\/\/openalex.org\/W2233039032"
   },
   {

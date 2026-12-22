@@ -169,12 +169,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.26577\/jh.2022.v105.i2.01"
   },
   {
-    "Title":"Research on Blockchain in Cloud Manufacturing Resource Allocation",
-    "Citations":1,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.3778\/j.issn.1673-9418.2102071"
-  },
-  {
     "Title":"Manu National Park (Birds and Other Creatures)",
     "Citations":0,
     "Game Engine - Actual":"Unknown",

@@ -165,7 +165,7 @@ const papers = {
   {
     "Title":"Pengembangan Media Pembelajaran Game Dengan Pendekatan Design Thinking Menggunakan GDEVELOP 5",
     "Citations":0,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"GDevelop",
     "Link":"https:\/\/openalex.org\/W7215188483"
   },
   {

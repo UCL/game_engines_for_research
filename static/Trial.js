@@ -121,12 +121,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1037\/hea0000302"
   },
   {
-    "Title":"Effects of a Collaborative Board Game on Bullying Intervention: A Group\u2010Randomized Controlled Trial",
-    "Citations":60,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.1111\/josh.12675"
-  },
-  {
     "Title":"An Online Spaced-Education Game for Global Continuing Medical Education: A Randomized Trial",
     "Citations":61,
     "Game Engine - Actual":"Unknown",
@@ -219,7 +213,7 @@ const papers = {
   {
     "Title":"Transformational Game Trial in Nutrition Education",
     "Citations":13,
-    "Game Engine - Actual":"Unknown",
+    "Game Engine - Actual":"Not stated",
     "Link":"https:\/\/doi.org\/10.14221\/ajte.2020v45n4.2"
   },
   {

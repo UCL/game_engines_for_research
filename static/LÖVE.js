@@ -25,12 +25,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.1145\/3613904.3642306"
   },
   {
-    "Title":"The Mating Game: A Primer on Love, Sex, and Marriage",
-    "Citations":46,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/doi.org\/10.4135\/9781452274812"
-  },
-  {
     "Title":"For the Love of the Game: Game- Versus Lecture-Based Learning With Generation Z Patients",
     "Citations":38,
     "Game Engine - Actual":"Unknown",
@@ -289,12 +283,6 @@ const papers = {
     "Link":"https:\/\/openalex.org\/W3109663443"
   },
   {
-    "Title":"The Game of Love",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W3127042710"
-  },
-  {
     "Title":"Game Love: a categorization model",
     "Citations":0,
     "Game Engine - Actual":"Unknown",
@@ -527,12 +515,6 @@ const papers = {
     "Citations":0,
     "Game Engine - Actual":"Unknown",
     "Link":"https:\/\/doi.org\/10.58680\/ej197614808"
-  },
-  {
-    "Title":"A Shared Love for the Beautiful Game",
-    "Citations":0,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W2809387946"
   },
   {
     "Title":"They Died in the Game of Love.",

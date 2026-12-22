@@ -67,12 +67,6 @@ const papers = {
     "Link":"https:\/\/doi.org\/10.48550\/arxiv.1310.1865"
   },
   {
-    "Title":"Ender's Game",
-    "Citations":2,
-    "Game Engine - Actual":"Unknown",
-    "Link":"https:\/\/openalex.org\/W7139814564"
-  },
-  {
     "Title":"American Gods: Debunking the Symbolic Dimension of Early American Naturalism",
     "Citations":2,
     "Game Engine - Actual":"Unknown",
