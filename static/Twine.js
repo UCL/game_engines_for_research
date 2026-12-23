@@ -627,16 +627,15 @@ function generateTable(data) {
 
     const sorted = [...data].sort((a, b) => {
       if (!sortKey) return 0;
-      let va = a[sortKey];
-      let vb = b[sortKey];
-      const aNum = (va !== '' && va !== null && va !== undefined) ? Number(va) : null;
-      const bNum = (vb !== '' && vb !== null && vb !== undefined) ? Number(vb) : null;
-      if (aNum !== null && !isNaN(aNum) && bNum !== null && !isNaN(bNum)) {
-        return sortAsc ? aNum - bNum : bNum - aNum;
-      }
-      va = String(va ?? '');
-      vb = String(vb ?? '');
-      return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
+      const va = String(a[sortKey] ?? '');
+      const vb = String(b[sortKey] ?? '');
+      // Keep missing values at the bottom, whichever way the table is sorted
+      const aMissing = va === '' || va === '-';
+      const bMissing = vb === '' || vb === '-';
+      if (aMissing || bMissing) return aMissing - bMissing;
+      // numeric compares numbers within text by value, so "9% of 10" < "87% of 6"
+      const order = va.localeCompare(vb, undefined, { numeric: true });
+      return sortAsc ? order : -order;
     });
 
     sorted.forEach(item => table.appendChild(makeRow(item)));
